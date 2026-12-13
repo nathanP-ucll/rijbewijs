@@ -1,0 +1,264 @@
+{
+ "h7-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-1-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-1-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Is het druk en rijdt het verkeer in meerdere rijen? Dan is sneller rijden dan de rij naast je geen inhalen.",
+    "opmerking": "Art. 16.2 en 16.2bis: dit geldt niet voor art. 17.2, 5°. Stopt de rij naast je voor een zebrapad of fietsoversteek (zonder lichten of agent), dan mag je er niet voorbijrijden. Zonder die uitzondering kan een leerling denken dat voorbijrijden in files dan altijd mag.",
+    "voorstel": "Is het druk en rijdt het verkeer in meerdere rijen? Dan is sneller rijden dan de rij naast je geen inhalen. Stopt de rij naast je voor een zebrapad of fietsoversteek? Dan rij je er niet voorbij.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-1-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-2-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-2-3": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-ingehaald-worden: label \"De auto die inhaalt zet zijn linker richtingaanwijzer aan\" bij een rode auto die al volledig op de linkerhelft rijdt, met brandende linker richtingaanwijzers.",
+    "opmerking": "Art. 16.4, 2°: de aanduiding moet ophouden zodra de zijdelingse verplaatsing uitgevoerd is. Het beeld suggereert dat je tijdens het hele inhalen links blijft knipperen; dat is een bekende examenvraag.",
+    "voorstel": "Labeltekst: \"De inhaler gaf links sein voor hij opzij ging\" en de oranje lichtjes op de rode auto weghalen (of de rode auto tekenen terwijl hij nog naar links gaat).",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-2-4": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Een tram die op de rijbaan rijdt, haal je rechts in, ook als hij stilstaat aan een halte. (bijschrift) / Een tram haal je rechts in. Dat geldt als hij rijdt en als hij stilstaat om reizigers te laten in- of uitstappen.",
+    "opmerking": "Art. 16.9 klopt, maar art. 40.3.1 en 40.3.2 ontbreken: langs een tram die stilstaat om reizigers te laten in- of uitstappen matig je je snelheid, en is er aan de halte geen vluchtheuvel, dan moet je stoppen om het in- en uitstappen mogelijk te maken en vertrek je daarna met matige snelheid. Het schema (desc: \"Een tram staat stil aan een halte. Een auto rijdt rechts langs de tram voorbij\", groen vinkje, geen vluchtheuvel getekend) toont het rechts voorbijrijden zonder stoppen als toegelaten. Een leerling beantwoordt de klassieke examenvraag (tram aan halte zonder vluchtheuvel) dan fout.",
+    "voorstel": "Extra alinea: \"Staat de tram stil aan een halte? Rij dan traag voorbij. Is er geen vluchtheuvel, dan stop je en laat je de reizigers eerst in- of uitstappen. Daarna rij je met matige snelheid verder.\" Bijschrift: \"Een tram haal je rechts in. Staat hij stil aan een halte zonder vluchtheuvel? Dan stop je eerst voor de reizigers.\" Schema: een vluchtheuvel tekenen tussen tram en rechterrijstrook, of het label aanpassen naar \"zonder vluchtheuvel: eerst stoppen\".",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-2-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Op een kruispunt met voorrang van rechts, of waar jij voorrang moet geven, mag je alleen een gewone fiets links inhalen.",
+    "opmerking": "Art. 17.2 verbiedt daar het inhalen van een gespan, een tweewielig motorvoertuig of een voertuig met meer dan twee wielen. \"Gewone fiets\" is onduidelijk: een leerling kan denken dat een elektrische fiets (trapondersteuning tot 25 km/u) niet mag, terwijl een driewielige bakfiets (meer dan twee wielen) net niet mag.",
+    "voorstel": "Op een kruispunt met voorrang van rechts, of waar jij voorrang moet geven, mag je alleen een fietser op een tweewielige fiets links inhalen. Een bromfiets, motorfiets of auto niet.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-2-6": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Bij het gewone inhaalverbod mag je geen voertuig met meer dan twee wielen of met een aanhangwagen links inhalen.",
+    "opmerking": "Art. 68.3 (C35) en art. 17.2 spreken van een \"gespan\": een door dieren getrokken voertuig (zie art. 53 en 83 \"Gespannen\"), geen aanhangwagen. Een regel over aanhangwagens staat er niet in; de zin verzint een verbod (bv. een fiets of motorfiets met aanhangwagen).",
+    "voorstel": "Bij het gewone inhaalverbod mag je geen voertuig met meer dan twee wielen links inhalen, en ook geen kar die door dieren getrokken wordt. Een fiets, een bromfiets of een motorfiets zonder zijspan mag je er wel inhalen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-3-1": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een rotonde oprijden doe je zonder richtingaanwijzer. (ook bijschrift: \"Een rotonde oprijden doe je zonder sein.\" en schema-label \"Geen sein\")",
+    "opmerking": "Art. 19.2, 1°: het oprijden van een rotonde is een richtingsverandering waarbij de richtingaanwijzers \"niet moeten gebruikt worden\". Het sein is dus niet verplicht, maar niet verboden. \"Doe je zonder\" klinkt als een verbod; examenvragen peilen naar \"niet verplicht\".",
+    "voorstel": "Tekst: \"Bij het oprijden van een rotonde hoef je geen richtingaanwijzer aan te zetten. Bij het verlaten van de rotonde zet je wel je rechter richtingaanwijzer aan.\" Bijschrift: \"Welk sein bij inhalen, afslaan en op de rotonde? Bij het oprijden van een rotonde is een sein niet verplicht.\" Schema-label: \"Sein niet verplicht\".",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-3-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De toeter gebruik je kort en alleen om te waarschuwen. 's Nachts geef je liever een kort lichtsignaal. (bijschrift)",
+    "opmerking": "Art. 33.3: tussen het vallen van de avond en het aanbreken van de dag moeten geluidssignalen vervangen worden door het lichtsignaal, behalve bij dreigend gevaar. \"Liever\" klinkt als een voorkeur, niet als een plicht. De tekstalinea zelf is juist.",
+    "voorstel": "De toeter gebruik je kort en alleen om te waarschuwen. 's Nachts geef je in de plaats een kort lichtsignaal, behalve bij dreigend gevaar.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-3-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-3-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-voorsorteren: de pijlen van de rode (links) en de gele auto (rechts) eindigen op de middenstreep van de dwarsstraat.",
+    "opmerking": "De dwarsstraat heeft een onderbroken middenstreep (twee richtingen). Bij rechts verkeer moet de linksafslaande auto rechts in de nieuwe straat aankomen (art. 19.3, 5°) en de rechtsafslaande auto ook op de rechterhelft. Nu lijken beide auto's op de middenlijn te rijden.",
+    "voorstel": "Pijl van de rode auto laten eindigen in de bovenste helft van de dwarsstraat (rijrichting naar links), pijl van de gele auto in de onderste helft (rijrichting naar rechts).",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-3-6": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-5-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-5-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-6-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-6-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-6-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-7-1": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Parkeren voor personenauto's :: Ook motorfietsen en minibussen mogen hier parkeren.",
+    "opmerking": "Art. 70.2.1, 3°: E9b = parkeren uitsluitend voor motorfietsen, personenauto's, auto's voor dubbel gebruik en minibussen. De uitleg zegt niet dat andere voertuigen (bestelwagen, vrachtwagen, kampeerauto) er niet mogen parkeren; dat is net wat een examenvraag over dit bord test.",
+    "voorstel": "Alleen personenauto's, auto's voor dubbel gebruik, minibussen en motorfietsen. Geen bestelwagen of vrachtwagen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-7-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-plaats3-parkeerschijf: schijf met streepjes bij 10, 10.30, 11 en 11.30 en daartussen telkens een kort, ongenummerd streepje (op 10.15, 10.45, 11.15).",
+    "opmerking": "Tekst en bijschrift (aankomst 10.05, pijl op 10.30) kloppen: zo staat het ook in de FAQ van de FOD Mobiliteit; de Belgische schijf telt per half uur. Maar in de tekening is het streepje dat volgt op 10.05 het korte streepje van 10.15. Het beeld spreekt de regel \"het streepje dat volgt op je aankomst\" dus tegen.",
+    "voorstel": "De korte tussenstreepjes weghalen (de lijnen op x=495, 565 en 635 in de svg), zodat elk streepje een half uur is.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+     "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+    ]
+   }
+  ]
+ },
+ "h7-7-3": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Met de speciale kaart voor personen met een handicap mag je zonder tijdslimiet parkeren waar de tijd beperkt is. De kaart vervangt ook de parkeerschijf.",
+    "opmerking": "Art. 27.4.1 en 27.4.2 kloppen, maar op een pagina over betalend parkeren leest dit als een vrijstelling van betalen. Volgens de FAQ van de FOD Mobiliteit moet een houder van de kaart in een betalende zone wel een ticket nemen, tenzij op de parkeermeter staat dat het voor hen gratis is.",
+    "voorstel": "Met de speciale kaart voor personen met een handicap mag je zonder tijdslimiet parkeren waar de tijd beperkt is. De kaart vervangt ook de parkeerschijf. Betalen aan de automaat moet wel, tenzij daarop staat dat het voor hen gratis is.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+     "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+    ]
+   }
+  ]
+ },
+ "h7-8-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-manoeuvres, vak \"Van rijstrook veranderen\": de rode auto rijdt op de linkerhelft van een weg met één onderbroken middenstreep.",
+    "opmerking": "Het vak ernaast (\"Keren\") gebruikt exact dezelfde weg als tweerichtingsweg, met de linkerhelft voor tegenliggers. Daardoor lijkt de rode auto in het eerste vak aan de verkeerde kant te rijden. Bedoeld is een rijbaan met twee rijstroken in dezelfde richting.",
+    "voorstel": "In het eerste vak in beide rijstroken een witte pijl naar boven tekenen, of het label aanpassen naar \"Van rijstrook veranderen (twee rijstroken in dezelfde richting)\".",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h7-8-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-8-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h7-9-1": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-plaats3-nieuwe-wegcode, kaart \"Afstand 1 m / 1,5 m: ook tegenover voetgangers en ruiters\".",
+    "opmerking": "Art. 40.7 schrijft nu al 1 m (buiten de bebouwde kom 1,5 m) zijdelingse afstand voor tegenover een voetganger op de rijbaan. Volgens de korte samenvatting van de Code van de openbare weg is nieuw dat die afstand geldt \"of het nu op de rijbaan is of niet\" en ook tegenover ruiters. De kaart wekt de indruk dat de afstand tot voetgangers nu nog niet geldt. De vier zinnen in de tekst zelf zijn wel bevestigd door de officiele samenvatting en het nieuwsbericht van 9 december 2026.",
+    "voorstel": "Kaarttekst: \"ook als de voetganger niet op de rijbaan loopt, en ook tegenover ruiters\".",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+     "https://www.wegcode.be/nl/code-van-de-openbare-weg/korte-samenvatting",
+     "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+    ]
+   }
+  ]
+ }
+}
