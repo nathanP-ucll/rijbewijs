@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t d">
+<title id="t">Snelheid op de autosnelweg: minimum 70, maximum 120</title>
+<desc id="d">Een liggende snelheidsbalk van 0 tot 130 km/u. Het stuk van 70 tot 120 km/u is groen: daar mag je rijden op de autosnelweg. Onder 70 km/u is de balk rood met het woord te traag, boven 120 km/u rood met het woord te snel. Onderaan staat dat een snelheidsbord een lagere snelheid kan opleggen.</desc>
+
+<rect width="800" height="420" fill="#ffffff"/>
+<rect x="70" y="190" width="308" height="56" fill="#f3c9c9" />
+<rect x="378" y="190" width="220" height="56" fill="#bfe5cc" />
+<rect x="598" y="190" width="132" height="56" fill="#f3c9c9" />
+<rect x="70" y="190" width="660" height="56" fill="none" stroke="#1c2230" stroke-width="3"/>
+<text x="224" y="227" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#8a1f1f" text-anchor="middle" ><tspan x="224" dy="0">te traag</tspan></text>
+<text x="488" y="227" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#145c32" text-anchor="middle" ><tspan x="488" dy="0">hier rijd je</tspan></text>
+<text x="664" y="227" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#8a1f1f" text-anchor="middle" ><tspan x="664" dy="0">te snel</tspan></text>
+<line x1="378" y1="156" x2="378" y2="254" stroke="#1c2230" stroke-width="4" />
+<rect x="327.84" y="93" width="100.32" height="59.56" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="378" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="378" dy="0">minimum</tspan><tspan x="378" dy="24.78">70 km/u</tspan></text>
+<line x1="598" y1="156" x2="598" y2="254" stroke="#1c2230" stroke-width="4" />
+<rect x="541.96" y="93" width="112.08" height="59.56" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="598" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="598" dy="0">maximum</tspan><tspan x="598" dy="24.78">120 km/u</tspan></text>
+<text x="70" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="70" dy="0">0</tspan></text>
+<text x="730" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="730" dy="0">150</tspan></text>
+<rect x="105.4" y="338" width="589.2" height="33.6" rx="9" fill="#eef2f7"  opacity="0.95"/>
+<text x="400" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Een snelheidsbord kan een lagere snelheid opleggen.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Autosnelweg: hoe snel mag je rijden?</tspan></text>
+</svg>

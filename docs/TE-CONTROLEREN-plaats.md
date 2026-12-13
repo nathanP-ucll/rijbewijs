@@ -22,3 +22,10 @@ Algemeen: alle artikelnummers/afstanden komen uit de tekst van het KB van 1/12/1
 - Het KB 1975 is nog in werking; de nieuwe **Code van de openbare weg** gaat in op **1 juni 2027** (uitgesteld van 1/9/2026): o.a. afschaffing halfmaandelijks beurtelings parkeren, C35 ook voor motorfietsen, stilstaanverbod bijkomend op busstroken/rotondes/plaatsen voor personen met een handicap, gevarendriehoek niet meer altijd verplicht. In de theorie enkel als "toekomst"-kader.
 - KB 12/3/2023: busstrook en bijzondere overrijdbare bedding maken geen deel meer uit van de rijbaan (verwerkt).
 - "Voorrang verliezen na stoppen" valt buiten dit thema (thema voorrang).
+
+## Hoofdstuk autosnelweg en autoweg (herschreven 2026-12)
+- **Bellen bij pech op de autosnelweg**: vlaanderen.be (verkeersinformatie) zegt in Vlaanderen 101 (wegpolitie roept een FAST-takeldienst op); Touring zegt "eerst 112" (zonder gewest te noemen) en Wallonie werkt via 112. In het boek: "In Vlaanderen 101, bij gewonden 112". Het oude schema `schema-pech-snelweg` ("Bel 112") wordt niet meer gebruikt; oefening L3-M28 en de theorie (snelweg-pech) noemen nog 112.
+- **Achter de vangrail wachten, auto op de pechstrook zetten**: praktische raad van Touring (niet in de wegcode). In het boek als gedragsadvies, niet als wettelijke regel.
+- **Nieuwe Code 2027**: FOD Mobiliteit (code-van-de-openbare-weg) bevestigt: alarmlichten verplicht bij pech/ongeval indien mogelijk, anders driehoek op 100 m op autosnelwegen en autowegen; motorfietsen mogen de reddingsstrook gebruiken. Dezelfde pagina zegt dat het hesje "ook op autowegen" verplicht wordt, maar art. 51.4 vermeldt autowegen nu al: niet opgenomen.
+- **Rechts inhalen bij druk verkeer**: in het boek enkel volgens art. 9.5 en 16.2 (sneller rijden in een rij is geen inhalen). De vuistregel "10 seconden" (Veilig Verkeer/VSV) is weggelaten: geen officiele bron.
+- **F13/F15**: in het boek omschreven als "borden die een rijstrook of richting voorschrijven" (omschrijving uit de bijlage van de wegcode).
