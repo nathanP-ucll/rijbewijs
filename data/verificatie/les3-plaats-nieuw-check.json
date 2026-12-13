@@ -1,0 +1,46 @@
+{
+  "L3-PL01": {
+    "status": "ok",
+    "opmerking": "Art. 33.2 en 33.3 KB 1/12/1975: buiten de bebouwde kom mag je kort toeteren om een in te halen bestuurder te waarschuwen, maar tussen het vallen van de avond en het aanbreken van de dag moet het geluidssignaal vervangen worden door het kortstondig afwisselend aansteken van grootlicht en dimlicht, behalve bij dreigend gevaar (de vraag sluit dat uit). Enig juist antwoord; alarmlichten (art. 32bis) en lang toeteren zijn fout.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-PL02": {
+    "status": "twijfel",
+    "opmerking": "De drie koppels kloppen met art. 24, 4°, 7° en 8°. De uitleg zegt na alle drie de afstanden \"Borden of markeringen kunnen het anders regelen\", maar het voorbehoud \"behoudens plaatselijke reglementering\" staat alleen bij de 5 m van een kruispunt (24, 7°) en de 20 m voor verkeerslichten op een kruispunt (24, 8°), niet bij het zebrapad (24, 4°). Fix voor de uitleg: \"Bij een kruispunt blijf je 5 m weg, voor verkeerslichten 20 m en voor een zebrapad 5 m. Bij een kruispunt en bij lichten op een kruispunt kan een plaatselijke regeling het anders bepalen; bij een zebrapad niet.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-PL03": {
+    "status": "ok",
+    "opmerking": "Art. 25.1, 2°: parkeren verboden op minder dan 15 m aan weerszijden van een bord dat een autobus-, trolleybus- of tramhalte aanwijst. Enig juist antwoord; stilstaan blijft toegelaten (art. 25 is alleen een parkeerverbod).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-PL04": {
+    "status": "ok",
+    "opmerking": "Art. 27.3.1, 2°: is de parkeermeter of parkeerautomaat buiten gebruik, dan moet de parkeerschijf gebruikt worden volgens 27.1. Bevestigd door de FAQ van de FOD Mobiliteit. Stelling juist, foute motivaties zijn duidelijk fout.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+    ]
+  },
+  "L3-PL05": {
+    "status": "ok",
+    "opmerking": "Art. 12.4: achteruitrijden en een parkeerplaats verlaten zijn manoeuvres; wie een manoeuvre uitvoert, verleent voorrang aan de andere weggebruikers. Een richtingaanwijzer geeft geen voorrang. Enig juist antwoord.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-PL06": {
+    "status": "ok",
+    "opmerking": "Nieuwsbericht wegcode.be (9 december 2026): inwerkingtreding van de Code van de openbare weg uitgesteld naar 1 januari 2028; tot dan geldt het KB van 1 december 1975. De korte samenvatting bevestigt dat op die datum een federale code, een Brusselse code, een Vlaams verkeersreglement en een Waalse code samen het KB vervangen. Enig juist antwoord. Kanttekening (geen fout): de gekoppelde theorieblok \"plaats-rechts-rijden\" past niet bij het onderwerp.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+      "https://www.wegcode.be/nl/code-van-de-openbare-weg/korte-samenvatting"
+    ]
+  }
+}
