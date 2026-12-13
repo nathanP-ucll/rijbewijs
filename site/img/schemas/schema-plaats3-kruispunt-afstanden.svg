@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Kruispunt: 5 meter, verkeerslichten: 20 meter</title>
+<desc id="d">Twee bovenaanzichten, niet op schaal. Links een kruispunt zonder lichten: op minder dan 5 meter van de rand van de dwarsstraat is stilstaan en parkeren verboden, rode gearceerde zones langs de rand van elke straat. Een auto in die zone staat fout (rood kruis), een auto verderop staat goed (groen vinkje). Rechts een kruispunt met verkeerslichten: op minder dan 20 meter voor de lichten is stilstaan en parkeren verboden, een lange rode gearceerde zone voor de stopstreep aan de rechterkant van de rijbaan.</desc>
+<defs><pattern id="hatchred" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#d63a3a" opacity="0.22"/><line x1="0" y1="0" x2="0" y2="12" stroke="#d63a3a" stroke-width="4"/></pattern></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="60" width="370" height="530" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="205" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="205" dy="0">Kruispunt: 5 meter</tspan></text>
+<rect x="30" y="104" width="350" height="476" fill="#86b96b" rx="10"/>
+<rect x="155" y="104" width="100" height="476" fill="#4a4f57" />
+<rect x="30" y="200" width="350" height="100" fill="#4a4f57" />
+<rect x="239" y="300" width="16" height="46" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="155" y="300" width="16" height="46" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="239" y="154" width="16" height="46" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="155" y="154" width="16" height="46" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="109" y="284" width="46" height="16" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="109" y="200" width="46" height="16" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="255" y="284" width="46" height="16" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<rect x="255" y="200" width="46" height="16" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<g transform="translate(235 334) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="277" cy="334" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="270.25" y1="327.25" x2="283.75" y2="340.75"/><line x1="283.75" y1="327.25" x2="270.25" y2="340.75"/></g>
+<g transform="translate(235 470) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2ea36b" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="277" cy="470" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M270.25,470 L274.75,475.4 L283.75,465.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="305" y1="300" x2="305" y2="346" stroke="#1c2230" stroke-width="3" />
+<line x1="297" y1="300" x2="313" y2="300" stroke="#1c2230" stroke-width="3" />
+<line x1="297" y1="346" x2="313" y2="346" stroke="#1c2230" stroke-width="3" />
+<rect x="330.88" y="310" width="48.24" height="31.24" rx="9" fill="#ffffff" stroke="#d63a3a" stroke-width="2" opacity="0.95"/>
+<text x="355" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="355" dy="0">5 m</tspan></text>
+<rect x="40.8" y="531" width="194.4" height="45.4" rx="9" fill="#ffffff" stroke="#5b6577" stroke-width="2" opacity="0.95"/>
+<text x="138" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="138" dy="0">gemeten vanaf de rand</tspan><tspan x="138" dy="17.7">van de dwarsstraat</tspan></text>
+<rect x="410" y="60" width="370" height="530" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="595" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="595" dy="0">Verkeerslichten: 20 meter</tspan></text>
+<rect x="420" y="104" width="350" height="476" fill="#86b96b" rx="10"/>
+<rect x="545" y="104" width="100" height="476" fill="#4a4f57" />
+<rect x="420" y="120" width="350" height="100" fill="#4a4f57" />
+<rect x="598" y="227" width="44" height="6" fill="#fff" />
+<g transform="translate(667 222)"><rect x="-11" y="-34" width="22" height="58" rx="6" fill="#1c2230"/><circle cx="0" cy="-21" r="7" fill="#e23b3b"/><circle cx="0" cy="-3" r="7" fill="#5c4a14"/><circle cx="0" cy="15" r="7" fill="#1f4f2c"/></g>
+<rect x="627" y="234" width="18" height="230" fill="url(#hatchred)" stroke="#d63a3a" stroke-width="2"/>
+<g transform="translate(624 380) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="667" cy="380" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="660.25" y1="373.25" x2="673.75" y2="386.75"/><line x1="673.75" y1="373.25" x2="660.25" y2="386.75"/></g>
+<g transform="translate(624 520) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2ea36b" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="667" cy="520" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M660.25,520 L664.75,525.4 L673.75,515.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="519" y1="234" x2="519" y2="464" stroke="#1c2230" stroke-width="3" />
+<line x1="511" y1="234" x2="527" y2="234" stroke="#1c2230" stroke-width="3" />
+<line x1="511" y1="464" x2="527" y2="464" stroke="#1c2230" stroke-width="3" />
+<rect x="445.84" y="329" width="58.32" height="31.24" rx="9" fill="#ffffff" stroke="#d63a3a" stroke-width="2" opacity="0.95"/>
+<text x="475" y="349" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="475" dy="0">20 m</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Niet stilstaan of parkeren bij een kruispunt</tspan></text>
+</svg>

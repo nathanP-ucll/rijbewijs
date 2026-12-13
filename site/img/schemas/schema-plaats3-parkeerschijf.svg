@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">De parkeerschijf in de blauwe zone</title>
+<desc id="d">Links een klok die 10.05 uur aanwijst: het uur van aankomst. Een pijl wijst naar een blauwe parkeerschijf achter de voorruit, ingesteld op 10.30 uur, het streepje na het uur van aankomst. Onderaan drie kaarten: op werkdagen van 9 tot 18 uur, maximaal 2 uur tenzij de borden iets anders zeggen, en is de tijd om dan vertrek je.</desc>
+<defs><marker id="ah1c2230" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#1c2230"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="30" y="70" width="230" height="270" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="145" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="145" dy="0">Je komt aan</tspan></text>
+<rect x="55" y="130" width="180" height="90" rx="14" fill="#1c2230"/>
+<text x="145" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#7dffb0" text-anchor="middle" ><tspan x="145" dy="0">10.05</tspan></text>
+<text x="145" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="145" dy="0">aankomst</tspan></text>
+<text x="145" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="145" dy="0">om 10.05 uur</tspan></text>
+<line x1="275" y1="205" x2="345" y2="205" stroke="#1c2230" stroke-width="7" stroke-linecap="round" marker-end="url(#ah1c2230)"/>
+<rect x="360" y="70" width="410" height="270" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="565" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="565" dy="0">Je zet de schijf op 10.30 uur</tspan></text>
+<rect x="420" y="122" width="290" height="170" rx="16" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/>
+<text x="565" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="565" dy="0">P</tspan></text>
+<rect x="440" y="176" width="250" height="70" rx="8" fill="#fff" stroke="#1c2230" stroke-width="2"/>
+<line x1="460" y1="176" x2="460" y2="206" stroke="#1c2230" stroke-width="3" />
+<line x1="495" y1="176" x2="495" y2="194" stroke="#1c2230" stroke-width="2" />
+<line x1="530" y1="176" x2="530" y2="206" stroke="#1c2230" stroke-width="3" />
+<line x1="565" y1="176" x2="565" y2="194" stroke="#1c2230" stroke-width="2" />
+<line x1="600" y1="176" x2="600" y2="206" stroke="#1c2230" stroke-width="3" />
+<line x1="635" y1="176" x2="635" y2="194" stroke="#1c2230" stroke-width="2" />
+<line x1="670" y1="176" x2="670" y2="206" stroke="#1c2230" stroke-width="3" />
+<text x="460" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="460" dy="0">10</tspan></text>
+<text x="530" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="530" dy="0">10.30</tspan></text>
+<text x="600" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">11</tspan></text>
+<text x="670" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="670" dy="0">11.30</tspan></text>
+<path d="M 530 172 L 520 152 L 540 152 Z" fill="#d63a3a"/>
+<text x="565" y="318" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="565" dy="0">het streepje na je aankomst</tspan></text>
+<rect x="30" y="370" width="236" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="370" width="208" height="6" fill="#1f9d55" rx="3"/>
+<text x="148" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="148" dy="0">Werkdagen</tspan></text>
+<text x="148" y="452" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="148" dy="0">van 9 tot 18 uur</tspan></text>
+<rect x="280" y="370" width="236" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="294" y="370" width="208" height="6" fill="#2f6fd6" rx="3"/>
+<text x="398" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="398" dy="0">Maximaal 2 uur</tspan></text>
+<text x="398" y="448" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="398" dy="0">tenzij de borden</tspan></text>
+<text x="398" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="398" dy="0">iets anders zeggen</tspan></text>
+<rect x="530" y="370" width="236" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="544" y="370" width="208" height="6" fill="#d63a3a" rx="3"/>
+<text x="648" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="648" dy="0">Tijd om?</tspan></text>
+<text x="648" y="452" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="648" dy="0">dan vertrek je</tspan></text>
+<rect x="150" y="512" width="500" height="56" rx="12" fill="#1c2230"/>
+<text x="400" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De schijf verzetten zonder te vertrekken mag niet</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De parkeerschijf in de blauwe zone</tspan></text>
+</svg>

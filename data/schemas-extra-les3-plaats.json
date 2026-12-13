@@ -1,0 +1,100 @@
+[
+ {
+  "naam": "schema-plaats3-achteruitrijden",
+  "bestand": "img/schemas/schema-plaats3-achteruitrijden.svg",
+  "titel": "Achteruitrijden: voorrang aan iedereen",
+  "beschrijving": "Bovenaanzicht van een straat met daaronder een rij parkeerplaatsen. Een blauwe auto staat met de neus naar beneden geparkeerd en wil achteruit de straat op rijden (gestippelde pijl naar achteren). Achter de auto loopt een voetganger en op de straat nadert een fietser van links, aan de rechterkant van de rijbaan. De auto wacht: achteruitrijden is een manoeuvre, dus de voetganger en de fietser gaan voor.",
+  "borden": [],
+  "theorieblok": "keren-achteruitrijden",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-kruispunt-afstanden",
+  "bestand": "img/schemas/schema-plaats3-kruispunt-afstanden.svg",
+  "titel": "Kruispunt: 5 meter, verkeerslichten: 20 meter",
+  "beschrijving": "Twee bovenaanzichten, niet op schaal. Links een kruispunt zonder lichten: op minder dan 5 meter van de rand van de dwarsstraat is stilstaan en parkeren verboden, rode gearceerde zones langs de rand van elke straat. Een auto in die zone staat fout (rood kruis), een auto verderop staat goed (groen vinkje). Rechts een kruispunt met verkeerslichten: op minder dan 20 meter voor de lichten is stilstaan en parkeren verboden, een lange rode gearceerde zone voor de stopstreep aan de rechterkant van de rijbaan.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-links-afslaan",
+  "bestand": "img/schemas/schema-plaats3-links-afslaan.svg",
+  "titel": "Links afslaan: waar sta je?",
+  "beschrijving": "Twee bovenaanzichten van een kruispunt met een zijstraat naar links. Links een weg met twee rijrichtingen: de blauwe auto met de linker richtingaanwijzer aan staat vlak rechts naast de middenlijn, op zijn eigen helft, en laat de rode tegenligger eerst voorbijrijden. Daarna rijdt hij in een ruime bocht de zijstraat in, aan de rechterkant van die straat. Rechts een eenrichtingsweg: de blauwe auto staat zo dicht mogelijk bij de linkerrand en slaat zo links af.",
+  "borden": [],
+  "theorieblok": "richting-wijzigen-afslaan",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-nieuwe-wegcode",
+  "bestand": "img/schemas/schema-plaats3-nieuwe-wegcode.svg",
+  "titel": "Wat verandert er met de nieuwe wegcode?",
+  "beschrijving": "Een tijdlijn. Nu gelden de regels uit dit boek. Op 1 januari 2028 is de nieuwe wegcode gepland: dan krijgen het federale niveau, Vlaanderen, Brussel en Wallonië elk een eigen reglement. Daaronder zes kaarten met wat dan verandert: het inhaalverbodsbord geldt ook tegenover motorfietsen; tripleren is ook verboden als het eerst ingehaalde voertuig een fiets, bromfiets of motorfiets is; stilstaan wordt ook verboden op een busstrook en op een rotonde; de zijdelingse afstand van 1 meter, of 1,5 meter buiten de bebouwde kom, geldt ook tegenover voetgangers en ruiters; bij pech of een ongeval zijn de alarmlichten verplicht als dat kan; een bromfiets klasse B moet op de rijbaan rijden waar maximaal 50 km/u geldt.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001",
+   "PLAA-003"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-parkeerschijf",
+  "bestand": "img/schemas/schema-plaats3-parkeerschijf.svg",
+  "titel": "De parkeerschijf in de blauwe zone",
+  "beschrijving": "Links een klok die 10.05 uur aanwijst: het uur van aankomst. Een pijl wijst naar een blauwe parkeerschijf achter de voorruit, ingesteld op 10.30 uur, het streepje na het uur van aankomst. Onderaan drie kaarten: op werkdagen van 9 tot 18 uur, maximaal 2 uur tenzij de borden iets anders zeggen, en is de tijd om dan vertrek je.",
+  "borden": [],
+  "theorieblok": "blauwe-zone-betalend-parkeren",
+  "bronnen": [
+   "PLAA-001",
+   "PLAA-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-parkeerverbod",
+  "bestand": "img/schemas/schema-plaats3-parkeerverbod.svg",
+  "titel": "Hier mag je niet parkeren",
+  "beschrijving": "Vier kleine bovenaanzichten van een straat, niet op schaal; het verkeer rijdt rechts. 1: tussen twee geparkeerde auto’s blijft minstens 1 meter vrij. 2: bij een halte van bus of tram is parkeren verboden op minder dan 15 meter aan elke kant van het haltebord (rode gearceerde zone). 3: voor een oprit staat een auto fout geparkeerd (rood kruis), tenzij zijn nummerplaat leesbaar op die oprit is aangebracht. 4: een geparkeerde auto laat minder dan 3 meter vrije doorgang op de rijbaan: dat mag niet.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-parkeren-rijbaan",
+  "bestand": "img/schemas/schema-plaats3-parkeren-rijbaan.svg",
+  "titel": "Parkeren op de rijbaan",
+  "beschrijving": "Zes kleine bovenaanzichten van een straat, het verkeer rijdt rechts. 1: op een straat met verkeer in twee richtingen en zonder strepen staat een auto rechts geparkeerd, evenwijdig met de rand: goed. 2: in een eenrichtingsstraat staan auto’s links en rechts geparkeerd: goed. 3: twee auto’s naast elkaar geparkeerd, in dubbele rij: fout. 4: een rijbaan die door witte strepen in rijstroken verdeeld is: daar niet parkeren, tenzij een parkeerbord het toelaat. 5: langs een gele onderbroken streep aan de rand: niet parkeren, kort stilstaan mag. 6: tegenover een geparkeerde auto, waardoor twee auto’s elkaar moeilijk kunnen kruisen: fout.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-plaats3-signalen",
+  "bestand": "img/schemas/schema-plaats3-signalen.svg",
+  "titel": "Toeter, lichtsignaal en alarmlichten",
+  "beschrijving": "Vier kaarten. Toeter: alleen kort, om een ongeval te voorkomen. Buiten de bebouwde kom mag je ook kort toeteren om een bestuurder te waarschuwen dat je hem inhaalt. Tussen het vallen van de avond en het aanbreken van de dag geef je in plaats daarvan een kort lichtsignaal door snel te wisselen tussen grootlicht en dimlicht; bij dreigend gevaar mag je wel toeteren. Alarmlichten, alle richtingaanwijzers tegelijk: bijvoorbeeld bij pech of om te waarschuwen voor dreigend gevaar.",
+  "borden": [],
+  "theorieblok": "richtingaanwijzers-gebruik",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "uitleg"
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "id": "L3-PL01",
+  "les": 3,
+  "onderwerp": "T25",
+  "theorieblok": "richtingaanwijzers-gebruik",
+  "type": "meerkeuze",
+  "vraag": "Het is nacht. Buiten de bebouwde kom wil je een bestuurder waarschuwen dat je hem gaat inhalen. Er is geen dreigend gevaar. Wat doe je?",
+  "opties": [
+   "Je geeft een kort lichtsignaal: even afwisselend grootlicht en dimlicht",
+   "Je toetert kort",
+   "Je zet je alarmlichten aan",
+   "Je toetert lang, zodat hij het zeker hoort"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Tussen het vallen van de avond en het aanbreken van de dag vervang je de toeter door een kort lichtsignaal. Alleen bij dreigend gevaar mag je dan toeteren.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-PL02",
+  "les": 3,
+  "onderwerp": "T27",
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "type": "koppel",
+  "vraag": "Hoe ver blijf je weg om stil te staan of te parkeren? Koppel.",
+  "paren": [
+   {
+    "links": "Een kruispunt",
+    "rechts": "Minstens 5 m van de rand van de dwarsstraat"
+   },
+   {
+    "links": "Verkeerslichten op een kruispunt",
+    "rechts": "Minstens 20 m ervoor"
+   },
+   {
+    "links": "Een zebrapad",
+    "rechts": "Minstens 5 m ervoor, op de rijbaan"
+   }
+  ],
+  "uitleg": "Bij een kruispunt blijf je 5 m weg, voor verkeerslichten 20 m en voor een zebrapad 5 m. Borden of markeringen kunnen het anders regelen.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-PL03",
+  "les": 3,
+  "onderwerp": "T27",
+  "theorieblok": "parkeerverbod-plaatsen",
+  "type": "meerkeuze",
+  "vraag": "Bij een bushalte staat een haltebord. Hoe ver van dat bord mag je niet parkeren?",
+  "opties": [
+   "Op minder dan 15 m aan elke kant van het bord",
+   "Op minder dan 5 m voor het bord",
+   "Alleen op de plaats waar de bus stopt",
+   "Op minder dan 20 m achter het bord"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Bij een halte van bus, tram of trolleybus is parkeren verboden op minder dan 15 m aan elke kant van het haltebord. Kort stilstaan mag er wel, als je niemand hindert.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-PL04",
+  "les": 3,
+  "onderwerp": "T27",
+  "theorieblok": "blauwe-zone-betalend-parkeren",
+  "type": "waaronwaar",
+  "vraag": "Waar of niet waar?",
+  "stelling": "Is de parkeerautomaat stuk, dan leg je je parkeerschijf achter de voorruit.",
+  "juist": true,
+  "motivatie": "Werkt de parkeermeter of parkeerautomaat niet, dan moet je de parkeerschijf gebruiken.",
+  "foutemotivaties": [
+   "Bij een defecte automaat parkeer je gratis en zonder tijdslimiet.",
+   "Bij een defecte automaat mag je er niet parkeren."
+  ],
+  "uitleg": "Een defecte parkeermeter of parkeerautomaat vervang je door de parkeerschijf, op dezelfde manier als in de blauwe zone.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-PL05",
+  "les": 3,
+  "onderwerp": "T28",
+  "theorieblok": "keren-achteruitrijden",
+  "type": "meerkeuze",
+  "vraag": "Je rijdt achteruit uit een parkeervak. Achter je loopt een voetganger en op de straat nadert een fietser. Wie mag eerst?",
+  "opties": [
+   "De voetganger en de fietser",
+   "Jij, want je bent al begonnen",
+   "Jij, als je je richtingaanwijzer aanzet",
+   "Alleen de voetganger"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Achteruitrijden en een parkeerplaats verlaten zijn manoeuvres. Wie een manoeuvre doet, laat alle andere weggebruikers voorgaan.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-PL06",
+  "les": 3,
+  "onderwerp": "T23",
+  "theorieblok": "plaats-rechts-rijden",
+  "type": "meerkeuze",
+  "vraag": "Welke regels gelden vandaag op de weg?",
+  "opties": [
+   "De huidige wegcode, tot de nieuwe wegcode start (gepland op 1 januari 2028)",
+   "De nieuwe wegcode, die al in werking is",
+   "Je mag kiezen tussen de oude en de nieuwe wegcode",
+   "Alleen de regels van je eigen gewest"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "De huidige wegcode blijft gelden tot de nieuwe start. Die start is gepland op 1 januari 2028. Vanaf dan heeft ook Vlaanderen een eigen verkeersreglement.",
+  "bronnen": [
+   "PLAA-001",
+   "PLAA-003"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ }
+]
