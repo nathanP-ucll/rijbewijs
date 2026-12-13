@@ -105,7 +105,7 @@
               "alineas": [
                 "Zijn er rijstroken, dan rijd je binnen je rijstrook. Normaal neem je de rechtse rijstrook. Naar links ga je om in te halen of om links af te slaan.",
                 "In de bebouwde kom mag je vrij een rijstrook kiezen op een rijbaan met eenrichtingsverkeer. Op een rijbaan met twee richtingen mag dat bij minstens twee rijstroken per richting.",
-                "Is het druk en rijdt het verkeer in meerdere rijen? Dan is sneller rijden dan de rij naast je geen inhalen.",
+                "Is het druk en rijdt het verkeer in meerdere rijen? Dan is sneller rijden dan de rij naast je geen inhalen. Stopt de rij naast je voor een zebrapad of fietsoversteek? Dan rij je er niet voorbij.",
                 "Staan er pijlen op de rijbaan of borden die een rijstrook aanwijzen? Dan volg je die."
               ]
             },
@@ -271,12 +271,13 @@
             {
               "type": "schema",
               "afb": "schema-tram-inhalen-rechts",
-              "bijschrift": "Een tram die op de rijbaan rijdt, haal je rechts in, ook als hij stilstaat aan een halte."
+              "bijschrift": "Een tram haal je rechts in. Staat hij stil aan een halte zonder vluchtheuvel? Dan stop je eerst voor de reizigers."
             },
             {
               "type": "tekst",
               "alineas": [
                 "Een tram haal je rechts in. Dat geldt als hij rijdt en als hij stilstaat om reizigers te laten in- of uitstappen.",
+                "Staat de tram stil aan een halte? Rij dan traag voorbij. Is er geen vluchtheuvel, dan stop je en laat je de reizigers eerst in- of uitstappen. Daarna rij je met matige snelheid verder.",
                 "Links langs de tram mag alleen als het rechts niet kan, bijvoorbeeld door een hindernis. Je mag dan geen tegenliggers hinderen. Op een eenrichtingsweg mag het ook links als het verkeer dat nodig maakt.",
                 "Heeft je voorligger zijn linker richtingaanwijzer aan en is hij naar links gegaan om af te slaan? Dan haal je hem rechts in."
               ]
@@ -306,7 +307,7 @@
               "type": "tekst",
               "alineas": [
                 "Je haalt nooit links in als je de tegenliggers niet van ver genoeg ziet.",
-                "Op een kruispunt met voorrang van rechts, of waar jij voorrang moet geven, mag je alleen een gewone fiets links inhalen.",
+                "Op een kruispunt met voorrang van rechts, of waar jij voorrang moet geven, mag je alleen een fietser op een tweewielige fiets links inhalen. Een bromfiets, motorfiets of auto niet.",
                 "Hetzelfde geldt op een overweg zonder slagbomen of verkeerslichten, op een verkeersdrempel en in een bocht of voor een heuveltop zonder genoeg zicht.",
                 "Stopt je voorligger voor een zebrapad of fietsoversteek, of nadert hij er een zonder verkeerslichten of agent? Dan haal je niet in."
               ]
@@ -380,7 +381,7 @@
               "type": "tekst",
               "alineas": [
                 "Een inhaalverbod geldt vanaf het bord tot en met het volgende kruispunt, of tot een bord dat het einde aanduidt.",
-                "Bij het gewone inhaalverbod mag je geen voertuig met meer dan twee wielen of met een aanhangwagen links inhalen. Een fiets, een bromfiets of een motorfiets zonder zijspan mag je er wel inhalen.",
+                "Bij het gewone inhaalverbod mag je geen voertuig met meer dan twee wielen links inhalen, en ook geen kar die door dieren getrokken wordt. Een fiets, een bromfiets of een motorfiets zonder zijspan mag je er wel inhalen.",
                 "Het verbod voor vrachtwagens geldt alleen voor bestuurders van een vrachtwagen boven 3,5 ton. Met je personenauto mag je daar wel inhalen, als het veilig kan."
               ]
             },
@@ -410,13 +411,13 @@
             {
               "type": "schema",
               "afb": "schema-richtingaanwijzers-overzicht",
-              "bijschrift": "Welk sein bij inhalen, afslaan en op de rotonde? Een rotonde oprijden doe je zonder sein."
+              "bijschrift": "Welk sein bij inhalen, afslaan en op de rotonde? Bij het oprijden van een rotonde is een sein niet verplicht."
             },
             {
               "type": "tekst",
               "alineas": [
                 "Ga je opzij of van richting veranderen? Zet dan op tijd je richtingaanwijzer aan. Zet hem weer uit als je klaar bent.",
-                "Een rotonde oprijden doe je zonder richtingaanwijzer. Bij het verlaten van de rotonde zet je wel je rechter richtingaanwijzer aan.",
+                "Bij het oprijden van een rotonde hoef je geen richtingaanwijzer aan te zetten. Bij het verlaten van de rotonde zet je wel je rechter richtingaanwijzer aan.",
                 "Alle richtingaanwijzers tegelijk, de alarmlichten, gebruik je alleen in de gevallen die de wegcode noemt, zoals bij pech of om voor dreigend gevaar te waarschuwen."
               ]
             },
@@ -442,12 +443,11 @@
         {
           "id": "h7-3-2",
           "titel": "Toeter en lichtsignaal",
-          "oefeningNaVerificatie": "L3-PL01",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-plaats3-signalen",
-              "bijschrift": "De toeter gebruik je kort en alleen om te waarschuwen. 's Nachts geef je liever een kort lichtsignaal."
+              "bijschrift": "De toeter gebruik je kort en alleen om te waarschuwen. 's Nachts geef je in de plaats een kort lichtsignaal, behalve bij dreigend gevaar."
             },
             {
               "type": "tekst",
@@ -460,6 +460,12 @@
               "type": "tip",
               "titel": "Geen ongeduld",
               "tekst": "Toeteren omdat het verkeer niet snel genoeg gaat, mag niet. De toeter is alleen voor een echte waarschuwing."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL01"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -889,7 +895,6 @@
         {
           "id": "h7-6-2",
           "titel": "Bij een kruispunt en bij verkeerslichten",
-          "oefeningNaVerificatie": "L3-PL02",
           "blokken": [
             {
               "type": "schema",
@@ -908,6 +913,12 @@
               "type": "tip",
               "titel": "Een lage auto",
               "tekst": "Is je voertuig hoogstens 1,65 meter hoog? Dan geldt de 20 meter niet voor een verkeersbord of voor lichten buiten een kruispunt, als de onderkant minstens 2 meter boven de rijbaan hangt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL02"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -918,7 +929,6 @@
         {
           "id": "h7-6-3",
           "titel": "Niet parkeren: kort stilstaan mag",
-          "oefeningNaVerificatie": "L3-PL03",
           "blokken": [
             {
               "type": "schema",
@@ -937,6 +947,12 @@
               "type": "tip",
               "titel": "Plaatsen voor personen met een handicap",
               "tekst": "Op een parkeerplaats voor personen met een handicap mag je alleen parkeren met de speciale kaart achter de voorruit."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL03"
+              ]
             }
           ],
           "theorieblokken": [
@@ -979,7 +995,7 @@
                 {
                   "afb": "E9b",
                   "naam": "Parkeren voor personenauto's",
-                  "uitleg": "Ook motorfietsen en minibussen mogen hier parkeren."
+                  "uitleg": "Alleen personenauto, auto voor dubbel gebruik, minibus, motorfiets. Geen bestelwagen of vrachtwagen."
                 },
                 {
                   "afb": "E9e",
@@ -1056,7 +1072,6 @@
         {
           "id": "h7-7-3",
           "titel": "Betalend parkeren en parkeerkaarten",
-          "oefeningNaVerificatie": "L3-PL04",
           "blokken": [
             {
               "type": "schema",
@@ -1068,13 +1083,19 @@
               "alineas": [
                 "Staat er een parkeermeter of parkeerautomaat? Dan betaal je zoals op het toestel staat.",
                 "Is de parkeermeter of automaat stuk? Dan leg je je parkeerschijf achter de voorruit.",
-                "Met de speciale kaart voor personen met een handicap mag je zonder tijdslimiet parkeren waar de tijd beperkt is. De kaart vervangt ook de parkeerschijf."
+                "Met de speciale kaart voor personen met een handicap mag je zonder tijdslimiet parkeren waar de tijd beperkt is. De kaart vervangt ook de parkeerschijf. Betalen aan de automaat moet wel, tenzij daarop staat dat het voor hen gratis is."
               ]
             },
             {
               "type": "tip",
               "titel": "Lees het bord en de automaat",
               "tekst": "De regels kunnen per straat verschillen. Lees dus altijd de borden en wat er op de parkeerautomaat staat."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL04"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -1156,7 +1177,6 @@
         {
           "id": "h7-8-3",
           "titel": "Achteruitrijden",
-          "oefeningNaVerificatie": "L3-PL05",
           "blokken": [
             {
               "type": "schema",
@@ -1175,6 +1195,12 @@
               "type": "tip",
               "titel": "Gordel",
               "tekst": "Tijdens het achteruitrijden mag je je gordel even afdoen. Daarna doe je hem meteen weer om."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL05"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -1192,7 +1218,6 @@
         {
           "id": "h7-9-1",
           "titel": "Wat verandert er met de nieuwe wegcode?",
-          "oefeningNaVerificatie": "L3-PL06",
           "blokken": [
             {
               "type": "schema",
@@ -1212,6 +1237,12 @@
               "type": "tip",
               "titel": "Voor je examen",
               "tekst": "Je leert de regels die nu gelden. Verandert de wegcode, dan lees je de nieuwe regels opnieuw na."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-PL06"
+              ]
             }
           ],
           "theorieblokken": [],

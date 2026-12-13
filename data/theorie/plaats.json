@@ -81,7 +81,7 @@
       ],
       "kaders": [
         { "type": "letop", "titel": "Wijziging 2023", "tekst": "Het KB van 12 maart 2023 herwerkte de regels voor busstrook en bijzondere overrijdbare bedding. Ga bij twijfel altijd af op de borden en onderborden ter plaatse.", "kort": "Regels herwerkt in 2023; twijfel? Volg de borden ter plaatse." },
-        { "type": "tip", "titel": "Toekomst", "tekst": "In de nieuwe Code van de openbare weg (vanaf 1 juni 2027) is stilstaan op de busstrook bijkomend verboden. Tot dan geldt de wegcode van 1975.", "kort": "Vanaf 1 juni 2027: stilstaan op de busstrook bijkomend verboden." }
+        { "type": "tip", "titel": "Toekomst", "tekst": "In de nieuwe Code van de openbare weg (vanaf 1 januari 2028) is stilstaan op de busstrook bijkomend verboden. Tot dan geldt de wegcode van 1975.", "kort": "Vanaf 1 januari 2028: stilstaan op de busstrook bijkomend verboden." }
       ],
       "uitzonderingen": [],
       "afbeeldingen": ["F17", "F18"],
@@ -165,7 +165,7 @@
       "kaders": [
         { "type": "regel", "titel": "Geen zicht, geen inhaalmanoeuvre", "tekst": "Je mag links enkel inhalen als je tegenliggers ver genoeg kunt zien (art. 17.1).", "kort": "Enkel inhalen als je tegenliggers ver genoeg kunt zien." },
         { "type": "letop", "titel": "Inhaalverbod en ritsen", "tekst": "Een inhaalverbod verhindert het ritsen niet: bij sterk vertraagd verkeer pas je het ritsen gewoon toe.", "kort": "Een inhaalverbod verhindert ritsen niet." },
-        { "type": "letop", "titel": "Toekomstige wijziging", "tekst": "Pas vanaf 1 juni 2027 (nieuwe Code van de openbare weg) geldt C35 ook voor motorfietsen en wordt tripleren strenger beperkt. Tot dan gelden de regels hierboven.", "kort": "Vanaf 1 juni 2027 verandert het verbod voor motorfietsen en tripleren." }
+        { "type": "letop", "titel": "Toekomstige wijziging", "tekst": "Pas vanaf 1 januari 2028 (nieuwe Code van de openbare weg) geldt C35 ook voor motorfietsen en wordt tripleren strenger beperkt. Tot dan gelden de regels hierboven.", "kort": "Vanaf 1 januari 2028 verandert het verbod voor motorfietsen en tripleren." }
       ],
       "uitzonderingen": [],
       "afbeeldingen": ["C35", "C37", "C39", "C41", "schema-inhaalverbod-zicht"],
@@ -377,7 +377,7 @@
       ],
       "kaders": [
         { "type": "regel", "titel": "Geldigheid", "tekst": "Het bord geldt aan de kant van de weg waar het staat, tot het volgende kruispunt of tot een bord dat het einde aanduidt (art. 70.2.2).", "kort": "Het bord geldt aan de kant waar het staat." },
-        { "type": "letop", "titel": "Beurtelings parkeren", "tekst": "Het halfmaandelijks beurtelings parkeren (E5/E7, E11) bestaat nog tot de nieuwe Code van de openbare weg op 1 juni 2027; dan wordt het afgeschaft.", "kort": "Beurtelings parkeren verdwijnt op 1 juni 2027." }
+        { "type": "letop", "titel": "Beurtelings parkeren", "tekst": "Het halfmaandelijks beurtelings parkeren (E5/E7, E11) bestaat nog tot de nieuwe Code van de openbare weg op 1 januari 2028; dan wordt het afgeschaft.", "kort": "Beurtelings parkeren verdwijnt op 1 januari 2028." }
       ],
       "uitzonderingen": [],
       "afbeeldingen": ["E1", "E3", "E5", "E7", "E9a", "E9b", "E11", "schema-parkeerstrook-markering"],

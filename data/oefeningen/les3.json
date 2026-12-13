@@ -393,22 +393,22 @@
   "paren": [
    {
     "links": "Bord 1",
-    "rechts": "Verbod links in te halen voor voertuigen met meer dan twee wielen",
+    "rechts": "Inhaalverbod: je haalt geen voertuig met meer dan twee wielen links in",
     "linksAfb": "C35"
    },
    {
     "links": "Bord 2",
-    "rechts": "Einde van het verbod links in te halen voor voertuigen met meer dan twee wielen",
+    "rechts": "Einde van het inhaalverbod",
     "linksAfb": "C37"
    },
    {
     "links": "Bord 3",
-    "rechts": "Verbod links in te halen voor voertuigen voor goederenvervoer met een maximale massa van meer dan 3.500 kg",
+    "rechts": "Inhaalverbod voor vrachtwagens van meer dan 3,5 ton",
     "linksAfb": "C39"
    },
    {
     "links": "Bord 4",
-    "rechts": "Einde van het inhaalverbod voor voertuigen voor goederenvervoer van meer dan 3.500 kg",
+    "rechts": "Einde van het inhaalverbod voor vrachtwagens van meer dan 3,5 ton",
     "linksAfb": "C41"
    }
   ],

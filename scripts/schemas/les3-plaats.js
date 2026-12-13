@@ -266,9 +266,9 @@ mk('schema-plaats3-parkeerschijf', 'De parkeerschijf in de blauwe zone',
     s.add(`<rect x="420" y="122" width="290" height="170" rx="16" fill="${C.blue}" stroke="${INK}" stroke-width="3"/>`);
     T(s, 565, 160, 'P', 34, '#fff', 800);
     s.add(`<rect x="440" y="176" width="250" height="70" rx="8" fill="#fff" stroke="${INK}" stroke-width="2"/>`);
-    // schaal: 10 | 10.30 | 11 met halfuurstreepjes
+    // schaal: 10 | 10.30 | 11 | 11.30, alleen halfuurstreepjes (de Belgische schijf telt per half uur)
     const sx = (m) => 460 + m * (210 / 90); // 0..90 minuten vanaf 10.00
-    for (let m = 0; m <= 90; m += 15) s.line(sx(m), 176, sx(m), m % 30 === 0 ? 206 : 194, INK, m % 30 === 0 ? 3 : 2);
+    for (let m = 0; m <= 90; m += 30) s.line(sx(m), 176, sx(m), 206, INK, 3);
     T(s, sx(0), 236, '10', 18, INK, 800); T(s, sx(30), 236, '10.30', 18, RED, 800); T(s, sx(60), 236, '11', 18, INK, 800); T(s, sx(90), 236, '11.30', 16, INK, 700);
     // pijl van de schijf op 10.30
     s.add(`<path d="M ${sx(30)} 172 L ${sx(30) - 10} 152 L ${sx(30) + 10} 152 Z" fill="${RED}"/>`);
@@ -323,7 +323,7 @@ mk('schema-plaats3-achteruitrijden', 'Achteruitrijden: voorrang aan iedereen',
 // =====================================================================
 // 7. Wat verandert er met de nieuwe wegcode? (gepland: 1 januari 2028; bron: wegcode.be, nieuws 9 december 2026 + korte samenvatting)
 mk('schema-plaats3-nieuwe-wegcode', 'Wat verandert er met de nieuwe wegcode?',
-  'Een tijdlijn. Nu gelden de regels uit dit boek. Op 1 januari 2028 is de nieuwe wegcode gepland: dan krijgen het federale niveau, Vlaanderen, Brussel en Wallonië elk een eigen reglement. Daaronder zes kaarten met wat dan verandert: het inhaalverbodsbord geldt ook tegenover motorfietsen; tripleren is ook verboden als het eerst ingehaalde voertuig een fiets, bromfiets of motorfiets is; stilstaan wordt ook verboden op een busstrook en op een rotonde; de zijdelingse afstand van 1 meter, of 1,5 meter buiten de bebouwde kom, geldt ook tegenover voetgangers en ruiters; bij pech of een ongeval zijn de alarmlichten verplicht als dat kan; een bromfiets klasse B moet op de rijbaan rijden waar maximaal 50 km/u geldt.',
+  'Een tijdlijn. Nu gelden de regels uit dit boek. Op 1 januari 2028 is de nieuwe wegcode gepland: dan krijgen het federale niveau, Vlaanderen, Brussel en Wallonië elk een eigen reglement. Daaronder zes kaarten met wat dan verandert: het inhaalverbodsbord geldt ook tegenover motorfietsen; tripleren is ook verboden als het eerst ingehaalde voertuig een fiets, bromfiets of motorfiets is; stilstaan wordt ook verboden op een busstrook en op een rotonde; de zijdelingse afstand van 1 meter, of 1,5 meter buiten de bebouwde kom, geldt ook als de voetganger niet op de rijbaan loopt, en ook tegenover ruiters; bij pech of een ongeval zijn de alarmlichten verplicht als dat kan; een bromfiets klasse B moet op de rijbaan rijden waar maximaal 50 km/u geldt.',
   'inhaalverbod', ['PLAA-001', 'PLAA-003'], (s) => {
     s.rect(0, 0, 800, 600, PAPER);
     s.titel('Wat verandert er met de nieuwe wegcode?');
@@ -341,7 +341,7 @@ mk('schema-plaats3-nieuwe-wegcode', 'Wat verandert er met de nieuwe wegcode?',
       ['Inhaalverbodsbord', 'ook motorfietsen mag je\ndan niet links inhalen'],
       ['Tripleren', 'ook verboden voorbij een\nfiets, bromfiets of motorfiets'],
       ['Stilstaan', 'ook verboden op een\nbusstrook en een rotonde'],
-      ['Afstand 1 m / 1,5 m', 'ook tegenover\nvoetgangers en ruiters'],
+      ['Afstand 1 m / 1,5 m', 'ook als de voetganger\nniet op de rijbaan loopt,\nen ook tegenover ruiters'],
       ['Pech of ongeval', 'alarmlichten verplicht\nals dat kan'],
       ['Bromfiets klasse B', 'op de rijbaan waar\nmaximaal 50 km/u geldt']
     ];
@@ -351,7 +351,7 @@ mk('schema-plaats3-nieuwe-wegcode', 'Wat verandert er met de nieuwe wegcode?',
       card(s, x, yy, w, 130);
       s.rect(x + 14, yy, w - 28, 6, ORA, 'rx="3"');
       T(s, x + w / 2, yy + 46, a, 20, INK, 800);
-      T(s, x + w / 2, yy + 80, b, 16, MUTED, 600);
+      T(s, x + w / 2, yy + (b.split('\n').length > 2 ? 72 : 80), b, 16, MUTED, 600);
     });
     s.add(`<rect x="110" y="520" width="580" height="56" rx="12" fill="${INK}"/>`);
     T(s, 400, 556, 'Tot de nieuwe wegcode start, gelden de regels uit dit boek', 19, '#fff', 700);

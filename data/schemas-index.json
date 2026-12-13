@@ -1171,7 +1171,7 @@
   "naam": "schema-tram-inhalen-rechts",
   "bestand": "img/schemas/schema-tram-inhalen-rechts.svg",
   "titel": "Een tram in de rijbaan haal je rechts in",
-  "beschrijving": "Een straat met een tramspoor in het midden. Een tram staat stil aan een halte. Een auto rijdt rechts langs de tram voorbij (groen vinkje). Links langs de tram voorbijrijden is fout (rood kruis); links is de rijstrook van het tegemoetkomende verkeer, waar een tegenligger rijdt.",
+  "beschrijving": "Een straat met een tramspoor in het midden. Een tram staat stil aan een halte met een vluchtheuvel rechts van de tram, waarop reizigers wachten. Een auto rijdt traag rechts langs de tram en de vluchtheuvel voorbij (groen vinkje). Is er geen vluchtheuvel, dan stop je eerst voor de reizigers. Links langs de tram voorbijrijden is fout (rood kruis); links is de rijstrook van het tegemoetkomende verkeer, waar een tegenligger rijdt.",
   "borden": [],
   "theorieblok": "openbaar-spoorvoertuigen-voorrang",
   "bronnen": [

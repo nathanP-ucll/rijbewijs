@@ -23,7 +23,7 @@
         "Borden gaan boven de gewone verkeersregels",
         "Veel borden komen in paren: begin en einde",
         "Leer eerst de letter, dan het nummer",
-        "Nieuwe wegcode pas vanaf 1 juni 2027"
+        "Nieuwe wegcode pas vanaf 1 januari 2028"
       ],
       "regels": [
         {
@@ -79,9 +79,9 @@
         },
         {
           "type": "letop",
-          "titel": "Nieuwe wegcode in 2027",
-          "tekst": "De nieuwe Code van de openbare weg met vernieuwde borden treedt pas in werking op 1 juni 2027 (uitgesteld van 1 september 2026). Tot dan geldt het KB van 1 december 1975. In deze cursus leer je de huidige borden. Oude borden behouden tijdens een overgangsperiode hun betekenis.",
-          "kort": "Nieuwe wegcode pas vanaf 1 juni 2027; tot dan gelden de huidige borden."
+          "titel": "Nieuwe wegcode in 2028",
+          "tekst": "De nieuwe Code van de openbare weg met vernieuwde borden treedt pas in werking op 1 januari 2028 (uitgesteld van 1 september 2026). Tot dan geldt het KB van 1 december 1975. In deze cursus leer je de huidige borden. Oude borden behouden tijdens een overgangsperiode hun betekenis.",
+          "kort": "Nieuwe wegcode pas vanaf 1 januari 2028; tot dan gelden de huidige borden."
         },
         {
           "type": "tip",
@@ -1787,8 +1787,8 @@
         {
           "type": "letop",
           "titel": "Verdwijnende borden",
-          "tekst": "E5, E7 en E11 verliezen hun betekenis op 1 juni 2027 (nieuwe code). Tot dan blijven ze geldig.",
-          "kort": "Beurtelings parkeren verdwijnt op 1 juni 2027; tot dan geldig."
+          "tekst": "E5, E7 en E11 verliezen hun betekenis op 1 januari 2028 (nieuwe code). Tot dan blijven ze geldig.",
+          "kort": "Beurtelings parkeren verdwijnt op 1 januari 2028; tot dan geldig."
         }
       ],
       "uitzonderingen": [

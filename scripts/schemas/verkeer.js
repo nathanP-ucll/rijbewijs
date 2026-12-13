@@ -7,15 +7,19 @@ const tick = (s, x, y, size = 40) => s.add(`<path d="M${x - size / 2},${y} L${x 
 
 (function () {
   const s = new Svg('schema-tram-inhalen-rechts', 'Een tram in de rijbaan haal je rechts in',
-    'Een straat met een tramspoor in het midden. Een tram staat stil aan een halte. Een auto rijdt rechts langs de tram voorbij (groen vinkje). Links langs de tram voorbijrijden is fout (rood kruis); links is de rijstrook van het tegemoetkomende verkeer, waar een tegenligger rijdt.',
+    'Een straat met een tramspoor in het midden. Een tram staat stil aan een halte met een vluchtheuvel rechts van de tram, waarop reizigers wachten. Een auto rijdt traag rechts langs de tram en de vluchtheuvel voorbij (groen vinkje). Is er geen vluchtheuvel, dan stop je eerst voor de reizigers. Links langs de tram voorbijrijden is fout (rood kruis); links is de rijstrook van het tegemoetkomende verkeer, waar een tegenligger rijdt.',
     {});
   s.rect(220, 0, 360, 600, C.road); s.track(400, 0, 400, 600);
   s.tram(400, 250, 0, null);
-  s.car(500, 480, 0, 'blauw', null);
-  s.route('M500,430 L500,330 Q500,150 500,60', CAR.blauw); tick(s, 540, 200, 40);
+  // vluchtheuvel (verhoogd eiland) rechts van de tram, met wachtende reizigers
+  s.rect(428, 160, 36, 180, C.sidewalk, `rx="6" stroke="#fff" stroke-width="3"`);
+  s.ped(446, 205, null, { rot: 90 }); s.ped(446, 260, null, { rot: 90, color: '#8a3b2d' }); s.ped(446, 300, null, { rot: 90, color: '#2e7d4f' });
+  s.car(510, 480, 0, 'blauw', null);
+  s.route('M510,430 L510,330 Q510,150 510,60', CAR.blauw); tick(s, 548, 200, 40);
   s.car(300, 120, 180, 'rood', null);
   s.route('M300,190 L300,360 Q300,380 300,420', '#bbb', { dash: '4 8' }); cross(s, 300, 420, 34);
-  s.label(650, 250, 'Tram haal je\nrechts in, ook\nals hij stilstaat', { size: 19, bg: '#fff' });
+  s.label(690, 235, 'Halte met\nvluchtheuvel:\ntraag rechts\nvoorbij', { size: 19, bg: '#fff' });
+  s.label(690, 430, 'Geen vluchtheuvel?\nEerst stoppen\nvoor de reizigers', { size: 16, bg: '#fff3d6', stroke: '#d63a3a' });
   s.label(135, 300, 'Links is het\ntegemoetkomend\nverkeer', { size: 17, bg: '#fff' });
   s.titel('Tram inhalen: rechts');
   register(s.finish({ theorieblok: 'openbaar-spoorvoertuigen-voorrang', bronnen: ['OPEN-001'] }));

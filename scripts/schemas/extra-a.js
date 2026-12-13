@@ -420,7 +420,7 @@ const VOOR = ['VOOR-001', 'VOOR-002'];
 
 (function () { // 3.4.1 manoeuvres
   const s = new Svg('schema-manoeuvres', 'Manoeuvres: jij geeft voorrang',
-    'Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een uitrit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.', { bg: BG });
+    'Vier kleine bovenaanzichten: van rijstrook veranderen op een rijbaan met twee rijstroken in dezelfde richting, met witte pijlen op beide rijstroken (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een uitrit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.', { bg: BG });
   s.titel('Manoeuvres: jij geeft voorrang');
   const W = 370, H = 236, HD = 34;
   const tegel = (x, y, kop, fn) => {
@@ -431,8 +431,10 @@ const VOOR = ['VOOR-001', 'VOOR-002'];
   const weg2 = (x0, x1, mid) => { s.rect(0, 0, 370, 210, C.grass); s.rect(x0, 0, x1 - x0, 210, C.road); s.line(mid, 0, mid, 210, '#fff', 3, 'stroke-dasharray="16 12"'); };
   tegel(14, 72, 'Van rijstrook veranderen', () => {
     weg2(85, 285, 185);
-    s.car(235, 165, 0, 'blauw', null); s.car(135, 140, 0, 'rood', null);
-    s.route('M135,100 Q135,50 232,38', CAR.rood, { w: 4 });
+    // witte pijlen op beide rijstroken: allebei dezelfde richting
+    for (const px of [135, 235]) s.add(`<path d="M${px - 4},206 L${px - 4},180 L${px - 11},180 L${px},164 L${px + 11},180 L${px + 4},180 L${px + 4},206 Z" fill="#fff" opacity="0.9"/>`);
+    s.car(235, 118, 0, 'blauw', null); s.car(135, 105, 0, 'rood', null);
+    s.route('M135,66 Q135,28 232,16', CAR.rood, { w: 4 });
   });
   tegel(386, 72, 'Keren', () => {
     weg2(85, 285, 185);

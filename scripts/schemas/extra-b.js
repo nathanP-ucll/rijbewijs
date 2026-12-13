@@ -376,22 +376,22 @@ mk('schema-rijstrook-kiezen', 'Een rijstrook kiezen: drie situaties',
   });
 
 mk('schema-ingehaald-worden', 'Word je ingehaald? Naar rechts en niet versnellen',
-  'Bovenaanzicht van een weg met twee rijrichtingen. De blauwe auto rijdt op de rechterhelft zo ver mogelijk naar rechts terwijl de rode auto met linker richtingaanwijzer hem links inhaalt. De blauwe auto versnelt niet.',
+  'Bovenaanzicht van een weg met twee rijrichtingen. De blauwe auto rijdt op de rechterhelft zo ver mogelijk naar rechts terwijl de rode auto hem links inhaalt. De rode auto gaf links sein voor hij opzij ging; nu hij naast de blauwe auto rijdt, is zijn richtingaanwijzer uit. De blauwe auto versnelt niet.',
   null, (s) => {
     s.titel('Je wordt links ingehaald');
     vroad(s, 250, 300);
     s.car(520, 360, 0, 'blauw', null);
     pill(s, 520, 420, 'jij', { size: 17, bg: BLU, fg: '#fff' });
-    s.car(330, 440, 0, 'rood', null, { blink: 'L' });
+    s.car(330, 440, 0, 'rood', null);
     s.route('M330,380 L330,200 Q330,150 330,80', CAR.rood);
     parrow(s, 'M500,300 L534,300', '#fff', 6);
     s.label(655, 250, 'Wijk zo ver\nmogelijk naar\nrechts', { size: 19, bg: '#fff' });
     s.label(655, 440, 'Versnel niet\nterwijl hij\nvoorbijrijdt', { size: 19, bg: '#fff' });
-    s.label(135, 360, 'De auto die inhaalt\nzet zijn linker\nrichtingaanwijzer aan', { size: 17, bg: '#fff' });
+    s.label(135, 360, 'De inhaler gaf\nlinks sein voor\nhij opzij ging', { size: 17, bg: '#fff' });
   });
 
 mk('schema-richtingaanwijzers-overzicht', 'Wanneer geef je welk sein?',
-  'Zes kleine kruispuntschema\'s met een auto en zijn richtingaanwijzer: links inhalen (linker richtingaanwijzer), terugkeren naar rechts na het inhalen (rechter), rechts afslaan (rechter), links afslaan (linker), een rotonde oprijden (geen sein) en een rotonde verlaten (rechter).',
+  'Zes kleine kruispuntschema\'s met een auto en zijn richtingaanwijzer: links inhalen (linker richtingaanwijzer), terugkeren naar rechts na het inhalen (rechter), rechts afslaan (rechter), links afslaan (linker), een rotonde oprijden (sein niet verplicht) en een rotonde verlaten (rechter).',
   'richtingaanwijzers-gebruik', (s) => {
     s.titel('Wanneer geef je welk sein?');
     const K = 0.62;
@@ -400,7 +400,7 @@ mk('schema-richtingaanwijzers-overzicht', 'Wanneer geef je welk sein?',
       ['Terugkeren naar rechts', 'R', 'Sein: rechts'],
       ['Rechts afslaan', 'R', 'Sein: rechts'],
       ['Links afslaan', 'L', 'Sein: links'],
-      ['Een rotonde oprijden', '', 'Geen sein'],
+      ['Een rotonde oprijden', '', 'Sein niet verplicht'],
       ['Een rotonde verlaten', 'R', 'Sein: rechts']];
     kaarten.forEach(([naam, bl, sein], i) => {
       const x0 = 20 + (i % 3) * 262, y0 = 74 + Math.floor(i / 3) * 242;
@@ -438,7 +438,7 @@ mk('schema-richtingaanwijzers-overzicht', 'Wanneer geef je welk sein?',
   }, { bg: PAPER });
 
 mk('schema-voorsorteren', 'Voorsorteren: kies je rijstrook ruim voor het kruispunt',
-  'Een eenrichtingsweg met drie rijstroken die naar een kruispunt loopt. Op elke strook staat een pijl op het wegdek: links, rechtdoor en rechts. Een rode auto in de linkerstrook gaat links af met linker richtingaanwijzer, een blauwe auto in het midden rijdt rechtdoor en een gele auto in de rechterstrook gaat rechts af met rechter richtingaanwijzer.',
+  'Een eenrichtingsweg met drie rijstroken die naar een kruispunt loopt. Op elke strook staat een pijl op het wegdek: links, rechtdoor en rechts. Een rode auto in de linkerstrook gaat links af met linker richtingaanwijzer en komt in de dwarsstraat op de rechterhelft van zijn nieuwe rijrichting (de bovenste helft). Een blauwe auto in het midden rijdt rechtdoor. Een gele auto in de rechterstrook gaat rechts af met rechter richtingaanwijzer en komt op de onderste helft van de dwarsstraat.',
   'voorsorteren', (s) => {
     s.titel('Voorsorteren: tijdig de juiste rijstrook');
     s.rect(0, 150, 800, 130, C.road);
@@ -450,9 +450,9 @@ mk('schema-voorsorteren', 'Voorsorteren: kies je rijstrook ruim voor het kruispu
     parrow(s, 'M300,470 L300,430 Q300,405 270,405', wm, 9);
     parrow(s, 'M400,470 L400,395', wm, 9);
     parrow(s, 'M500,470 L500,430 Q500,405 530,405', wm, 9);
-    s.route('M300,505 L300,330 Q300,215 200,215 L60,215', CAR.rood);
+    s.route('M300,505 L300,330 Q300,182 200,182 L60,182', CAR.rood);
     s.route('M400,505 L400,70', CAR.blauw);
-    s.route('M500,505 L500,330 Q500,215 600,215 L740,215', CAR.geel);
+    s.route('M500,505 L500,330 Q500,248 600,248 L740,248', CAR.geel);
     s.car(300, 545, 0, 'rood', null, { blink: 'L' });
     s.car(400, 545, 0, 'blauw', null);
     s.car(500, 545, 0, 'geel', null, { blink: 'R' });

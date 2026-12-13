@@ -4445,6 +4445,56 @@
   ],
   "bestand": "les2-voorrang-nieuw-check.json"
  },
+ "L3-PL01": {
+  "status": "ok",
+  "opmerking": "Art. 33.2 en 33.3 KB 1/12/1975: buiten de bebouwde kom mag je kort toeteren om een in te halen bestuurder te waarschuwen, maar tussen het vallen van de avond en het aanbreken van de dag moet het geluidssignaal vervangen worden door het kortstondig afwisselend aansteken van grootlicht en dimlicht, behalve bij dreigend gevaar (de vraag sluit dat uit). Enig juist antwoord; alarmlichten (art. 32bis) en lang toeteren zijn fout.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-plaats-nieuw-check.json"
+ },
+ "L3-PL02": {
+  "status": "ok",
+  "opmerking": "Uitleg letterlijk vervangen door het voorstel van de controle (les3-plaats-nieuw-check).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "_handmatig.json"
+ },
+ "L3-PL03": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 2°: parkeren verboden op minder dan 15 m aan weerszijden van een bord dat een autobus-, trolleybus- of tramhalte aanwijst. Enig juist antwoord; stilstaan blijft toegelaten (art. 25 is alleen een parkeerverbod).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-plaats-nieuw-check.json"
+ },
+ "L3-PL04": {
+  "status": "ok",
+  "opmerking": "Art. 27.3.1, 2°: is de parkeermeter of parkeerautomaat buiten gebruik, dan moet de parkeerschijf gebruikt worden volgens 27.1. Bevestigd door de FAQ van de FOD Mobiliteit. Stelling juist, foute motivaties zijn duidelijk fout.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "les3-plaats-nieuw-check.json"
+ },
+ "L3-PL05": {
+  "status": "ok",
+  "opmerking": "Art. 12.4: achteruitrijden en een parkeerplaats verlaten zijn manoeuvres; wie een manoeuvre uitvoert, verleent voorrang aan de andere weggebruikers. Een richtingaanwijzer geeft geen voorrang. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-plaats-nieuw-check.json"
+ },
+ "L3-PL06": {
+  "status": "ok",
+  "opmerking": "Nieuwsbericht wegcode.be (9 december 2026): inwerkingtreding van de Code van de openbare weg uitgesteld naar 1 januari 2028; tot dan geldt het KB van 1 december 1975. De korte samenvatting bevestigt dat op die datum een federale code, een Brusselse code, een Vlaams verkeersreglement en een Waalse code samen het KB vervangen. Enig juist antwoord. Kanttekening (geen fout): de gekoppelde theorieblok \"plaats-rechts-rijden\" past niet bij het onderwerp.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+   "https://www.wegcode.be/nl/code-van-de-openbare-weg/korte-samenvatting"
+  ],
+  "bestand": "les3-plaats-nieuw-check.json"
+ },
  "L3-SW01": {
   "status": "ok",
   "opmerking": "Art. 62bis, 1° KB 1/12/1975: het rode kruis boven een rijstrook betekent 'verboden richting' op die rijstrook (behalve voor de gevallen van art. 9.7, zoals prioritaire voertuigen). Optie 0 is het enige juiste antwoord. De andere drie opties zijn duidelijk fout en verraden het antwoord niet. De uitleg klopt met art. 62bis, 2° (groene pijl = toegelaten).",

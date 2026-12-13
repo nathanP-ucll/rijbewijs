@@ -262,12 +262,12 @@
     {
       "id": "openbaar-nieuwe-wegcode",
       "curriculum": ["T19", "T20", "T21"],
-      "titel": "Let op: nieuwe wegcode in 2027",
-      "titelKort": "Nieuwe wegcode 2027",
-      "kort": ["Nu geldt de huidige wegcode", "Nieuwe codes vanaf 1 juni 2027", "Eerst gepland voor 1 september 2026"],
-      "uitleg": "Deze les volgt de **huidige** wegcode (KB van 1 december 1975, zoals gewijzigd). De nieuwe Code van de openbare weg, samen met de gewestelijke codes, treedt in werking op **1 juni 2027**. Tot dan geldt de huidige regeling.",
+      "titel": "Let op: nieuwe wegcode in 2028",
+      "titelKort": "Nieuwe wegcode 2028",
+      "kort": ["Nu geldt de huidige wegcode", "Nieuwe codes vanaf 1 januari 2028", "Eerst gepland voor 1 september 2026"],
+      "uitleg": "Deze les volgt de **huidige** wegcode (KB van 1 december 1975, zoals gewijzigd). De nieuwe Code van de openbare weg, samen met de gewestelijke codes, treedt in werking op **1 januari 2028**. Tot dan geldt de huidige regeling.",
       "kaders": [
-        { "type": "letop", "titel": "Inwerkingtreding uitgesteld", "tekst": "De nieuwe code was voorzien voor 1 september 2026, maar de inwerkingtreding is uitgesteld tot 1 juni 2027.", "kort": "Nieuwe code uitgesteld van 1 september 2026 naar 1 juni 2027." }
+        { "type": "letop", "titel": "Inwerkingtreding uitgesteld", "tekst": "De nieuwe code was voorzien voor 1 september 2026, maar de inwerkingtreding is uitgesteld tot 1 januari 2028.", "kort": "Nieuwe code uitgesteld van 1 september 2026 naar 1 januari 2028." }
       ],
       "uitzonderingen": [],
       "afbeeldingen": [],

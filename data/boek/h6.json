@@ -88,12 +88,12 @@
             {
               "type": "schema",
               "afb": "schema-tram-inhalen-rechts",
-              "bijschrift": "Een tram in de rijbaan haal je rechts in, ook als hij stilstaat."
+              "bijschrift": "Een tram haal je rechts in. Staat hij stil aan een halte zonder vluchtheuvel? Dan stop je eerst voor de reizigers."
             },
             {
               "type": "tekst",
               "alineas": [
-                "Een tram die in de rijbaan rijdt, haal je rechts in. Dat geldt ook als hij stilstaat om reizigers te laten in- of uitstappen.",
+                "Een tram die in de rijbaan rijdt, haal je rechts in. Staat hij stil aan een halte, rij dan traag voorbij. Is er geen vluchtheuvel, dan stop je en laat je de reizigers eerst in- of uitstappen. Daarna rij je met matige snelheid verder.",
                 "Links inhalen mag alleen als rechts niet kan, omdat het te smal is of er een voertuig of ander vast obstakel staat. Je mag dan geen tegenliggers hinderen of in gevaar brengen.",
                 "Komt er een tram op je af? Dan hou je rechts, zodat de tram links van je voorbijrijdt. Alleen als dat niet kan, omdat het te smal is of er een voertuig of ander vast obstakel staat, mag de tram rechts van je voorbij. Je mag dan geen tegenliggers hinderen of in gevaar brengen."
               ]
