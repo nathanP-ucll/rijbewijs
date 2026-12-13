@@ -136,11 +136,17 @@
     var contentIdx = []; pages.forEach(function (p, i) { if (p.t === 'paragraaf') contentIdx.push(i); });
     var NC = contentIdx.length;
     var totalEx = pages.reduce(function (n, p) { return n + (p.t === 'paragraaf' ? p.oefeningen.length + p.secties.reduce(function (m, sc) { return m + sc.mini.length; }, 0) : 0); }, 0);
+    /* Eindtest: eerst de gekozen eindtestvragen (eindtest: true), aangevuld met andere vragen van de les tot 20. */
+    var eindVast = C.oefeningen.filter(function (o) { return o.les === les && o.eindtest; });
     var eindPool = (function () {
-      var all = C.oefeningen.filter(function (o) { return o.les === les && !o.mini; });
+      var all = C.oefeningen.filter(function (o) { return o.les === les && !o.mini && !o.eindtest; });
       var ex = all.filter(function (o) { return o.examen !== false; });
       return ex.length >= 5 ? ex : all;
     })();
+    function eindVragen() {
+      var vast = App.shuffle(eindVast).slice(0, 20);
+      return vast.concat(App.shuffle(eindPool).slice(0, Math.max(0, 20 - vast.length)));
+    }
     var tocIdx = []; pages.forEach(function (p, i) { if (p.toc) tocIdx.push(i); });
     function rangeEnd(k) { return (k + 1 < tocIdx.length ? tocIdx[k + 1] : N) - 1; }
     function tocOf(i) { var k = 0; tocIdx.forEach(function (t, q) { if (t <= i) k = q; }); return k; }
@@ -245,11 +251,11 @@
       d.appendChild(el('p', { class: 'eyebrow' }, 'Les ' + les));
       d.appendChild(el('h1', { class: 'page-title', tabindex: '-1', id: 'page-title' }, 'Eindtest'));
       var root = el('div', { id: 'quiz-root' });
-      var n = Math.min(20, eindPool.length), last = App.state.eind[les], box;
+      var n = Math.min(20, eindVast.length + eindPool.length), last = App.state.eind[les], box;
       function start() {
         root.innerHTML = ''; if (box) box.remove();
         App.runQuiz(root, {
-          exercises: App.shuffle(eindPool).slice(0, n), scoring: 'simple', showTimer: true, restart: start, restartLabel: 'Eindtest opnieuw',
+          exercises: eindVragen(), scoring: 'simple', showTimer: true, restart: start, restartLabel: 'Eindtest opnieuw',
           onFinish: function (res) { App.state.eind[les] = { score: res.juist, total: res.total, ts: Date.now() }; App.markDone(les, idx); App.save(); paintBar(); }
         });
       }

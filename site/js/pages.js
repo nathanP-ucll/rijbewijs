@@ -227,43 +227,44 @@
       ctr.appendChild(el('label', { class: 'check-pill', for: 'sp-' + l }, inp, el('span', {}, 'Les ' + l)));
     });
     ctr.appendChild(el('button', { type: 'button', class: 'btn btn-primary', on: { click: function () { window.print(); } } }, 'Afdrukken'));
-    var KL = { regel: 'Regel', letop: 'Let op', zwarefout: 'Zware fout', gewest: 'Gewest' };
-    function compactRows(b) {
-      var rows = b.regels || [];
-      if (!rows.length) return null;
-      var hasCode = rows.some(function (r) { return r.code && App.imgInfo(r.code); });
-      if (hasCode) {
-        var g = el('div', { class: 'sign-grid' });
-        rows.forEach(function (r) {
-          var info = App.imgInfo(r.code);
-          g.appendChild(el('div', { class: 'sg-item' }, info ? App.img(r.code, { alt: '' }) : null, el('span', { class: 'sg-name' }, App.clean(r.naam || (info && info.naam) || ''))));
-        });
-        return g;
-      }
-      if (rows.length > 14) return null;
-      var keys = Object.keys(rows[0]);
-      var t = el('table', { class: 'tbl tbl-compact' }, el('thead', {}, el('tr', {}, keys.map(function (k) { return el('th', {}, k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, ' ')); }))),
-        el('tbody', {}, rows.map(function (r) { return el('tr', {}, keys.map(function (k) { return el('td', { html: App.inline(r[k] == null ? '' : String(r[k])) }); })); })));
-      return t;
+    /* De spiekbrief komt uit het geschreven boek (data/boek): samenvatting per hoofdstuk,
+       en per paragraaf de tips en kleine tabellen. Geen ruwe onderzoeksdata, geen bordcodes. */
+    function tabelVan(k) {
+      if (!k.rijen || k.rijen.length > 8) return null;
+      return el('div', { class: 'tbl-wrap' }, el('table', { class: 'tbl tbl-compact' },
+        el('thead', {}, el('tr', {}, k.kolommen.map(function (c) { return el('th', { scope: 'col' }, App.clean(c)); }))),
+        el('tbody', {}, k.rijen.map(function (r) { return el('tr', {}, r.map(function (c) { return el('td', { html: App.inline(String(c)) }); })); }))));
+    }
+    function tipVan(k) {
+      if (k.type === 'tip' || (k.type === 'kader' && k.tekst)) return el('li', {}, k.titel ? el('strong', {}, App.clean(k.titel) + ': ') : null, el('span', { html: App.inline(k.tekst || '') }));
+      return null;
     }
     function draw() {
       root.innerHTML = '';
       [1, 2, 3, 4].forEach(function (l) {
         if (!chosen[l]) return;
-        var b = C.boeken[l]; if (!b) return;
+        var b = C.boeken[l]; if (!b || b.leeg) return;
         var sec = el('section', { class: 'spiek-les' }, el('h2', {}, 'Les ' + l + ': ' + b.titel));
-        var blokken = C.theorie.filter(function (x) { return x.les === l; }).map(function (x, i) { return [x, i]; })
-          .sort(function (p, q) { return ((C.themaNr[p[0].thema] || 99) - (C.themaNr[q[0].thema] || 99)) || (p[1] - q[1]); }).map(function (x) { return x[0]; });
-        blokken.forEach(function (bl) {
-          var card = el('article', { class: 'spiek-blok' }, el('h3', {}, App.clean(bl.titel)));
-          var tab = compactRows(bl); if (tab) card.appendChild(tab);
-          var ks = (bl.kaders || []).filter(function (k) { return KL[k.type]; });
-          if (ks.length) card.appendChild(el('ul', { class: 'spiek-list' }, ks.map(function (k) {
-            var li = el('li', { class: 'sp-' + k.type }, el('span', { class: 'sp-tag' }, KL[k.type]), ' ', el('strong', {}, k.titel ? App.clean(k.titel) + ': ' : ''), el('span', { html: App.inline(k.tekst || '') }));
-            if (k.type === 'gewest' && k.gewest) li.appendChild(el('span', { class: 'sp-gewest' }, [['vlaanderen', 'VL'], ['wallonie', 'WAL'], ['brussel', 'BXL']].map(function (g) { return k.gewest[g[0]] ? el('span', {}, el('b', {}, g[1] + ' '), App.plain(k.gewest[g[0]]) + ' ') : null; })));
-            return li;
-          })));
-          if (!tab && !ks.length) card.appendChild(el('p', {}, App.plain(bl.uitleg).split(/(?<=[.!?])\s/)[0]));
+        var som = {};
+        b.pages.forEach(function (p) { if (p.t === 'samenvatting') som[p.hoofdstuk] = p.punten; });
+        b.pages.forEach(function (p) {
+          if (p.t === 'opener') {
+            sec.appendChild(el('h3', { class: 'spiek-h' }, 'Hoofdstuk ' + p.hn + ': ' + p.titel));
+            var pts = som[p.titel];
+            if (pts && pts.length) sec.appendChild(el('article', { class: 'spiek-blok' }, el('h4', {}, 'Kort'), el('ul', { class: 'spiek-list' }, pts.map(function (t) { return el('li', { html: App.inline(t) }); }))));
+          }
+          if (p.t !== 'paragraaf') return;
+          var tips = [], tabs = [];
+          p.secties.forEach(function (sc) {
+            (sc.blokken || []).forEach(function (k) {
+              var li = tipVan(k); if (li) tips.push(li);
+              if (k.type === 'tabel') { var t = tabelVan(k); if (t) tabs.push(t); }
+            });
+          });
+          if (!tips.length && !tabs.length) return;
+          var card = el('article', { class: 'spiek-blok' }, el('h4', {}, p.par + ' ' + App.clean(p.parTitel)));
+          tabs.forEach(function (t) { card.appendChild(t); });
+          if (tips.length) card.appendChild(el('ul', { class: 'spiek-list' }, tips));
           sec.appendChild(card);
         });
         root.appendChild(sec);

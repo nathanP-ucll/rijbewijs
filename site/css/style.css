@@ -576,6 +576,7 @@ body[data-page="les"]::before { content: ""; position: fixed; left: 0; right: 0;
 .mcol { display: grid; gap: 14px; align-content: start; }
 .mitem { position: relative; display: flex; align-items: center; gap: .8rem; min-height: 64px; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: .7rem 1.1rem; font-size: 1.2rem; font-weight: 700; text-align: left; font-family: inherit; color: var(--ink); cursor: pointer; }
 .mitem.left { padding-right: 2.4rem; } .mitem.right { padding-left: 2.4rem; }
+.mitem { min-width: 0; overflow-wrap: anywhere; hyphens: auto; } .mitem > * { min-width: 0; }
 .mitem img { height: 64px; width: auto; max-width: 110px; object-fit: contain; background: #fff; border-radius: 8px; flex: none; }
 .mitem:hover { border-color: var(--brand); } .mitem.sel { border-color: var(--accent);  } .mitem.linked { border-color: var(--brand); background: var(--brand-soft); }
 .mdot { position: absolute; top: 50%; width: 26px; height: 26px; margin-top: -13px; border-radius: 50%; background: var(--surface); border: 4px solid var(--brand); transition: transform .15s, background .15s; touch-action: none; }
@@ -780,3 +781,10 @@ body[data-page="les"]::before { display: none; }
 .ex-figs.figs-1 .fig-ex img { height: 220px; max-height: none; width: auto; background: none; border: 0; padding: 0; } .ex-figs.figs-2 .fig-ex img, .ex-figs.figs-3 .fig-ex img { height: 170px; max-height: none; width: auto; background: none; border: 0; padding: 0; }
 @media (max-width: 560px) { .ex-figs.figs-1 .fig-ex img { height: 170px; } }
 .gewest.is-main { border: 0 !important; border-top: 2px solid var(--ink) !important; }
+
+/* spiekbrief uit het boek */
+.spiek-blok h4 { font-size: 1.02rem; margin: 0 0 .4rem; font-family: var(--font-body); }
+.spiek-h { column-span: all; font-size: 1.15rem; margin: 1.4rem 0 .2rem; }
+.spiek-list li { padding-left: 1em; text-indent: -1em; } .spiek-list li::before { content: '– '; color: var(--muted); }
+.spiek-blok .tbl-wrap { margin: .3rem 0 .5rem; } .spiek-blok .tbl-compact { font-size: .92rem; }
+@media print { .spiek-h { font-size: 10.5pt; margin: 6pt 0 2pt; } .spiek-blok h4 { font-size: 9.5pt; } }
