@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Links afslaan: waar sta je?</title>
+<desc id="d">Twee bovenaanzichten van een kruispunt met een zijstraat naar links. Links een weg met twee rijrichtingen: de blauwe auto met de linker richtingaanwijzer aan staat vlak rechts naast de middenlijn, op zijn eigen helft, en laat de rode tegenligger eerst voorbijrijden. Daarna rijdt hij in een ruime bocht de zijstraat in, aan de rechterkant van die straat. Rechts een eenrichtingsweg: de blauwe auto staat zo dicht mogelijk bij de linkerrand en slaat zo links af.</desc>
+<defs><marker id="ahd63a3a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#d63a3a"/></marker><marker id="ah2f6fd6" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#2f6fd6"/></marker><marker id="ahfff" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#fff"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="370" height="528" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="205" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="205" dy="0">Weg met twee richtingen</tspan></text>
+<rect x="30" y="108" width="350" height="400" fill="#86b96b" rx="10"/>
+<rect x="180" y="108" width="140" height="400" fill="#4a4f57" />
+<rect x="30" y="175" width="150" height="110" fill="#4a4f57" />
+<line x1="250" y1="108" x2="250" y2="169" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="250" y1="291" x2="250" y2="508" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="30" y1="230" x2="174" y2="230" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<g transform="translate(216 160) rotate(180)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<path d="M 216 198 L 216 330" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 216 198 L 216 330" fill="none" stroke="#d63a3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ahd63a3a)"/>
+<path d="M 270 314 L 270 240 Q 270 202 200 202 L 48 202" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 270 314 L 270 240 Q 270 202 200 202 L 48 202" fill="none" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ah2f6fd6)"/>
+<g transform="translate(270 350) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><circle cx="-15" cy="-27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/><circle cx="-15" cy="27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/></g>
+<rect x="147.8" y="431" width="208.4" height="50.12" rx="9" fill="#fff" stroke="#2f6fd6" stroke-width="2" opacity="0.95"/>
+<text x="252" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="252" dy="0">tegen de middenlijn,</tspan><tspan x="252" dy="20.06">op je eigen helft</tspan></text>
+<rect x="41.72" y="352" width="116.56" height="47.76" rx="9" fill="#fff" stroke="#d63a3a" stroke-width="2" opacity="0.95"/>
+<text x="100" y="370" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="100" dy="0">tegenligger</tspan><tspan x="100" dy="18.88">gaat voor</tspan></text>
+<circle cx="360" cy="128" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M353.25,128 L357.75,133.4 L366.75,123.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="545" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="205" dy="0">Je hindert de tegenliggers niet.</tspan></text>
+<text x="205" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="205" dy="0">Je rijdt rechts de zijstraat in.</tspan></text>
+<rect x="410" y="62" width="370" height="528" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="595" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="595" dy="0">Eenrichtingsweg</tspan></text>
+<rect x="420" y="108" width="350" height="400" fill="#86b96b" rx="10"/>
+<rect x="570" y="108" width="140" height="400" fill="#4a4f57" />
+<rect x="420" y="175" width="150" height="110" fill="#4a4f57" />
+<line x1="420" y1="230" x2="564" y2="230" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="675" y1="340" x2="675" y2="290" stroke="#fff" stroke-width="6" stroke-linecap="round" marker-end="url(#ahfff)"/>
+<line x1="670" y1="160" x2="670" y2="120" stroke="#fff" stroke-width="6" stroke-linecap="round" marker-end="url(#ahfff)"/>
+<path d="M 592 314 L 592 250 Q 592 202 552 202 L 438 202" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 592 314 L 592 250 Q 592 202 552 202 L 438 202" fill="none" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ah2f6fd6)"/>
+<g transform="translate(592 350) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><circle cx="-15" cy="-27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/><circle cx="-15" cy="27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/></g>
+<rect x="540.08" y="431" width="179.84" height="50.12" rx="9" fill="#fff" stroke="#2f6fd6" stroke-width="2" opacity="0.95"/>
+<text x="630" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="630" dy="0">zo dicht mogelijk</tspan><tspan x="630" dy="20.06">bij de linkerrand</tspan></text>
+<circle cx="750" cy="128" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M743.25,128 L747.75,133.4 L756.75,123.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="595" y="545" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595" dy="0">Alle verkeer rijdt in dezelfde</tspan></text>
+<text x="595" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595" dy="0">richting: je staat links.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Links afslaan: waar sta je?</tspan></text>
+</svg>

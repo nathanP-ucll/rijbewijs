@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Wat verandert er met de nieuwe wegcode?</title>
+<desc id="d">Een tijdlijn. Nu gelden de regels uit dit boek. Op 1 januari 2028 is de nieuwe wegcode gepland: dan krijgen het federale niveau, Vlaanderen, Brussel en Wallonië elk een eigen reglement. Daaronder zes kaarten met wat dan verandert: het inhaalverbodsbord geldt ook tegenover motorfietsen; tripleren is ook verboden als het eerst ingehaalde voertuig een fiets, bromfiets of motorfiets is; stilstaan wordt ook verboden op een busstrook en op een rotonde; de zijdelingse afstand van 1 meter, of 1,5 meter buiten de bebouwde kom, geldt ook tegenover voetgangers en ruiters; bij pech of een ongeval zijn de alarmlichten verplicht als dat kan; een bromfiets klasse B moet op de rijbaan rijden waar maximaal 50 km/u geldt.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="80" y="111" width="380" height="14" rx="7" fill="#2f6fd6"/>
+<path d="M 460 111 L 680 111 L 720 118 L 680 125 L 460 125 Z" fill="#f08a1c"/>
+<circle cx="200" cy="118" r="15" fill="#fff" stroke="#2f6fd6" stroke-width="6"/>
+<text x="200" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="200" dy="0">nu</tspan></text>
+<text x="200" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2f6fd6" text-anchor="middle" ><tspan x="200" dy="0">de regels uit dit boek</tspan></text>
+<circle cx="460" cy="118" r="20" fill="#fff" stroke="#1c2230" stroke-width="7"/>
+<text x="460" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="460" dy="0">1 januari 2028 (gepland)</tspan></text>
+<text x="560" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="560" dy="0">nieuwe wegcode, met een eigen</tspan></text>
+<text x="560" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="560" dy="0">reglement voor Vlaanderen</tspan></text>
+<rect x="30" y="200" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="200" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="148" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="148" dy="0">Inhaalverbodsbord</tspan></text>
+<text x="148" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="148" dy="0">ook motorfietsen mag je</tspan><tspan x="148" dy="18.88">dan niet links inhalen</tspan></text>
+<rect x="280" y="200" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="294" y="200" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="398" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="398" dy="0">Tripleren</tspan></text>
+<text x="398" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="398" dy="0">ook verboden voorbij een</tspan><tspan x="398" dy="18.88">fiets, bromfiets of motorfiets</tspan></text>
+<rect x="530" y="200" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="544" y="200" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="648" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="648" dy="0">Stilstaan</tspan></text>
+<text x="648" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="648" dy="0">ook verboden op een</tspan><tspan x="648" dy="18.88">busstrook en een rotonde</tspan></text>
+<rect x="30" y="350" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="350" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="148" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="148" dy="0">Afstand 1 m / 1,5 m</tspan></text>
+<text x="148" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="148" dy="0">ook tegenover</tspan><tspan x="148" dy="18.88">voetgangers en ruiters</tspan></text>
+<rect x="280" y="350" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="294" y="350" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="398" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="398" dy="0">Pech of ongeval</tspan></text>
+<text x="398" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="398" dy="0">alarmlichten verplicht</tspan><tspan x="398" dy="18.88">als dat kan</tspan></text>
+<rect x="530" y="350" width="236" height="130" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="544" y="350" width="208" height="6" fill="#f08a1c" rx="3"/>
+<text x="648" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="648" dy="0">Bromfiets klasse B</tspan></text>
+<text x="648" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="648" dy="0">op de rijbaan waar</tspan><tspan x="648" dy="18.88">maximaal 50 km/u geldt</tspan></text>
+<rect x="110" y="520" width="580" height="56" rx="12" fill="#1c2230"/>
+<text x="400" y="556" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Tot de nieuwe wegcode start, gelden de regels uit dit boek</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Wat verandert er met de nieuwe wegcode?</tspan></text>
+</svg>
