@@ -1993,12 +1993,12 @@
   "bestand": "les3-a.json"
  },
  "L3-031": {
-  "status": "fout",
-  "opmerking": "De oefenafbeelding (gerenderd en bekeken) verraadt het antwoord niet meer: drie neutrale, gestippelde vakken 1-2-3. Het rechtsverkeer klopt: de onderste rijstrook rijdt naar rechts, de bovenste naar links. Zone 2 (vóór het zebrapad, rijrichting naar rechts) en zone 3 (vóór het zebrapad, rijrichting naar links) zijn terecht verboden volgens art. 24, 4° (stilstaan en parkeren verboden op het zebrapad en op de rijbaan op minder dan 5 m ervoor). Probleem: de rijbaan heeft een onderbroken middenstreep en is dus 'verdeeld in rijstroken' (art. 2.2: een rijstrook is elk deel van een rijbaan dat in de lengte verdeeld is door een of meer witte doorlopende of onderbroken strepen). Op zo'n rijbaan is parkeren verboden, behalve bij een bord dat het toelaat (art. 25.1, 9°). Op plaats 1 mag je dus wel stilstaan, maar niet parkeren. De vraag ('niet stilstaan of parkeren') rekent vak 1 als toegelaten, en de uitleg zegt 'Verder weg mag het wel'. Dat klopt niet voor parkeren. Een leerling die vak 1 terecht als parkeerverbod aanklikt, krijgt het fout. VOORSTEL (enkel tekst wijzigen): vraag = \"Waar mag je op de rijbaan vlak voor het zebrapad niet stilstaan? Klik de verboden zones aan.\"; uitleg = \"Op het zebrapad zelf en op de rijbaan op minder dan 5 m vóór een zebrapad mag je niet stilstaan, en dus ook niet parkeren. Op plaats 1, verder dan 5 m van het zebrapad, mag je wel even stilstaan.\" ALTERNATIEF: de onderbroken middenstreep uit schema-stilstaanverbod-zebrapad-oefening.svg (en de theorieversie) weghalen. Dan is de rijbaan niet in rijstroken verdeeld en mag je op plaats 1 aan de rechterrand ook parkeren; zet in de uitleg dan 'Verder dan 5 m geldt dit verbod niet' in plaats van 'Verder weg mag het wel'.",
+  "status": "ok",
+  "opmerking": "Vraag en uitleg letterlijk vervangen door het voorstel van de herverificatie (les3-herverificatie-2): enkel nog stilstaan, plaats 1 mag even stilstaan.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-herverificatie-2.json"
+  "bestand": "_handmatig.json"
  },
  "L3-032": {
   "status": "ok",
@@ -2059,12 +2059,12 @@
   "bestand": "les3-a.json"
  },
  "L3-039": {
-  "status": "twijfel",
-  "opmerking": "Inhoudelijk nu correct. Paar 2 zegt niet langer 'links van de middenlijn'. Art. 19.3, 2° a: op een rijbaan met tweerichtingsverkeer begeef je je naar links zonder de tegenliggers te hinderen; art. 72.2 verbiedt links van een doorlopende streep te rijden die de rijrichtingen scheidt. Paar 1 klopt met art. 19.2, 2° (zo dicht mogelijk bij de rechterrand) en 19.6 (rechterstrook). Paar 3 klopt met art. 19.3, 2° b (zo dicht mogelijk bij de linkerrand van een eenrichtingsrijbaan). De koppeling is ondubbelzinnig. Enig punt: de vraag 'Waar rijd je voor?' is onduidelijk Nederlands. Het leest als 'waarvoor rijd je?' (met welk doel?), niet als 'waar plaats je je?'. VOORSTEL vraag: \"Waar plaats je je bij het voorsorteren? Koppel.\"",
+  "status": "ok",
+  "opmerking": "Vraag letterlijk vervangen door het voorstel van de herverificatie; inhoud was al correct.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-herverificatie-2.json"
+  "bestand": "_handmatig.json"
  },
  "L3-040": {
   "status": "ok",

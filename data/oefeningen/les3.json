@@ -923,7 +923,7 @@
   "onderwerp": "T27",
   "theorieblok": "stilstaan-parkeerverbod-plaatsen",
   "type": "hotspot",
-  "vraag": "Waar mag je op de rijbaan vlak voor het zebrapad niet stilstaan of parkeren? Klik de verboden zones aan.",
+  "vraag": "Waar mag je op de rijbaan vlak voor het zebrapad niet stilstaan? Klik de verboden zones aan.",
   "afbeelding": "schema-stilstaanverbod-zebrapad-oefening",
   "zones": [
    {
@@ -951,7 +951,7 @@
     "correct": false
    }
   ],
-  "uitleg": "Op de rijbaan op minder dan 5 m vóór een zebrapad mag je niet stilstaan of parkeren. Ook op het zebrapad zelf mag het niet. Verder weg mag het wel.",
+  "uitleg": "Op het zebrapad zelf en op de rijbaan op minder dan 5 m vóór een zebrapad mag je niet stilstaan, en dus ook niet parkeren. Op plaats 1, verder dan 5 m van het zebrapad, mag je wel even stilstaan.",
   "bronnen": [
    "PLAA-001"
   ],
@@ -1206,7 +1206,7 @@
   "onderwerp": "T28",
   "theorieblok": "voorsorteren",
   "type": "koppel",
-  "vraag": "Waar rijd je voor? Koppel.",
+  "vraag": "Waar plaats je je bij het voorsorteren? Koppel.",
   "paren": [
    {
     "links": "Rechts afslaan",
