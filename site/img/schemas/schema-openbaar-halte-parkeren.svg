@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Bij een halte: niet parkeren tot 15 meter van het haltebord</title>
+<desc id="d">Bovenaanzicht van een straat, rechts rijdend verkeer. Langs het trottoir onderaan staat een haltebord met een bus die aan de halte stopt. Aan beide kanten van het haltebord is een rode zone van minder dan 15 meter getekend waar parkeren verboden is. Een geparkeerde auto in die zone staat fout (rood kruis), een geparkeerde auto verder weg staat goed (groen vinkje).</desc>
+<defs><pattern id="hatcho" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="rgba(214,58,58,.22)"/><line x1="0" y1="0" x2="0" y2="12" stroke="#d63a3a" stroke-width="5"/></pattern></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="48" width="800" height="70" fill="#c9c9c4" />
+<rect x="0" y="118" width="800" height="262" fill="#4a4f57" />
+<line x1="0" y1="250" x2="800" y2="250" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<rect x="0" y="380" width="800" height="70" fill="#c9c9c4" />
+<rect x="220" y="318" width="360" height="62" fill="url(#hatcho)" stroke="#d63a3a" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="400" y1="412" x2="400" y2="438" stroke="#8d949e" stroke-width="5" />
+<rect x="364" y="382" width="72" height="32" rx="6" fill="#1c2230" stroke="#fff" stroke-width="2"/>
+<text x="400" y="405" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">HALTE</tspan></text>
+<g transform="translate(400 350) rotate(90)"><rect x="-19" y="-58" width="38" height="116" rx="8" fill="#f2c230" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="-48" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="-28" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="-8" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="12" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="32" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-15" y="-60" width="8" height="4" rx="2" fill="#fff3a8"/><rect x="7" y="-60" width="8" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(520 350) rotate(90)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="520" cy="305" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="513.25" y1="298.25" x2="526.75" y2="311.75"/><line x1="526.75" y1="298.25" x2="513.25" y2="311.75"/></g>
+<g transform="translate(690 350) rotate(90)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="690" cy="305" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M683.25,305 L687.75,310.4 L696.75,300.27" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(160 350) rotate(90)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2ea36b" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<circle cx="160" cy="305" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M153.25,305 L157.75,310.4 L166.75,300.27" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(260 185) rotate(270)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#f0b429" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g stroke="#1c2230" stroke-width="3"><line x1="220" y1="485" x2="580" y2="485"/><line x1="220" y1="475" x2="220" y2="495"/><line x1="400" y1="475" x2="400" y2="495"/><line x1="580" y1="475" x2="580" y2="495"/></g>
+<rect x="256.2" y="496.12" width="107.6" height="47.76" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="310" y="514.12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="310" dy="0">minder dan</tspan><tspan x="310" dy="18.88">15 meter</tspan></text>
+<rect x="436.2" y="496.12" width="107.6" height="47.76" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="490" y="514.12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="490" dy="0">minder dan</tspan><tspan x="490" dy="18.88">15 meter</tspan></text>
+<rect x="233.92" y="559.97" width="332.16" height="30.06" rx="9" fill="#d63a3a"  opacity="0.95"/>
+<text x="400" y="578.97" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Parkeren verboden in de rode zone</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Bij een halte: niet parkeren</tspan></text>
+</svg>

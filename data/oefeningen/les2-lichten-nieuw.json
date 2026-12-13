@@ -1,0 +1,111 @@
+[
+  {
+    "les": 2,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je slaat links af op een kruispunt met lichten. Bij het uitrijden gaat een aparte groene pijl naar links branden. Wat betekent dat?",
+    "opties": [
+      "Je moet stoppen en wachten tot het licht weer rood is",
+      "Het tegenliggende verkeer wordt tegengehouden door een rood licht",
+      "De tegenliggers hebben ook groen, dus je wacht altijd",
+      "Alleen fietsers mogen nu links afslaan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dat is een ontruimingspijl: het tegenliggende verkeer staat stil voor een rood licht, zodat je het kruispunt gemakkelijker links kunt verlaten.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-LI01"
+  },
+  {
+    "les": 2,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-fietslichten",
+    "type": "meerkeuze",
+    "vraag": "Het verkeerslicht staat op rood. Ernaast knippert een oranje lichtje met een fietsje en een pijl naar rechts. Wat mag een fietser?",
+    "opties": [
+      "Alle richtingen uit, want het oranje knippert",
+      "Niets: hij wacht op groen",
+      "Rechts afslaan, en hij heeft voorrang op iedereen",
+      "Rechts afslaan, als hij voorrang geeft aan het andere verkeer en aan voetgangers"
+    ],
+    "correct": [
+      3
+    ],
+    "meerdere": false,
+    "uitleg": "Het knipperende oranje fietsje met pijl laat fietsers en bestuurders van een tweewielige bromfiets alleen in de richting van de pijl verder. Ze geven voorrang aan wie volgens de regels uit een andere richting komt en aan voetgangers.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-LI02"
+  },
+  {
+    "les": 2,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-rangorde",
+    "type": "meerkeuze",
+    "vraag": "Op jouw weg staat het bord voorrang verlenen. De verkeerslichten op het kruispunt werken en jij hebt groen. Wat geldt?",
+    "opties": [
+      "Je volgt het licht: het voorrangsbord speelt nu geen rol",
+      "Het voorrangsbord gaat voor: je verleent voorrang aan het verkeer op de andere weg",
+      "Je stopt altijd eerst volledig",
+      "Het verkeer van rechts heeft altijd voorrang"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Werken de verkeerslichten, dan gelden de voorrangsborden op dezelfde weg niet. Dat geldt niet bij knipperend oranje en niet bij lichten boven de rijstroken.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-LI03"
+  },
+  {
+    "les": 2,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Je stapt af en neemt je fiets aan de hand mee over het kruispunt. Er is een voetgangerslicht. Welk licht volg je?",
+    "opties": [
+      "Het fietslicht",
+      "Het voetgangerslicht",
+      "Geen enkel licht",
+      "Het licht met witte tekens op een zwarte achtergrond"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie een fiets aan de hand meeneemt, wordt gelijkgesteld met een voetganger. Je volgt dus het voetgangerslicht.",
+    "bronnen": [
+      "LICH-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-LI04"
+  }
+]

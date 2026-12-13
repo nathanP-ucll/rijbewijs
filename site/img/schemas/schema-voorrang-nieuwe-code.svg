@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t d">
+<title id="t">Van de huidige wegcode naar de nieuwe code</title>
+<desc id="d">Een tijdlijn met twee vakken. Links: tot en met 31 december 2027 geldt de huidige wegcode; dat zijn de regels uit dit boek en die gelden nu. Rechts: de nieuwe Code van de openbare weg is gepland vanaf 1 januari 2028. Daaronder twee punten bij de nieuwe code: de voorrangsregels staan samen in één deel, en op een rotonde mag je niet stilstaan en niet parkeren.</desc>
+
+<rect width="800" height="420" fill="#f4f6fa"/>
+<line x1="60" y1="120" x2="740" y2="120" stroke="#1c2230" stroke-width="4" />
+<circle cx="200" cy="120" r="12" fill="#2f9e5a" stroke="#1c2230" stroke-width="3"/>
+<circle cx="600" cy="120" r="12" fill="#f08a1c" stroke="#1c2230" stroke-width="3"/>
+<text x="200" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="200" dy="0">tot en met 31 december 2027</tspan></text>
+<text x="600" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">gepland: 1 januari 2028</tspan></text>
+<rect x="40" y="160" width="320" height="220" rx="16" fill="#e3f4ea" stroke="#2f9e5a" stroke-width="3"/>
+<text x="200" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="200" dy="0">Huidige wegcode</tspan></text>
+<text x="200" y="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="200" dy="0">Dit zijn de regels</tspan><tspan x="200" dy="24.78">uit dit boek.</tspan></text>
+<text x="200" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1b6b3d" text-anchor="middle" ><tspan x="200" dy="0">Dit geldt nu.</tspan></text>
+<rect x="440" y="160" width="320" height="220" rx="16" fill="#fff1e0" stroke="#f08a1c" stroke-width="3"/>
+<text x="600" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">Nieuwe code</tspan></text>
+<text x="600" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">Voorrangsregels</tspan><tspan x="600" dy="23.6">samen in één deel.</tspan></text>
+<text x="600" y="328" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">Op een rotonde niet</tspan><tspan x="600" dy="23.6">stilstaan en niet parkeren.</tspan></text>
+</svg>

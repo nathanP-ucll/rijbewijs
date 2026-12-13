@@ -72,7 +72,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-003"
   },
   {
@@ -80,13 +80,13 @@
     "onderwerp": "T11",
     "theorieblok": "voorrang-manoeuvres-uitritten",
     "type": "situatie",
-    "vraag": "Auto 1 rijdt uit een oprit naar de rijbaan. Welk voertuig moet voorrang verlenen?",
+    "vraag": "Auto 1 rijdt uit een uitrit naar de rijbaan. Welk voertuig moet voorrang verlenen?",
     "afbeelding": "schema-uitrit-parkeerplaats-oefening",
     "modus": "klik",
     "voertuigen": [
       {
         "nr": 1,
-        "label": "auto die de oprit verlaat",
+        "label": "auto die de uitrit verlaat",
         "x": 70,
         "y": 89.17
       },
@@ -210,7 +210,7 @@
     "moeilijkheid": 1,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-007"
   },
   {
@@ -363,7 +363,7 @@
     "moeilijkheid": 3,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-011"
   },
   {
@@ -613,7 +613,7 @@
     "moeilijkheid": 1,
     "gewicht": "gewoon",
     "examen": true,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-019"
   },
   {
@@ -675,7 +675,7 @@
     "moeilijkheid": 1,
     "gewicht": "gewoon",
     "examen": true,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-021"
   },
   {
@@ -801,7 +801,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-026"
   },
   {
@@ -1023,7 +1023,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-038",
     "gewijzigd": true
   },
@@ -1058,7 +1058,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-039"
   },
   {
@@ -1098,7 +1098,7 @@
     "moeilijkheid": 1,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-040"
   },
   {
@@ -1247,7 +1247,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-045"
   },
   {
@@ -1563,27 +1563,25 @@
     "onderwerp": "T20",
     "theorieblok": "openbaar-busstrook",
     "type": "meerkeuze",
-    "vraag": "Welk voertuig mag op de busstrook rijden zonder dat het op het bord of onderbord vermeld staat? Kruis aan.",
+    "vraag": "Welk voertuig mag altijd op de busstrook rijden, ook als er niets extra op het bord of onderbord staat?",
     "opties": [
-      "Bussen van geregelde diensten",
-      "Fietsers, zonder vermelding op het bord of onderbord",
-      "Gewone personenwagens",
-      "Vrachtwagens"
+      "Een lijnbus van het openbaar vervoer",
+      "Een fiets",
+      "Een gewone personenauto",
+      "Een vrachtwagen"
     ],
     "correct": [
       0
     ],
     "meerdere": false,
-    "uitleg": "Op de busstrook rijden voertuigen van de geregelde diensten voor gemeenschappelijk vervoer. Anderen mogen enkel als het bord of onderbord het uitdrukkelijk toelaat.",
+    "uitleg": "De busstrook is er voor de bussen van het openbaar vervoer, zoals de lijnbus. Een fiets mag er alleen op als het bord of onderbord een fietssymbool toont. Taxi's en schoolvervoer mogen er door een overgangsregel tot 31 mei 2027 ook zonder vermelding op. Een gewone auto of vrachtwagen mag de busstrook alleen kort gebruiken: om een hindernis te omzeilen, om vlak voor een kruispunt af te slaan, om de strook op een kruispunt te dwarsen of om een eigendom of parkeerplaats te bereiken.",
     "bronnen": [
-      "OPEN-001",
-      "OPEN-002",
-      "OPEN-004"
+      "OPEN-001"
     ],
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": true,
+    "eindtest": false,
     "id": "L2-058",
     "gewijzigd": true
   },
@@ -1647,7 +1645,7 @@
     "moeilijkheid": 2,
     "gewicht": "gewoon",
     "examen": false,
-    "eindtest": false,
+    "eindtest": true,
     "id": "L2-060"
   },
   {

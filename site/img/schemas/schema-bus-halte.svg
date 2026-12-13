@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een bus vertrekt uit zijn halte binnen de bebouwde kom</title>
+<desc id="d">Bovenaanzicht van een straat binnen de bebouwde kom, rechts rijdend verkeer. Een lijnbus staat aan de halte langs het trottoir rechts en zet zijn linkse richtingaanwijzer aan om te vertrekken. Een auto die in dezelfde richting rijdt, komt van achteren, vertraagt (remlichten aan) en laat de bus vertrekken.</desc>
+<defs><marker id="ahf2c230" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#f2c230"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="230" y="66" width="300" height="534" fill="#4a4f57" />
+<line x1="380" y1="66" x2="380" y2="600" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<rect x="530" y="66" width="80" height="534" fill="#c9c9c4" />
+<line x1="570" y1="240" x2="570" y2="266" stroke="#8d949e" stroke-width="5" />
+<rect x="534" y="210" width="72" height="32" rx="6" fill="#1c2230" stroke="#fff" stroke-width="2"/>
+<text x="570" y="233" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="570" dy="0">HALTE</tspan></text>
+<g transform="translate(495 290) rotate(0)"><rect x="-19" y="-58" width="38" height="116" rx="8" fill="#f2c230" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="-48" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="-28" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="-8" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="12" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-14" y="32" width="28" height="12" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.2"/><rect x="-15" y="-60" width="8" height="4" rx="2" fill="#fff3a8"/><rect x="7" y="-60" width="8" height="4" rx="2" fill="#fff3a8"/><circle cx="-18" cy="-55" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/><circle cx="-18" cy="55" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/></g>
+<path d="M488,225 C486,190 452,175 452,120" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" stroke-dasharray="12 8"/>
+<path d="M488,225 C486,190 452,175 452,120" fill="none" stroke="#f2c230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" marker-end="url(#ahf2c230)"/>
+<g transform="translate(450 500) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="-13" y="28" width="7" height="3" fill="#ff2d2d"/><rect x="6" y="28" width="7" height="3" fill="#ff2d2d"/></g>
+<g stroke="#d63a3a" stroke-width="4" stroke-linecap="round"><line x1="430" y1="538" x2="424" y2="550"/><line x1="450" y1="540" x2="450" y2="554"/><line x1="470" y1="538" x2="476" y2="550"/></g>
+<g transform="translate(305 180) rotate(180)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<rect x="30.08" y="214.91" width="179.84" height="70.18" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="120" y="233.91" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="120" dy="0">De bus zet zijn</tspan><tspan x="120" dy="20.06">richtingaanwijzer</tspan><tspan x="120" dy="20.06">links aan</tspan></text>
+<rect x="34.84" y="434.91" width="170.32" height="70.18" rx="9" fill="#1f9d55"  opacity="0.95"/>
+<text x="120" y="453.91" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="120" dy="0">Jij vertraagt en</tspan><tspan x="120" dy="20.06">laat de bus</tspan><tspan x="120" dy="20.06">vertrekken</tspan></text>
+<rect x="623.8" y="388.45" width="152.4" height="63.1" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="700" y="405.45" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="700" dy="0">Bus van het</tspan><tspan x="700" dy="17.7">openbaar vervoer</tspan><tspan x="700" dy="17.7">verlaat de halte</tspan></text>
+<rect x="0" y="0" width="800" height="66" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Bus vertrekt uit de halte: laat hem gaan</tspan></text>
+<text x="400" y="57" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#d6dbe6" text-anchor="middle" ><tspan x="400" dy="0">binnen de bebouwde kom</tspan></text>
+</svg>

@@ -91,7 +91,7 @@ mk('schema-lichten-knipperoranje', 'Knipperend oranje: dubbel voorzichtig, voorr
     s.label(570, 160, 'Je mag voorbij, maar\ndubbel voorzichtig', { size: 22, bg: '#fff' });
     s.text(570, 300, 'De voorrangsborden blijven gelden:', { size: 20 });
     s.sign('B1', 480, 380, 90); s.sign('B9', 660, 380, 90);
-    s.label(570, 500, 'Geen bord? Dan voorrang van rechts.\nKnipperoranje geeft jou nooit voorrang.', { size: 18, bg: '#fff' });
+    s.label(570, 500, 'Geen bord? Dan voorrang van rechts.\nHet knipperlicht zelf geeft geen voorrang:\nvolg het bord.', { size: 18, bg: '#fff' });
   });
 
 // ---- pijlen

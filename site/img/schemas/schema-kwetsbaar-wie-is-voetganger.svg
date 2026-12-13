@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Wanneer ben je voetganger?</title>
+<desc id="d">Zes vakjes. Vijf groene vakjes tonen wie voetganger is of ermee gelijkgesteld wordt: wie te voet gaat, wie een fiets of tweewielige bromfiets aan de hand leidt, wie een kinderwagen, kruiwagen of rolstoel aan de hand leidt, wie met een step zonder motor niet sneller dan stapvoets gaat, en iemand met beperkte mobiliteit in een rolstoel met motor die niet sneller dan stapvoets rijdt. Het zesde vakje is rood: wie een paard aan de hand leidt, is geen voetganger maar bestuurder.</desc>
+
+<rect width="800" height="600" fill="#eef1f6"/>
+<rect x="20" y="62" width="244" height="236" rx="14" fill="#e3f4e8" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(142 212)"><circle cx="0" cy="-105.8" r="10.35" fill="#1c2230"/><path d="M0,-92 L-2.3,-48.3 M-2.3,-48.3 L-16.1,0 M-2.3,-48.3 L13.8,-23 L11.5,0 M0,-85.1 L20.7,-59.8 M0,-85.1 L-16.1,-62.1" fill="none" stroke="#1c2230" stroke-width="8.05" stroke-linecap="round" stroke-linejoin="round"/></g>
+<line x1="36" y1="214" x2="248" y2="214" stroke="#9aa3ad" stroke-width="2" />
+<text x="142" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="142" dy="0">Je gaat te voet</tspan></text>
+<circle cx="238" cy="88" r="16" fill="#1f9d55" stroke="#fff" stroke-width="3"/>
+<path d="M230.8,88 L236.4,94.08 L246,81.6" fill="none" stroke="#fff" stroke-width="3.52" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="62" width="244" height="236" rx="14" fill="#e3f4e8" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(362 212)"><circle cx="0" cy="-96.6" r="9.45" fill="#1c2230"/><path d="M0,-84 L-2.1,-44.1 M-2.1,-44.1 L-14.7,0 M-2.1,-44.1 L12.6,-21 L10.5,0 M0,-77.7 L52.5,-58.8 M0,-77.7 L-14.7,-56.7" fill="none" stroke="#1c2230" stroke-width="7.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(430 212)" fill="none" stroke="#1c2230" stroke-width="5.18" stroke-linecap="round" stroke-linejoin="round"><circle cx="-27.6" cy="-18.4" r="18.4"/><circle cx="27.6" cy="-18.4" r="18.4"/><path d="M-27.6,-18.4 L-9.2,-48.3 L18.4,-48.3 L27.6,-18.4 M-9.2,-48.3 L0,-18.4 L-27.6,-18.4 M0,-18.4 L18.4,-48.3 M-9.2,-48.3 L-12.65,-57.5 M-19.55,-57.5 L-5.75,-57.5 M18.4,-48.3 L16.1,-62.1 L25.3,-64.4"/></g>
+<line x1="294" y1="214" x2="506" y2="214" stroke="#9aa3ad" stroke-width="2" />
+<text x="400" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Fiets of bromfiets</tspan><tspan x="400" dy="20.06">aan de hand</tspan></text>
+<circle cx="496" cy="88" r="16" fill="#1f9d55" stroke="#fff" stroke-width="3"/>
+<path d="M488.8,88 L494.4,94.08 L504,81.6" fill="none" stroke="#fff" stroke-width="3.52" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="536" y="62" width="244" height="236" rx="14" fill="#e3f4e8" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(618 212)"><circle cx="0" cy="-96.6" r="9.45" fill="#1c2230"/><path d="M0,-84 L-2.1,-44.1 M-2.1,-44.1 L-14.7,0 M-2.1,-44.1 L12.6,-21 L10.5,0 M0,-77.7 L31.5,-75.6 M0,-77.7 L-14.7,-56.7" fill="none" stroke="#1c2230" stroke-width="7.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(684 212)"><path d="M-29.9,-57.5 A29.9,25.3 0 0 0 29.9,-57.5 Z" fill="#7aa7e0" stroke="#1c2230" stroke-width="4.6"/><path d="M-29.9,-57.5 A25.3,25.3 0 0 1 0,-82.8 L0,-57.5 Z" fill="#4a7bc4" stroke="#1c2230" stroke-width="4.6"/><path d="M29.9,-57.5 L46,-85.1 M-18.4,-36.8 L-18.4,-13.8 M18.4,-36.8 L18.4,-13.8" fill="none" stroke="#1c2230" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-18.4" cy="-10.35" r="10.35" fill="#fff" stroke="#1c2230" stroke-width="4.6"/><circle cx="18.4" cy="-10.35" r="10.35" fill="#fff" stroke="#1c2230" stroke-width="4.6"/></g>
+<line x1="552" y1="214" x2="764" y2="214" stroke="#9aa3ad" stroke-width="2" />
+<text x="658" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="658" dy="0">Kinderwagen of rolstoel</tspan><tspan x="658" dy="20.06">aan de hand</tspan></text>
+<circle cx="754" cy="88" r="16" fill="#1f9d55" stroke="#fff" stroke-width="3"/>
+<path d="M746.8,88 L752.4,94.08 L762,81.6" fill="none" stroke="#fff" stroke-width="3.52" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="312" width="244" height="236" rx="14" fill="#e3f4e8" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(142 462)"><path d="M-34.5,-11.5 L25.3,-11.5 L32.2,-82.8 M20.7,-82.8 L43.7,-82.8" fill="none" stroke="#1c2230" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-29.9" cy="-6.9" r="8.05" fill="#fff" stroke="#1c2230" stroke-width="4.6"/><circle cx="29.9" cy="-6.9" r="8.05" fill="#fff" stroke="#1c2230" stroke-width="4.6"/><circle cx="-4.6" cy="-119.6" r="10.35" fill="#1c2230"/><path d="M-4.6,-105.8 L-6.9,-62.1 L-13.8,-16.1 M-6.9,-62.1 L2.3,-16.1 M-4.6,-98.9 L27.6,-82.8" fill="none" stroke="#1c2230" stroke-width="8.05" stroke-linecap="round" stroke-linejoin="round"/></g>
+<line x1="36" y1="464" x2="248" y2="464" stroke="#9aa3ad" stroke-width="2" />
+<text x="142" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="142" dy="0">Step zonder motor,</tspan><tspan x="142" dy="20.06">stapvoets</tspan></text>
+<circle cx="238" cy="338" r="16" fill="#1f9d55" stroke="#fff" stroke-width="3"/>
+<path d="M230.8,338 L236.4,344.08 L246,331.6" fill="none" stroke="#fff" stroke-width="3.52" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="312" width="244" height="236" rx="14" fill="#e3f4e8" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(400 462)"><circle cx="-7.2" cy="-28.8" r="28.8" fill="none" stroke="#1c2230" stroke-width="6"/><circle cx="31.2" cy="-8.4" r="8.4" fill="#fff" stroke="#1c2230" stroke-width="4.8"/><path d="M-26.4,-84 L-21.6,-40.8 L16.8,-40.8 L31.2,-16.8" fill="none" stroke="#1c2230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7.2" cy="-110.4" r="10.8" fill="#1c2230"/><path d="M-9.6,-96 L-12,-52.8 L16.8,-52.8 L21.6,-19.2 M-9.6,-86.4 L12,-67.2" fill="none" stroke="#1c2230" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="-40.8" y="-52.8" width="19.2" height="21.6" rx="3.6" fill="#f08a1c" stroke="#1c2230" stroke-width="3.6"/><path d="M-28.8,-50.4 L-36,-40.8 L-31.2,-40.8 L-33.6,-33.6 L-26.4,-44.4 L-31.2,-44.4 Z" fill="#fff"/></g>
+<line x1="294" y1="464" x2="506" y2="464" stroke="#9aa3ad" stroke-width="2" />
+<text x="400" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Rolstoel met motor,</tspan><tspan x="400" dy="20.06">stapvoets</tspan></text>
+<circle cx="496" cy="338" r="16" fill="#1f9d55" stroke="#fff" stroke-width="3"/>
+<path d="M488.8,338 L494.4,344.08 L504,331.6" fill="none" stroke="#fff" stroke-width="3.52" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="536" y="312" width="244" height="236" rx="14" fill="#fbe1e1" stroke="#1c2230" stroke-width="2.5"/>
+<g transform="translate(628 462)"><path d="M-43.7,-58.9 Q-47.5,-79.8 -24.7,-81.7 L20.9,-81.7 Q32.3,-83.6 36.1,-98.8 L45.6,-121.6 Q51.3,-129.2 58.9,-123.5 L70.3,-102.6 Q74.1,-95 66.5,-93.1 L53.2,-96.9 L43.7,-72.2 Q38,-55.1 24.7,-53.2 L-28.5,-53.2 Q-41.8,-51.3 -43.7,-58.9 Z" fill="#8a5a3c" stroke="#1c2230" stroke-width="3.33"/><path d="M-32.3,-55.1 L-36.1,-1.9 M-20.9,-55.1 L-19,-1.9 M13.3,-55.1 L9.5,-1.9 M24.7,-55.1 L28.5,-1.9" fill="none" stroke="#8a5a3c" stroke-width="7.6" stroke-linecap="round"/><path d="M-43.7,-70.3 Q-60.8,-58.9 -55.1,-28.5" fill="none" stroke="#4a2e1c" stroke-width="6.65" stroke-linecap="round"/><path d="M47.5,-119.7 L38,-91.2" fill="none" stroke="#4a2e1c" stroke-width="5.7" stroke-linecap="round"/><circle cx="58.9" cy="-112.1" r="2.38" fill="#1c2230"/></g>
+<g transform="translate(734 462)"><circle cx="0" cy="-92" r="9" fill="#1c2230"/><path d="M0,-80 L-2,-42 M-2,-42 L-14,0 M-2,-42 L12,-20 L10,0 M0,-74 L-34,-66 M0,-74 L-14,-54" fill="none" stroke="#1c2230" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<line x1="700" y1="396" x2="692" y2="366" stroke="#1c2230" stroke-width="2.5" />
+<line x1="552" y1="464" x2="764" y2="464" stroke="#9aa3ad" stroke-width="2" />
+<text x="658" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="658" dy="0">Paard aan de hand:</tspan><tspan x="658" dy="20.06">bestuurder!</tspan></text>
+<circle cx="754" cy="338" r="16" fill="#d63a3a" stroke="#fff" stroke-width="3"/>
+<path d="M747.28,331.28 L760.72,344.72 M760.72,331.28 L747.28,344.72" stroke="#fff" stroke-width="3.52" stroke-linecap="round"/>
+<text x="400" y="584" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Wie een paard of ander dier geleidt, is geen voetganger maar bestuurder.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Wanneer ben je voetganger?</tspan></text>
+</svg>

@@ -314,7 +314,7 @@
   "naam": "schema-busstrook-rechtsaf",
   "bestand": "img/schemas/schema-busstrook-rechtsaf.svg",
   "titel": "Busstrook: rechtsaf slaan vlak voor het kruispunt",
-  "beschrijving": "Een straat met rechts een busstrook (bruinrood) en een zijstraat naar rechts. Een auto op de gewone rijstrook slaat rechts af en rijdt daarvoor vlak voor het kruispunt even op de busstrook; verder terug op de busstrook rijden mag niet. Het bord busstrook duidt de busstrook aan.",
+  "beschrijving": "Een straat met rechts een busstrook (bruinrood), afgebakend met een brede onderbroken witte streep, en een zijstraat naar rechts, rechts rijdend verkeer. Een auto op de gewone rijstrook slaat rechts af: pas de laatste meters voor het kruispunt rijdt hij even op de busstrook en daarna de zijstraat in, op de rechterhelft van die zijstraat. Verder terug op de busstrook rijden mag niet. Het bord busstrook duidt de busstrook aan.",
   "borden": [
    "Busstrook"
   ],
@@ -352,7 +352,7 @@
   "naam": "schema-gele-streep",
   "bestand": "img/schemas/schema-gele-streep.svg",
   "titel": "Gele onderbroken streep op de rand van de rijbaan",
-  "beschrijving": "Een straat met een gele onderbroken streep langs de rand van de rijbaan. Een auto die langs die streep geparkeerd staat, staat fout: parkeren op de rijbaan langs die streep is verboden. Een auto die op een stuk zonder gele streep geparkeerd staat, staat goed (indien niets anders het verbiedt).",
+  "beschrijving": "Een straat zonder middenlijn met een gele onderbroken streep langs de rand van de rijbaan. Een auto die langs die streep geparkeerd staat, staat fout: parkeren op de rijbaan langs die streep is verboden. Een auto die op een stuk zonder gele streep geparkeerd staat, staat goed (indien niets anders het verbiedt).",
   "borden": [],
   "theorieblok": "parkeerverbod-plaatsen",
   "bronnen": [
@@ -654,7 +654,7 @@
   "naam": "schema-opstelvak",
   "bestand": "img/schemas/schema-opstelvak.svg",
   "titel": "Opstelvak voor fietsers bij verkeerslichten",
-  "beschrijving": "Een rijbaan van onder naar boven met twee stopstrepen achter elkaar en daartussen een wit fietssymbool: het opstelvak. Een fietser staat in het vak, een auto staat achter de eerste stopstreep. Het verkeerslicht staat op rood.",
+  "beschrijving": "Een rijbaan van onder naar boven met twee stopstrepen achter elkaar en daartussen een wit fietssymbool: het opstelvak. Rechts van de rijbaan loopt een rood fietspad dat uitkomt bij het vak. Een fietser staat in het vak, een auto staat achter de eerste stopstreep. Het verkeerslicht staat op rood.",
   "borden": [],
   "theorieblok": "lichten-fietslichten",
   "bronnen": [
@@ -731,7 +731,7 @@
   "naam": "schema-parkeren-rijbaan",
   "bestand": "img/schemas/schema-parkeren-rijbaan.svg",
   "titel": "Parkeren op de rijbaan: rechts, in één rij",
-  "beschrijving": "Een tweerichtingsstraat. Een auto staat geparkeerd aan de rechterkant van de rijbaan, zo ver mogelijk van de middenlijn en evenwijdig met de rand. Een tweede auto die ernaast dubbel geparkeerd staat is fout.",
+  "beschrijving": "Een tweerichtingsstraat zonder middenlijn. Een auto staat geparkeerd aan de rechterkant van de rijbaan, tegen en evenwijdig met de rand. Een tweede auto die ernaast dubbel geparkeerd staat is fout.",
   "borden": [],
   "theorieblok": "parkeren-plaats-en-manier",
   "bronnen": [
@@ -777,7 +777,7 @@
   "naam": "schema-rangorde-voorrang",
   "bestand": "img/schemas/schema-rangorde-voorrang.svg",
   "titel": "Rangorde: wie of wat bepaalt de voorrang?",
-  "beschrijving": "Een trap met vier treden van boven naar onder: 1 bevoegde persoon, 2 verkeerslichten, 3 verkeersborden, 4 algemene verkeersregels (voorrang van rechts). Wat hoger staat, gaat voor wat lager staat.",
+  "beschrijving": "Een trap met drie treden van boven naar onder: 1 bevoegde persoon, 2 verkeerstekens (lichten, borden, markeringen; werkende lichten gaan voor de voorrangsborden op dezelfde weg), 3 verkeersregels (voorrang van rechts). Wat hoger staat, gaat voor wat lager staat.",
   "borden": [
    "Voorrang verlenen"
   ],
@@ -1284,14 +1284,14 @@
  {
   "naam": "schema-uitrit-parkeerplaats",
   "bestand": "img/schemas/schema-uitrit-parkeerplaats.svg",
-  "titel": "Uit een oprit of parking: altijd voorrang verlenen",
-  "beschrijving": "Wie een oprit, garage, parkeerplaats of tankstation verlaat, voert een manoeuvre uit: hij verleent voorrang aan de voetgangers op het trottoir, de fietsers op het fietspad en het verkeer op de rijbaan.",
+  "titel": "Uit een uitrit of parking: altijd voorrang verlenen",
+  "beschrijving": "Wie een uitrit, garage, parkeerplaats of tankstation verlaat, voert een manoeuvre uit: hij verleent voorrang aan de voetgangers op het trottoir, de fietsers op het fietspad en het verkeer op de rijbaan.",
   "borden": [],
   "theorieblok": "voorrang-manoeuvres-uitritten",
   "voertuigen": [
    {
     "nr": 1,
-    "label": "auto die de oprit verlaat",
+    "label": "auto die de uitrit verlaat",
     "kleur": "rood",
     "x": 70,
     "y": 89.17
@@ -1340,14 +1340,14 @@
  {
   "naam": "schema-uitrit-parkeerplaats-oefening",
   "bestand": "img/schemas/schema-uitrit-parkeerplaats-oefening.svg",
-  "titel": "Uit een oprit of parking: altijd voorrang verlenen (oefening)",
-  "beschrijving": "Een auto (1) verlaat een oprit en moet over een trottoir (met voetganger 2) en een fietspad (met fietser 3) naar de rijbaan. De voetganger staat op het trottoir, de fietser rijdt op het fietspad naar rechts. Op de rijbaan rijdt auto 4 van links naar rechts. Alle weggebruikers rijden voorbij de oprit.",
+  "titel": "Uit een uitrit of parking: altijd voorrang verlenen (oefening)",
+  "beschrijving": "Een auto (1) verlaat een uitrit en moet over een trottoir (met voetganger 2) en een fietspad (met fietser 3) naar de rijbaan. De voetganger staat op het trottoir, de fietser rijdt op het fietspad naar rechts. Op de rijbaan rijdt auto 4 van links naar rechts. Alle weggebruikers rijden voorbij de uitrit.",
   "borden": [],
   "theorieblok": "voorrang-manoeuvres-uitritten",
   "voertuigen": [
    {
     "nr": 1,
-    "label": "auto die de oprit verlaat",
+    "label": "auto die de uitrit verlaat",
     "kleur": "rood",
     "x": 70,
     "y": 89.17

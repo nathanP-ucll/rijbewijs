@@ -414,13 +414,13 @@ const VOOR = ['VOOR-001', 'VOOR-002'];
     fn(x, y);
     s.text(x + 186, y + 168, t, { size: 17, weight: 700 });
   });
-  s.text(400, 562, 'Voorrang van rechts geldt enkel op een kruispunt.', { size: 17, weight: 600 });
+  s.text(400, 562, 'Uit een uitrit of garage geldt de regel niet: dat is een manoeuvre.', { size: 17, weight: 600 });
   out(s, 'voorrang-van-rechts', VOOR);
 })();
 
 (function () { // 3.4.1 manoeuvres
   const s = new Svg('schema-manoeuvres', 'Manoeuvres: jij geeft voorrang',
-    'Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een oprit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.', { bg: BG });
+    'Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een uitrit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.', { bg: BG });
   s.titel('Manoeuvres: jij geeft voorrang');
   const W = 370, H = 236, HD = 34;
   const tegel = (x, y, kop, fn) => {
@@ -446,7 +446,7 @@ const VOOR = ['VOOR-001', 'VOOR-002'];
     s.car(170, 170, 0, 'blauw', null);
     s.route('M255,74 Q248,52 195,40 L175,12', CAR.groen, { w: 4 });
   });
-  tegel(386, 322, 'Uit een oprit komen', () => {
+  tegel(386, 322, 'Uit een uitrit komen', () => {
     weg2(50, 210, 130);
     s.rect(210, 70, 160, 58, '#8b9099');
     s.car(300, 99, 270, 'geel', null); s.car(170, 175, 0, 'blauw', null);
@@ -512,7 +512,7 @@ function rotonde(s, cx, cy, ringR, ringW) {
 
 (function () { // 3.7.1
   const s = new Svg('schema-voorrangsvoertuig-kenmerken', 'Zo herken je een voorrangsvoertuig',
-    'Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig op dringende opdracht heeft blauwe knipperlichten en een sirene; jij verleent voorrang.', { bg: BG });
+    'Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig heeft blauwe knipperlichten en een sirene. Hoor je de sirene, dan maak je de weg vrij en verleen je voorrang. Zie je alleen blauw licht, dan hinder je het voertuig niet.', { bg: BG });
   s.titel('Zo herken je een voorrangsvoertuig');
   s.add('<g transform="translate(230 330) scale(3.3)">'); s.ambulance(0, 0, 0, null); s.add('</g>');
   { const arcs = [60, 85, 110].map((r) => { const a1 = -75 * Math.PI / 180, a2 = -15 * Math.PI / 180; return `<path d="M${f(262 + r * Math.cos(a1))} ${f(303 + r * Math.sin(a1))} A${r} ${r} 0 0 1 ${f(262 + r * Math.cos(a2))} ${f(303 + r * Math.sin(a2))}"/>`; }).join(''); s.add(`<g fill="none" stroke="#1f6fff" stroke-width="5" stroke-linecap="round" opacity="0.85">${arcs}</g>`); }
@@ -521,9 +521,9 @@ function rotonde(s, cx, cy, ringR, ringW) {
   s.label(520, 270, 'sirene', { size: 20, anchor: 'start', bg: '#fff', stroke: '#1f6fff' });
   s.line(372, 236, 518, 270, INK, 3); s.circle(372, 236, 5, INK);
   box(s, 440, 360, 330, 170, '#1f9d55');
-  s.text(605, 410, 'Dringende opdracht?', { size: 22, fill: '#fff', weight: 800 });
-  s.text(605, 450, 'Dan verleen jij voorrang.', { size: 20, fill: '#fff', weight: 700 });
-  s.text(605, 496, 'bv. politie, brandweer,\nziekenwagen', { size: 16, fill: '#fff', weight: 500 });
+  s.text(605, 400, 'Hoor je de sirene?', { size: 22, fill: '#fff', weight: 800 });
+  s.text(605, 434, 'Dan maak je de weg vrij\nen verleen je voorrang.', { size: 19, fill: '#fff', weight: 700 });
+  s.text(605, 504, 'Alleen blauw licht: niet hinderen.', { size: 16, fill: '#fff', weight: 600 });
   out(s, 'voorrang-voorrangsvoertuigen', VOOR);
 })();
 

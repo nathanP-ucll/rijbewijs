@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
 <title id="t">Zo herken je een voorrangsvoertuig</title>
-<desc id="d">Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig op dringende opdracht heeft blauwe knipperlichten en een sirene; jij verleent voorrang.</desc>
+<desc id="d">Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig heeft blauwe knipperlichten en een sirene. Hoor je de sirene, dan maak je de weg vrij en verleen je voorrang. Zie je alleen blauw licht, dan hinder je het voertuig niet.</desc>
 
 <rect width="800" height="600" fill="#eef1f6"/>
 <g transform="translate(230 330) scale(3.3)">
@@ -18,9 +18,9 @@
 <line x1="372" y1="236" x2="518" y2="270" stroke="#1c2230" stroke-width="3" />
 <circle cx="372" cy="236" r="5" fill="#1c2230" />
 <rect x="440" y="360" width="330" height="170" rx="14" fill="#1f9d55" stroke="#1c2230" stroke-width="2.5" />
-<text x="605" y="410" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">Dringende opdracht?</tspan></text>
-<text x="605" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">Dan verleen jij voorrang.</tspan></text>
-<text x="605" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">bv. politie, brandweer,</tspan><tspan x="605" dy="18.88">ziekenwagen</tspan></text>
+<text x="605" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">Hoor je de sirene?</tspan></text>
+<text x="605" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">Dan maak je de weg vrij</tspan><tspan x="605" dy="22.42">en verleen je voorrang.</tspan></text>
+<text x="605" y="504" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="605" dy="0">Alleen blauw licht: niet hinderen.</tspan></text>
 <rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
 <text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Zo herken je een voorrangsvoertuig</tspan></text>
 </svg>

@@ -12,3 +12,12 @@ Items die bewust NIET in data/theorie/voorrang.json staan of enkel voorzichtig v
 8. **Gebruik bijzondere overrijdbare bedding door andere bestuurders (KB 12/3/2023, busstrook)**: uitzonderingen en ingangsdatum enkel via zoekresultaat van een wijzigingsnota; niet opgenomen. Naar thema borden/openbaar verwijzen.
 9. **Nieuwe wegcode 1/6/2027**: inhoudelijke wijzigingen aan voorrang niet gevonden (mobilit.belgium.be noemt er geen). Cursus beschrijft huidige regels.
 10. **Formele indeling "zware fout" (examen)**: niet bevestigd per item; daarom geen zwarefout-kaders gebruikt.
+
+## Herwerking hoofdstuk Voorrang en kruispunten (december 2026)
+
+11. **Datum nieuwe code**: punt 9 is achterhaald. Volgens wegcode.be (nieuws 9/12/2026) is de start uitgesteld naar 1 januari 2028. De KB-pagina op wegcode.be zegt dat het KB van 1975 op 1 januari 2028 buiten werking treedt. De bronnen VOOR-005 (mobilit.belgium.be) en VOOR-006 (vlaanderen.be) noemen nog 1 juni 2027. Hun titel in data/bronnen/voorrang.json moet worden aangepast, of er moet een nieuwe bron bij voor het nieuwsbericht. Het schema schema-voorrang-nieuwe-code gebruikt VOOR-002 en VOOR-005.
+12. **Nieuwe oefeningen L2-VR01 en L2-VR02** (data/oefeningen/les2-voorrang-nieuw.json) zijn nog niet geverifieerd en staan daarom niet in het boek. Na verificatie kun je ze in h3.json gebruiken: L2-VR01 op pagina h3-1-1 (in plaats van L2-M01) en L2-VR02 op pagina h3-1-2 (in plaats van L2-M09).
+13. **Bord voorrangsweg**: de uitleg "op de kruispunten heb jij voorrang" volgt h1. Een officiële Belgische formulering vonden we alleen als "Je rijdt op een voorrangsweg" (wegcode.be, pagina over fietsers).
+14. **Middenberm**: "Past je voertuig niet volledig op de middenberm, wacht er dan niet" staat niet letterlijk in de wegcode. Het is afgeleid uit de regel dat je anderen niet mag hinderen of in gevaar brengen (art. 7.2). Kijk dit na.
+15. **Vrijliggend fietspad rond de rotonde**: het boek zegt dat de haaientanden of borden bij de oversteek dan bepalen wie voorrang heeft. Bron: veiligverkeer.be (Vias), geen tekst uit de wegcode.
+16. **Schema schema-rotonde-fietsers** wordt niet meer gebruikt in dit hoofdstuk. De fietser rijdt er met de klok mee en het label "voorrang aan voetgangers en fietsers" is te absoluut. Het nieuwe schema schema-voorrang-rotonde-verlaten vervangt het.

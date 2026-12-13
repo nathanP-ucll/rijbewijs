@@ -218,7 +218,7 @@
   "naam": "schema-manoeuvres",
   "bestand": "img/schemas/schema-manoeuvres.svg",
   "titel": "Manoeuvres: jij geeft voorrang",
-  "beschrijving": "Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een oprit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.",
+  "beschrijving": "Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een uitrit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.",
   "borden": [],
   "theorieblok": "voorrang-manoeuvres-uitritten",
   "bronnen": [
@@ -371,7 +371,7 @@
   "naam": "schema-voorrangsvoertuig-kenmerken",
   "bestand": "img/schemas/schema-voorrangsvoertuig-kenmerken.svg",
   "titel": "Zo herken je een voorrangsvoertuig",
-  "beschrijving": "Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig op dringende opdracht heeft blauwe knipperlichten en een sirene; jij verleent voorrang.",
+  "beschrijving": "Een ziekenwagen van boven gezien met blauwe knipperlichten en geluidsgolven van de sirene. Een voorrangsvoertuig heeft blauwe knipperlichten en een sirene. Hoor je de sirene, dan maak je de weg vrij en verleen je voorrang. Zie je alleen blauw licht, dan hinder je het voertuig niet.",
   "borden": [],
   "theorieblok": "voorrang-voorrangsvoertuigen",
   "bronnen": [

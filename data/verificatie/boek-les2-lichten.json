@@ -1,0 +1,167 @@
+{
+ "h4-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-1-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-1-3": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Knipperen aan een overweg twee rode lichten om de beurt, dan mag je de stopstreep niet voorbij.",
+    "opmerking": "Art. 64.2 (Vlaams en Brussels Gewest): verboden de stopstreep voorbij te rijden of, zo er geen stopstreep is, het verkeerslicht zelf; en dit geldt voor alle weggebruikers. Zoals de zin nu staat, ontbreekt het geval zonder stopstreep (bij rood en oranje wordt dat in h4-1-1 wel telkens vermeld).",
+    "voorstel": "Knipperen aan een overweg twee rode lichten om de beurt, dan mag je de stopstreep niet voorbij. Is er geen stopstreep, dan mag je het licht zelf niet voorbij.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Afbeelding schema-lichten-knipperoranje: \"Geen bord? Dan voorrang van rechts. Knipperoranje geeft jou nooit voorrang.\"",
+    "opmerking": "Art. 64.1: het knipperlicht wijzigt de voorrangsregeling niet. De tekst in de afbeelding staat naast een bord voorrangsweg (oranje ruit): wie op die voorrangsweg rijdt, heeft wel voorrang (door het bord). \"nooit voorrang\" kan een leerling doen denken dat hij ook op een voorrangsweg moet wachten. Afbeelding zelf is verder juist.",
+    "voorstel": "Tekst in de afbeelding: \"Geen bord? Dan voorrang van rechts. Het knipperlicht zelf geeft geen voorrang: volg het bord.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-1-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-2-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-2-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je slaat links af en rijdt het kruispunt op. Aan de overkant, waar je het kruispunt verlaat, staat een apart licht met een groene pijl naar links.",
+    "opmerking": "Art. 62: de pijl staat \"afzonderlijk geplaatst bij het uitrijden van een kruispunt\", dus aan de overkant van het kruispunt (zo staat het ook juist in de afbeelding: rechtsboven, voorbij het kruispunt). Wie links afslaat, verlaat het kruispunt echter langs links, niet aan de overkant; \"waar je het kruispunt verlaat\" spreekt de afbeelding dus tegen en verwart.",
+    "voorstel": "Je slaat links af en rijdt het kruispunt op. Aan de overkant van het kruispunt staat een apart licht met een groene pijl naar links.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "De ontruimingspijl hangt niet in je gewone verkeerslicht, maar apart, waar je het kruispunt verlaat. (tip)",
+    "opmerking": "Zelfde opmerking als hierboven.",
+    "voorstel": "De ontruimingspijl hangt niet in je gewone verkeerslicht, maar apart, aan de overkant van het kruispunt.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-2-3": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Soms heeft een licht de vorm van een pijl of hangt het boven een rijstrook. Dan geldt het alleen voor die richting of die rijstrook. (intro 4.2)",
+    "opmerking": "Art. 61.4.1: ook het gewone ronde driekleurige licht mag boven de rijbaan herhaald worden (h4-1-4 en de afbeelding daar tonen dat), en dat geldt dan voor het hele verkeer, niet voor een enkele rijstrook. Alleen de rijstrooksignalen van art. 62bis (rood kruis, groene pijl naar beneden, oranje schuine pijl) gelden per rijstrook. De zin kan een leerling doen denken dat elk licht boven de weg maar voor een rijstrook geldt.",
+    "voorstel": "Soms heeft een licht de vorm van een pijl, of hangt er boven elke rijstrook een kruis of een pijl. Dan geldt het alleen voor die richting of die rijstrook.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Lichten boven een rijstrook gelden alleen voor die rijstrook.",
+    "opmerking": "Zelfde punt: gaat over de rijstrooksignalen van art. 62bis, niet over een rond verkeerslicht dat boven de rijbaan herhaald wordt.",
+    "voorstel": "Een rood kruis of een pijl boven een rijstrook geldt alleen voor die rijstrook.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-2-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-3-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Sla je af, dan geef je voorrang aan voetgangers die de straat oversteken waarin je rijdt.",
+    "opmerking": "Art. 19.5: voorrang aan voetgangers die de rijbaan oversteken die je gaat oprijden. \"de straat waarin je rijdt\" kan gelezen worden als de straat waar je nu nog op rijdt (en daar hebben overstekende voetgangers bij jouw groen meestal rood). Elders in het hoofdstuk (h4-2-2) staat het wel juist: \"de straat ... waarin je afslaat\".",
+    "voorstel": "Sla je af, dan geef je voorrang aan voetgangers die de straat oversteken waarin je afslaat.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-3-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-3-5": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Afbeelding schema-opstelvak (bijschrift: \"Het opstelvak ligt tussen twee stopstrepen en heeft een wit fietssymbool.\")",
+    "opmerking": "Art. 77.6: het opstelvak sluit aan op een fietspad, en de tekst zegt dat ook (\"Dat vak sluit aan op een fietspad.\"). In de afbeelding is geen fietspad te zien. De lijn van het label \"opstelvak\" wijst naar de middenstreep, niet naar het vak. Verder klopt de afbeelding: rechts verkeer, licht rechts, auto wacht voor de eerste stopstreep, vak alleen over de rechterrijstrook.",
+    "voorstel": "Afbeelding aanpassen: een fietspad tekenen rechts van de rijbaan dat onder de eerste stopstreep uitkomt in het opstelvak, en de labellijn naar het vak tussen de twee stopstrepen laten wijzen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-3-6": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De borden gelden niet voor auto's. Ook met een bromfiets (klasse A) of een bromfiets (klasse B) mag je niet door rood.",
+    "opmerking": "Inhoudelijk juist (B22/B23 gelden alleen voor fietsers en bestuurders van speed pedelecs). De zin is wel onhandig Nederlands (dubbel \"een bromfiets\", haakjes).",
+    "voorstel": "De borden gelden niet voor auto's. Ook bestuurders van een bromfiets klasse A of klasse B mogen niet door rood.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h4-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h4-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "_samenvatting": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Rood: niet voorbij de stopstreep. Groen: je mag voorbij.",
+    "opmerking": "Art. 61.1.1°: is er geen stopstreep, dan mag je het licht zelf niet voorbij. Optionele aanvulling, de pagina h4-1-1 vermeldt het wel.",
+    "voorstel": "Rood: niet voorbij de stopstreep (of, zonder stopstreep, het licht). Groen: je mag voorbij.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ }
+}

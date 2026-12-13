@@ -1,0 +1,110 @@
+[
+ {
+  "naam": "schema-lichten2-fiets",
+  "bestand": "img/schemas/schema-lichten2-fiets.svg",
+  "titel": "Lichten voor fietsers",
+  "beschrijving": "Drie lichten. Links een fietslicht met een fietsje in rood, oranje en groen: het geldt alleen voor fietsers en bestuurders van een tweewielige bromfiets. Midden hetzelfde fietslicht met pijltjes rond het fietsje: de kleur geldt ook voor de dwarsrichting. Rechts een gecombineerd licht met een fietsje en een voetganger: het geldt voor fietsers, voetgangers en tweewielige bromfietsen die op het fietspad mogen rijden.",
+  "borden": [],
+  "theorieblok": "lichten-fietslichten",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-fietspijl",
+  "bestand": "img/schemas/schema-lichten2-fietspijl.svg",
+  "titel": "Knipperend oranje fietsje met pijl",
+  "beschrijving": "Een gewoon verkeerslicht staat op rood. Ernaast knippert een extra oranje licht met een fietsje en een pijl naar rechts. Fietsers en bestuurders van een tweewielige bromfiets mogen dan alleen naar rechts verder, als ze voorrang geven aan het andere verkeer en aan voetgangers. Een auto wacht op groen.",
+  "borden": [],
+  "theorieblok": "lichten-fietslichten",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-ontruimingspijl",
+  "bestand": "img/schemas/schema-lichten2-ontruimingspijl.svg",
+  "titel": "De ontruimingspijl: links afslaan zonder tegenliggers",
+  "beschrijving": "Bovenaanzicht van een kruispunt. Auto 1 kwam van onder en staat midden op het kruispunt om links af te slaan. Aan de overkant van het kruispunt staat een apart licht met een groene pijl naar links. Het verkeer dat van boven tegemoetkomt (auto 2) staat stil voor een rood licht. Zo kan auto 1 het kruispunt veilig links verlaten.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-oranje",
+  "bestand": "img/schemas/schema-lichten2-oranje.svg",
+  "titel": "Oranje licht: nog veilig stoppen of niet meer",
+  "beschrijving": "Twee wegen naast elkaar, van onder naar boven gezien, elk met een stopstreep en rechts een verkeerslicht op oranje. Links is de auto nog ver van de stopstreep: hij kan nog veilig stoppen en stopt voor de streep. Rechts is de auto al vlak bij de stopstreep toen het licht oranje werd: hij kan niet meer veilig stoppen en rijdt voorzichtig door.",
+  "borden": [],
+  "theorieblok": "lichten-oranje-doorrijden",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-pijlen",
+  "bestand": "img/schemas/schema-lichten2-pijlen.svg",
+  "titel": "Lichten met pijlen",
+  "beschrijving": "Drie verkeerslichten. Links: het rode licht brandt en naast het groene licht brandt een extra groene pijl naar rechts: je mag alleen naar rechts, met voorrang voor het verkeer uit andere richtingen en voor voetgangers. Midden: een licht met pijlen naar links waarvan de rode pijl brandt: links afslaan is verboden. Rechts: een licht met pijlen naar boven waarvan de groene pijl brandt: je mag rechtdoor.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-plaats",
+  "bestand": "img/schemas/schema-lichten2-plaats.svg",
+  "titel": "Waar staan de verkeerslichten?",
+  "beschrijving": "Bovenaanzicht van een kruispunt. Een rode auto komt van onder en rijdt rechts op de weg naar het kruispunt. Het verkeerslicht voor die auto staat rechts van de rijbaan, bij de stopstreep. Hetzelfde licht mag herhaald worden: aan de overkant van het kruispunt links, en boven de rijbaan.",
+  "borden": [],
+  "theorieblok": "lichten-volgorde-plaatsing",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-uitlopen",
+  "bestand": "img/schemas/schema-lichten2-uitlopen.svg",
+  "titel": "Groen licht, maar voetgangers steken nog over",
+  "beschrijving": "Bovenaanzicht van een kruispunt. Auto 1 komt van onder, heeft groen en wil rechts afslaan. Op het zebrapad in de straat waarin hij afslaat, zijn twee voetgangers aan het oversteken. Auto 1 wacht en laat hen eerst rustig oversteken.",
+  "borden": [],
+  "theorieblok": "lichten-voetgangers",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-vrijmaken",
+  "bestand": "img/schemas/schema-lichten2-vrijmaken.svg",
+  "titel": "Groen licht, maar geen plaats aan de overkant",
+  "beschrijving": "Bovenaanzicht van een kruispunt met verkeerslichten. Auto 1 komt van onder, heeft groen en staat aan de stopstreep. Aan de overkant staat een file, zodat er geen plaats is. Auto 1 rijdt het kruispunt niet op, want hij zou er moeten stilstaan en het verkeer van links en rechts hinderen.",
+  "borden": [],
+  "theorieblok": "lichten-kruispunt-vrijmaken",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-lichten2-wie",
+  "bestand": "img/schemas/schema-lichten2-wie.svg",
+  "titel": "Wie volgt welk licht?",
+  "beschrijving": "Vier lichten naast elkaar. Een gewoon rond verkeerslicht: voor iedereen, tenzij er een eigen licht is. Een fietslicht: voor fietsers en tweewielige bromfietsen. Een voetgangerslicht met een mannetje: voor voetgangers, ook wie een fiets aan de hand meeneemt. Een licht met een witte balk op zwart: alleen voor trams en bussen van geregelde diensten (lijnbussen).",
+  "borden": [],
+  "theorieblok": "lichten-fietslichten",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "uitleg"
+ }
+]

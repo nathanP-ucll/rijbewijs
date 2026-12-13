@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Groen licht, maar geen plaats aan de overkant</title>
+<desc id="d">Bovenaanzicht van een kruispunt met verkeerslichten. Auto 1 komt van onder, heeft groen en staat aan de stopstreep. Aan de overkant staat een file, zodat er geen plaats is. Auto 1 rijdt het kruispunt niet op, want hij zou er moeten stilstaan en het verkeer van links en rechts hinderen.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="340" y="0" width="120" height="260" fill="#4a4f57" />
+<rect x="340" y="260" width="120" height="340" fill="#4a4f57" />
+<rect x="0" y="200" width="400" height="120" fill="#4a4f57" />
+<rect x="400" y="200" width="400" height="120" fill="#4a4f57" />
+<rect x="340" y="200" width="120" height="120" fill="#4a4f57" />
+<line x1="400" y1="0" x2="400" y2="192" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="400" y1="328" x2="400" y2="600" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="0" y1="260" x2="332" y2="260" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="468" y1="260" x2="800" y2="260" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<g transform="translate(430 170) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#9aa3ad" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(430 100) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#ececec" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(430 30) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#9aa3ad" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<rect x="403" y="329" width="54" height="6" fill="#fff" />
+<g transform="translate(430 378) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="-13" y="28" width="7" height="3" fill="#ff2d2d"/><rect x="6" y="28" width="7" height="3" fill="#ff2d2d"/></g>
+<circle cx="430" cy="378" r="13" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="430" y="382.94" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.55" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="430" dy="0">1</tspan></text>
+<g stroke="#d63a3a" stroke-width="9" stroke-linecap="round"><line x1="410" y1="240" x2="450" y2="280"/><line x1="450" y1="240" x2="410" y2="280"/></g>
+<rect x="488" y="458" width="12" height="18" fill="#6b7280"/>
+<rect x="469" y="324" width="50" height="136" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="494" cy="352" r="14" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="494" cy="352" r="11.2" fill="#4a1d1d"/>
+<circle cx="494" cy="392" r="14" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="494" cy="392" r="11.2" fill="#4d3410"/>
+<circle cx="494" cy="432" r="21" fill="#1fbf5a" opacity="0.28"/>
+<circle cx="494" cy="432" r="14" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="494" cy="432" r="11.2" fill="#1fbf5a"/>
+<g transform="translate(120 290) rotate(90)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(40 290) rotate(90)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#f08a2b" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<rect x="487.52" y="97" width="264.96" height="59.56" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="620" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="620" dy="0">File aan de overkant:</tspan><tspan x="620" dy="24.78">geen plaats</tspan></text>
+<rect x="25.76" y="447" width="288.48" height="59.56" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="170" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="170" dy="0">Auto 1 blijft wachten,</tspan><tspan x="170" dy="24.78">ook al heeft hij groen.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Groen, maar geen plaats aan de overkant</tspan></text>
+</svg>

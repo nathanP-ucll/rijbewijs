@@ -10,6 +10,7 @@ const volgorde = (f) => {
   if (/^derde/.test(f)) return 4;
   if (/^hoofdstuk3/.test(f)) return 5;
   if (/^vierde|^laatste/.test(f)) return 6;
+  if (/^_handmatig/.test(f)) return 10; // handmatige beslissingen na een controle gaan altijd voor
   return 9;
 };
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !/^boek/.test(f)).sort((a, b) => volgorde(a) - volgorde(b) || a.localeCompare(b));

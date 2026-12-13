@@ -4,490 +4,650 @@
   "titel": "Verkeerslichten",
   "les": 2,
   "intro": {
-    "tekst": "Verkeerslichten regelen het verkeer op drukke plaatsen. In dit hoofdstuk leer je wat elk licht betekent en hoe je je gedraagt bij rood, oranje, groen, pijlen en lichten voor fietsers en voetgangers.",
+    "tekst": "Verkeerslichten regelen het verkeer op drukke plaatsen. In dit hoofdstuk leer je wat elk licht betekent: rood, oranje en groen, pijlen, lichten boven de rijstroken en de lichten voor voetgangers en fietsers.",
     "doelen": [
-      "Je leert wat rood, oranje en groen betekenen.",
+      "Je weet wat rood, oranje en groen betekenen.",
       "Je weet wanneer je bij oranje nog mag doorrijden.",
-      "Je kent de lichten voor fietsers en voetgangers.",
-      "Je weet wat er gebeurt met voorrangsborden als de lichten werken."
+      "Je kent pijllichten en lichten boven de rijstroken.",
+      "Je kent de lichten voor voetgangers en fietsers.",
+      "Je weet dat werkende lichten voorgaan op voorrangsborden."
     ]
   },
   "paragrafen": [
     {
       "nr": "4.1",
-      "titel": "Driekleurige verkeerslichten",
+      "titel": "Rood, oranje en groen",
+      "intro": "Het gewone verkeerslicht heeft drie ronde lichten. Elke kleur heeft een vaste betekenis.",
       "paginas": [
         {
           "id": "h4-1-1",
-          "titel": "Rood, oranje en groen",
-          "intro": "Elke kleur van een verkeerslicht heeft een vaste betekenis.",
+          "titel": "De drie kleuren",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-lichten-3kleuren",
-              "bijschrift": "Rood staat boven, oranje in het midden en groen onder.",
-              "punten": [
-                "Rood: je mag de stopstreep niet voorbij.",
-                "Geen stopstreep? Dan mag je het licht zelf niet voorbij.",
-                "Oranje: je stopt ook.",
-                "Groen: je mag het verkeerslicht voorbij."
+              "bijschrift": "Rood staat boven, oranje in het midden en groen onder."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Rood: je mag de stopstreep niet voorbij. Is er geen stopstreep, dan mag je het licht zelf niet voorbij.",
+                "Oranje: je stopt ook voor de stopstreep of het licht. Alleen als je al te dichtbij bent om nog veilig te stoppen, mag je door.",
+                "Groen: je mag het licht voorbij.",
+                "Na groen komt oranje, na oranje komt rood en na rood komt weer groen.",
+                "Je volgt een verkeerslicht als het er normaal uitziet, goed zichtbaar is en volgens de regels geplaatst is."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "De volgorde is groen, oranje, rood, groen.",
-                "Elk licht volgt altijd op hetzelfde licht.",
-                "Volg de lichten zolang ze er regelmatig uitzien.",
-                "De lichten moeten goed zichtbaar zijn."
-              ]
+              "type": "tip",
+              "titel": "Kijk naar de plaats",
+              "tekst": "Zie je een kleur slecht, kijk dan welk licht brandt: rood zit bovenaan en groen onderaan."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Volgorde en plaats",
-              "tekst": "Rood staat bovenaan, oranje in het midden en groen onderaan."
+              "type": "oefening",
+              "ids": [
+                "L2-M18"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-driekleurig"]
+          "theorieblokken": [
+            "lichten-driekleurig"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
           "id": "h4-1-2",
           "titel": "Oranje: stoppen of doorrijden?",
-          "intro": "Oranje betekent in de regel: stoppen.",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Kun je nog veilig stoppen? Dan stop je.",
-                "Wordt het oranje vlak bij de streep? Dan mag je doorrijden.",
-                "Je moet dan echt niet meer veilig kunnen stoppen.",
-                "Gas geven om oranje te halen is fout."
+              "type": "schema",
+              "afb": "schema-lichten2-oranje",
+              "bijschrift": "Of je stopt, hangt af van waar je bent op het moment dat het licht oranje wordt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Oranje betekent: stoppen voor de stopstreep of het licht.",
+                "Je mag alleen door als je al zo dichtbij bent dat je niet meer veilig kunt stoppen. Dat bekijk je op het moment dat het licht oranje wordt.",
+                "Rij je zo een kruispunt op, dan steek je het alleen over als je niemand in gevaar brengt."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": ["Situatie", "Wat doe je?"],
-              "rijen": [
-                ["Je kunt nog veilig stoppen", "Stoppen voor de stopstreep of het licht."],
-                ["Je kunt niet meer veilig stoppen", "Doorrijden, zonder anderen in gevaar te brengen."],
-                ["Het licht wordt rood terwijl je op het kruispunt rijdt", "Het kruispunt vrijmaken."]
+              "type": "tip",
+              "titel": "Geen gas geven",
+              "tekst": "Versnellen om oranje nog te halen is fout: kun je veilig stoppen, dan stop je."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-M19"
               ]
-            },
-            {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Gas geven bij oranje",
-              "tekst": "Versnellen om het oranje licht nog te halen is fout, want de uitzondering geldt alleen als stoppen echt niet meer veilig kan."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je rijdt 50 km/u. Het licht springt op oranje terwijl je al bijna aan de streep bent. Remmen zou gevaarlijk zijn. Dan rijd je door."
             }
           ],
-          "theorieblokken": ["lichten-oranje-doorrijden"]
+          "theorieblokken": [
+            "lichten-oranje-doorrijden"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
           "id": "h4-1-3",
-          "titel": "Waar staan de lichten?",
-          "intro": "Je moet weten waar je naar kijkt als je een kruispunt nadert.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Ronde lichten staan rechts van de rijbaan.",
-                "Ze mogen herhaald worden links of boven de rijbaan.",
-                "Pijllichten staan boven de rijstroken of rechts.",
-                "Een licht op ooghoogte is een herhaling van hetzelfde licht."
-              ]
-            },
-            {
-              "type": "kaarten",
-              "items": [
-                {
-                  "afb": "B5",
-                  "naam": "Stoppen en voorrang verlenen",
-                  "uitleg": "Soms staat dit bord op de dwarsweg in plaats van lichten.",
-                  "letop": "Je stopt dan volledig."
-                },
-                {
-                  "afb": "B9",
-                  "naam": "Voorrangsweg",
-                  "uitleg": "Op de dwarswegen van zo'n weg kan een stopbord de lichten vervangen."
-                }
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "gewest",
-              "titel": "Groen of oranje voor het dwarsverkeer",
-              "tekst": "Alleen in Brussel staat uitdrukkelijk dat groen of oranje pas mag verschijnen als het dwarsverkeer rood heeft.",
-              "gewest": {
-                "vlaanderen": "Geen uitdrukkelijke regel dat de dwarslichten rood moeten zijn.",
-                "wallonie": "Zelfde als in Vlaanderen.",
-                "brussel": "Groen of oranje mag pas verschijnen als het dwarsverkeer rood heeft."
-              }
-            }
-          ],
-          "theorieblokken": ["lichten-volgorde-plaatsing"]
-        },
-        {
-          "id": "h4-1-4",
           "titel": "Knipperend oranje",
-          "intro": "Een knipperend oranje licht verbiedt je niet door te rijden.",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-lichten-knipperoranje",
-              "bijschrift": "Bij knipperend oranje blijven de voorrangsborden gelden.",
-              "punten": [
-                "Je mag voorbij, maar je bent dubbel voorzichtig.",
-                "Je hebt daardoor geen voorrang.",
-                "Het voorrangsbord of de voorrang van rechts blijft gelden."
+              "bijschrift": "Knipperend oranje is een waarschuwing. Het geeft je geen voorrang."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een oranje licht dat knippert, verbiedt je niet om door te rijden. Je mag voorbij, maar je bent dubbel voorzichtig.",
+                "De voorrang verandert niet. Staat er een voorrangsbord, dan volg je dat bord. Staat er geen bord, dan gelden de gewone voorrangsregels, zoals voorrang van rechts.",
+                "Het knipperlicht kan een los licht zijn, of twee lichten die om de beurt branden. Het kan ook het oranje licht zijn van gewone verkeerslichten die niet werken.",
+                "Knipperen aan een overweg twee rode lichten om de beurt, dan mag je de stopstreep niet voorbij. Is er geen stopstreep, dan mag je het licht zelf niet voorbij."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Het knipperlicht kan een los licht zijn.",
-                "Ook twee lichten die om de beurt knipperen bestaan.",
-                "Of het is het oranje licht van een driekleurig systeem dat buiten werking is."
-              ]
+              "type": "tip",
+              "titel": "Knipperend oranje is geen groen",
+              "tekst": "Denk bij knipperend oranje niet dat je voorrang hebt: kijk naar de borden en naar wie van rechts komt."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Knipperend rood is iets anders",
-              "tekst": "Twee om de beurt knipperende rode lichten (zoals bij een overweg) betekenen dat je de stopstreep niet voorbij mag rijden of lopen."
+              "type": "oefening",
+              "ids": [
+                "L2-M21"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-oranje-knipperlicht"]
+          "theorieblokken": [
+            "lichten-oranje-knipperlicht"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
+        },
+        {
+          "id": "h4-1-4",
+          "titel": "Waar staan de lichten?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-lichten2-plaats",
+              "bijschrift": "Het licht voor jou staat rechts. Het mag herhaald worden: links, boven de rijbaan of aan de overkant."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het ronde verkeerslicht staat rechts van de rijbaan.",
+                "Hetzelfde licht mag herhaald worden links of boven de rijbaan. Op een kruispunt mag het ook aan de overkant herhaald worden, links of boven de rijbaan.",
+                "Soms hangt er ook een klein licht op ooghoogte aan dezelfde paal. Dat is een herhaling van hetzelfde licht.",
+                "Lichten in de vorm van een pijl staan boven de rijstroken of rechts. Ook zij mogen links herhaald worden."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Eén licht, meer plaatsen",
+              "tekst": "Een herhaling geeft hetzelfde signaal als het licht rechts van de rijbaan."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-M20"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "lichten-volgorde-plaatsing"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         }
       ]
     },
     {
       "nr": "4.2",
       "titel": "Pijlen, rijstroken en kruispunten",
+      "intro": "Soms heeft een licht de vorm van een pijl, of hangt er boven elke rijstrook een kruis of een pijl. Dan geldt het alleen voor die richting of die rijstrook.",
       "paginas": [
         {
           "id": "h4-2-1",
           "titel": "Pijllichten",
-          "intro": "Een pijl geldt alleen voor de richting van de pijl.",
           "blokken": [
             {
               "type": "schema",
-              "afb": "schema-lichten-pijlen",
-              "bijschrift": "Een groene pijl bij rood laat je alleen in de pijlrichting verder rijden.",
-              "punten": [
-                "Een pijl heeft dezelfde kleur en betekenis als het ronde licht.",
-                "Maar hij geldt alleen voor zijn eigen richting.",
-                "Groene pijl bij rood of oranje: alleen die richting uit."
+              "afb": "schema-lichten2-pijlen",
+              "bijschrift": "Een pijl betekent hetzelfde als een rond licht, maar alleen voor de richting van de pijl."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een rode, oranje of groene pijl betekent hetzelfde als het ronde licht in die kleur. Maar het verbod of de toelating geldt alleen voor de richting van de pijl.",
+                "Soms brandt er een extra groene pijl onder of naast het groene licht, terwijl het rode of oranje licht brandt. Dan mag je alleen in de richting van die pijl verder.",
+                "Je geeft dan voorrang aan bestuurders die volgens de regels uit een andere richting komen, en aan voetgangers."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Bij een groene pijl geef je voorrang aan wie regelmatig uit andere richtingen komt.",
-                "Je geeft ook voorrang aan voetgangers.",
-                "Een aparte groene pijl links bij het uitrijden is een ontruimingspijl.",
-                "Dan staat het tegenliggende verkeer stil door een rood licht."
-              ]
+              "type": "tip",
+              "titel": "Kies je rijstrook op tijd",
+              "tekst": "Pijllichten hangen vaak boven de rijstroken: kies je rijstrook op tijd, dan weet je welke pijl voor jou geldt."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Kies je rijstrook vroeg",
-              "tekst": "Pijllichten staan vaak boven de rijstroken, dus kies je rijstrook vroeg om te weten welke pijl voor jou geldt."
+              "type": "oefening",
+              "ids": [
+                "L2-M22"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-pijlen"]
+          "theorieblokken": [
+            "lichten-pijlen"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
           "id": "h4-2-2",
+          "titel": "De ontruimingspijl",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-lichten2-ontruimingspijl",
+              "bijschrift": "De aparte groene pijl betekent: de tegenliggers staan stil voor een rood licht."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je slaat links af en rijdt het kruispunt op. Aan de overkant van het kruispunt staat een apart licht met een groene pijl naar links.",
+                "Brandt die pijl, dan wordt het tegenliggende verkeer tegengehouden door een rood licht. Zo kun je het kruispunt gemakkelijker links verlaten.",
+                "Let wel op voetgangers die de straat oversteken waarin je afslaat: zij krijgen voorrang."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Een apart licht",
+              "tekst": "De ontruimingspijl hangt niet in je gewone verkeerslicht, maar apart, aan de overkant van het kruispunt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-LI01"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "lichten-pijlen"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
+        },
+        {
+          "id": "h4-2-3",
           "titel": "Lichten boven de rijstroken",
-          "intro": "Lichten boven een rijstrook gelden alleen voor die rijstrook.",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-lichten-rijstrook",
-              "bijschrift": "Drie rijstroken, drie verschillende signalen.",
-              "punten": [
-                "Rood kruis: deze rijstrook is verboden.",
-                "Groene pijl naar onder: je mag de rijstrook gebruiken.",
-                "Oranje schuine pijl: verlaat de rijstrook naar de aangewezen kant."
+              "bijschrift": "Elk teken geldt alleen voor de rijstrook eronder."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een rood kruis of een pijl boven een rijstrook geldt alleen voor die rijstrook. Zo worden bijvoorbeeld spitsstroken geregeld.",
+                "Een rood kruis betekent: deze rijstrook is verboden.",
+                "Een groene pijl naar beneden betekent: je mag deze rijstrook gebruiken.",
+                "Een oranje pijl schuin naar beneden, soms knipperend, betekent: deze rijstrook is verboden. Je mag er alleen nog uit, naar de kant van de pijl."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": ["Signaal", "Betekenis"],
-              "rijen": [
-                ["Rood kruis", "Verboden op deze rijstrook."],
-                ["Groene pijl naar onder", "Toegelaten op deze rijstrook."],
-                ["Oranje pijl schuin naar onder", "Verboden, behalve om de strook te verlaten."]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
+              "type": "tip",
               "titel": "Voorrang blijft gelden",
-              "tekst": "Voorrangsborden blijven gelden naast lichten boven de rijstroken, anders dan bij gewone werkende verkeerslichten."
+              "tekst": "Naast lichten boven de rijstroken blijven de voorrangsborden gewoon gelden."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-M26"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-boven-rijstroken"]
+          "theorieblokken": [
+            "lichten-boven-rijstroken"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
-          "id": "h4-2-3",
+          "id": "h4-2-4",
           "titel": "Het kruispunt vrijmaken",
-          "intro": "Een kruispunt met lichten mag je nooit blokkeren.",
           "blokken": [
             {
               "type": "schema",
-              "afb": "schema-lichten-kruispunt",
-              "bijschrift": "Auto 1 heeft groen, maar rijdt niet op omdat de weg aan de overkant vol staat.",
-              "punten": [
-                "Zie je dat je er vast komt te staan? Blijf dan wachten.",
-                "Zo blokkeer je het dwarsverkeer niet."
+              "afb": "schema-lichten2-vrijmaken",
+              "bijschrift": "Ook met groen rijd je niet op als je op het kruispunt zou blijven staan."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Staat het verkeer aan de overkant vast? Dan rijd je het kruispunt niet op, ook niet bij groen. Anders blijf je er staan en hinder je het verkeer dat het kruispunt dwarst.",
+                "Sta je al op het kruispunt en springt het licht op rood? Dan mag je het kruispunt vrijmaken. Je hoeft niet te wachten tot jouw richting groen krijgt.",
+                "Dat mag niet als op de weg die je inrijdt een rood licht rechts staat dat het je verbiedt."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Sta je al op het kruispunt? Dan maak je het vrij.",
-                "Je hoeft daarvoor niet te wachten tot jouw richting open is.",
-                "Uitzondering: een rood licht rechts op de weg die je neemt.",
-                "Ook bij groen rijd je niet op als je er waarschijnlijk moet stilstaan."
-              ]
+              "type": "tip",
+              "titel": "Kijk eerst vooruit",
+              "tekst": "Kijk voor je oprijdt of er aan de overkant plaats is voor je hele auto."
             },
             {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Het kruispunt blokkeren",
-              "tekst": "Op een volle kruising doorrijden omdat jij groen hebt, terwijl je er vast komt te staan, is fout."
+              "type": "oefening",
+              "ids": [
+                "L2-M27"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-kruispunt-vrijmaken"]
+          "theorieblokken": [
+            "lichten-kruispunt-vrijmaken"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         }
       ]
     },
     {
       "nr": "4.3",
       "titel": "Lichten voor voetgangers en fietsers",
+      "intro": "Voetgangers en fietsers hebben soms eigen lichten. Ook als bestuurder moet je weten wat die lichten betekenen.",
       "paginas": [
         {
           "id": "h4-3-1",
           "titel": "Voetgangerslichten",
-          "intro": "Voetgangerslichten hebben maar twee kleuren: rood en groen.",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-lichten-voetgangers",
-              "bijschrift": "Rood, groen en knipperend groen.",
-              "punten": [
-                "Rood mannetje: niet de rijbaan op.",
-                "Groen mannetje: je mag oversteken.",
-                "Knipperend groen: de toelating eindigt bijna."
+              "bijschrift": "Een voetgangerslicht heeft twee kleuren: rood boven en groen onder."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Rood, met een stilstaand mannetje: je mag de rijbaan niet op.",
+                "Groen, met een stappend mannetje: je mag de rijbaan op. Begint het groen te knipperen, dan eindigt dat binnenkort.",
+                "Staan er pijltjes rond het mannetje, dan geldt dezelfde kleur ook voor de dwarsrichting.",
+                "Is er geen voetgangerslicht, dan volgen voetgangers de gewone verkeerslichten of de bevelen van de bevoegde persoon."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Staan er pijltjes rond het mannetje? Dan geldt dezelfde kleur ook voor de dwarsrichting.",
-                "Zijn er geen voetgangerslichten? Dan volgen voetgangers de gewone lichten.",
-                "Of ze volgen de aanduidingen van de bevoegde persoon."
-              ]
+              "type": "tip",
+              "titel": "Ook als jij groen hebt",
+              "tekst": "Voetgangers kunnen nog aan het oversteken zijn als jouw licht groen wordt: kijk dus goed."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Laat voetgangers uitlopen",
-              "tekst": "Zelfs bij groen laat je als bestuurder voetgangers die regelmatig zijn beginnen oversteken uitlopen aan een normaal tempo."
+              "type": "oefening",
+              "ids": [
+                "L2-M25"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-voetgangers"]
+          "theorieblokken": [
+            "lichten-voetgangers"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
           "id": "h4-3-2",
-          "titel": "Fietslichten",
-          "intro": "Een licht met een fietsje geldt alleen voor fietsers.",
+          "titel": "Voetgangers laten uitlopen",
           "blokken": [
             {
               "type": "schema",
-              "afb": "schema-lichten-fiets",
-              "bijschrift": "Vier soorten lichten voor fietsers.",
-              "punten": [
-                "Fietssilhouet: voor fietsers en tweewielige bromfietsen.",
-                "Met pijltjes errond: dezelfde kleur geldt ook voor de dwarsrichting.",
-                "Combinatielicht: voor fietsers en voetgangers samen."
+              "afb": "schema-lichten2-uitlopen",
+              "bijschrift": "Ook met groen laat je voetgangers rustig verder oversteken."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Ook als jij groen hebt, laat je voetgangers die volgens de regels zijn beginnen oversteken, rustig de overkant halen.",
+                "Sla je af, dan geef je voorrang aan voetgangers die de straat oversteken waarin je afslaat.",
+                "Wacht tot ze voorbij zijn en rij dan pas verder."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Die lichten gelden voor wie op het fietspad mag rijden.",
-                "Staat er geen fietslicht? Dan volgt de fietser het gewone licht.",
-                "Een autobestuurder volgt de ronde lichten of de pijlen."
-              ]
+              "type": "tip",
+              "titel": "Op hun eigen tempo",
+              "tekst": "Voetgangers hoeven niet te lopen voor jou: ze mogen op een normaal tempo verder oversteken."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Knipperende oranje pijl",
-              "tekst": "Een knipperend oranje fietsje met een knipperende oranje pijl, samen met rood of oranje, laat fietsers alleen in de pijlrichting verder rijden, met voorrang voor anderen."
+              "type": "oefening",
+              "ids": [
+                "L2-028"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-fietslichten"]
+          "theorieblokken": [
+            "lichten-voetgangers"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
           "id": "h4-3-3",
+          "titel": "Fietslichten",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-lichten2-fiets",
+              "bijschrift": "Een licht met een fietsje geldt niet voor auto's."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een licht met een fietsje geldt alleen voor fietsers en voor bestuurders van een tweewielige bromfiets.",
+                "Staan er pijltjes rond het fietsje, dan geldt dezelfde kleur ook voor de dwarsrichting. Dat licht geldt alleen voor fietsers en voor tweewielige bromfietsen die op het fietspad mogen rijden.",
+                "Een licht met een fietsje en een voetganger samen geldt voor fietsers, voor voetgangers en voor tweewielige bromfietsen die op het fietspad mogen rijden.",
+                "Als bestuurder van een auto volg je de gewone ronde lichten en de pijlen."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Geen fietslicht?",
+              "tekst": "Staat er geen fietslicht, dan volgt een fietser het gewone verkeerslicht."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-M24"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "lichten-fietslichten"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
+        },
+        {
+          "id": "h4-3-4",
+          "titel": "Het knipperende oranje fietsje",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-lichten2-fietspijl",
+              "bijschrift": "Het extra oranje fietsje knippert terwijl het gewone licht rood of oranje is."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Soms knippert naast het verkeerslicht een extra oranje licht met een fietsje en een pijl. Dat gebeurt terwijl het gewone licht rood of oranje is.",
+                "Fietsers en bestuurders van een tweewielige bromfiets mogen dan alleen in de richting van de pijl verder.",
+                "Ze geven voorrang aan bestuurders die volgens de regels uit een andere richting komen, en aan voetgangers.",
+                "Voor auto's verandert er niets: zij wachten op groen."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Alleen met de pijl mee",
+              "tekst": "Het oranje fietsje laat je alleen in de richting van de pijl verder, niet in een andere richting."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-LI02"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "lichten-fietslichten"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
+        },
+        {
+          "id": "h4-3-5",
           "titel": "Het opstelvak voor fietsers",
-          "intro": "Bij sommige lichten staat een vak speciaal voor fietsers.",
           "blokken": [
             {
               "type": "schema",
               "afb": "schema-opstelvak",
-              "bijschrift": "Twee stopstrepen met een wit fietssymbool ertussen.",
-              "punten": [
-                "Het vak ligt tussen twee stopstrepen.",
-                "De auto staat achter de eerste stopstreep.",
-                "De fietser staat in het vak."
+              "bijschrift": "Het opstelvak ligt tussen twee stopstrepen en heeft een wit fietssymbool."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij sommige verkeerslichten ligt een vak tussen twee stopstrepen, met een wit fietssymbool erin. Dat vak sluit aan op een fietspad.",
+                "Tijdens rood mogen fietsers en bestuurders van een tweewielige bromfiets zich in dat vak opstellen.",
+                "Andere bestuurders, zoals auto's, stoppen tijdens rood voor de eerste stopstreep."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Het vak is voor fietsers en tweewielige bromfietsen.",
-                "Ze gebruiken het alleen tijdens de rode fase.",
-                "Andere bestuurders stoppen voor de eerste stopstreep."
-              ]
+              "type": "tip",
+              "titel": "Laat het vak vrij",
+              "tekst": "Met de auto stop je bij rood voor de eerste stopstreep, zodat fietsers vooraan kunnen staan."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Wie moet waar stoppen?",
-              "tekst": "Ben je met de auto, dan stop je altijd voor de eerste stopstreep en laat je het vak vrij voor fietsers."
+              "type": "oefening",
+              "ids": [
+                "L2-027"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [
+            "lichten-fietslichten"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         },
         {
-          "id": "h4-3-4",
-          "titel": "Fietsers door het rode licht",
-          "intro": "Met twee speciale borden mogen fietsers soms door rood.",
+          "id": "h4-3-6",
+          "titel": "Fietsers mogen soms door rood",
           "blokken": [
             {
-              "type": "vergelijk",
-              "titel": "Twee borden onder het verkeerslicht",
-              "links": {
-                "afb": "B22",
-                "tekst": "Fietsers mogen bij rood of oranje rechts afslaan."
-              },
-              "rechts": {
-                "afb": "B23",
-                "tekst": "Fietsers mogen bij rood of oranje rechtdoor rijden."
-              },
-              "verschil": "Het ene bord laat je rechts afslaan, het andere laat je rechtdoor rijden."
-            },
-            {
-              "type": "punten",
+              "type": "grid",
+              "kolommen": 2,
               "items": [
-                "De borden gelden voor fietsers en speed pedelecs.",
-                "Ze gelden niet voor auto's.",
-                "Ze gelden ook niet voor bromfietsen klasse A en B.",
-                "Je verleent altijd voorrang aan alle andere weggebruikers."
+                {
+                  "afb": "B22",
+                  "naam": "Rechts afslaan bij rood",
+                  "uitleg": "Fietsers en speed pedelecs mogen bij rood of oranje rechts afslaan."
+                },
+                {
+                  "afb": "B23",
+                  "naam": "Rechtdoor bij rood",
+                  "uitleg": "Fietsers en speed pedelecs mogen bij rood of oranje rechtdoor rijden."
+                }
               ]
             },
             {
-              "type": "kader",
-              "soort": "zwarefout",
+              "type": "tekst",
+              "alineas": [
+                "Hangt een van deze borden bij het verkeerslicht, dan mogen fietsers en bestuurders van een speed pedelec bij rood of oranje door, in de richting van de pijl op het bord.",
+                "Ze moeten wel voorrang geven aan alle andere weggebruikers, zoals voetgangers en het verkeer dat groen heeft.",
+                "De borden gelden niet voor auto's. Ook bestuurders van een bromfiets (klasse A of klasse B) mogen niet door rood.",
+                "Deze borden blijven gelden naast werkende verkeerslichten."
+              ]
+            },
+            {
+              "type": "tip",
               "titel": "Geen vrijbrief",
-              "tekst": "Wie door rood fietst, moet voorrang geven aan voetgangers en aan het verkeer dat groen heeft."
+              "tekst": "Wie zo door rood fietst, laat eerst de voetgangers en het verkeer met groen gaan."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L2-M23"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-b22-b23", "fietsers-door-rood-b22-b23"]
+          "theorieblokken": [
+            "lichten-b22-b23"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         }
       ]
     },
     {
       "nr": "4.4",
-      "titel": "Lichten en voorrangsborden",
+      "titel": "Lichten, borden en wie welk licht volgt",
+      "intro": "Werkende lichten gaan voor op voorrangsborden. En niet elk licht is voor iedereen bedoeld.",
       "paginas": [
         {
-          "id": "h4-5-2",
+          "id": "h4-4-1",
           "titel": "Werkende lichten en voorrangsborden",
-          "intro": "Verkeerslichten kunnen voorrangsborden tijdelijk buiten spel zetten.",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Werken de lichten? Dan spelen de voorrangsborden daar geen rol.",
-                "Vallen de lichten uit? Dan gelden de borden en regels opnieuw.",
-                "Bij knipperend oranje blijven de voorrangsborden wel gelden.",
-                "Bij lichten boven de rijstroken blijven ze ook gelden."
+              "type": "schema",
+              "afb": "schema-lichten-werken-borden",
+              "bijschrift": "Werken de lichten, dan spelen de voorrangsborden op die weg geen rol."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Werken de verkeerslichten, dan gelden de voorrangsborden op dezelfde weg niet. Je volgt de lichten.",
+                "Werken de lichten niet, dan gelden de voorrangsborden wel. Is er geen bord, dan gelden de gewone voorrangsregels.",
+                "Bij knipperend oranje en bij lichten boven de rijstroken blijven de voorrangsborden wel gelden. Ook de borden waarmee fietsers door rood mogen, blijven gelden.",
+                "Geeft een bevoegde persoon, zoals een agent, je een bevel, dan gaat dat voor op de lichten."
               ]
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Een uitzondering bij fietsers",
-              "tekst": "De borden voor fietsers die door rood mogen rechtsaf of rechtdoor blijven gelden naast werkende lichten."
+              "type": "tip",
+              "titel": "De agent gaat voor",
+              "tekst": "Laat een agent je stoppen terwijl je groen hebt, dan stop je."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Werken de lichten op een kruispunt, dan volg je de lichten en niet de voorrangsborden op die weg."
+              "type": "oefening",
+              "ids": [
+                "L2-LI03"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-rangorde"]
-        }
-      ]
-    },
-    {
-      "nr": "4.5",
-      "titel": "Vooruitblik",
-      "paginas": [
+          "theorieblokken": [
+            "lichten-rangorde"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
+        },
         {
-          "id": "h4-6-1",
-          "titel": "Wat verandert er in 2027?",
-          "intro": "Op 1 juni 2027 vervangen nieuwe codes het huidige verkeersreglement.",
+          "id": "h4-4-2",
+          "titel": "Wie volgt welk licht?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Nu geldt nog het huidige verkeersreglement.",
-                "Vanaf 1 juni 2027 komen een federale, Vlaamse, Brusselse en Waalse code.",
-                "Het fietssilhouet met pijltjes geldt dan voor alle richtingen tegelijk.",
-                "Er komt een oranje knipperende pijl naar links bij het uitrijden van een kruispunt.",
-                "Dan wordt het tegenliggende verkeer niet tegengehouden door een rood licht."
+              "type": "schema",
+              "afb": "schema-lichten2-wie",
+              "bijschrift": "Elk soort licht heeft zijn eigen weggebruikers."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het gewone verkeerslicht geldt voor iedereen, tenzij er een eigen licht is.",
+                "Een fietslicht is voor fietsers en tweewielige bromfietsen. Een voetgangerslicht is voor voetgangers.",
+                "Lichten met witte tekens op een zwarte achtergrond, zoals een balk, een cirkel of een driehoek, zijn voor trams en bussen van geregelde diensten, zoals lijnbussen. Met de auto volg je die lichten niet."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "De rangorde wordt uitdrukkelijk vastgelegd.",
-                "Eerst bevoegde personen, dan lichten, dan signaalgevers.",
-                "Daarna verkeersborden en markeringen, dan de verkeersregels.",
-                "Signaalgevers mogen kinderen laten oversteken.",
-                "Ze dragen een veiligheidsvest met het woord signaalgever."
-              ]
+              "type": "tip",
+              "titel": "Fiets aan de hand",
+              "tekst": "Stap je af en neem je je fiets aan de hand mee, dan ben je een voetganger en volg je het voetgangerslicht."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Waarschuwing voor wie nu leert",
-              "tekst": "Het theorie-examen volgt het reglement dat op het ogenblik van de proef geldt, dus controleer vlak voor je examen welke code van toepassing is."
+              "type": "oefening",
+              "ids": [
+                "L2-LI04"
+              ]
             }
           ],
-          "theorieblokken": ["lichten-wijzigingen-2027"]
+          "theorieblokken": [
+            "lichten-voetgangers"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         }
       ]
     }
   ],
   "samenvatting": [
-    "Rood: niet voorbij de stopstreep. Groen: je mag voorbij.",
-    "Oranje betekent stoppen, tenzij je niet meer veilig kunt stoppen.",
-    "Knipperend oranje: dubbel voorzichtig, voorrangsborden blijven gelden.",
-    "Een pijl geldt enkel voor zijn eigen richting.",
-    "Maak een kruispunt vrij en blokkeer het nooit.",
-    "Fietsers en voetgangers hebben soms eigen lichten.",
-    "Werken de lichten, dan spelen de voorrangsborden op die weg geen rol."
+    "Rood: niet voorbij de stopstreep (of, zonder stopstreep, het licht). Groen: je mag voorbij.",
+    "Oranje: stoppen, behalve als je niet meer veilig kunt stoppen.",
+    "Knipperend oranje: dubbel voorzichtig, de voorrangsregels blijven gelden.",
+    "Een pijl geldt alleen voor de richting van de pijl.",
+    "Rij een kruispunt niet op als je er zou moeten blijven staan.",
+    "Ook bij groen laat je voetgangers rustig verder oversteken.",
+    "Een licht met een fietsje geldt voor fietsers en tweewielige bromfietsen.",
+    "Werkende lichten gaan voor op voorrangsborden; een agent gaat voor op de lichten."
   ]
 }

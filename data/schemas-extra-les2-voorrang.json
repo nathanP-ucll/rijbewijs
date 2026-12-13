@@ -1,0 +1,32 @@
+[
+ {
+  "naam": "schema-voorrang-nieuwe-code",
+  "bestand": "img/schemas/schema-voorrang-nieuwe-code.svg",
+  "titel": "Van de huidige wegcode naar de nieuwe code",
+  "beschrijving": "Een tijdlijn met twee vakken. Links: tot en met 31 december 2027 geldt de huidige wegcode; dat zijn de regels uit dit boek en die gelden nu. Rechts: de nieuwe Code van de openbare weg is gepland vanaf 1 januari 2028. Daaronder twee punten bij de nieuwe code: de voorrangsregels staan samen in één deel, en op een rotonde mag je niet stilstaan en niet parkeren.",
+  "borden": [],
+  "theorieblok": "voorrang-rangorde",
+  "bronnen": [
+   "VOOR-002",
+   "VOOR-005"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-voorrang-rotonde-verlaten",
+  "bestand": "img/schemas/schema-voorrang-rotonde-verlaten.svg",
+  "titel": "De rotonde verlaten: fietsers en voetgangers gaan voor",
+  "beschrijving": "Bovenaanzicht van een rotonde waar het verkeer tegen de klok in rondrijdt, met het rotondebord op het middeneiland en het bord voorrang verlenen aan elke toegang. Rond de rijbaan van de rotonde loopt een rood fietspad dat ook over de afritten doorloopt, aangeduid met twee onderbroken witte lijnen. Een blauwe auto wil de rotonde naar rechts verlaten, heeft de rechter richtingaanwijzer aan en wacht voor het fietspad. Een fietser rijdt op het doorlopende fietspad over de afrit. Verderop steekt een voetganger de afrit over op een zebrapad. De auto laat eerst de fietser en de voetganger voorgaan.",
+  "borden": [
+   "Verplicht rondgaand verkeer",
+   "Voorrang verlenen"
+  ],
+  "theorieblok": "voorrang-rotonde-fietsers",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-003",
+   "VOOR-004"
+  ],
+  "type": "uitleg"
+ }
+]

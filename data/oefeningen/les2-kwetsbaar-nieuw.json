@@ -1,0 +1,56 @@
+[
+  {
+    "les": 2,
+    "onderwerp": "T17",
+    "theorieblok": "kwetsbaar-algemeen",
+    "type": "meerkeuze",
+    "vraag": "Wie is geen voetganger?",
+    "opties": [
+      "Iemand die een paard aan de hand leidt",
+      "Iemand die een fiets aan de hand leidt",
+      "Iemand die een kinderwagen duwt",
+      "Iemand die een tweewielige bromfiets aan de hand leidt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Wie een fiets of tweewielige bromfiets aan de hand leidt of een kinderwagen duwt, wordt gelijkgesteld met een voetganger. Wie een paard of ander dier geleidt, is bestuurder en volgt de regels voor bestuurders.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-KW01"
+  },
+  {
+    "les": 2,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Je hebt een vergunning om in een schoolstraat te rijden. Hoe rijd je er?",
+    "opties": [
+      "Stapvoets, en je laat voetgangers en fietsers voorgaan",
+      "Maximaal 30 km/u, en fietsers mag je niet inhalen",
+      "Maximaal 20 km/u, en voetgangers mogen de hele breedte gebruiken",
+      "Gewoon volgens de snelheid op het bord aan het begin van de straat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een schoolstraat is tijdelijk voorbehouden voor voetgangers en fietsers. Wie er toch mag rijden, rijdt stapvoets en laat voetgangers en fietsers voorgaan. Maximaal 30 km/u en niet inhalen hoort bij de fietszone, 20 km/u bij het woonerf.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-KW02"
+  }
+]

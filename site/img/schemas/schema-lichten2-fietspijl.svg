@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Knipperend oranje fietsje met pijl</title>
+<desc id="d">Een gewoon verkeerslicht staat op rood. Ernaast knippert een extra oranje licht met een fietsje en een pijl naar rechts. Fietsers en bestuurders van een tweewielige bromfiets mogen dan alleen naar rechts verder, als ze voorrang geven aan het andere verkeer en aan voetgangers. Een auto wacht op groen.</desc>
+
+<rect width="800" height="600" fill="#eef1f6"/>
+<rect x="244" y="380" width="12" height="40" fill="#6b7280"/>
+<rect x="199" y="90" width="102" height="292" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="250" cy="144" r="47" fill="#e5322d" opacity="0.28"/>
+<circle cx="250" cy="144" r="40" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="250" cy="144" r="32" fill="#e5322d"/>
+<circle cx="250" cy="236" r="40" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="250" cy="236" r="32" fill="#4d3410"/>
+<circle cx="250" cy="328" r="40" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<circle cx="250" cy="328" r="32" fill="#143b24"/>
+<rect x="310" y="292" width="100" height="100" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="360" cy="342" r="47" fill="#ff9d00" opacity="0.28"/>
+<circle cx="360" cy="342" r="40" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(360 329.2) scale(1.24)" fill="none" stroke="#ff9d00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#ff9d00" stroke="none"/></g><g transform="translate(360 360) scale(2)"><path d="M-12,-3 L4,-3 L4,-8 L13,0 L4,8 L4,3 L-12,3 Z" fill="#ff9d00"/></g>
+<g stroke="#ff9d00" stroke-width="4" stroke-linecap="round"><line x1="416" y1="324" x2="432" y2="314"/><line x1="418" y1="342" x2="436" y2="342"/><line x1="416" y1="360" x2="432" y2="370"/></g>
+<rect x="465.76" y="147" width="288.48" height="84.34" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="610" y="170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="610" dy="0">Fiets of tweewielige</tspan><tspan x="610" dy="24.78">bromfiets: alleen in de</tspan><tspan x="610" dy="24.78">richting van de pijl</tspan></text>
+<rect x="448.12" y="307" width="323.76" height="59.56" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="610" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="610" dy="0">Voorrang aan het andere</tspan><tspan x="610" dy="24.78">verkeer en aan voetgangers</tspan></text>
+<rect x="483.4" y="447" width="253.2" height="34.78" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="610" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="610" dy="0">Auto: wacht op groen</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Rood, met een knipperend oranje fietsje</tspan></text>
+</svg>

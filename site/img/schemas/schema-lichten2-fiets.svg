@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Lichten voor fietsers</title>
+<desc id="d">Drie lichten. Links een fietslicht met een fietsje in rood, oranje en groen: het geldt alleen voor fietsers en bestuurders van een tweewielige bromfiets. Midden hetzelfde fietslicht met pijltjes rond het fietsje: de kleur geldt ook voor de dwarsrichting. Rechts een gecombineerd licht met een fietsje en een voetganger: het geldt voor fietsers, voetgangers en tweewielige bromfietsen die op het fietspad mogen rijden.</desc>
+
+<rect width="800" height="600" fill="#eef1f6"/>
+<rect x="134" y="320" width="12" height="40" fill="#6b7280"/>
+<rect x="99" y="90" width="82" height="232" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="140" cy="134" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(140 134) scale(1.5)" fill="none" stroke="#4a1d1d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#4a1d1d" stroke="none"/></g>
+<circle cx="140" cy="206" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(140 206) scale(1.5)" fill="none" stroke="#4d3410" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#4d3410" stroke="none"/></g>
+<circle cx="140" cy="278" r="37" fill="#1fbf5a" opacity="0.28"/>
+<circle cx="140" cy="278" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(140 278) scale(1.5)" fill="none" stroke="#1fbf5a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#1fbf5a" stroke="none"/></g>
+<rect x="72.2" y="397" width="135.6" height="34.78" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="140" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="140" dy="0">Fietslicht</tspan></text>
+<text x="140" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#1c2230" text-anchor="middle" ><tspan x="140" dy="0">Voor fietsers en</tspan><tspan x="140" dy="24.78">tweewielige</tspan><tspan x="140" dy="24.78">bromfietsen.</tspan></text>
+<rect x="394" y="320" width="12" height="40" fill="#6b7280"/>
+<rect x="359" y="90" width="82" height="232" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="400" cy="134" r="37" fill="#e5322d" opacity="0.28"/>
+<circle cx="400" cy="134" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(400 134) scale(1.5)" fill="none" stroke="#e5322d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#e5322d" stroke="none"/></g>
+<circle cx="400" cy="206" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(400 206) scale(1.5)" fill="none" stroke="#4d3410" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#4d3410" stroke="none"/></g>
+<circle cx="400" cy="278" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(400 278) scale(1.5)" fill="none" stroke="#143b24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#143b24" stroke="none"/></g>
+<g fill="#e5322d"><path d="M358,134 l-14,-9 v18 z"/><path d="M442,134 l14,-9 v18 z"/></g>
+<rect x="320.44" y="397" width="159.12" height="34.78" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="400" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Met pijltjes</tspan></text>
+<text x="400" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">De kleur geldt ook</tspan><tspan x="400" dy="24.78">voor de dwarsrichting.</tspan></text>
+<rect x="654" y="248" width="12" height="40" fill="#6b7280"/>
+<rect x="619" y="90" width="82" height="160" rx="16" fill="#1d2128" stroke="#000" stroke-width="3"/>
+<circle cx="660" cy="134" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(647.4 134) scale(1.08)" fill="none" stroke="#4a1d1d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#4a1d1d" stroke="none"/></g><g transform="translate(675 134) scale(1.08)" fill="#4a1d1d" stroke="#4a1d1d" stroke-width="3.4" stroke-linecap="round"><circle cx="0" cy="-14" r="4.6" stroke="none"/><path d="M-8,-7 L8,-7 L7,6 L-7,6 Z" stroke-linejoin="round"/><line x1="-3.5" y1="7" x2="-3.5" y2="17"/><line x1="3.5" y1="7" x2="3.5" y2="17"/></g>
+<circle cx="660" cy="206" r="37" fill="#1fbf5a" opacity="0.28"/>
+<circle cx="660" cy="206" r="30" fill="#0b0d10" stroke="#2c323b" stroke-width="2"/>
+<g transform="translate(647.4 206) scale(1.08)" fill="none" stroke="#1fbf5a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="8" r="7"/><circle cx="11" cy="8" r="7"/><path d="M-11,8 L-3,-4 L6,-4 L11,8 M-3,-4 L0,8 L-11,8 M6,-4 L4,-9 M1,-9 L8,-9"/><circle cx="-3" cy="-13" r="3.2" fill="#1fbf5a" stroke="none"/></g><g transform="translate(675 206) scale(1.08)" fill="#1fbf5a" stroke="#1fbf5a" stroke-width="3.4" stroke-linecap="round"><circle cx="0" cy="-14" r="4.6" stroke="none"/><path d="M-8,-7 L8,-7 L7,6 L-7,6 Z" stroke-linejoin="round"/><line x1="-3.5" y1="7" x2="-3.5" y2="17"/><line x1="3.5" y1="7" x2="3.5" y2="17"/></g>
+<rect x="539.28" y="397" width="241.44" height="34.78" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="660" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">Fiets en voetganger</tspan></text>
+<text x="660" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">Voor fietsers en</tspan><tspan x="660" dy="24.78">voetgangers samen.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Lichten voor fietsers</tspan></text>
+</svg>

@@ -1,0 +1,222 @@
+{
+ "h5-1-1": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Grid: A21 \"Kinderen\" :: \"Let op kinderen, bijvoorbeeld bij een school.\" en A23 \"Voetgangers\" :: \"Voetgangers kunnen hier plots op de rijbaan komen.\"",
+    "opmerking": "Naam en uitleg zijn omgewisseld. Art. 66.3 KB 1975: A21 = oversteekplaats voor voetgangers, A23 = plaats waar speciaal veel kinderen komen. De gerenderde afbeeldingen kloppen met de wet (A21 toont een voetganger op een zebrapad, A23 twee schoolkinderen), dus de leerling ziet het zebrapadbord met de tekst \"Kinderen\" en het kinderbord met de tekst \"Voetgangers\". H1 (h1-...) labelt deze borden wel correct. Een examenvraag over de betekenis van deze borden wordt zo fout geleerd.",
+    "voorstel": "Wissel de afbeeldingen om (behoud volgorde van de tekst): cel 1 afb \"A23\", naam \"Kinderen\", uitleg \"Plaats waar veel kinderen komen, zoals bij een school of speelplein.\"; cel 2 afb \"A21\", naam \"Oversteekplaats voor voetgangers\", uitleg \"Verderop ligt een zebrapad: voetgangers kunnen er oversteken.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-1-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-1-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je moet minstens 16 jaar zijn om met zo'n toestel met motor op de openbare weg te rijden. In een woonerf of een voetgangerszone mag het ook jonger.",
+    "opmerking": "Art. 8.2, 7° KB 1975: de uitzonderingen op 16 jaar zijn woonerven en erven, wegen voorbehouden voor voetgangers, fietsers en ruiters (en de landbouwweg), voetgangerszones waar fietsers toegelaten zijn, speelstraten, en personen met verminderde mobiliteit met een toestel voor hen bestemd. De opsomming is onvolledig (speelstraat en voorbehouden weg ontbreken), en \"voetgangerszone\" zonder meer is te ruim.",
+    "voorstel": "Je moet minstens 16 jaar zijn om met zo'n toestel met motor op de openbare weg te rijden. Jonger mag alleen in een woonerf of erf, een speelstraat, een voetgangerszone waar fietsers mogen komen en op een weg alleen voor voetgangers, fietsers en ruiters.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/een-elektrische-step-zonder-zadel"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Een elektrische fiets die tot 25 km/u helpt, is gewoon een fiets.",
+    "opmerking": "Art. 2.15.1 en 2.15.3: alleen met een hulpmotor van max. 0,25 kW blijft het een rijwiel. Met een sterkere motor (tot 1 kW, ondersteuning tot 25 km/u) is het een gemotoriseerd rijwiel: gelijkgesteld met fietsers, maar minimumleeftijd 16 jaar (art. 8.2, 6°). Voor het examen B zelden gevraagd; de zin is voor de gewone e-bike juist. De zin over de helm (>20 km/u) klopt: art. 36, sinds 1 september 2026, bromfietshelm of fietshelm die slapen en achterhoofd beschermt.",
+    "voorstel": "Een gewone elektrische fiets, die tot 25 km/u helpt trappen, is gewoon een fiets.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-1-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-2-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-2-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een voetganger steekt de rijbaan haaks over, dus in een rechte lijn naar de overkant. (ook bijschrift: \"Kijk goed en steek in een rechte lijn over.\")",
+    "opmerking": "Art. 42.4.1: haaks op de aslijn van de rijbaan. Een schuine oversteek is ook een rechte lijn; het schema toont die schuine lijn net als fout. \"Rechte lijn\" is dus onduidelijk.",
+    "voorstel": "Een voetganger steekt de rijbaan haaks over, dus loodrecht op de rijbaan en niet schuin. Bijschrift: \"Kijk goed en steek haaks over, niet schuin.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-2-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Moet een voetganger rond een hindernis lopen, laat dan 1 meter ruimte of rijd stapvoets.",
+    "opmerking": "Art. 40.6: je laat langs de hindernis minstens 1 meter vrij. Alleen als dat niet kan en er een voetganger ter hoogte van de hindernis loopt, rijd je stapvoets voorbij. \"Of\" suggereert een vrije keuze. Ook de titel \"Hindernis op het trottoir\" is iets te eng (het gaat om elke hindernis waardoor voetgangers over de rijbaan moeten).",
+    "voorstel": "Moet een voetganger rond een hindernis over de rijbaan lopen, laat dan minstens 1 meter vrije ruimte. Lukt dat niet en loopt er een voetganger, rijd dan stapvoets voorbij.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-3-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-3-3": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Ook wie met een step of elektrische step over het zebrapad rijdt, heeft daar geen voorrang. (samenvatting: \"Rijdende fietsers en steps hebben op het zebrapad geen voorrang.\")",
+    "opmerking": "Art. 7bis: wie een step zonder motor stapvoets gebruikt, is gelijkgesteld met een voetganger en heeft op het zebrapad dus wel voorrang (art. 40.4.2). Alleen een elektrische step (altijd fietser) of een step zonder motor sneller dan stapvoets heeft geen voorrang. De tip spreekt h5-1-2 tegen (\"Op een step zonder motor ben je voetganger zolang je stapvoets gaat\").",
+    "voorstel": "Tip: \"Wie met een elektrische step over het zebrapad rijdt, heeft daar geen voorrang. Een step zonder motor die stapvoets gaat, telt als voetganger: die laat je wel voorgaan.\" Samenvatting: \"Fietsers en elektrische steps die over het zebrapad rijden, hebben daar geen voorrang.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-4-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-5-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je rijdt er maximaal 20 km/u. Je brengt voetgangers niet in gevaar en stopt zo nodig.",
+    "opmerking": "Art. 22bis, 2°: de bestuurder mag voetgangers niet in gevaar brengen en ze niet hinderen, en moet dubbel voorzichtig zijn voor kinderen. Het \"niet hinderen\" ontbreekt, terwijl de volgende zin wel zegt dat voetgangers het verkeer niet nodeloos mogen hinderen. Een leerling kan zo denken dat alleen voetgangers een hinderverbod hebben.",
+    "voorstel": "Je rijdt er maximaal 20 km/u. Je brengt voetgangers niet in gevaar, je hindert hen niet en stopt zo nodig.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-5-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Tabel: Speelstraat :: Bewoners, fietsers, hulpdiensten",
+    "opmerking": "Art. 22septies: toegang hebben bestuurders van motorvoertuigen die in de straat wonen of er hun garage hebben, prioritaire voertuigen in opdracht, voertuigen met een vergunning van de wegbeheerder, en fietsers. \"Wie een vergunning heeft\" ontbreekt (staat wel bij schoolstraat). De rest van de pagina klopt (stapvoets, voorrang voetgangers, in schoolstraat ook fietsers; schoolstraat: voetgangers, fietsen, speed pedelecs, hulpdiensten, vergunning).",
+    "voorstel": "Speelstraat :: Bewoners of wie er een garage heeft, fietsers, hulpdiensten, wie een vergunning heeft",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-6-1": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Een fietspad dat links in je rijrichting ligt, hoef je niet te volgen. Is het alleen met witte lijnen aangeduid, dan mag je het niet volgen. (ook bijschrift: \"Het fietspad rechts van je volg je. Het fietspad links van je niet.\")",
+    "opmerking": "Art. 9.1.2, 1° KB 1975 maakt een onderscheid: een fietspad met alleen markeringen (twee onderbroken witte strepen) moet je volgen als het rechts ligt en mag je NIET volgen als het links ligt. Een fietspad met bord D7 of D9 moet je volgen voor zover het in jouw rijrichting gesignaleerd is, ook als het links ligt; enkel bij bijzondere omstandigheden mag je dan rechts rijden. \"Hoef je niet te volgen\" is voor een links fietspad met bord dus fout. Het schema zelf (twee fietspaden met alleen witte lijnen) is juist, maar het bijschrift is te algemeen.",
+    "voorstel": "Een fietspad dat links in je rijrichting ligt en alleen met witte lijnen is aangeduid, mag je niet volgen. Staat er links een bord voor een verplicht fietspad dat ook voor jouw richting geldt, dan moet je het wel volgen. Bijschrift: \"Fietspad met witte lijnen: rechts van je volg je het, links van je niet.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-6-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Fietsers mogen met twee naast elkaar rijden. Buiten de bebouwde kom rijden ze achter elkaar als er een voertuig achter hen komt.",
+    "opmerking": "Art. 43.2: naast elkaar mag op de rijbaan, behalve wanneer het kruisen niet mogelijk is (dan achter elkaar, ook binnen de bebouwde kom). Het schema toont die uitzondering wel, de tekst niet. Ook met een fietsaanhangwagen: achter elkaar.",
+    "voorstel": "Fietsers mogen met twee naast elkaar rijden, behalve als tegenliggers er dan niet meer langs kunnen. Buiten de bebouwde kom rijden ze ook achter elkaar als er een voertuig achter hen komt.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-6-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-6-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-6-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Kruis je bij het verlaten een fietspad, dan laat je de fietsers op dat fietspad voorgaan.",
+    "opmerking": "Klopt (art. 12.4bis, 19.4; richtingaanwijzer bij verlaten: art. 19.2). Onvolledig: ook bij het oprijden van de rotonde kruis je het fietspad rond de rotonde; fietsers daarop gaan dan ook voor (art. 12.4bis, tenzij borden/haaientanden het anders regelen). Een leerling kan denken dat dit alleen bij het verlaten geldt. Schema gecontroleerd: tegenwijzerzin, rechts verkeer, juist.",
+    "voorstel": "Kruis je bij het oprijden of het verlaten een fietspad, dan laat je de fietsers op dat fietspad voorgaan.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-6-6": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-7-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h5-7-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een bromfiets (klasse B) en een speed pedelec mogen het fietspad volgen als je er maximaal 50 km/u mag rijden. Mag je sneller, dan moeten ze het fietspad volgen.",
+    "opmerking": "Art. 9.1.2, 2°: dit geldt voor een fietspad met bord D7 of met markeringen. Een fietspad dat voetgangers en fietsers delen (bord D9) mag/moet alleen de speed pedelec volgen, niet de bromfiets klasse B. Kleine nuance, weinig examenrelevant voor B.",
+    "voorstel": "Een bromfiets (klasse B) en een speed pedelec mogen het fietspad volgen als je er maximaal 50 km/u mag rijden. Mag je sneller, dan moeten ze het fietspad volgen. Een fietspad dat ook voor voetgangers is, is niet voor bromfietsen klasse B.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h5-7-3": {
+  "status": "ok",
+  "problemen": []
+ }
+}

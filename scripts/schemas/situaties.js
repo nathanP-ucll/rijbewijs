@@ -199,11 +199,11 @@ function V(nr, label, kleur, x, y, rot, extra = {}) { return { nr, label, kleur,
 
 // ---------------------------------------------------------------- uitrit
 (function () {
-  const vs = [V(1, 'auto die de oprit verlaat', 'rood', 560, 535, 0, { blink: 'R' }), V(2, 'voetganger op het trottoir', null, 630, 430, 0, { type: 'ped' }), V(3, 'fietser op het fietspad', null, 440, 389, 90, { type: 'bike' }), V(4, 'auto op de rijbaan', 'blauw', 150, 340, 90)];
+  const vs = [V(1, 'auto die de uitrit verlaat', 'rood', 560, 535, 0, { blink: 'R' }), V(2, 'voetganger op het trottoir', null, 630, 430, 0, { type: 'ped' }), V(3, 'fietser op het fietspad', null, 440, 389, 90, { type: 'bike' }), V(4, 'auto op de rijbaan', 'blauw', 150, 340, 90)];
   dual({
-    naam: 'schema-uitrit-parkeerplaats', title: 'Uit een oprit of parking: altijd voorrang verlenen',
-    desc: 'Een auto (1) verlaat een oprit en moet over een trottoir (met voetganger 2) en een fietspad (met fietser 3) naar de rijbaan. De voetganger staat op het trottoir, de fietser rijdt op het fietspad naar rechts. Op de rijbaan rijdt auto 4 van links naar rechts. Alle weggebruikers rijden voorbij de oprit.',
-    descUitleg: 'Wie een oprit, garage, parkeerplaats of tankstation verlaat, voert een manoeuvre uit: hij verleent voorrang aan de voetgangers op het trottoir, de fietsers op het fietspad en het verkeer op de rijbaan.',
+    naam: 'schema-uitrit-parkeerplaats', title: 'Uit een uitrit of parking: altijd voorrang verlenen',
+    desc: 'Een auto (1) verlaat een uitrit en moet over een trottoir (met voetganger 2) en een fietspad (met fietser 3) naar de rijbaan. De voetganger staat op het trottoir, de fietser rijdt op het fietspad naar rechts. Op de rijbaan rijdt auto 4 van links naar rechts. Alle weggebruikers rijden voorbij de uitrit.',
+    descUitleg: 'Wie een uitrit, garage, parkeerplaats of tankstation verlaat, voert een manoeuvre uit: hij verleent voorrang aan de voetgangers op het trottoir, de fietsers op het fietspad en het verkeer op de rijbaan.',
     theorieblok: 'voorrang-manoeuvres-uitritten', bronnen: ['VOOR-001', 'VOOR-002', 'VOOR-007'], oefening: true, voertuigen: vs,
     situatie: { moetWachten: [1], voorrangVoor: [2, 3, 4], motivatie: 'Wie een eigendom verlaat voert een manoeuvre uit en verleent voorrang aan voetgangers, fietsers en het verkeer op de rijbaan.' },
     draw(s, sol) {
@@ -218,7 +218,7 @@ function V(nr, label, kleur, x, y, rot, extra = {}) { return { nr, label, kleur,
       s.route('M200,340 L450,340', col('blauw'));
       vs.forEach((v) => drawVeh(s, v));
       s.label(130, 400, 'fietspad', { size: 16, bg: C.bike, fg: '#fff' }); s.label(130, 445, 'trottoir', { size: 16, bg: '#888', fg: '#fff' });
-      if (sol) { s.titel('Oprit verlaten = manoeuvre: voorrang verlenen'); tag(s, 700, 540, 'auto 1 wacht', 'wait'); tag(s, 330, 300, 'auto 4: voorrang', 'go'); }
+      if (sol) { s.titel('Uitrit verlaten = manoeuvre: voorrang verlenen'); tag(s, 700, 540, 'auto 1 wacht', 'wait'); tag(s, 330, 300, 'auto 4: voorrang', 'go'); }
     },
   });
 })();
@@ -319,8 +319,8 @@ function ring(s, withSigns) {
         s.rect(mx - 1, 301, bw + 2, 138, C.grass2);
         // auto dwars op de berm
         const cxm = ox + 200;
-        s.car(cxm, 370, 270, smal ? 'rood' : 'blauw', null);
-        s.route(`M${ox + 360},${smal ? 410 : 410} L${ox + 40},410`, '#fff', { dash: '2 9', w: 3 });
+        s.route(`M${ox + 360},335 L${ox + 40},335`, '#fff', { dash: '2 9', w: 3 });
+        s.car(cxm, 335, 270, smal ? 'rood' : 'blauw', null);
         if (smal) {
           s.label(ox + 200, 540, 'Past niet: auto steekt\nin de rijbaan', { size: 17, bg: '#d63a3a', fg: '#fff' });
           s.label(ox + 200, 130, 'smalle berm', { size: 18, bg: '#fff' });

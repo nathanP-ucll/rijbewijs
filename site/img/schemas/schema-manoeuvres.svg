@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
 <title id="t">Manoeuvres: jij geeft voorrang</title>
-<desc id="d">Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een oprit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.</desc>
+<desc id="d">Vier kleine bovenaanzichten: van rijstrook veranderen (de rode auto voegt in voor de blauwe), keren (de rode auto draait terwijl een blauwe auto nadert), een parkeerplaats verlaten (de groene auto rijdt weg terwijl een blauwe auto nadert) en uit een uitrit komen (de gele auto rijdt de weg op terwijl een blauwe auto nadert). Bij een manoeuvre geef je voorrang aan de andere weggebruikers.</desc>
 <defs><clipPath id="cl1"><rect x="0" y="0" width="370" height="202" rx="10"/></clipPath><marker id="ahd64545" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#d64545"/></marker><clipPath id="cl2"><rect x="0" y="0" width="370" height="202" rx="10"/></clipPath><clipPath id="cl3"><rect x="0" y="0" width="370" height="202" rx="10"/></clipPath><marker id="ah2ea36b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#2ea36b"/></marker><clipPath id="cl4"><rect x="0" y="0" width="370" height="202" rx="10"/></clipPath><marker id="ahf0b429" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#f0b429"/></marker></defs>
 <rect width="800" height="600" fill="#eef1f6"/>
 <rect x="14" y="72" width="370" height="236" rx="14" fill="#1c2230" stroke="#1c2230" stroke-width="2.5" />
@@ -42,7 +42,7 @@
 <path d="M255,74 Q248,52 195,40 L175,12" fill="none" stroke="#2ea36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ah2ea36b)"/>
 </g></g>
 <rect x="386" y="322" width="370" height="236" rx="14" fill="#1c2230" stroke="#1c2230" stroke-width="2.5" />
-<text x="571" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="571" dy="0">Uit een oprit komen</tspan></text>
+<text x="571" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="571" dy="0">Uit een uitrit komen</tspan></text>
 <g transform="translate(386 356)"><g clip-path="url(#cl4)">
 <rect x="0" y="0" width="370" height="210" fill="#86b96b" />
 <rect x="50" y="0" width="160" height="210" fill="#4a4f57" />

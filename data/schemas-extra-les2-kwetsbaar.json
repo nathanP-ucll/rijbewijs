@@ -1,0 +1,89 @@
+[
+ {
+  "naam": "schema-kwetsbaar-afstand-voetganger",
+  "bestand": "img/schemas/schema-kwetsbaar-afstand-voetganger.svg",
+  "titel": "Afstand tot een voetganger op de rijbaan",
+  "beschrijving": "Bovenaanzicht van een weg zonder trottoir, met rechts rijdend verkeer. Een voetganger loopt links op de rijbaan naar boven, naar het verkeer toe. Een auto rijdt naar beneden op zijn rechterhelft en rijdt voorbij de voetganger. Tussen de auto en de voetganger is een afstand aangeduid: minstens 1 meter binnen de bebouwde kom en minstens 1,5 meter buiten de bebouwde kom. Lukt dat niet, dan rijdt de auto stapvoets en stopt zo nodig.",
+  "borden": [],
+  "theorieblok": "voetgangers-afstand-hindernis",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-fiets-zebrapad",
+  "bestand": "img/schemas/schema-kwetsbaar-fiets-zebrapad.svg",
+  "titel": "Een fietser op het zebrapad",
+  "beschrijving": "Twee bovenaanzichten van een straat met een zebrapad en rechts rijdend verkeer. Links rijdt een fietser over het zebrapad: hij heeft daar geen voorrang. Rechts is de fietser afgestapt en leidt hij zijn fiets aan de hand over het zebrapad: hij is nu voetganger en de auto laat hem voorgaan.",
+  "borden": [],
+  "theorieblok": "zebrapad-fietsers-en-steps",
+  "bronnen": [
+   "KWET-001",
+   "KWET-005"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-fietspad",
+  "bestand": "img/schemas/schema-kwetsbaar-fietspad.svg",
+  "titel": "Fietspad: rechts volgen, links niet",
+  "beschrijving": "Bovenaanzicht van een weg met rechts rijdend verkeer en aan beide kanten een fietspad, gemarkeerd met twee onderbroken witte lijnen. Een fietser rijdt naar boven op het fietspad aan de rechterkant: goed. Een andere fietser rijdt ook naar boven, maar op het fietspad aan de linkerkant: fout. Een auto rijdt naar boven op de rechterhelft van de rijbaan.",
+  "borden": [],
+  "theorieblok": "fietspad-verplichting",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-groep-oversteken",
+  "bestand": "img/schemas/schema-kwetsbaar-groep-oversteken.svg",
+  "titel": "Een groep kinderen steekt over",
+  "beschrijving": "Bovenaanzicht van een straat met trottoirs en rechts rijdend verkeer. Een groep kinderen steekt in twee rijen over op een zebrapad, met een leider voorop. Een gemachtigd opzichter staat op de rijbaan en houdt een ronde schijf met een rode rand omhoog. Een auto die van links komt, staat stil voor het zebrapad; een auto die van rechts komt, ook. De auto's breken niet door de groep.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder"
+  ],
+  "theorieblok": "voetgangers-kinderen-handicap",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-rotonde-fietspad",
+  "bestand": "img/schemas/schema-kwetsbaar-rotonde-fietspad.svg",
+  "titel": "De rotonde verlaten over een fietspad",
+  "beschrijving": "Bovenaanzicht van een rotonde met vier aansluitende wegen en een fietspad rond de rotonde. Het verkeer op de rotonde rijdt tegen de wijzers van de klok in. Een auto verlaat de rotonde langs de onderste weg en staat stil voor het fietspad. Een fietser rijdt op het fietspad naar het punt waar de auto het fietspad kruist. De auto laat de fietser eerst voorbij.",
+  "borden": [],
+  "theorieblok": "fietsers-rotonde",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-voetganger-plaats",
+  "bestand": "img/schemas/schema-kwetsbaar-voetganger-plaats.svg",
+  "titel": "Waar loopt een voetganger?",
+  "beschrijving": "Twee bovenaanzichten van een weg die van onder naar boven loopt, met rechts rijdend verkeer. Links: er is een trottoir, de voetganger loopt op het trottoir. Rechts: er is geen trottoir en geen berm; de voetganger loopt op de rijbaan zo dicht mogelijk bij de linkerrand, naar het tegemoetkomende verkeer toe. Een auto komt hem tegemoet op de rechterhelft van de rijbaan, gezien vanuit de auto.",
+  "borden": [],
+  "theorieblok": "voetganger-plaats-op-de-weg",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-kwetsbaar-wie-is-voetganger",
+  "bestand": "img/schemas/schema-kwetsbaar-wie-is-voetganger.svg",
+  "titel": "Wanneer ben je voetganger?",
+  "beschrijving": "Zes vakjes. Vijf groene vakjes tonen wie voetganger is of ermee gelijkgesteld wordt: wie te voet gaat, wie een fiets of tweewielige bromfiets aan de hand leidt, wie een kinderwagen, kruiwagen of rolstoel aan de hand leidt, wie met een step zonder motor niet sneller dan stapvoets gaat, en iemand met beperkte mobiliteit in een rolstoel met motor die niet sneller dan stapvoets rijdt. Het zesde vakje is rood: wie een paard aan de hand leidt, is geen voetganger maar bestuurder.",
+  "borden": [],
+  "theorieblok": "kwetsbaar-algemeen",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "uitleg"
+ }
+]

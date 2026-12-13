@@ -1,0 +1,238 @@
+{
+ "h3-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-1-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een knipperend oranje licht geeft geen bevel. Je rijdt dubbel voorzichtig en volgt de voorrangsborden, of zonder borden voorrang van rechts. (tip)",
+    "opmerking": "Art. 64.1: een oranjegeel knipperlicht betekent dat je het licht met dubbele voorzichtigheid mag voorbijrijden; het wijzigt de voorrangsregeling niet. \"Geeft geen bevel\" is onnauwkeurig: het licht legt wel dubbele voorzichtigheid op. De rest van de tip klopt (art. 6.3, tweede lid).",
+    "voorstel": "Bij een knipperend oranje licht mag je doorrijden, maar dubbel voorzichtig. Het licht verandert de voorrang niet: je volgt de voorrangsborden, of zonder borden voorrang van rechts.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-rangorde-voorrang: trap met 4 treden (1 bevoegde persoon, 2 verkeerslichten, 3 verkeersborden, 4 algemene verkeersregels).",
+    "opmerking": "Afbeelding gerenderd. De tekst, de doelen en de samenvatting geven 3 niveaus (art. 6.1-6.2: bevoegde persoon > verkeerstekens > verkeersregels). De trap maakt van lichten een apart, hoger niveau dan alle verkeersborden; art. 6.3 zegt alleen dat werkende lichten boven de voorrangsborden op dezelfde weg gaan (een groen licht heft bv. een verbodsbord niet op). De ondertitel bij trede 2 is wel correct. Ook ontbreekt de uitzondering B22/B23 (fietsers mogen door rood rechtsaf/rechtdoor), maar die is voor rijbewijs B bijzaak.",
+    "voorstel": "Treden 2 en 3 samenvoegen tot één trede \"Verkeerstekens: lichten, borden, markeringen\" met de regel eronder \"Werkende lichten gaan voor de voorrangsborden op dezelfde weg\". Of: de tekst expliciet laten zeggen dat lichten en borden samen de verkeerstekens vormen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-1-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-2-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Heb je voorrang en sta je even stil, dan houd je je voorrang. (tip \"Even stoppen kost geen voorrang\")",
+    "opmerking": "Geverifieerd: het KB van 29 januari 2007 (in werking 1 maart 2007) schafte de regel af dat wie voorrang heeft die verliest als hij zijn voertuig na een stop opnieuw in beweging brengt (art. 12.3.2 opgeheven en \"zijn voertuig opnieuw in beweging brengen\" geschrapt uit de lijst van manoeuvres in art. 12.4). De kern klopt dus. Maar \"stilstaan\" is in de wegcode een begrip (art. 2.22: stilstaand voertuig, aan de kant om iemand te laten in- of uitstappen). Een leerling kan de tip toepassen op iemand die langs de kant stond of geparkeerd was en vertrekt; een parkeerplaats verlaten is wel een manoeuvre (art. 12.4) en dan verleen je voorrang aan iedereen.",
+    "voorstel": "Moet je even stoppen in het verkeer, bijvoorbeeld voor een voetganger, dan verlies je je voorrang van rechts niet. Vertrek je van een parkeerplaats aan de kant, dan is dat wel een manoeuvre en laat je iedereen voorgaan.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+     "https://code-de-la-route.be/fr/regulation/amendment/download/kvjij0qbwu"
+    ]
+   }
+  ]
+ },
+ "h3-2-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Voorrang van rechts geldt alleen op een kruispunt. (ook onderaan schema-geen-voorrang-rechts: \"Voorrang van rechts geldt enkel op een kruispunt.\")",
+    "opmerking": "Art. 12.3.1 beperkt voorrang van rechts niet tot kruispunten in de zin van art. 2.9. Pagina h3-5-4 leert zelf dat op een plein (art. 2.10, een apart begrip) zonder borden voorrang van rechts geldt. \"Alleen op een kruispunt\" spreekt dat tegen. Bedoeld is: niet bij het uitrijden van een aanpalende eigendom (dat is een manoeuvre, art. 12.4).",
+    "voorstel": "Voorrang van rechts geldt waar openbare wegen samenkomen, zoals op een kruispunt of een plein. Wie uit een uitrit, garage of parking komt, verleent voorrang aan iedereen. (Schema-onderschrift analoog: \"Uit een uitrit of garage geldt de regel niet: dat is een manoeuvre.\")",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Wie uit een oprit, garage of parking komt, verleent voorrang aan iedereen.",
+    "opmerking": "Woordkeuze: de wet zegt \"uit een aanpalende eigendom komen\" (art. 12.4). \"Oprit\" is in Vlaanderen ook het woord voor de oprit van een autosnelweg (art. 2.3), wat verwarrend is. Dezelfde term staat in h3-4-1, h3-4-2 en in de titels van schema-manoeuvres en schema-uitrit-parkeerplaats.",
+    "voorstel": "Gebruik \"uitrit\" (of \"inrit van een woning\") i.p.v. \"oprit\": \"Wie uit een uitrit, garage of parking komt, verleent voorrang aan iedereen.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-2-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-3-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-4-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Ritsen bij een versmalling is geen manoeuvre. Daar laat je om beurten één bestuurder invoegen.",
+    "opmerking": "Art. 12bis en 12.4 derde lid: ritsen geldt alleen bij sterk vertraagd verkeer en het invoegen gebeurt vlak voor de versmalling. Rijdt het verkeer vlot, dan is van rijstrook veranderen bij een versmalling wel een manoeuvre en verleent wie invoegt voorrang. Zoals het er nu staat, kan een leerling denken dat elke versmalling ritsen betekent.",
+    "voorstel": "Ritsen is geen manoeuvre. Bij sterk vertraagd verkeer voeg je pas vlak voor de versmalling in en laat de vrije rijstrook om beurten één bestuurder voor. Rijdt het verkeer vlot, dan is van rijstrook veranderen wel een manoeuvre.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-4-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Uit een oprit, garage, parking of tankstation komen is een manoeuvre. (ook schematitel \"Oprit verlaten = manoeuvre\")",
+    "opmerking": "Inhoud klopt (art. 12.4 \"uit een aanpalende eigendom komen\", art. 12.4bis trottoir/fietspad). Schema gerenderd en correct (rechts verkeer, rechter richtingaanwijzer, voetganger, fietser en auto 4 gaan voor). Alleen de term \"oprit\": zie h3-2-2.",
+    "voorstel": "Uit een uitrit, garage, parking of tankstation komen is een manoeuvre. (Schematitel: \"Uitrit verlaten = manoeuvre: voorrang verlenen\")",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-4-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-5-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-5-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Ligt het fietspad verder van de rotonde, met haaientanden of een voorrangsbord bij de oversteek? Dan bepalen die tekens wie voorrang heeft.",
+    "opmerking": "Art. 76.2: haaientanden duiden alleen de plaats aan waar je zo nodig stopt \"ingevolge een verkeersbord B1\". Het bord legt de voorrangsplicht op, niet de haaientanden alleen. De zin kan doen geloven dat haaientanden op zich volstaan.",
+    "voorstel": "Ligt het fietspad verder van de rotonde en staat er bij de oversteek een bord voorrang verlenen (meestal met haaientanden)? Dan bepaalt dat bord wie voorrang heeft.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-5-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-6-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-6-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-6-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-middenberm: de overstekende auto rijdt naar links (west), maar de pijl ligt in de onderste (zuidelijke) helft van de dwarsweg (y=410, as op y=370) en de auto staat midden op de as.",
+    "opmerking": "Afbeelding gerenderd. Wie naar het westen rijdt, hoort bij rechts verkeer in de bovenste (noordelijke) helft van de dwarsweg te rijden. Nu suggereert de pijl links rijden. De rijbanen van de hoofdweg (geel naar beneden links, groen naar boven rechts) zijn wel correct.",
+    "voorstel": "In beide helften auto en pijl in de bovenste helft van de dwarsweg zetten (bv. auto op y=335 en pijl op y=335), of de pijl laten wijzen naar het oosten en de auto omdraaien.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Past je voertuig niet volledig op de middenberm, wacht er dan niet. Je zou het verkeer hinderen.",
+    "opmerking": "Volgt uit art. 7.2 (geen hinder), maar zegt niet wat je dan wel doet. Wie de berm niet kan gebruiken, moet beide rijbanen in één keer kunnen oversteken.",
+    "voorstel": "Past je voertuig niet volledig op de middenberm, wacht er dan niet: je zou het verkeer hinderen. Steek pas over als je beide rijbanen in één keer kunt oversteken.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-7-1": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Schema schema-voorrangsvoertuig-kenmerken, groen vak: \"Dringende opdracht? Dan verleen jij voorrang.\"",
+    "opmerking": "Art. 38: de plicht om de doorgang vrij te maken en voorrang te verlenen ontstaat \"zodra het speciaal geluidstoestel het naderen van een prioritair voertuig aankondigt\", dus door de sirene, niet door de opdracht. Een weggebruiker kan niet zien of een opdracht dringend is, en bij een dringende opdracht zijn de blauwe lichten verplicht maar de sirene niet (art. 37.2-37.3). Een leerling leidt hieruit af: blauw licht = dringend = voorrang verlenen. Dat is fout bij de klassieke examenvraag \"blauw zwaailicht zonder sirene\" (geen voorrangsplicht, wel niet hinderen, art. 7.2). Samen met de tip \"Ook zonder sirene\" wordt die verwarring nog groter.",
+    "voorstel": "Groen vak: \"Hoor je de sirene? Dan maak je de weg vrij en verleen je voorrang.\" En de tip: titel \"Alleen blauw licht?\", tekst \"Zonder sirene hoef je geen voorrang te verlenen. Hinder het voertuig wel nooit.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Politie, brandweer en ziekenwagen gebruiken bij een dringende opdracht blauwe knipperlichten en een sirene. (intro 3.7)",
+    "opmerking": "Art. 37.2-37.3: bij een dringende opdracht moeten de blauwe lichten aan; de sirene mag dan, maar hoeft niet. De intro doet de sirene verplicht lijken.",
+    "voorstel": "Politie, brandweer en ziekenwagen gebruiken bij een dringende opdracht blauwe knipperlichten en vaak ook een sirene. Hoor je de sirene, dan maak je meteen de weg vrij.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ },
+ "h3-7-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-7-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h3-8-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "_samenvatting": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Trams en treinen hebben voorrang op alle andere weggebruikers.",
+    "opmerking": "Te absoluut. Een bevoegde persoon en werkende verkeerslichten gaan voor (art. 6), zoals h3-4-4 zelf zegt, en ook een tram moet de doorgang vrijmaken voor een prioritair voertuig met sirene (art. 38: \"elke weggebruiker\").",
+    "voorstel": "Trams en treinen hebben voorrang, ook als ze van links komen. Alleen een bevoegde persoon of verkeerslichten kunnen dat anders regelen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Linksaf: voorrang aan tegenliggers en aan voetgangers in de straat waar je inrijdt.",
+    "opmerking": "Onvolledig ten opzichte van h3-6-1: ook fietsers en bromfietsers op een fietspad dat je kruist gaan voor (art. 12.4bis, 19.4).",
+    "voorstel": "Linksaf: voorrang aan tegenliggers, aan fietsers op een fietspad dat je kruist en aan voetgangers in de straat waar je inrijdt.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+    ]
+   }
+  ]
+ }
+}

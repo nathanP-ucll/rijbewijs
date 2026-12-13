@@ -1,0 +1,180 @@
+{
+  "h6-1-1": {
+    "status": "ok",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Een driehoekig waarschuwingsbord met een tram kondigt aan dat sporen in de rijbaan de weg kruisen. (+ schema schema-openbaar-sporen)",
+        "opmerking": "Tekst klopt (A49: kruising van een openbare weg door een of meer in de rijbaan aangelegde sporen). Het schema zet dat bord echter naast sporen die in de lengte in de rijbaan liggen, zonder kruising. Beeld en tekst sluiten zo niet goed aan. Het schema zelf toont wel correct rechts verkeer.",
+        "voorstel": "In het schema het bord A49 weglaten of verplaatsen naar een plaats waar tramsporen de weg dwars kruisen. Tekst mag blijven.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      },
+      {
+        "ernst": "klein",
+        "tekst": "Liggen de sporen buiten de rijbaan, op een eigen strook? Dan mag je er niet op rijden.",
+        "opmerking": "Klopt met art. 20.1 (elk verkeer op buiten de rijbaan aangelegde sporen is verboden). Maar een overweg oversteken mag natuurlijk wel, en op een bijzondere overrijdbare bedding met sporen mag je in de gevallen van art. 72.6 (hindernis, dwarsen op kruispunt, eigendom). Een korte nuance voorkomt verwarring met 6.3 en 6.4.",
+        "voorstel": "Liggen de sporen buiten de rijbaan, op een eigen strook? Dan mag je er niet over rijden. Oversteken mag alleen op een overweg of op een kruispunt.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-1-2": {
+    "status": "twijfel",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Ook een tram die van links komt, gaat altijd voor. (tip; idem samenvatting 'Trams en treinen hebben altijd voorrang' en paragraafintro 'heeft voorrang op iedereen')",
+        "opmerking": "Art. 12.1 geeft spoorvoertuigen voorrang, maar dat is een verkeersregel. Volgens art. 6.1 en 6.2 gaan bevelen van een bevoegd persoon en verkeerstekens (verkeerslichten) boven de verkeersregels. Op een kruispunt met lichten regelen de lichten (voor de tram de tekens van art. 62ter) wie mag rijden. 'Altijd' is dus te absoluut; een examenvraag met agent of verkeerslichten kan zo fout beantwoord worden.",
+        "voorstel": "Tip: 'Ook een tram die van links komt, gaat voor. Alleen een agent of verkeerslichten kunnen dat anders regelen.' Samenvatting: 'Trams en treinen hebben voorrang (tenzij een agent of verkeerslichten het anders regelen): maak de sporen zo snel mogelijk vrij.'",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-1-3": {
+    "status": "ok",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Komt er een tram op je af? Dan kruis je hem rechts. Links kruisen mag alleen als rechts niet kan, en zonder tegenliggers te hinderen.",
+        "opmerking": "Juridisch juist (art. 15.1 en 15.4), maar 'je kruist hem rechts' is voor een leerling dubbelzinnig: hij kan denken dat de tram rechts van hem moet voorbijrijden. Bedoeld is: jij houdt rechts, de tram rijdt links van je voorbij. Ook de reden bij links kruisen is onvolledig vergeleken met de inhaalzin (engte, stilstaand of geparkeerd voertuig of andere vaste hindernis).",
+        "voorstel": "Komt er een tram op je af? Dan hou je rechts, zodat de tram links van je voorbijrijdt. Alleen als dat niet kan, omdat het te smal is of er een voertuig of ander vast obstakel staat, mag de tram rechts van je voorbij. Je mag dan geen tegenliggers hinderen of in gevaar brengen.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-1-4": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-2-1": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-2-2": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-2-3": {
+    "status": "twijfel",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Je vertraagt en stopt als het nodig is. De bus hoeft jou dan geen voorrang te geven.",
+        "opmerking": "Art. 39 legt alleen jou de plicht op de bus de gelegenheid te geven te vertrekken (vertragen, zo nodig stoppen). De wet zegt niet dat de bus van zijn eigen plichten ontslagen is; de buschauffeur mag niemand in gevaar brengen. De tweede zin is een eigen interpretatie die niet in de wet staat en een leerling kan doen denken dat de bus 'voorrang heeft' in alle omstandigheden.",
+        "voorstel": "Je vertraagt en stopt als het nodig is, zodat de bus kan vertrekken.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-2-4": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-3-1": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-3-2": {
+    "status": "ok",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Andere voertuigen mogen er alleen op als een symbool of woord op het bord of het onderbord dat toont.",
+        "opmerking": "Te absoluut: art. 72.5.3° laat alle andere voertuigen de busstrook kort gebruiken (hindernis, afslaan vlak voor een kruispunt, dwarsen, eigendom/parkeerplaats), en de volgende alinea noemt zelf de overgangsregel van art. 85.33. Het schema op deze pagina zegt het wel juist ('Gewone auto: alleen kort').",
+        "voorstel": "Andere voertuigen mogen er alleen rijden als een symbool of woord op het bord of het onderbord dat toont. Kort gebruiken in vier gevallen mag wel (zie volgende pagina).",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-3-3": {
+    "status": "twijfel",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Wie rechts afslaat, rijdt pas vlak voor het kruispunt even op de busstrook. (schema schema-busstrook-rechtsaf)",
+        "opmerking": "Gerenderd en bekeken: de getekende route van de auto blijft op de gewone rijstrook (x=388, busstrook begint bij x=415) en dwarst de busstrook pas op het kruispunt zelf. Het schema toont dus niet wat bijschrift en tekst zeggen (even op de busstrook rijden vlak voor het kruispunt). Bovendien is de busstrook als rode strook zonder brede onderbroken witte streep getekend, terwijl h6-3-1 net leert dat je de busstrook aan die streep herkent. Rechts verkeer is wel correct.",
+        "voorstel": "Schema aanpassen: de route laat de auto de laatste meters voor het kruispunt op de busstrook rijden (bv. M388,460 L388,330 L440,300 Q440,232 500,240 ...) en de busstrook afbakenen met een brede onderbroken witte streep. Bijschrift mag blijven.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-3-4": {
+    "status": "fout",
+    "problemen": [
+      {
+        "ernst": "groot",
+        "tekst": "Op een kruispunt mag je de bedding dwarsen, maar je rijdt er niet over. (schema schema-openbaar-bedding)",
+        "opmerking": "Schema gerenderd: de blauwe auto slaat links af over de bedding en rijdt daarna in de zijstraat naar links (westwaarts) op y≈318, dus onder de middenstreep (y=300) van de zijstraat. Westwaarts rijdend is dat de linkerhelft van de weg: links verkeer. Het schema moet rechts verkeer tonen. Daarnaast is het bijschrift tegenstrijdig: 'dwarsen' is ook 'over de bedding rijden'. Bedoeld is: niet in de lengte over de bedding rijden.",
+        "voorstel": "Schema: de linksafroute laten eindigen in de bovenste helft van de zijstraat (bv. y≈275 in plaats van y≈318). Bijschrift: 'Op een kruispunt mag je de bedding dwarsen, maar je rijdt er niet in de lengte op.'",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-4-1": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-4-2": {
+    "status": "ok",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Knippert er een wit licht? Dan mag je voorbij.",
+        "opmerking": "Art. 64.3: een maanwit knipperlicht betekent dat je het signaal mag voorbijrijden. Art. 20.2 blijft gelden: dubbel voorzichtig bij elke overweg. Zonder die toevoeging kan een leerling denken dat wit = zonder meer doorrijden.",
+        "voorstel": "Knippert er een wit licht? Dan mag je voorbij, maar je blijft dubbel voorzichtig.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+        ]
+      }
+    ]
+  },
+  "h6-4-3": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-4-4": {
+    "status": "ok",
+    "problemen": []
+  },
+  "h6-5-1": {
+    "status": "twijfel",
+    "problemen": [
+      {
+        "ernst": "klein",
+        "tekst": "Volgens de nieuwe code mag je op een busstrook ook niet meer stilstaan. Dat geldt ook op plaatsen waar je de tram hindert.",
+        "opmerking": "'Ook niet meer' suggereert dat je nu met je auto wel op een busstrook mag stilstaan. Volgens de huidige wegcode mag een gewone auto de busstrook alleen in de vier gevallen van art. 72.5.3° gebruiken, en stilstaan hoort daar niet bij; een stilstaand voertuig moet bovendien op de rijbaan of berm staan (art. 23.1, de busstrook hoort niet bij de rijbaan). Een leerling kan zo een examenvraag 'mag je even op de busstrook stilstaan om iemand te laten uitstappen?' fout beantwoorden. Inhoud over de nieuwe code klopt met de FOD-pagina (stilstaanverbod toegevoegd, ook waar trams gehinderd worden). Die FOD-pagina vermeldt wel nog 1 juni 2027 als datum (verouderd); de wegcode.be-nieuwsmelding met 1 januari 2028 is de juiste bron.",
+        "voorstel": "De nieuwe code zegt uitdrukkelijk dat stilstaan op een busstrook verboden is, en ook op plaatsen waar je de tram hindert. Ook nu mag je met je auto de busstrook alleen in de vier gevallen gebruiken, en stilstaan hoort daar niet bij.",
+        "bronnen": [
+          "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+          "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg",
+          "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+        ]
+      },
+      {
+        "ernst": "klein",
+        "tekst": "Een busstrook gebruiken om af te slaan, mag dan alleen vanaf de plaats waar de streep onderbroken is.",
+        "opmerking": "Komt overeen met de FOD-pagina, maar is verwarrend: in h6-3-1 heeft de leerling net geleerd dat de streep van een busstrook altijd onderbroken is. Zonder uitleg dat de markering verandert, begrijpt hij de zin niet. Niet examenrelevant zolang de huidige code geldt.",
+        "voorstel": "Volgens de nieuwe code mag je een busstrook om af te slaan alleen oprijden op de plaats die daarvoor met een onderbroken streep is aangeduid.",
+        "bronnen": [
+          "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg"
+        ]
+      }
+    ]
+  }
+}

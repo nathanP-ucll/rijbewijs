@@ -404,12 +404,12 @@
  },
  "L1-050": {
   "status": "ok",
-  "opmerking": "Nieuwe Code van de openbare weg uitgesteld van 1/9/2026 naar 1/6/2027 (vlaanderen.be en mobilit.belgium.be nagelezen); KB 1/12/1975 wordt dan vervangen, tot dan geldt het huidige. Stelling juist; foutemotivaties duidelijk fout.",
+  "opmerking": "De KB 1975 blijft het geldende reglement tot 1 januari 2028 (wegcode.be: \"Dit reglement treedt buiten werking op 1 januari 2028\"; nieuwsbericht 9 december 2026 over het uitstel). Stelling \"Tot eind 2027 gelden de huidige snelheidsregels uit de huidige wegcode\" is dus juist, motivatie en foutemotivaties kloppen.",
   "bronnen": [
-   "https://www.vlaanderen.be/departement-mobiliteit-en-openbare-werken/inwerkingtreding-nieuwe-wegcode-uitgesteld-naar-1-juni-2027",
-   "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg"
+   "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
   ],
-  "bestand": "herverificatie-les12.json"
+  "bestand": "les2-kwetsbaar-nieuw-check.json"
  },
  "L1-M01": {
   "status": "ok",
@@ -671,12 +671,12 @@
  },
  "L1-M32": {
   "status": "ok",
-  "opmerking": "Nieuwe Code van de openbare weg: inwerkingtreding uitgesteld van 1/9/2026 naar 1/6/2027 (federaal en Vlaams besluit).",
+  "opmerking": "Nieuwsbericht wegcode.be (9 december 2026): de inwerkingtreding van de Code van de openbare weg wordt andermaal uitgesteld, nu tot 1 januari 2028; eerder gepland op 1 september 2026, daarna 1 juni 2027. De KB 1975-pagina op wegcode.be vermeldt: \"Dit reglement treedt buiten werking op 1 januari 2028\". Vraag (\"gepland\"), juist antwoord en uitleg kloppen. Kanttekening: het uitstel moet nog formeel in een wijzigingsbesluit worden vastgelegd; \"gepland\" dekt dat.",
   "bronnen": [
-   "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg",
-   "https://www.vlaanderen.be/departement-mobiliteit-en-openbare-werken/inwerkingtreding-nieuwe-wegcode-uitgesteld-naar-1-juni-2027"
+   "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
   ],
-  "bestand": "les1-b.json"
+  "bestand": "les2-kwetsbaar-nieuw-check.json"
  },
  "L2-001": {
   "status": "ok",
@@ -1183,12 +1183,12 @@
   "bestand": "les2-b.json"
  },
  "L2-058": {
-  "status": "twijfel",
-  "opmerking": "Antwoord (bussen van geregelde diensten) is juist en uniek (KB 72.5), maar de uitleg 'Anderen mogen enkel als het bord of onderbord het uitdrukkelijk toelaat' is te absoluut: (1) KB 85.33 laat schoolvervoer en taxi's tot en met 31 mei 2027 (dus nu nog) ook zonder aanduiding op de busstrook toe; (2) andere voertuigen mogen de strook kort gebruiken om een hindernis te omzeilen, vlak voor een kruispunt af te slaan, te dwarsen of een eigendom te bereiken (72.5). Voorstel: vraag 'Welk voertuig mag altijd op de busstrook rijden, zonder aanduiding op bord of onderbord?' en uitleg aanvullen met de overgangsregel en de korte uitzonderingen.",
+  "status": "ok",
+  "opmerking": "Fix is juist en lost beide eerdere opmerkingen op (les2-b: tram-optie weg; herverificatie: 'altijd' in de vraag en uitleg aangevuld). Art. 72.5.2°: naast voertuigen van geregelde diensten voor gemeenschappelijk vervoer mogen anderen er alleen met symbool/woord op F17 of onderbord; art. 72.5.3°: andere voertuigen kort in vier gevallen; art. 85.33: taxi's en schoolvervoer tot 31 mei 2027 zonder vermelding. Enige juiste optie is de lijnbus; fiets, personenauto en vrachtwagen mogen niet 'altijd'. Uitleg klopt met de wet. Enige kleine schoonheidsfout: 'Kruis aan.' in de vraag terwijl er maar één antwoord is (meerdere: false); voorstel: 'Kruis aan.' weglaten.",
   "bronnen": [
    "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
   ],
-  "bestand": "herverificatie-les12.json"
+  "bestand": "les2-openbaar-nieuw-check.json"
  },
  "L2-059": {
   "status": "ok",
@@ -4366,5 +4366,85 @@
    }
   ],
   "bestand": "laatste-les1.json"
+ },
+ "L2-KW01": {
+  "status": "ok",
+  "opmerking": "Art. 2.46 KB 1975: wie een fiets, gemotoriseerd rijwiel of tweewielige bromfiets aan de hand leidt of een kinderwagen/kruiwagen/rolstoel duwt, is gelijkgesteld met een voetganger. Art. 2.13: wie trek-, last- of rijdieren geleidt is bestuurder. Precies een juist antwoord (paard). Uitleg klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-kwetsbaar-nieuw-check.json"
+ },
+ "L2-KW02": {
+  "status": "ok",
+  "opmerking": "Art. 22undecies KB 1975: wie in een schoolstraat mag rijden (prioritaire voertuigen, vergunning) rijdt stapvoets, laat voetgangers en fietsers door, verleent hen voorrang en stopt zo nodig. De afleiders (30 km/u + niet inhalen = fietszone art. 22novies; 20 km/u + volle breedte = woonerf art. 22bis) zijn eenduidig fout. Uitleg klopt; \"voorbehouden voor voetgangers en fietsers\" is een vereenvoudiging van \"voetgangers, rijwielen en speed pedelecs\", aanvaardbaar.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-kwetsbaar-nieuw-check.json"
+ },
+ "L2-LI01": {
+  "status": "ok",
+  "opmerking": "Art. 62: een afzonderlijke groene pijl naar links bij het uitrijden van het kruispunt betekent dat het tegenliggend verkeer door een rood licht wordt tegengehouden. Antwoord B is het enige juiste; de afleiders zijn duidelijk fout. Uitleg klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-lichten-nieuw-check.json"
+ },
+ "L2-LI02": {
+  "status": "ok",
+  "opmerking": "Vraag, opties en antwoord ok volgens onafhankelijke controle (les2-lichten-nieuw-check.json); enkel de uitleg is vervangen door de letterlijke formulering die de controleur voorstelde.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "_handmatig.json"
+ },
+ "L2-LI03": {
+  "status": "ok",
+  "opmerking": "Art. 6.3: werken de verkeerslichten, dan gelden de voorrangsborden op dezelfde weg niet (behalve bij oranje knipperlicht, lichten boven de rijstroken en B22/B23). Antwoord A is het enige juiste; uitleg klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-lichten-nieuw-check.json"
+ },
+ "L2-LI04": {
+  "status": "ok",
+  "opmerking": "Art. 2.46: wie een fiets aan de hand leidt, wordt gelijkgesteld met een voetganger; art. 42.4.2: waar voetgangerslichten zijn, volgen voetgangers die. Antwoord B is het enige juiste; uitleg klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-lichten-nieuw-check.json"
+ },
+ "L2-OV01": {
+  "status": "ok",
+  "opmerking": "Art. 16.9 KB 1975: een spoorvoertuig dat de rijbaan volgt haal je rechts in, ook als het stilstaat om reizigers te laten in- of uitstappen; links alleen bij engte/vaste hindernis zonder tegenliggers te hinderen, of op eenrichtingsverkeer als het verkeer dat rechtvaardigt. Eén verdedigbaar antwoord (Rechts). Uitleg juist en vult aan met art. 40.3.2 (stoppen bij halte zonder vluchtheuvel). Antwoord wordt niet weggegeven.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-openbaar-nieuw-check.json"
+ },
+ "L2-OV02": {
+  "status": "ok",
+  "opmerking": "Art. 85.33 KB 1975: schoolvervoer en taxi's mogen de busstroken gebruiken tot 31 mei 2027, ook zonder bord of woord TAXI (art. 72.5.2° a en b). Eén juist antwoord; '31 december 2027' is een goede afleider. Let op: vraag is tijdgebonden en moet na 31 mei 2027 worden aangepast of geschrapt. Kleine nuance: 'tot 31 mei 2027' in de wet laat in het midden of die dag inbegrepen is; de optie neemt de wettekst letterlijk over, dus correct.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-openbaar-nieuw-check.json"
+ },
+ "L2-VR01": {
+  "status": "ok",
+  "opmerking": "Juist antwoord (optie 0) is letterlijk art. 12.5 KB 1975. De drie afleiders zijn duidelijk fout (even stoppen, eerst aankomen en de richtingaanwijzer geven geen recht om door te rijden). Eén verdedigbaar antwoord; de uitleg klopt. Kleine opmerking: het juiste antwoord is veruit de langste optie en dus raadbaar; eventueel de afleiders iets langer maken (bv. \"Zodra je even gestopt bent aan de rand van het kruispunt\").",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-voorrang-nieuw-check.json"
+ },
+ "L2-VR02": {
+  "status": "ok",
+  "opmerking": "Juist antwoord (het verkeerslicht) volgt uit art. 6.3 eerste lid: als verkeerslichten werken, gelden de voorrangsborden op dezelfde weg niet. De uitleg vermeldt terecht de uitzondering voor het oranjegeel knipperlicht (art. 6.3 tweede lid). Afleiders zijn duidelijk fout. Eén verdedigbaar antwoord, niet weggegeven.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "les2-voorrang-nieuw-check.json"
  }
 }

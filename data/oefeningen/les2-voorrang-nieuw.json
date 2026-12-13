@@ -1,0 +1,58 @@
+[
+ {
+  "les": 2,
+  "onderwerp": "T11",
+  "theorieblok": "voorrang-van-rechts",
+  "type": "meerkeuze",
+  "vraag": "Je moet voorrang verlenen op een kruispunt. Wanneer mag je verder rijden?",
+  "opties": [
+   "Als het kan zonder gevaar, gelet op de plaats, de snelheid en de afstand van de anderen",
+   "Zodra je even gestopt bent aan de rand van het kruispunt, ook als er nog verkeer nadert",
+   "Als jij als eerste aan het kruispunt aankwam, ongeacht waar de anderen vandaan komen",
+   "Zodra je je richtingaanwijzer aanzet, want dan weten de anderen wat je gaat doen"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Wie voorrang moet verlenen, rijdt pas verder als dat kan zonder gevaar voor een ongeval. Je let op de plaats, de snelheid en de afstand van de andere weggebruikers.",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true,
+  "id": "L2-VR01"
+ },
+ {
+  "les": 2,
+  "onderwerp": "T11",
+  "theorieblok": "voorrang-rangorde",
+  "type": "meerkeuze",
+  "vraag": "Op dezelfde weg staan een werkend verkeerslicht en een bord voorrang verlenen. Wat volg je?",
+  "opties": [
+   "Het verkeerslicht",
+   "Het bord voorrang verlenen",
+   "Voorrang van rechts",
+   "Wat jou het snelst vooruit helpt"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Werkende verkeerslichten gaan voor de voorrangsborden op dezelfde weg. Knippert het licht oranje, dan geldt het voorrangsbord wel.",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true,
+  "id": "L2-VR02"
+ }
+]

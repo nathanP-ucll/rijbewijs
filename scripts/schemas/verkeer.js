@@ -66,15 +66,18 @@ function overweg(s, hoek) {
 
 (function () {
   const s = new Svg('schema-busstrook-rechtsaf', 'Busstrook: rechtsaf slaan vlak voor het kruispunt',
-    'Een straat met rechts een busstrook (bruinrood) en een zijstraat naar rechts. Een auto op de gewone rijstrook slaat rechts af en rijdt daarvoor vlak voor het kruispunt even op de busstrook; verder terug op de busstrook rijden mag niet. Het bord busstrook duidt de busstrook aan.',
+    'Een straat met rechts een busstrook (bruinrood), afgebakend met een brede onderbroken witte streep, en een zijstraat naar rechts, rechts rijdend verkeer. Een auto op de gewone rijstrook slaat rechts af: pas de laatste meters voor het kruispunt rijdt hij even op de busstrook en daarna de zijstraat in, op de rechterhelft van die zijstraat. Verder terug op de busstrook rijden mag niet. Het bord busstrook duidt de busstrook aan.',
     {});
   s.rect(250, 0, 220, 600, C.road); s.rect(470, 190, 330, 80, C.road);
   s.line(360, 0, 360, 600, '#fff', 3, 'stroke-dasharray="16 14"');
   s.rect(415, 270, 55, 330, '#a65e4a'); s.rect(415, 0, 55, 190, '#a65e4a');
-  s.add('<text x="442" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" transform="rotate(-90 442 340)">BUS</text>');
-  s.add('<text x="442" y="470" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" transform="rotate(-90 442 470)">BUS</text>');
+  // brede onderbroken witte streep tussen rijstrook en busstrook
+  s.add('<line x1="415" y1="0" x2="415" y2="190" stroke="#fff" stroke-width="10" stroke-dasharray="30 20"/>');
+  s.add('<line x1="415" y1="270" x2="415" y2="600" stroke="#fff" stroke-width="10" stroke-dasharray="30 20"/>');
+  s.add('<text x="442" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" transform="rotate(-90 442 420)">BUS</text>');
+  s.add('<text x="442" y="540" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" transform="rotate(-90 442 540)">BUS</text>');
   s.car(388, 520, 0, 'blauw', null, { blink: 'R' });
-  s.route('M388,460 L388,340 Q388,238 470,232 L640,232', CAR.blauw);
+  s.route('M388,460 L388,365 Q388,340 442,322 L442,305 Q442,250 492,250 L640,250', CAR.blauw);
   s.sign('F17', 530, 540, 80);
   s.label(150, 330, 'Zolang de strook niet\nnodig is: op de gewone\nrijstrook blijven', { size: 17, bg: '#fff' });
   s.label(620, 400, 'Enkel vlak voor het kruispunt\nmag je de busstrook op\nom rechts af te slaan', { size: 17, bg: '#fff' });

@@ -1,0 +1,56 @@
+[
+  {
+    "les": 2,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Een tram rijdt in de rijbaan en stopt aan een halte om reizigers te laten in- en uitstappen. Langs welke kant haal je hem in?",
+    "opties": [
+      "Rechts",
+      "Links",
+      "Langs de kant met de meeste plaats",
+      "Een stilstaande tram mag je nooit inhalen"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een tram in de rijbaan haal je rechts in, ook als hij stilstaat om reizigers te laten in- of uitstappen. Links mag alleen als rechts niet kan, bijvoorbeeld omdat het te smal is of er een vast obstakel staat, en als je tegenliggers niet hindert. Op een weg met eenrichtingsverkeer mag het ook links als het verkeer dat nodig maakt. Is er aan de halte geen vluchtheuvel, dan stop je voor de reizigers aan jouw kant.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-OV01"
+  },
+  {
+    "les": 2,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-nieuwe-wegcode",
+    "type": "meerkeuze",
+    "vraag": "Tot wanneer mag een taxi volgens de huidige wegcode op de busstrook rijden, ook als het woord TAXI niet op het bord of onderbord staat?",
+    "opties": [
+      "Tot 31 mei 2027",
+      "Tot 31 december 2027",
+      "Altijd, een taxi mag overal op de busstrook",
+      "Nooit, een taxi heeft altijd het woord TAXI op het bord nodig"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Door een overgangsregel in de huidige wegcode mogen taxi's en schoolvervoer tot 31 mei 2027 op de busstrook, ook zonder vermelding op het bord. Daarna mogen ze er alleen op als het bord of het onderbord dat toont.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true,
+    "id": "L2-OV02"
+  }
+]

@@ -1,0 +1,91 @@
+[
+ {
+  "naam": "schema-bus-halte",
+  "bestand": "img/schemas/schema-bus-halte.svg",
+  "titel": "Een bus vertrekt uit zijn halte binnen de bebouwde kom",
+  "beschrijving": "Bovenaanzicht van een straat binnen de bebouwde kom, rechts rijdend verkeer. Een lijnbus staat aan de halte langs het trottoir rechts en zet zijn linkse richtingaanwijzer aan om te vertrekken. Een auto die in dezelfde richting rijdt, komt van achteren, vertraagt (remlichten aan) en laat de bus vertrekken.",
+  "borden": [],
+  "theorieblok": "openbaar-bushalte-vertrek",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-2027",
+  "bestand": "img/schemas/schema-openbaar-2027.svg",
+  "titel": "Busstrook en nieuwe wegcode: wat verandert er?",
+  "beschrijving": "Een tijdlijn met drie momenten. Nu: de huidige wegcode geldt; taxi en schoolvervoer mogen de busstrook ook zonder vermelding op het bord gebruiken. 31 mei 2027: laatste dag van die overgangsregel; daarna enkel met vermelding op het bord. 1 januari 2028: geplande datum waarop de nieuwe Code van de openbare weg de huidige wegcode vervangt.",
+  "borden": [
+   "Busstrook"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-bedding",
+  "bestand": "img/schemas/schema-openbaar-bedding.svg",
+  "titel": "Bijzondere overrijdbare bedding: dwarsen op een kruispunt mag, er in de lengte op rijden niet",
+  "beschrijving": "Bovenaanzicht van een brede weg met in het midden een bijzondere overrijdbare bedding voor tram en bus, afgebakend met brede doorlopende witte strepen, rechts rijdend verkeer. Op de bedding rijdt een tram. Een blauwe auto rijdt naar boven op de rechterrijbaan, slaat op het kruispunt links af, dwarst de bedding en rijdt de zijstraat in op de rechterhelft van die zijstraat (groen vinkje). Een rode auto rijdt in de lengte op de bedding zelf (rood kruis).",
+  "borden": [
+   "Bijzondere overrijdbare bedding"
+  ],
+  "theorieblok": "openbaar-bob",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-busstrook-wie",
+  "bestand": "img/schemas/schema-openbaar-busstrook-wie.svg",
+  "titel": "Wie mag op de busstrook?",
+  "beschrijving": "Links een weg met een gewone rijstrook en rechts een busstrook, afgebakend met een brede onderbroken witte streep, rechts rijdend verkeer. Een lijnbus rijdt op de busstrook, een personenauto op de gewone rijstrook. Rechts een overzicht volgens de huidige wegcode: de lijnbus van het openbaar vervoer mag altijd; taxi en schoolvervoer mogen nu ook zonder aanduiding, tot 31 mei 2027; fiets, bromfiets en motorfiets enkel als het bord of onderbord het toont; een gewone auto mag er enkel kort op in enkele gevallen.",
+  "borden": [],
+  "theorieblok": "openbaar-busstrook",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002",
+   "OPEN-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-halte-parkeren",
+  "bestand": "img/schemas/schema-openbaar-halte-parkeren.svg",
+  "titel": "Bij een halte: niet parkeren tot 15 meter van het haltebord",
+  "beschrijving": "Bovenaanzicht van een straat, rechts rijdend verkeer. Langs het trottoir onderaan staat een haltebord met een bus die aan de halte stopt. Aan beide kanten van het haltebord is een rode zone van minder dan 15 meter getekend waar parkeren verboden is. Een geparkeerde auto in die zone staat fout (rood kruis), een geparkeerde auto verder weg staat goed (groen vinkje).",
+  "borden": [],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-overweg-pech",
+  "bestand": "img/schemas/schema-openbaar-overweg-pech.svg",
+  "titel": "Pech op een overweg: eerst weg van de sporen, dan 1711 bellen",
+  "beschrijving": "Bovenaanzicht van een overweg, rechts rijdend verkeer. Een auto staat met pech stil op de sporen, met de alarmlichten aan. De slagbomen staan telkens rechts van de weg voor wie de overweg nadert. Drie stappen: 1 uitstappen, 2 weg van de sporen tot achter de slagbomen, 3 het gratis noodnummer 1711 bellen en de gegevens van de overweg doorgeven.",
+  "borden": [
+   "Overweg voor enkel spoor"
+  ],
+  "theorieblok": "openbaar-overweg-pech",
+  "bronnen": [
+   "OPEN-003"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-openbaar-sporen",
+  "bestand": "img/schemas/schema-openbaar-sporen.svg",
+  "titel": "Tramsporen: in de rijbaan of buiten de rijbaan",
+  "beschrijving": "Twee bovenaanzichten naast elkaar, rechts rijdend verkeer. Links: een weg waar de tramsporen in de rijbaan liggen. De tram rijdt mee in de rechterrijstrook en een auto rijdt erachter. Rechts: de tram rijdt op een eigen spoor naast de weg, gescheiden door een groene strook. Een auto op dat spoor is fout (rood kruis); de auto op de weg is goed.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "uitleg"
+ }
+]
