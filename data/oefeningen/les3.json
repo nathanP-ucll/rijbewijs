@@ -24,7 +24,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-002",
@@ -184,7 +184,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-008",
@@ -210,7 +210,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-009",
@@ -294,7 +294,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-012",
@@ -381,7 +381,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-014",
@@ -403,7 +403,7 @@
    },
    {
     "links": "Bord 3",
-    "rechts": "Inhaalverbod voor vrachtwagens van meer dan 3,5 ton",
+    "rechts": "Inhaalverbod voor vrachtwagens van meer dan 3,5 ton: zij halen geen voertuig met meer dan twee wielen links in",
     "linksAfb": "C39"
    },
    {
@@ -412,7 +412,7 @@
     "linksAfb": "C41"
    }
   ],
-  "uitleg": "Elk inhaalverbod geldt tot en met het volgende kruispunt, of tot het bord dat het opheft.",
+  "uitleg": "Elk inhaalverbod geldt tot en met het volgende kruispunt, of tot het bord dat het opheft. Het bord met de rode vrachtwagen geldt alleen voor bestuurders van vrachtwagens van meer dan 3,5 ton. Jij mag met je auto dan wel inhalen.",
   "bronnen": [
    "PLAA-001",
    "PLAA-003",
@@ -421,7 +421,7 @@
   "moeilijkheid": 3,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false,
+  "eindtest": true,
   "gewijzigd": true
  },
  {
@@ -473,7 +473,7 @@
       "opties": [
        "Links",
        "Rechts",
-       "Geen sein"
+       "Geen sein nodig"
       ]
      }
     ]
@@ -486,7 +486,7 @@
       "opties": [
        "Links",
        "Rechts",
-       "Geen sein"
+       "Geen sein nodig"
       ]
      }
     ]
@@ -495,11 +495,11 @@
     "label": "Een rotonde oprijden",
     "cellen": [
      {
-      "correct": "Geen sein",
+      "correct": "Geen sein nodig",
       "opties": [
        "Links",
        "Rechts",
-       "Geen sein"
+       "Geen sein nodig"
       ]
      }
     ]
@@ -512,13 +512,13 @@
       "opties": [
        "Links",
        "Rechts",
-       "Geen sein"
+       "Geen sein nodig"
       ]
      }
     ]
    }
   ],
-  "uitleg": "Bij het oprijden van een rotonde sein je niet. Bij het verlaten sein je rechts.",
+  "uitleg": "Bij het oprijden van een rotonde is een sein niet verplicht. Bij het verlaten sein je rechts.",
   "bronnen": [
    "PLAA-001"
   ],
@@ -533,7 +533,7 @@
   "onderwerp": "T25",
   "theorieblok": "richtingaanwijzers-gebruik",
   "type": "meerkeuze",
-  "vraag": "Wanneer geef je een richtingsaanduiding bij een rotonde?",
+  "vraag": "Wanneer moet je bij een rotonde je richtingaanwijzer gebruiken?",
   "opties": [
    "Bij het verlaten van de rotonde",
    "Bij het oprijden van de rotonde",
@@ -544,14 +544,14 @@
    0
   ],
   "meerdere": false,
-  "uitleg": "Bij het oprijden geef je geen sein, bij het verlaten wel.",
+  "uitleg": "Bij het oprijden is een sein niet verplicht. Bij het verlaten moet je rechts seinen.",
   "bronnen": [
    "PLAA-001"
   ],
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-018",
@@ -607,7 +607,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-020",
@@ -660,7 +660,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true,
+  "eindtest": false,
   "gewijzigd": true
  },
  {
@@ -691,7 +691,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false
+  "eindtest": true
  },
  {
   "id": "L3-023",
@@ -915,7 +915,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-031",
@@ -958,7 +958,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false,
+  "eindtest": true,
   "gewijzigd": true
  },
  {
@@ -985,7 +985,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-033",
@@ -1011,7 +1011,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-034",
@@ -1078,7 +1078,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": false
+  "eindtest": true
  },
  {
   "id": "L3-036",
@@ -1129,7 +1129,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-038",
@@ -1198,7 +1198,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false
+  "eindtest": true
  },
  {
   "id": "L3-039",
@@ -1228,7 +1228,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false,
+  "eindtest": true,
   "gewijzigd": true
  },
  {
@@ -1255,7 +1255,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-041",
@@ -1349,7 +1349,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-044",
@@ -1375,7 +1375,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-045",
@@ -1402,7 +1402,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-046",
@@ -1432,7 +1432,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": false,
+  "eindtest": true,
   "gewijzigd": true
  },
  {
@@ -1461,7 +1461,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-048",
@@ -1489,7 +1489,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-049",
@@ -1579,7 +1579,7 @@
   "moeilijkheid": 1,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L3-M01",

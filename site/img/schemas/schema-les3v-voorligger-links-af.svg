@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">De voorligger slaat links af</title>
+<desc id="d">Bovenaanzicht van een weg met twee rijrichtingen en een onderbroken middenlijn. Links komt een zijstraat uit. Een rode auto heeft zijn linker richtingaanwijzer aan en staat vlak rechts naast de middenlijn, klaar om de zijstraat in te rijden. Daarachter rijdt een blauwe auto. Naast de rode auto zijn twee plaatsen aangeduid: plaats A links van de rode auto, over de middenlijn, en plaats B rechts van de rode auto, op de rechterhelft van de rijbaan.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#86b96b" />
+<rect x="0" y="0" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="60" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="120" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="180" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="240" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="300" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="360" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="420" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="480" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="0" y="540" width="800" height="30" fill="#74a85a" opacity=".3"/>
+<rect x="280" y="0" width="260" height="600" fill="#4a4f57" />
+<rect x="0" y="120" width="280" height="110" fill="#4a4f57" />
+<rect x="286" y="0" width="4" height="120" fill="#fff" />
+<rect x="286" y="230" width="4" height="370" fill="#fff" />
+<rect x="530" y="0" width="4" height="600" fill="#fff" />
+<rect x="397.5" y="78" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="18" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="558" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="498" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="438" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="378" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="318" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="258" width="5" height="34" fill="#fff" />
+<rect x="397.5" y="230" width="5" height="2" fill="#fff" />
+<rect x="8" y="172.5" width="34" height="5" fill="#fff" />
+<rect x="68" y="172.5" width="34" height="5" fill="#fff" />
+<rect x="128" y="172.5" width="34" height="5" fill="#fff" />
+<rect x="188" y="172.5" width="34" height="5" fill="#fff" />
+<rect x="248" y="172.5" width="26" height="5" fill="#fff" />
+<rect x="43" y="24" width="110" height="70" fill="#1c2230" opacity=".14"/>
+<rect x="40" y="20" width="110" height="70" fill="#c8553d" stroke="#7a2e1f" stroke-width="2"/>
+<rect x="40" y="20" width="110" height="35" fill="#00000022" />
+<line x1="40" y1="55" x2="150" y2="55" stroke="#7a2e1f" stroke-width="2" />
+<rect x="63" y="274" width="120" height="80" fill="#1c2230" opacity=".14"/>
+<rect x="60" y="270" width="120" height="80" fill="#b5643f" stroke="#7a2e1f" stroke-width="2"/>
+<rect x="60" y="270" width="120" height="40" fill="#00000022" />
+<line x1="60" y1="310" x2="180" y2="310" stroke="#7a2e1f" stroke-width="2" />
+<rect x="603" y="64" width="120" height="90" fill="#1c2230" opacity=".14"/>
+<rect x="600" y="60" width="120" height="90" fill="#a8553a" stroke="#7a2e1f" stroke-width="2"/>
+<rect x="600" y="60" width="120" height="45" fill="#00000022" />
+<line x1="600" y1="105" x2="720" y2="105" stroke="#7a2e1f" stroke-width="2" />
+<circle cx="622" cy="303" r="20" fill="#1c2230" opacity=".12"/>
+<circle cx="620" cy="300" r="20" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
+<circle cx="615" cy="295" r="10" fill="#58ad62" />
+<circle cx="682" cy="473" r="18" fill="#1c2230" opacity=".12"/>
+<circle cx="680" cy="470" r="18" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
+<circle cx="675.5" cy="465.5" r="9" fill="#58ad62" />
+<circle cx="202" cy="453" r="18" fill="#1c2230" opacity=".12"/>
+<circle cx="200" cy="450" r="18" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
+<circle cx="195.5" cy="445.5" r="9" fill="#58ad62" />
+<g transform="translate(422 330) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><circle cx="-15" cy="-27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/><circle cx="-15" cy="27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/></g>
+<g transform="translate(462 520) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<rect x="328" y="290" width="62" height="84" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="328" y="290" width="62" height="84" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="359" cy="332" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="359" y="338.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="359" dy="0">A</tspan></text>
+<rect x="456" y="290" width="62" height="84" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="456" y="290" width="62" height="84" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="487" cy="332" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="487" y="338.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="487" dy="0">B</tspan></text>
+</svg>

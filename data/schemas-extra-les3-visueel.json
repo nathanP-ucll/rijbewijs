@@ -1,0 +1,325 @@
+[
+ {
+  "naam": "schema-les3v-afrit-gemist",
+  "bestand": "img/schemas/schema-les3v-afrit-gemist.svg",
+  "titel": "De afrit gemist",
+  "beschrijving": "Bovenaanzicht van een autosnelweg. Rechts rijdt het verkeer naar boven op twee rijstroken met een pechstrook; links, achter een middenberm, rijdt het verkeer naar beneden. Onderaan rechts draait een afrit weg naar rechts. Een blauwe auto rijdt op de rechtse rijstrook al voorbij die afrit. Drie gestippelde routes vertrekken bij de auto. Route A gaat achteruit over de pechstrook terug naar de afrit. Route B gaat rechtdoor verder op de autosnelweg. Route C gaat naar links door een opening in de middenberm naar de andere rijbaan.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les3v-gevarendriehoek",
+  "bestand": "img/schemas/schema-les3v-gevarendriehoek.svg",
+  "titel": "Pech op de autosnelweg: de gevarendriehoek",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken naar boven, rechts een pechstrook en een vangrail; niet op schaal. Bovenaan staat een rode auto met pech op de pechstrook, met alle richtingaanwijzers aan. Twee mensen met een fluohesje staan achter de vangrail. Achter de auto zijn op de pechstrook drie plaatsen aangeduid: plaats A op 10 meter, plaats B op 30 meter en plaats C op 100 meter achter de auto.",
+  "borden": [],
+  "theorieblok": "snelweg-pech",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-001"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 51.25,
+    "y": 20.33,
+    "w": 9.5,
+    "h": 12.67
+   },
+   {
+    "id": "B",
+    "x": 51.25,
+    "y": 42,
+    "w": 9.5,
+    "h": 12.67
+   },
+   {
+    "id": "C",
+    "x": 51.25,
+    "y": 77,
+    "w": 9.5,
+    "h": 12.67
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-inhalen-drie-situaties",
+  "bestand": "img/schemas/schema-les3v-inhalen-drie-situaties.svg",
+  "titel": "Mag de blauwe auto hier inhalen?",
+  "beschrijving": "Drie bovenaanzichten naast elkaar, zonder verkeersborden. Telkens rijdt een blauwe auto met de linker richtingaanwijzer aan achter een vrachtwagen, op de rechterhelft van een weg met twee rijrichtingen. Situatie A: de vrachtwagen rijdt vlak voor een kruispunt van twee gewone straten zonder borden, verkeerslichten of haaientanden. Situatie B: een lange rechte weg met een onderbroken middenlijn door open velden. Situatie C: de weg maakt verderop een scherpe bocht naar links tussen dichte bomen, en de middenlijn is daar een doorlopende streep.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les3v-kruisen-hindernis",
+  "bestand": "img/schemas/schema-les3v-kruisen-hindernis.svg",
+  "titel": "Een hindernis op de weg: wie wacht?",
+  "beschrijving": "Bovenaanzicht van een weg met twee rijrichtingen buiten de bebouwde kom, met een onderbroken middenlijn. Op de rechterhelft van de rijbaan, gezien vanuit auto 1, staat een rood-witte werfafsluiting met kegels die bijna die hele helft afsluit. Auto 1 rijdt van onder naar boven naar de werfafsluiting toe. Auto 2 komt van boven op zijn eigen helft, die vrij is. De weg is te smal om tegelijk naast de werfafsluiting voorbij te rijden.",
+  "borden": [],
+  "theorieblok": "kruisen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (hindernis op zijn helft)",
+    "x": 56.88,
+    "y": 80
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (tegenligger)",
+    "x": 43.13,
+    "y": 20
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-links-afslaan-plaats",
+  "bestand": "img/schemas/schema-les3v-links-afslaan-plaats.svg",
+  "titel": "Links afslaan: waar stel je je op?",
+  "beschrijving": "Bovenaanzicht van een weg met twee rijrichtingen en een onderbroken middenlijn. Links komt een zijstraat uit. Onderaan rijdt een blauwe auto naar boven met de linker richtingaanwijzer aan. Bovenaan komt een rode tegenligger naar beneden. Vlak voor de zijstraat zijn drie plaatsen aangeduid: plaats A tegen de rechterrand, plaats B rechts naast de middenlijn en plaats C links van de middenlijn.",
+  "borden": [],
+  "theorieblok": "richting-wijzigen-afslaan",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 59.5,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33
+   },
+   {
+    "id": "B",
+    "x": 50.75,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33
+   },
+   {
+    "id": "C",
+    "x": 42.75,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-parkeren-middenstreep",
+  "bestand": "img/schemas/schema-les3v-parkeren-middenstreep.svg",
+  "titel": "Een straat met een middenstreep",
+  "beschrijving": "Bovenaanzicht van een straat in de bebouwde kom met huizen en trottoirs aan beide kanten. De rijbaan heeft verkeer in twee richtingen en een witte onderbroken streep in het midden. Er staan geen verkeersborden en er zijn geen parkeervakken of berm. Een blauwe auto rijdt rechts, van links naar rechts.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les3v-reddingsstrook-drie",
+  "bestand": "img/schemas/schema-les3v-reddingsstrook-drie.svg",
+  "titel": "File op drie rijstroken",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met drie rijstroken naar boven, links een middenberm met vangrail en rechts een pechstrook met vangrail. Er staat file: op elke rijstrook staat een rij auto’s met remlichten aan, telkens in het midden van de rijstrook. Drie plaatsen zijn aangeduid: A tussen de linkse en de middelste rijstrook, B tussen de middelste en de rechtse rijstrook, en C op de pechstrook.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 33.5,
+    "y": 9.33,
+    "w": 5.5,
+    "h": 87.33
+   },
+   {
+    "id": "B",
+    "x": 48.5,
+    "y": 9.33,
+    "w": 5.5,
+    "h": 87.33
+   },
+   {
+    "id": "C",
+    "x": 67.25,
+    "y": 9.33,
+    "w": 8.75,
+    "h": 87.33
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-reddingsstrook-twee",
+  "bestand": "img/schemas/schema-les3v-reddingsstrook-twee.svg",
+  "titel": "File op twee rijstroken: welke tekening klopt?",
+  "beschrijving": "Vier bovenaanzichten naast elkaar van dezelfde weg met twee rijstroken naar boven en rechts een pechstrook. Op elke tekening staat file: twee rijen van drie auto’s. Tekening A: de linkse rij rijdt in het midden van de linkse rijstrook, de rechtse rij rijdt op de pechstrook. Tekening B: beide rijen rijden in het midden van hun rijstrook. Tekening C: de linkse rij rijdt uiterst links, de rechtse rij uiterst rechts op de rechtse rijstrook. Tekening D: beide rijen rijden uiterst rechts op hun rijstrook, zodat links langs de rand ruimte vrijkomt.",
+  "borden": [],
+  "theorieblok": "plaats-reddingsstrook-file",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les3v-ritsen-twee-versperd",
+  "bestand": "img/schemas/schema-les3v-ritsen-twee-versperd.svg",
+  "titel": "Twee rijstroken versperd: wie voegt eerst in?",
+  "beschrijving": "Bovenaanzicht van een weg met drie rijstroken naar boven. Bovenaan zijn de linkse en de rechtse rijstrook versperd door rood-witte werfafsluitingen met kegels; alleen de middelste rijstrook loopt door. Het verkeer staat bijna stil. Auto 1 staat op de linkse rijstrook vlak voor de versperring, auto 2 op de rechtse rijstrook vlak voor de versperring. Auto 3 staat op de middelste rijstrook, net achter de plaats waar de rijstroken samenkomen. Achter hen staan nog meer auto’s.",
+  "borden": [],
+  "theorieblok": "ritsen",
+  "bronnen": [
+   "PLAA-001",
+   "PLAA-004"
+  ],
+  "type": "oefening",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (linkse rijstrook)",
+    "x": 35,
+    "y": 44.67
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (rechtse rijstrook)",
+    "x": 65,
+    "y": 44.67
+   },
+   {
+    "nr": 3,
+    "label": "auto 3 (middelste rijstrook)",
+    "x": 50,
+    "y": 55
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-snelweg-drie-rijstroken",
+  "bestand": "img/schemas/schema-les3v-snelweg-drie-rijstroken.svg",
+  "titel": "Autosnelweg met drie rijstroken",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met drie rijstroken naar boven, links een middenberm en rechts een pechstrook. Er staan geen borden of pijlen. Voertuig 1, een personenauto, rijdt op de linkse rijstrook en haalt een grijze auto op de middelste rijstrook in. Voertuig 2, een autocar (touringbus), rijdt op de linkse rijstrook. Voertuig 3, een vrachtwagen, rijdt op de rechtse rijstrook. Voertuig 4, een personenauto, rijdt op de middelste rijstrook en haalt de vrachtwagen in.",
+  "borden": [],
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "personenauto (linkse rijstrook)",
+    "x": 30,
+    "y": 18.33
+   },
+   {
+    "nr": 2,
+    "label": "autocar (touringbus) (linkse rijstrook)",
+    "x": 30,
+    "y": 55
+   },
+   {
+    "nr": 3,
+    "label": "vrachtwagen (rechtse rijstrook)",
+    "x": 60,
+    "y": 80
+   },
+   {
+    "nr": 4,
+    "label": "personenauto (middelste rijstrook)",
+    "x": 45,
+    "y": 76.67
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-stilstaan-plaatsen",
+  "bestand": "img/schemas/schema-les3v-stilstaan-plaatsen.svg",
+  "titel": "Even stoppen om iemand te laten uitstappen",
+  "beschrijving": "Bovenaanzicht van een straat in de bebouwde kom met trottoirs, niet op schaal. Het verkeer onderaan rijdt van links naar rechts. Onderaan komt een zijstraat uit en rechts ligt een zebrapad. Op een deel van de rand onderaan staat een gele onderbroken streep. Langs de rand onderaan zijn vier plaatsen aangeduid, van links naar rechts: plaats 1 ligt 3 meter voor de rand van de zijstraat, plaats 2 langs de gele onderbroken streep, ruim 10 meter van de zijstraat, plaats 3 midden in de straat, ver van de zijstraat en van het zebrapad, en plaats 4 ligt 3 meter voor het zebrapad.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "1",
+    "x": 3,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33
+   },
+   {
+    "id": "2",
+    "x": 40,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33
+   },
+   {
+    "id": "3",
+    "x": 63.13,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33
+   },
+   {
+    "id": "4",
+    "x": 76.13,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33
+   }
+  ]
+ },
+ {
+  "naam": "schema-les3v-voorligger-links-af",
+  "bestand": "img/schemas/schema-les3v-voorligger-links-af.svg",
+  "titel": "De voorligger slaat links af",
+  "beschrijving": "Bovenaanzicht van een weg met twee rijrichtingen en een onderbroken middenlijn. Links komt een zijstraat uit. Een rode auto heeft zijn linker richtingaanwijzer aan en staat vlak rechts naast de middenlijn, klaar om de zijstraat in te rijden. Daarachter rijdt een blauwe auto. Naast de rode auto zijn twee plaatsen aangeduid: plaats A links van de rode auto, over de middenlijn, en plaats B rechts van de rode auto, op de rechterhelft van de rijbaan.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 41,
+    "y": 48.33,
+    "w": 7.75,
+    "h": 14
+   },
+   {
+    "id": "B",
+    "x": 57,
+    "y": 48.33,
+    "w": 7.75,
+    "h": 14
+   }
+  ]
+ }
+]

@@ -1,0 +1,77 @@
+{
+  "L3-V01": {
+    "status": "ok",
+    "opmerking": "Art. 15.2, tweede lid KB 1/12/1975: de bestuurder waarvan het doorrijden belemmerd wordt door een hindernis moet vertragen en zo nodig stoppen om de tegenliggers door te laten. Tekening (gerenderd): rechts verkeer, werfafsluiting op de rechterhelft van auto 1, auto 2 op zijn eigen vrije helft; markers staan op de juiste auto's. Eén verdedigbaar antwoord (auto 1).",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V02": {
+    "status": "ok",
+    "opmerking": "Art. 16.3: inhalen gebeurt rechts wanneer de voorligger te kennen heeft gegeven links af te slaan en zich naar links begeven heeft (verplichting, geen keuze). Art. 17.2, 2° (kruispunt) geldt enkel voor links inhalen. Tekening: rode auto met linker knipperlicht net rechts van de middenlijn; zone A volledig op de helft van de tegenliggers, zone B rechts van de rode auto op de eigen helft. Juist.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V03": {
+    "status": "ok",
+    "opmerking": "A: art. 17.2, 2° a) links inhalen van een voertuig met meer dan twee wielen verboden op kruispunten met voorrang van rechts (geen borden = voorrang van rechts). B: rechte weg, onderbroken middenlijn, geen verbod. C: art. 17.1/17.2, 3° (bocht, onvoldoende zicht) en art. 72.2 (doorlopende streep over de hele bocht getekend). Enkel B is juist. Kleine verfijning uitleg (niet verplicht): 'daar haal je geen voertuig met meer dan twee wielen links in' (wet zegt ook: gespan en tweewielig motorvoertuig).",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V04": {
+    "status": "ok",
+    "opmerking": "Art. 19.3, 2° a): op een rijbaan met tweerichtingsverkeer zich naar links begeven zonder de tegenliggers te hinderen = op de eigen helft tegen de as. Zone B ligt rechts naast de middenlijn, C volledig op de helft van de tegenligger (rode auto komt aan), A tegen de rechterrand. Eén juist antwoord.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V05": {
+    "status": "ok",
+    "opmerking": "Art. 9.8, 1°: bij twee rijstroken links uiterst links, rechts uiterst rechts. FOD-FAQ: verplicht zodra er file ontstaat, ook zonder naderend prioritair voertuig, op alle wegen met minstens twee rijstroken; pechstrook niet gebruiken. Tekening C klopt (rijen raken de randstrepen, gat in het midden). Visuele kanttekening (optioneel): het verschil B/C/D is klein (auto's 32 px breed in rijstroken van 61 px; verschuiving 15 px). In D staat de linkse rij maar 9 px rechts van het midden (x=656); voor een duidelijkere afleider de linkse rij in D op x≈660-662 zetten, zodat beide rijen echt uiterst rechts staan.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation", "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"]
+  },
+  "L3-V06": {
+    "status": "ok",
+    "opmerking": "Art. 9.8, 2°: bij meer dan twee rijstroken links uiterst links, alle andere naar rechts, zodat naast de linkerrijstrook een reddingsstrook ontstaat = zone A (op de streep tussen linkse en middelste rijstrook). Art. 9.7 + FOD-FAQ: pechstrook niet gebruiken (zone C). Zones staan op de juiste plaats; tekening verraadt het antwoord niet (auto's staan midden in hun rijstrook).",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation", "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"]
+  },
+  "L3-V07": {
+    "status": "twijfel",
+    "opmerking": "Inhoud juist: de huidige wegcode beslist dit wel. Art. 12bis, tweede lid: 'in geval het rijden in zowel de linker als in de rechter rijstrook wordt verhinderd, moet eerst voorrang worden verleend aan één bestuurder op de rechter rijstrook en daarna aan één bestuurder op de linker rijstrook'. Auto 2 is dus correct; FOD-FAQ Ritsen bevestigt. Probleem: de vraag zegt 'Auto 3 laat één auto voor zich invoegen', terwijl de FOD-FAQ uitdrukkelijk zegt dat de bestuurder op de vrije rijstrook in dit geval TWEE voertuigen moet laten invoegen (eerst rechts, dan links). De premisse is dus onjuist/verwarrend. Fix vraag: 'Het verkeer rijdt sterk vertraagd. De linkse en de rechtse rijstrook zijn versperd. Auto 3 rijdt op de middelste rijstrook en laat de auto's van links en rechts invoegen. Welke auto voegt als eerste in?' Fix uitleg: 'Zijn de linkse en de rechtse rijstrook allebei versperd? Dan laat auto 3 eerst één auto van rechts invoegen en daarna één auto van links. Auto 2 gaat dus eerst, daarna auto 1. Wie invoegt, doet dat pas vlak voor de versmalling.' Tekening ok (markers op de juiste auto's).",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation", "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"]
+  },
+  "L3-V08": {
+    "status": "ok",
+    "opmerking": "Art. 24, 7°: stilstaan en parkeren verboden op minder dan 5 m van de verlenging van de naastbijgelegen rand van de dwarsrijbaan (plaats 1 op 3 m). Art. 24, 4°: op de rijbaan minder dan 5 m vóór een oversteekplaats voor voetgangers (plaats 4 op 3 m vóór het zebrapad, in de rijrichting). Art. 75.1, 2° en 25.1, 10°: langs de gele onderbroken streep alleen parkeren verboden, stilstaan mag (plaats 2). Plaats 3 vrij. Juiste set = {1, 4}; zones staan op de juiste plaatsen. Optionele verbetering: plaats 2 ligt net voorbij de zijstraat en er staat geen afstand bij; een maatlijn '10 m' tussen de zijstraat en plaats 2 toevoegen (en in de uitleg 'plaats 2 ligt meer dan 5 m van het kruispunt') neemt elke twijfel weg dat ook daar het 5 m-verbod van het kruispunt zou gelden.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V09": {
+    "status": "ok",
+    "opmerking": "Art. 25.1, 9°: parkeren verboden op de rijbaan wanneer deze verdeeld is in rijstroken, behalve bij E9a/E9b. Art. 2.2: een rijstrook is elk deel van de rijbaan dat in de lengte verdeeld is door witte doorlopende of onderbroken strepen; de onderbroken middenstreep verdeelt de rijbaan dus in rijstroken. Optie 2 (3 m vrij, art. 25.1, 7°) is wel een voorwaarde maar opheft verbod 9° niet; optie 4 fout (art. 24, 1°: trottoir). Eén juist antwoord. Tekening: rechts verkeer, geen borden, geen parkeervakken.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V10": {
+    "status": "ok",
+    "opmerking": "Art. 21.3: bij drie of meer rijstroken mogen autobussen, autocars en andere voertuigen en slepen met een MTM van meer dan 3,5 ton alleen op een van de twee rechtse rijstroken rijden (behalve F13/F15). Voor autocars geldt dit ongeacht de massa; er is geen lengtegrens. De uitleg geeft dat correct weer. Tekening: geen pijlen/borden, autocar op de linkse rijstrook, vrachtwagen rechts, personenauto's halen in. Enkel voertuig 2 is fout.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V11": {
+    "status": "ok",
+    "opmerking": "Art. 21.4: op autosnelwegen verboden de dwarsverbindingen te gebruiken (1°), te keren (2°), achteruit te rijden (3°) en stil te staan behalve op E9a-parkeerstroken (4°); art. 9.7 pechstrook. Route B (doorrijden) is het enige juiste antwoord. Tekening: rechts verkeer, afrit achter de auto, route A achteruit over de pechstrook, C door de middenberm.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-V12": {
+    "status": "ok",
+    "opmerking": "Art. 51.2: gevarendriehoek op ten minste 30 m op gewone wegen en ten minste 100 m op autosnelwegen, zichtbaar op ongeveer 50 m. Art. 51.4: fluohesje dragen zodra je het voertuig verlaat op een plek waar je niet mag stoppen. Zone C ligt bij het label '100 m achter de auto', achter de auto t.o.v. de rijrichting. Afstandslabels zijn nodig voor de vraag en verraden niets.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-014": {
+    "status": "twijfel",
+    "opmerking": "Borden kloppen (C35, C37, C39, C41 gerenderd: rode/zwarte auto; einde; rode vrachtwagen + zwarte auto; einde vrachtwagen). Betekenissen volgens art. 68 (lijst C-borden): C35 = verbod een gespan of een voertuig met meer dan twee wielen links in te halen; C39 = hetzelfde verbod, maar alleen voor bestuurders van voertuigen of slepen voor vervoer van zaken met een MTM van meer dan 3.500 kg; C37/C41 = einde van die verboden. Tekst 1, 2 en 4 zijn juist (gespan weggelaten, aanvaardbaar). Tekst 3 'Inhaalverbod voor vrachtwagens van meer dan 3,5 ton' is dubbelzinnig: lees je het als 'verbod om vrachtwagens in te halen', dan leer je het omgekeerde. Fix: 'Inhaalverbod voor vrachtwagens van meer dan 3,5 ton: zij halen geen voertuig met meer dan twee wielen links in' en bord 4: 'Einde van het inhaalverbod voor vrachtwagens van meer dan 3,5 ton'. Uitleg mag aanvullen: 'Het bord met de rode vrachtwagen geldt alleen voor bestuurders van vrachtwagens van meer dan 3,5 ton. Jij mag met je auto dan wel inhalen.'",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-016": {
+    "status": "ok",
+    "opmerking": "Art. 13 (zijdelingse verplaatsing aankondigen): links inhalen = links, terugkeren = rechts. Art. 19.2, 1°: oprijden van een rotonde = richtingsverandering waarbij de richtingaanwijzers niet moeten gebruikt worden; verlaten = richtingaanwijzer (rechts) wel verplicht. 'Geen sein nodig' bij oprijden is de enige verdedigbare keuze. Kleine stijlsuggestie (optioneel): vraag 'Welk sein is verplicht? Kies per manoeuvre.' en optie 'Geen sein verplicht', zodat de vraag exact de wet volgt.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  },
+  "L3-017": {
+    "status": "ok",
+    "opmerking": "Art. 19.2, 1°: bij oprijden 'niet moeten', bij verlaten 'wel moeten'. Met 'moet' in de vraag is alleen 'Bij het verlaten van de rotonde' juist; 'zowel...als' is fout omdat het oprijden geen verplicht sein vraagt. Uitleg correct.",
+    "bronnen": ["https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"]
+  }
+}

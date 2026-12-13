@@ -1,0 +1,459 @@
+[
+ {
+  "id": "L3-V01",
+  "les": 3,
+  "onderwerp": "T24",
+  "theorieblok": "kruisen",
+  "type": "situatie",
+  "vraag": "Op de helft van auto 1 staat een werfafsluiting. De weg is te smal om tegelijk voorbij te rijden. Welke auto moet vertragen en zo nodig stoppen?",
+  "afbeelding": "schema-les3v-kruisen-hindernis",
+  "modus": "klik",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (hindernis op zijn helft)",
+    "x": 56.88,
+    "y": 80
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (tegenligger)",
+    "x": 43.13,
+    "y": 20
+   }
+  ],
+  "correct": 1,
+  "uitleg": "De hindernis staat aan de kant van auto 1. Auto 1 vertraagt dus en stopt zo nodig. Zo kan auto 2 eerst voorbijrijden. Daarna rijdt auto 1 voorzichtig langs de werfafsluiting.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V02",
+  "les": 3,
+  "onderwerp": "T24",
+  "theorieblok": "inhalen-regels",
+  "type": "hotspot",
+  "vraag": "Je rijdt in de blauwe auto. De rode auto voor je heeft zijn linker richtingaanwijzer aan en is naar de middenlijn gegaan om links af te slaan. Langs welke kant haal je hem in? Klik op de juiste plaats.",
+  "afbeelding": "schema-les3v-voorligger-links-af",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A",
+    "x": 41,
+    "y": 48.33,
+    "w": 7.75,
+    "h": 14,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B",
+    "x": 57,
+    "y": 48.33,
+    "w": 7.75,
+    "h": 14,
+    "correct": true
+   }
+  ],
+  "uitleg": "Normaal haal je links in. Heeft je voorligger zijn linker richtingaanwijzer aan en is hij naar links gegaan om af te slaan? Dan haal je hem rechts in: plaats B. Op plaats A rij je op de helft van de tegenliggers, in de weg van wie afslaat.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V03",
+  "les": 3,
+  "onderwerp": "T24",
+  "theorieblok": "inhaalverbod",
+  "type": "meerkeuze",
+  "vraag": "Er staan nergens borden. In welke situatie mag de blauwe auto de vrachtwagen links inhalen?",
+  "afbeelding": "schema-les3v-inhalen-drie-situaties",
+  "opties": [
+   "In situatie A",
+   "In situatie B",
+   "In situatie C",
+   "In geen van de drie situaties"
+  ],
+  "correct": [
+   1
+  ],
+  "meerdere": false,
+  "uitleg": "In B is de weg recht en vrij en is de streep onderbroken: daar mag je inhalen als het veilig kan. In A nadert de vrachtwagen een kruispunt met voorrang van rechts: daar haal je geen voertuig met meer dan twee wielen in. In C zie je in de bocht niet ver genoeg en ligt er een doorlopende streep.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V04",
+  "les": 3,
+  "onderwerp": "T25",
+  "theorieblok": "richting-wijzigen-afslaan",
+  "type": "hotspot",
+  "vraag": "Je wilt links de zijstraat in rijden. De weg heeft twee rijrichtingen. Waar stel je je op? Klik op de juiste plaats.",
+  "afbeelding": "schema-les3v-links-afslaan-plaats",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A",
+    "x": 59.5,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B",
+    "x": 50.75,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33,
+    "correct": true
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C",
+    "x": 42.75,
+    "y": 45,
+    "w": 6.5,
+    "h": 15.33,
+    "correct": false
+   }
+  ],
+  "uitleg": "Op een weg met twee richtingen ga je tegen de middenlijn rijden, op je eigen helft: plaats B. Op plaats C sta je op de helft van de tegenliggers. Op plaats A sta je rechts, en dan kan wie achter je rechtdoor rijdt er niet langs.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V05",
+  "les": 3,
+  "onderwerp": "T23",
+  "theorieblok": "plaats-reddingsstrook-file",
+  "type": "meerkeuze",
+  "vraag": "Er staat file op een weg met twee rijstroken in jouw richting. Welke tekening toont een juiste reddingsstrook?",
+  "afbeelding": "schema-les3v-reddingsstrook-twee",
+  "opties": [
+   "Tekening A",
+   "Tekening B",
+   "Tekening C",
+   "Tekening D"
+  ],
+  "correct": [
+   2
+  ],
+  "meerdere": false,
+  "uitleg": "Bij twee rijstroken gaat wie links rijdt uiterst links, en wie rechts rijdt uiterst rechts. Zo komt er in het midden een vrije strook: tekening C. De pechstrook gebruik je daarvoor niet. Je maakt de reddingsstrook meteen, ook als je nog geen sirene hoort.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V06",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "type": "hotspot",
+  "vraag": "Er staat file op deze autosnelweg met drie rijstroken. Waar komt de reddingsstrook? Klik op de juiste plaats.",
+  "afbeelding": "schema-les3v-reddingsstrook-drie",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A",
+    "x": 33.5,
+    "y": 9.33,
+    "w": 5.5,
+    "h": 87.33,
+    "correct": true
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B",
+    "x": 48.5,
+    "y": 9.33,
+    "w": 5.5,
+    "h": 87.33,
+    "correct": false
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C",
+    "x": 67.25,
+    "y": 9.33,
+    "w": 8.75,
+    "h": 87.33,
+    "correct": false
+   }
+  ],
+  "uitleg": "Bij drie of meer rijstroken gaat de linkse rij uiterst links. Alle andere rijen gaan naar rechts. De reddingsstrook komt dus tussen de linkse en de middelste rijstrook: plaats A. De pechstrook is geen reddingsstrook: daar rij je niet.",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V07",
+  "les": 3,
+  "onderwerp": "T25",
+  "theorieblok": "ritsen",
+  "type": "situatie",
+  "vraag": "Het verkeer rijdt sterk vertraagd. De linkse en de rechtse rijstrook zijn versperd. Auto 3 rijdt op de middelste rijstrook en laat de auto's van links en rechts invoegen. Welke auto voegt als eerste in?",
+  "afbeelding": "schema-les3v-ritsen-twee-versperd",
+  "modus": "klik",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (linkse rijstrook)",
+    "x": 35,
+    "y": 44.67
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (rechtse rijstrook)",
+    "x": 65,
+    "y": 44.67
+   },
+   {
+    "nr": 3,
+    "label": "auto 3 (middelste rijstrook)",
+    "x": 50,
+    "y": 55
+   }
+  ],
+  "correct": 2,
+  "uitleg": "Zijn de linkse en de rechtse rijstrook allebei versperd? Dan laat auto 3 eerst één auto van rechts invoegen en daarna één auto van links. Auto 2 gaat dus eerst, daarna auto 1. Wie invoegt, doet dat pas vlak voor de versmalling.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V08",
+  "les": 3,
+  "onderwerp": "T27",
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "type": "hotspot",
+  "vraag": "Je rijdt onderaan van links naar rechts. Je wilt even stoppen om iemand te laten uitstappen. Op welke plaatsen mag dat niet? Klik alle verboden plaatsen aan.",
+  "afbeelding": "schema-les3v-stilstaan-plaatsen",
+  "zones": [
+   {
+    "id": "plaats-1",
+    "label": "Plaats 1",
+    "x": 3,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33,
+    "correct": true
+   },
+   {
+    "id": "plaats-2",
+    "label": "Plaats 2",
+    "x": 40,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33,
+    "correct": false
+   },
+   {
+    "id": "plaats-3",
+    "label": "Plaats 3",
+    "x": 63.13,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33,
+    "correct": false
+   },
+   {
+    "id": "plaats-4",
+    "label": "Plaats 4",
+    "x": 76.13,
+    "y": 54.67,
+    "w": 9.25,
+    "h": 7.33,
+    "correct": true
+   }
+  ],
+  "uitleg": "Op de rijbaan minder dan 5 m voor een zebrapad (plaats 4) en minder dan 5 m van een kruispunt (plaats 1) mag je niet stilstaan en ook niet parkeren. Langs een gele onderbroken streep (plaats 2) is alleen parkeren verboden: kort stilstaan mag er wel. Op plaats 3 mag het ook.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 3,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V09",
+  "les": 3,
+  "onderwerp": "T27",
+  "theorieblok": "parkeren-plaats-en-manier",
+  "type": "meerkeuze",
+  "vraag": "Je bent in de bebouwde kom en er staat geen parkeerbord. Mag je in deze straat rechts op de rijbaan parkeren?",
+  "afbeelding": "schema-les3v-parkeren-middenstreep",
+  "opties": [
+   "Ja, want je staat rechts en evenwijdig met de rand",
+   "Ja, want er blijft meer dan 3 meter vrij op de rijbaan",
+   "Nee, want de witte streep verdeelt de rijbaan in rijstroken",
+   "Ja, als je met twee wielen op het trottoir gaat staan"
+  ],
+  "correct": [
+   2
+  ],
+  "meerdere": false,
+  "uitleg": "Een witte streep in de lengte verdeelt de rijbaan in rijstroken. Op zo’n rijbaan mag je niet parkeren, tenzij een parkeerbord het toelaat. Kort stilstaan om iemand te laten uitstappen mag wel, als je niemand hindert. Op het trottoir mag je niet stilstaan of parkeren.",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "moeilijkheid": 3,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V10",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "type": "situatie",
+  "vraag": "Deze autosnelweg heeft drie rijstroken in jouw richting en er staan geen borden. Welk voertuig rijdt op een rijstrook waar het niet mag rijden?",
+  "afbeelding": "schema-les3v-snelweg-drie-rijstroken",
+  "modus": "klik",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "personenauto (linkse rijstrook)",
+    "x": 30,
+    "y": 18.33
+   },
+   {
+    "nr": 2,
+    "label": "autocar (touringbus) (linkse rijstrook)",
+    "x": 30,
+    "y": 55
+   },
+   {
+    "nr": 3,
+    "label": "vrachtwagen (rechtse rijstrook)",
+    "x": 60,
+    "y": 80
+   },
+   {
+    "nr": 4,
+    "label": "personenauto (middelste rijstrook)",
+    "x": 45,
+    "y": 76.67
+   }
+  ],
+  "correct": 2,
+  "uitleg": "Bij drie of meer rijstroken blijven een autobus, een autocar (touringbus) en een voertuig boven 3,5 ton op een van de twee rechtse rijstroken. De autocar op de linkse rijstrook (2) rijdt dus fout. De personenauto’s mogen links of in het midden rijden om in te halen.",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V11",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-op-en-afrit",
+  "type": "meerkeuze",
+  "vraag": "Je hebt je afrit op de autosnelweg net gemist. Wat doe je?",
+  "afbeelding": "schema-les3v-afrit-gemist",
+  "opties": [
+   "Route A",
+   "Route B",
+   "Route C",
+   "Je stopt op de pechstrook en wacht tot het rustiger is"
+  ],
+  "correct": [
+   1
+  ],
+  "meerdere": false,
+  "uitleg": "Afrit gemist? Dan rij je door tot de volgende afrit: route B. Achteruitrijden, ook over de pechstrook (A), en door een opening in de middenberm rijden (C) zijn verboden. Op de pechstrook stop je alleen bij pech of nood.",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L3-V12",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-pech",
+  "type": "hotspot",
+  "vraag": "Je staat met pech op de pechstrook van de autosnelweg. Waar zet je de gevarendriehoek? Klik op de juiste plaats.",
+  "afbeelding": "schema-les3v-gevarendriehoek",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A",
+    "x": 51.25,
+    "y": 20.33,
+    "w": 9.5,
+    "h": 12.67,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B",
+    "x": 51.25,
+    "y": 42,
+    "w": 9.5,
+    "h": 12.67,
+    "correct": false
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C",
+    "x": 51.25,
+    "y": 77,
+    "w": 9.5,
+    "h": 12.67,
+    "correct": true
+   }
+  ],
+  "uitleg": "Op de autosnelweg zet je de gevarendriehoek minstens 100 meter achter je auto: plaats C. Op een gewone weg is dat minstens 30 meter. Trek je fluohesje aan voor je uitstapt.",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-004"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ }
+]
