@@ -1838,12 +1838,12 @@
   "bestand": "les3-a.json"
  },
  "L3-012": {
-  "status": "fout",
-  "opmerking": "Dubbelzinnig: de rechterkolom bevat zowel \"Rechts\" als \"Rechts van de voorligger\". Een tram is ook een voorligger, dus tram -> \"Rechts van de voorligger\" en voorligger-die-links-afslaat -> \"Rechts\" is evengoed verdedigbaar (twee geldige oplossingen). Inhoudelijk klopt het wel: art. 16.3 (links inhalen; rechts bij een voorligger die links wil afslaan/opstellen en zich naar links begeven heeft) en art. 16.9 (spoorvoertuigen die de rijbaan volgen worden rechts ingehaald, met uitzonderingen). Verbetering: eenduidige rechterlabels, bv. \"Links\" / \"Rechts, ook als de tram stilstaat\" / \"Rechts, als hij links seint en naar links is gegaan\"; of maak er een tabel van met opties Links/Rechts.",
+  "status": "ok",
+  "opmerking": "Herverificatie na wijziging: de dubbelzinnige rechterlabels zijn vervangen door een tabel met enkel Links/Rechts, dus nu precies één oplossing. Art. 16.3: inhalen gebeurt links, maar rechts als de voorligger te kennen heeft gegeven dat hij links wil afslaan (of links wil opstellen) en zich naar links begeven heeft. Art. 16.9: spoorvoertuigen die de rijbaan volgen haal je rechts in, ook als ze stilstaan. De uitzonderingen (te smalle doorgang, eenrichtingsrijbaan) worden in de uitleg afgedekt met 'in de regel'. Geen bordcodes of artikelnummers zichtbaar.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-a.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-013": {
   "status": "ok",
@@ -1903,12 +1903,12 @@
   "bestand": "les3-a.json"
  },
  "L3-020": {
-  "status": "twijfel",
-  "opmerking": "Er is geen bron met een vaste volgorde. Art. 12.4 en 13 vereisen enkel voorrang verlenen en tijdig seinen; de volgorde spiegel -> sein -> schouderblik -> manoeuvre is een rijschool-vuistregel (varianten bestaan, bv. spiegel, sein, spiegel, schouder, manoeuvre; veiligverkeer.be en VIAS adviseren spiegels, schouderblik en sein voor de manoeuvre zonder vaste volgorde). Een volgorde-oefening kan zo verdedigbare alternatieven afstraffen. Verbetering: omzetten naar meerkeuze (\"Wat doe je voor je van rijstrook verandert?\") of de vraag omkaderen als \"aanbevolen werkwijze\".",
+  "status": "ok",
+  "opmerking": "Herverificatie: de volgorde-oefening is nu een meerkeuzevraag, dus de vaste volgorde (die geen bron had) speelt niet meer. Optie 1 klopt: van rijstrook veranderen is een manoeuvre waarbij je voorrang verleent aan de andere weggebruikers (art. 12.4), en je kondigt het tijdig aan met de richtingaanwijzer (art. 13). De andere opties zijn duidelijk fout (eerst wisselen en pas dan seinen; op voorrang rekenen; enkel vooruit kijken). Spiegels en schouderblik in de uitleg zijn gangbaar rijadvies en worden niet als wettekst voorgesteld.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-a.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-021": {
   "status": "ok",
@@ -1993,12 +1993,12 @@
   "bestand": "les3-a.json"
  },
  "L3-031": {
-  "status": "twijfel",
-  "opmerking": "Inhoud klopt (art. 24, 4°: verboden op de rijbaan op minder dan 5 m vóór een oversteekplaats; zones in beide rijrichtingen kloppen met de afbeelding, coordinaten gecontroleerd op het gerenderde SVG). Maar het SVG schema-stilstaanverbod-zebrapad toont het antwoord al: rood gearceerde zones, rode X op de auto in de zone en groen vinkje bij de auto die verder staat. Als hotspotoefening geeft dat het antwoord weg. Bovendien is stilstaan op het zebrapad zelf ook verboden (art. 24, 4°) maar daar is geen zone voor. Verbetering: oefenvariant \"schema-stilstaanverbod-zebrapad-oefening\" zonder arcering/vinkjes/X (zoals de andere -oefening-schemas), en eventueel een zone voor het zebrapad zelf toevoegen of de vraag beperken tot \"voor het zebrapad\".",
+  "status": "fout",
+  "opmerking": "De oefenafbeelding (gerenderd en bekeken) verraadt het antwoord niet meer: drie neutrale, gestippelde vakken 1-2-3. Het rechtsverkeer klopt: de onderste rijstrook rijdt naar rechts, de bovenste naar links. Zone 2 (vóór het zebrapad, rijrichting naar rechts) en zone 3 (vóór het zebrapad, rijrichting naar links) zijn terecht verboden volgens art. 24, 4° (stilstaan en parkeren verboden op het zebrapad en op de rijbaan op minder dan 5 m ervoor). Probleem: de rijbaan heeft een onderbroken middenstreep en is dus 'verdeeld in rijstroken' (art. 2.2: een rijstrook is elk deel van een rijbaan dat in de lengte verdeeld is door een of meer witte doorlopende of onderbroken strepen). Op zo'n rijbaan is parkeren verboden, behalve bij een bord dat het toelaat (art. 25.1, 9°). Op plaats 1 mag je dus wel stilstaan, maar niet parkeren. De vraag ('niet stilstaan of parkeren') rekent vak 1 als toegelaten, en de uitleg zegt 'Verder weg mag het wel'. Dat klopt niet voor parkeren. Een leerling die vak 1 terecht als parkeerverbod aanklikt, krijgt het fout. VOORSTEL (enkel tekst wijzigen): vraag = \"Waar mag je op de rijbaan vlak voor het zebrapad niet stilstaan? Klik de verboden zones aan.\"; uitleg = \"Op het zebrapad zelf en op de rijbaan op minder dan 5 m vóór een zebrapad mag je niet stilstaan, en dus ook niet parkeren. Op plaats 1, verder dan 5 m van het zebrapad, mag je wel even stilstaan.\" ALTERNATIEF: de onderbroken middenstreep uit schema-stilstaanverbod-zebrapad-oefening.svg (en de theorieversie) weghalen. Dan is de rijbaan niet in rijstroken verdeeld en mag je op plaats 1 aan de rechterrand ook parkeren; zet in de uitleg dan 'Verder dan 5 m geldt dit verbod niet' in plaats van 'Verder weg mag het wel'.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-a.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-032": {
   "status": "ok",
@@ -2035,12 +2035,12 @@
   "bestand": "les3-a.json"
  },
  "L3-036": {
-  "status": "twijfel",
-  "opmerking": "Stelling klopt: art. 27.4.2 de speciale kaart vervangt de parkeerschijf wanneer het gebruik daarvan verplicht is (27.4.1: beperkingen van de parkeertijd gelden niet voor die voertuigen met de kaart achter de voorruit). Maar de motivatie is onnauwkeurig: \"Op plaatsen voor personen met een handicap...\" suggereert dat dit enkel op die voorbehouden plaatsen geldt, terwijl de vrijstelling van de parkeertijdbeperking (blauwe zone) ruimer geldt. Verbetering motivatie: \"Met de speciale kaart achter de voorruit gelden de beperkingen van de parkeertijd niet; de kaart vervangt de parkeerschijf als die verplicht is.\"",
+  "status": "ok",
+  "opmerking": "Herverificatie: de motivatie is aangepast zoals voorgesteld. Art. 27.4.1: de beperkingen van de parkeertijd gelden niet voor voertuigen van personen met een handicap als de speciale kaart aan de binnenkant van de voorruit is aangebracht. Art. 27.4.2: de speciale kaart vervangt de parkeerschijf wanneer die verplicht is. De stelling is juist en beide foute motivaties zijn fout.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-a.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-037": {
   "status": "ok",
@@ -2059,12 +2059,12 @@
   "bestand": "les3-a.json"
  },
  "L3-039": {
-  "status": "fout",
-  "opmerking": "Paar 2 is fout: \"Links afslaan op een tweerichtingsweg -> Links van de middenlijn\". Art. 19.3 2° a): op een rijbaan met tweerichtingsverkeer \"zich naar links begeven zonder de tegenliggers te hinderen\" (binnen je eigen rijbaanhelft). Links van de middenlijn rijden is op de tegenliggende helft en bij een doorlopende streep uitdrukkelijk verboden (art. 72.2: verboden links van een doorlopende streep te rijden die de twee rijrichtingen scheidt). Verbetering: rechterlabel \"Naar links in je eigen rijrichting, tegen de middenlijn, zonder tegenliggers te hinderen\". Paren 1 (art. 19.2 2°: zo dicht mogelijk bij de rechterrand; 19.6 rechterstrook) en 3 (art. 19.3 2° b: zo dicht mogelijk bij de linkerrand van een eenrichtingsrijbaan) kloppen.",
+  "status": "twijfel",
+  "opmerking": "Inhoudelijk nu correct. Paar 2 zegt niet langer 'links van de middenlijn'. Art. 19.3, 2° a: op een rijbaan met tweerichtingsverkeer begeef je je naar links zonder de tegenliggers te hinderen; art. 72.2 verbiedt links van een doorlopende streep te rijden die de rijrichtingen scheidt. Paar 1 klopt met art. 19.2, 2° (zo dicht mogelijk bij de rechterrand) en 19.6 (rechterstrook). Paar 3 klopt met art. 19.3, 2° b (zo dicht mogelijk bij de linkerrand van een eenrichtingsrijbaan). De koppeling is ondubbelzinnig. Enig punt: de vraag 'Waar rijd je voor?' is onduidelijk Nederlands. Het leest als 'waarvoor rijd je?' (met welk doel?), niet als 'waar plaats je je?'. VOORSTEL vraag: \"Waar plaats je je bij het voorsorteren? Koppel.\"",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-a.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-040": {
   "status": "ok",
@@ -2116,13 +2116,13 @@
   "bestand": "les3-b.json"
  },
  "L3-046": {
-  "status": "twijfel",
-  "opmerking": "Antwoord (auto 1 op de autosnelweg heeft voorrang; auto 2 komt van een oprit met B1) klopt volgens art. 12.3.1 a). Maar de afbeelding (gerenderd) is meetkundig vreemd: de oprit komt van LINKS en de blauwe route kruist de linkerrijstrook om in de rechterrijstrook te voegen, terwijl de pechstrook rechts ligt. Opritten komen in Belgie aan de rechterkant. Het B1-bord onderaan is deels afgesneden. Verbetering: schema spiegelen zodat de oprit rechts invoegt in de rechterrijstrook, B1-bord volledig zichtbaar.",
+  "status": "ok",
+  "opmerking": "Afbeelding schema-oprit-snelweg-oefening gerenderd en bekeken. Ze is nu correct voor rechtsverkeer: de rijbaan loopt naar boven, de pechstrook ligt rechts, en de oprit komt van rechts en voegt in op de rechterrijstrook. Het voorrangsbord met omgekeerde driehoek staat volledig in beeld aan de oprit. Auto 1 rijdt op de rechterrijstrook en auto 2 op de oprit, en hun routes kruisen. Antwoord auto 1 klopt: wie uit een rijbaan met een omgekeerde driehoek komt, verleent voorrang aan iedere bestuurder op de rijbaan die hij oprijdt (art. 12.3.1 a), en invoegen is van rijstrook veranderen (manoeuvre, art. 12.4). Mobilit (FAQ Ritsen) bevestigt: bij het oprijden van de autosnelweg verleen je steeds voorrang aan wie er al rijdt; iemand laten invoegen is louter hoffelijkheid. Het bord is een geldige aanwijzing en geen weggegeven antwoord.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
    "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-047": {
   "status": "ok",
@@ -2161,12 +2161,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M01": {
-  "status": "twijfel",
-  "opmerking": "Paren 1 en 2 kloppen (art. 9.3.1, markeringen). Paar 3 gebruikt \"Nooit op de rijbaan links van je\", maar art. 9.2 zegt \"behoudens plaatselijke reglementering\"; ook de uitleg \"Rijstrookmarkeringen volg je altijd\" is te absoluut (onderbroken strepen mag je overschrijden om van strook te veranderen). Verbetering: \"Niet op de rijbaan links van je\" en \"Rijstrookmarkeringen respecteer je\".",
+  "status": "ok",
+  "opmerking": "Herverificatie: 'Nooit' is 'Niet' geworden en 'volg je altijd' is 'respecteer je' geworden, zoals voorgesteld. Paar 1: art. 9.3.1 (zo dicht mogelijk bij de rechterrand). Paar 2: markeringen in acht nemen; een doorlopende streep mag je niet overschrijden (art. 72.2), een onderbroken streep enkel om in te halen, links af te slaan, te keren of van rijstrook te veranderen (art. 72.3). Paar 3: art. 9.2 (bij duidelijk gescheiden rijbanen niet de linkse rijbaan volgen, behoudens plaatselijke reglementering). Er is één consistente koppeling: 'Binnen je rijstrook' kan niet bij een weg zonder rijstroken.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M02": {
   "status": "ok",
@@ -2219,12 +2219,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M08": {
-  "status": "twijfel",
-  "opmerking": "Paar 1 is slecht geformuleerd (\"dus ook niet inhalen als dat moet\" is onduidelijk); art. 72.2: doorlopende streep nooit overschrijden, ook niet om in te halen. Paar 3 (tripleren) zegt \"tenzij minstens drie rijstroken\", maar art. 17.2 punt 4 kent een tweede uitzondering: tripleren mag wel als het ingehaalde voertuig een fiets, tweewielige bromfiets of tweewielige motorfiets inhaalt. Verbetering: paar 1 \"Mag niet overschreden worden, ook niet om in te halen\"; paar 3 de tweede uitzondering vermelden of herformuleren zonder absolute \"tenzij\".",
+  "status": "ok",
+  "opmerking": "Herverificatie: paar 1 is nu helder en klopt met art. 72.2 (een doorlopende streep mag niemand overschrijden). Paar 2 klopt met art. 72.3 (een onderbroken streep mag je onder meer overschrijden om in te halen). Paar 3 is niet langer absoluut. Art. 17.2, 4°: links inhalen is verboden als de voorligger zelf een ander voertuig inhaalt dan een fiets, tweewielige bromfiets of tweewielige motorfiets, behalve als de rijbaan drie of meer rijstroken in jouw richting heeft. 'In de regel niet toegelaten, met enkele beperkte uitzonderingen (bv. ...)' is dus correct. De koppeling is ondubbelzinnig.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M09": {
   "status": "ok",
@@ -2235,12 +2235,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M10": {
-  "status": "fout",
-  "opmerking": "Paar 2: \"Links afslaan op een tweerichtingsweg -> Links van de middenlijn\" is fout/misleidend: links van de middenlijn is de rijbaanhelft van de tegenliggers. Art. 19.3 punt 2a: \"zich naar links begeven zonder de tegenliggers te hinderen\" (dus naar de middenlijn toe, niet erover). Verbetering: \"Naar de middenlijn toe, zonder de tegenliggers te hinderen\". Paar 1 en 3 kloppen (art. 19.2 punt 2, 19.3 punt 2b).",
+  "status": "ok",
+  "opmerking": "Herverificatie: paar 2 zegt niet langer 'links van de middenlijn'. Het zegt nu 'naar links in je eigen rijrichting, tegen de middenlijn, zonder de tegenliggers te hinderen', in overeenstemming met art. 19.3, 2° a en art. 72.2. Paar 1 klopt met art. 19.2, 2° en paar 3 met art. 19.3, 2° b. De drie rechterkanten zijn duidelijk verschillend, dus de koppeling is ondubbelzinnig.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M11": {
   "status": "ok",
@@ -2284,13 +2284,13 @@
   "bestand": "les3-b.json"
  },
  "L3-M16": {
-  "status": "fout",
-  "opmerking": "De uitzondering is verkeerd verwoord. Art. 25.1 punt 3 en Mobilit FAQ Parkeren vraag 5: parkeren voor een oprit mag enkel als het inschrijvingsteken van het voertuig leesbaar OP die oprit/garage is aangebracht (bv. bordje met je nummerplaat bij je eigen oprit). De optie zegt \"zichtbaar vanaf die oprit\", wat iets anders betekent en dubbelzinnig is (bijna elke geparkeerde nummerplaat is vanaf de oprit zichtbaar). Verbetering: \"Nee, tenzij het inschrijvingsteken (nummerplaat) van je voertuig leesbaar op die oprit is aangebracht\" en de vraag specificeren (oprit van een ander / eigen oprit).",
+  "status": "ok",
+  "opmerking": "Herverificatie: de optie zegt nu 'leesbaar op die oprit zelf aangebracht', overeenkomstig art. 25.1, 3°: parkeren is verboden voor de inrit van eigendommen, behalve voor voertuigen waarvan het inschrijvingsteken leesbaar op die inrit is aangebracht. Mobilit (FAQ Parkeren) gebruikt dezelfde voorwaarde: inschrijvingsteken leesbaar op uw oprit of garage aangebracht. De afleiders (altijd; met alarmlichten) zijn fout. De vraag 'van een ander eigendom' is wat stroef, maar wel eenduidig. Optionele verfijning: \"Mag je parkeren voor de oprit of garage van een woning?\"",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
    "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M17": {
   "status": "ok",
@@ -2310,12 +2310,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M19": {
-  "status": "twijfel",
-  "opmerking": "Inhoudelijk kloppen de regels (art. 12.4: keren/achteruitrijden zijn manoeuvres; art. 72.2: doorlopende streep niet overschrijden; art. 21.4 en 22.2: verboden op autosnelweg en autoweg). Maar de rechterkant bevat twee bijna synoniemen (\"Niet toegelaten\" en \"Verboden\"), waardoor paren 2 en 3 verwisselbaar zijn en de koppeling niet ondubbelzinnig is. Verbetering: de rechterkanten verschillend formuleren (bv. \"Mag niet: de streep mag je niet overschrijden\" / \"Mag nooit, ook niet bij weinig verkeer\").",
+  "status": "ok",
+  "opmerking": "Herverificatie: de rechterkanten zijn nu onderscheidend. 'Mag niet: de streep mag je niet overschrijden' past enkel bij de doorlopende streep, en 'Verboden, ook als het rustig is' bij de autosnelweg en autoweg, dus er is één consistente koppeling. Inhoud: keren en achteruitrijden zijn manoeuvres waarbij je voorrang verleent (art. 12.4). Een doorlopende streep mag je niet overschrijden (art. 72.2); een onderbroken streep wel om te keren (art. 72.3). Keren en achteruitrijden zijn verboden op autosnelwegen (art. 21.4, 2° en 3°), en dat geldt ook op autowegen (art. 22.2).",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M20": {
   "status": "ok",
@@ -2334,12 +2334,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M22": {
-  "status": "twijfel",
-  "opmerking": "Art. 21.1 en 22.1 (gelezen) bevestigen de inhoud, maar de koppeling is niet ondubbelzinnig: \"Motorvoertuigen en hun aanhangwagens\" is ook toegelaten op de autosnelweg (met extra het 70 km/u-criterium), en \"motorvoertuigen die 70 km/u kunnen halen\" mogen evengoed op de autoweg. Het enige onderscheid zit in het 70 km/u-criterium. Verbetering: vraag herformuleren, bv. \"Welk voertuig is op de autosnelweg wel/niet toegelaten\" als meerkeuze, of de koppeling vervangen door \"Voertuig dat geen 70 km/u haalt -> niet op de autosnelweg, wel op de autoweg\".",
+  "status": "ok",
+  "opmerking": "Herverificatie: de koppeling is een ondubbelzinnige meerkeuzevraag geworden. Art. 21.1: de toegang tot de autosnelweg is verboden voor voetgangers, bestuurders van rijwielen, bromfietsen en dieren, voertuigen die geen 70 km/u halen, vierwielers met motor zonder passagiersruimte en landbouwvoertuigen. De bromfiets is dus het enige juiste antwoord. Personenauto, autocar en vrachtwagen zijn toegelaten. De uitleg klopt en beweert niet dat de opsomming volledig is.",
   "bronnen": [
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M23": {
   "status": "ok",
@@ -2350,13 +2350,13 @@
   "bestand": "les3-b.json"
  },
  "L3-M24": {
-  "status": "twijfel",
-  "opmerking": "Inhoud juist (FAQ Voorrangsregels vraag 5; art. 21.4), maar paren 1 en 2 zijn synoniem (\"Oprijden -> voorrang verlenen aan het verkeer op de autosnelweg\" en \"Invoegen -> zonder hinder voor wie al rijdt\"): verwisselbaar, dus niet ondubbelzinnig. Verbetering: paar 2 vervangen door iets onderscheidends, bv. \"Wie al op de autosnelweg rijdt en je ziet invoegen -> hoeft niet te ritsen, enkel uit hoffelijkheid\".",
+  "status": "ok",
+  "opmerking": "Herverificatie: paar 2 is nu onderscheidend en niet meer synoniem met paar 1. Mobilit (FAQ Ritsen): bij het oprijden van de autosnelweg moet je steeds voorrang verlenen aan wie er al rijdt; de voorranghebbende kan bij sterk vertraagd verkeer spontaan laten invoegen, maar dat is louter hoffelijkheid. Dat bevestigt paren 1 en 2 letterlijk. Paar 3 (afrit gemist, doorrijden tot de volgende afrit) klopt met art. 21.4: keren, achteruitrijden, dwarsverbindingen gebruiken en stilstaan buiten de aangeduide plaatsen zijn verboden. De koppeling is ondubbelzinnig.",
   "bronnen": [
    "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels",
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L3-M25": {
   "status": "ok",
@@ -2386,14 +2386,12 @@
   "bestand": "les3-b.json"
  },
  "L3-M28": {
-  "status": "twijfel",
-  "opmerking": "Er is geen bron met een vaste volgorde. Touring (gelezen): alarmlichten + hesje, uitstappen aan de vangrail, gevarendriehoek (min. 100 m op autosnelweg, art. 51.2), maar bij autosnelwegpech \"eerst 112 bellen\" (dus niet als laatste stap); KBC geeft een andere volgorde (veilige plek/pechstrook, uitstappen, dan driehoek) en noemt 112 niet. Het item \"naar de pechstrook\" staat niet bij Touring. Verbetering: omzetten naar meerkeuze (\"wat doe je als eerste/wat is verplicht\") of 112 vroeger in de rij zetten; gevarendriehoek 100 m klopt (art. 51.2: 30 m gewone wegen, 100 m autosnelwegen).",
+  "status": "ok",
+  "opmerking": "Herverificatie: de volgorde-oefening (zonder bron) is een meerkeuzevraag geworden met een vaste wettelijke regel. Art. 51.2: de gevarendriehoek staat op ten minste 30 m op gewone wegen en ten minste 100 m op autosnelwegen, zichtbaar van op ongeveer 50 m. 'Minstens 100 m' is het enige juiste antwoord. Art. 51.4: wie op een autosnelweg of autoweg met pech uitstapt op een plek waar je niet mag stilstaan, draagt een fluohesje (retroreflecterend veiligheidsvest). Alarmlichten zijn een aanvullend signalisatiemiddel (art. 51.1). 'Eerst alarmlichten en fluohesje' is gangbaar en veilig advies.",
   "bronnen": [
-   "https://www.touring.be/nl/wat-te-doen-bij-panne",
-   "https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html",
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les3-b.json"
+  "bestand": "les3-herverificatie-2.json"
  },
  "L4-001": {
   "status": "ok",
