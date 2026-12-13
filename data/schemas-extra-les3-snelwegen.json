@@ -1,17 +1,5 @@
 [
  {
-  "naam": "schema-snelweg3-2027",
-  "bestand": "img/schemas/schema-snelweg3-2027.svg",
-  "titel": "Autosnelweg: wat verandert er op 1 juni 2027?",
-  "beschrijving": "Een tijdlijn. Links staat: vandaag, de huidige wegcode, die je leert voor het examen. Rechts staat: 1 juni 2027, de nieuwe Code van de openbare weg. Daaronder twee kaarten met de veranderingen: bij pech zijn de alarmlichten verplicht als dat kan, anders zet je de gevarendriehoek; en een motorfiets mag de reddingsstrook gebruiken.",
-  "borden": [],
-  "theorieblok": "snelweg-pech",
-  "bronnen": [
-   "SNWG-006"
-  ],
-  "type": "uitleg"
- },
- {
   "naam": "schema-snelweg3-afrit",
   "bestand": "img/schemas/schema-snelweg3-afrit.svg",
   "titel": "De afrit: op tijd naar rechts, afrit gemist is doorrijden",
@@ -20,6 +8,18 @@
   "theorieblok": "snelweg-op-en-afrit",
   "bronnen": [
    "SNWG-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-nieuwe-code",
+  "bestand": "img/schemas/schema-snelweg3-nieuwe-code.svg",
+  "titel": "Autosnelweg: wat verandert er met de nieuwe wegcode?",
+  "beschrijving": "Een tijdlijn. Links staat: vandaag, de huidige wegcode. Rechts staat: gepland op 1 januari 2028, de nieuwe Code van de openbare weg. Daaronder twee kaarten met de veranderingen: bij pech zijn de alarmlichten verplicht als dat kan, anders zet je de gevarendriehoek; en een motorfiets mag de reddingsstrook gebruiken.",
+  "borden": [],
+  "theorieblok": "snelweg-pech",
+  "bronnen": [
+   "SNWG-006"
   ],
   "type": "uitleg"
  },

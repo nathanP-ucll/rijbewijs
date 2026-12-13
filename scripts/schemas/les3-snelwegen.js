@@ -166,12 +166,12 @@ const gras = (s, W, H) => {
   done(s, { blok: 'snelweg-pech', bron: ['SNWG-002', 'SNWG-004', 'ONGE-001'] });
 })();
 
-// ---------- 7. wat verandert er op 1 juni 2027 ----------
+// ---------- 7. wat verandert er met de nieuwe wegcode (gepland 1 januari 2028) ----------
 (function () {
   const W = 800, H = 460;
-  const s = new Svg('schema-snelweg3-2027', 'Autosnelweg: wat verandert er op 1 juni 2027?',
-    'Een tijdlijn. Links staat: vandaag, de huidige wegcode, die je leert voor het examen. Rechts staat: 1 juni 2027, de nieuwe Code van de openbare weg. Daaronder twee kaarten met de veranderingen: bij pech zijn de alarmlichten verplicht als dat kan, anders zet je de gevarendriehoek; en een motorfiets mag de reddingsstrook gebruiken.', { w: W, h: H, bg: '#ffffff' });
-  s.titel('Wat verandert er op 1 juni 2027?');
+  const s = new Svg('schema-snelweg3-nieuwe-code', 'Autosnelweg: wat verandert er met de nieuwe wegcode?',
+    'Een tijdlijn. Links staat: vandaag, de huidige wegcode. Rechts staat: gepland op 1 januari 2028, de nieuwe Code van de openbare weg. Daaronder twee kaarten met de veranderingen: bij pech zijn de alarmlichten verplicht als dat kan, anders zet je de gevarendriehoek; en een motorfiets mag de reddingsstrook gebruiken.', { w: W, h: H, bg: '#ffffff' });
+  s.titel('Wat verandert er met de nieuwe wegcode?');
   const y = 150;
   s.rect(140, y - 7, 360, 14, C.blue);
   s.add(`<path d="M 500 ${y - 7} L 690 ${y - 7} L 720 ${y} L 690 ${y + 7} L 500 ${y + 7} Z" fill="${C.orange}"/>`);
@@ -179,7 +179,7 @@ const gras = (s, W, H) => {
   s.circle(500, y, 22, '#ffffff', `stroke="${INK}" stroke-width="8"`);
   s.text(140, y + 52, 'vandaag', { size: 24, fill: C.blue, weight: 800 });
   s.text(140, y + 78, 'huidige wegcode', { size: 18, weight: 600 });
-  s.text(500, y + 52, '1 juni 2027', { size: 26, weight: 800 });
+  s.text(500, y + 52, 'gepland: 1 januari 2028', { size: 24, weight: 800 });
   s.text(500, y + 78, 'nieuwe Code van de openbare weg', { size: 18, weight: 600 });
   const kaart = (x, t) => {
     s.add(`<rect x="${x}" y="290" width="340" height="120" rx="12" fill="#fff4e5" stroke="${C.orange}" stroke-width="3"/>`);

@@ -608,8 +608,8 @@
     },
     {
       "nr": "8.6",
-      "titel": "Wat verandert er in 2027?",
-      "intro": "Op 1 juni 2027 gaat de nieuwe Code van de openbare weg in, en die verandert ook iets op de autosnelweg.",
+      "titel": "Wat verandert er met de nieuwe wegcode?",
+      "intro": "Er komt een nieuwe wegcode, de Code van de openbare weg, en die verandert ook iets op de autosnelweg.",
       "paginas": [
         {
           "id": "h8-6-1",
@@ -618,13 +618,13 @@
           "blokken": [
             {
               "type": "schema",
-              "afb": "schema-snelweg3-2027",
-              "bijschrift": "Tot 1 juni 2027 gelden de regels uit dit hoofdstuk."
+              "afb": "schema-snelweg3-nieuwe-code",
+              "bijschrift": "Tot de nieuwe wegcode ingaat, gelden de regels uit dit hoofdstuk."
             },
             {
               "type": "tekst",
               "alineas": [
-                "De nieuwe Code van de openbare weg was gepland voor 1 september 2026, maar werd uitgesteld tot 1 juni 2027.",
+                "De nieuwe Code van de openbare weg is al uitgesteld. Nu is hij gepland voor 1 januari 2028. Die datum moet nog in de regels zelf aangepast worden.",
                 "Tot dan gelden de regels die je in dit hoofdstuk leert."
               ]
             },
@@ -633,7 +633,7 @@
               "kolommen": [
                 "Onderwerp",
                 "Nu",
-                "Vanaf 1 juni 2027"
+                "Met de nieuwe wegcode"
               ],
               "rijen": [
                 [
@@ -656,11 +656,12 @@
             {
               "type": "tip",
               "titel": "Nog niet van toepassing",
-              "tekst": "Tot 1 juni 2027 volg je in het verkeer de regels van nu."
+              "tekst": "Zolang de nieuwe wegcode niet ingaat, volg je in het verkeer de regels van nu."
             }
           ],
           "theorieblokken": [],
           "bronnen": [
+            "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
             "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg",
             "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
           ]
