@@ -1670,17 +1670,16 @@
     "theorieblok": "snelheden-actualiteit",
     "type": "waaronwaar",
     "vraag": "Juist of onjuist?",
-    "stelling": "Tot 1 juni 2027 gelden de huidige snelheidsregels uit het koninklijk besluit van 1975.",
+    "stelling": "Tot eind 2027 gelden de huidige snelheidsregels uit de huidige wegcode.",
     "juist": true,
-    "motivatie": "De nieuwe wegcode is uitgesteld tot 1 juni 2027. Tot dan blijven de huidige regels gelden.",
+    "motivatie": "De nieuwe wegcode is uitgesteld tot 1 januari 2028. Tot dan blijven de huidige regels gelden.",
     "foutemotivaties": [
       "De nieuwe snelheidsregels gelden al sinds 2026.",
       "Snelheidsregels zijn voor het examen niet nodig."
     ],
-    "uitleg": "De nieuwe wegcode is uitgesteld tot 1 juni 2027. Tot dan blijven de huidige regels gelden.",
+    "uitleg": "De nieuwe wegcode is uitgesteld tot 1 januari 2028. Tot dan blijven de huidige regels gelden.",
     "bronnen": [
-      "SNEL-001",
-      "SNEL-005"
+      "BORD-2028"
     ],
     "moeilijkheid": 1,
     "gewicht": "gewoon",
@@ -2941,24 +2940,24 @@
     "type": "meerkeuze",
     "vraag": "Vanaf wanneer is de nieuwe wegcode gepland?",
     "opties": [
+      "1 januari 2028",
       "1 juni 2027",
-      "1 september 2026",
-      "1 januari 2030"
+      "1 september 2026"
     ],
     "correct": [
       0
     ],
     "meerdere": false,
-    "uitleg": "De nieuwe wegcode is uitgesteld naar 1 juni 2027. Tot dan gelden de huidige regels.",
+    "uitleg": "De nieuwe wegcode is twee keer uitgesteld: van 1 september 2026 naar 1 juni 2027, en daarna naar 1 januari 2028. Tot dan gelden de huidige regels.",
     "bronnen": [
-      "SNEL-001",
-      "SNEL-005"
+      "BORD-2028"
     ],
     "moeilijkheid": 1,
     "gewicht": "gewoon",
     "examen": false,
     "eindtest": false,
-    "mini": true
+    "mini": true,
+    "gewijzigd": true
   },
   {
     "id": "L1-M33",

@@ -281,7 +281,7 @@
     var pd = C.credits.filter(function (c) { return /public domain/i.test(c.licentie); });
     root.appendChild(el('section', { class: 'card prose' }, el('h2', {}, 'Hoe is deze cursus gemaakt?'),
       el('p', {}, 'Alle uitleg is in eigen woorden geschreven op basis van officiële en betrouwbare bronnen (hieronder). Bij elke theoriepagina staat een uitklapbaar lijstje met de bronnen die voor die pagina gebruikt zijn.'),
-      el('p', {}, 'Regels veranderen: de huidige wegcode blijft gelden tot 31 mei 2027, daarna volgt de nieuwe Code van de openbare weg. Controleer belangrijke regels altijd bij de officiële bron voor je examen.')));
+      el('p', {}, 'Regels veranderen: de huidige wegcode blijft gelden tot eind 2027; de nieuwe Code van de openbare weg is uitgesteld naar 1 januari 2028. Controleer belangrijke regels altijd bij de officiële bron voor je examen.')));
 
     // afbeeldingen
     var sec = el('section', { id: 'afbeeldingen', class: 'card' }, el('h2', {}, 'Afbeeldingen en licenties'));

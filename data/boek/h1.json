@@ -1646,7 +1646,7 @@
               "type": "tekst",
               "alineas": [
                 "Naast het openbaar vervoer mogen alleen voertuigen met een symbool of vermelding op de busstrook. Zonder symbool voor jouw voertuig rijd je er in principe niet op.",
-                "Een overgangsregel geldt voor taxi's en schoolvervoer: zij mogen de busstrook tot 31 mei 2027 ook zonder bord of woord gebruiken. Volgens de nieuwe Code loopt die overgangsregel zelfs tot 1 juni 2030.",
+                "Een overgangsregel geldt voor taxi's en schoolvervoer: zij mogen de busstrook tot 31 mei 2027 ook zonder bord of woord gebruiken.",
                 "Uitzonderingen zijn: een hindernis omzeilen, vlak bij een kruispunt van richting veranderen, de strook dwarsen op een kruispunt of een eigendom of parkeerplaats bereiken."
               ]
             },
@@ -2732,18 +2732,19 @@
     },
     {
       "nr": "1.12",
-      "titel": "Wat verandert er in 2027?",
-      "intro": "Op 1 juni 2027 treedt de nieuwe wegcode in werking. Tot die datum geldt de huidige wegcode, en veel oude borden blijven tijdens een overgangsperiode geldig.",
+      "titel": "Wat verandert er met de nieuwe wegcode?",
+      "intro": "Er komt een nieuwe wegcode. Tot die in werking treedt, geldt de huidige wegcode.",
       "paginas": [
         {
           "id": "h1-12-1",
-          "titel": "Wat verandert er in 2027?",
+          "titel": "De nieuwe Code van de openbare weg",
           "blokken": [
             {
               "type": "tekst",
               "alineas": [
-                "De nieuwe Code van de openbare weg treedt in werking op 1 juni 2027. De invoering is uitgesteld van 1 september 2026, en de nieuwe code brengt vernieuwde borden.",
-                "Veel oude borden behouden tijdens een overgangsperiode hun betekenis. Taxi's en schoolvervoer mogen de busstrook tot 31 mei 2027 ook zonder bord of woord gebruiken; volgens de nieuwe Code loopt dat tot 1 juni 2030."
+                "De nieuwe Code van de openbare weg vervangt later de huidige wegcode. De start is twee keer uitgesteld: eerst van 1 september 2026 naar 1 juni 2027, daarna naar 1 januari 2028.",
+                "Tot dan blijft de huidige wegcode gelden. Die leer je in deze cursus.",
+                "De nieuwe code brengt vernieuwde borden. Veel oude borden blijven tijdens een lange overgangsperiode geldig."
               ]
             },
             {
@@ -2754,32 +2755,19 @@
               ],
               "rijen": [
                 [
+                  "Huidige wegcode",
+                  "Geldt nog tot eind 2027"
+                ],
+                [
                   "Nieuwe Code van de openbare weg",
-                  "Vanaf 1 juni 2027"
-                ],
-                [
-                  "Borden voor beurtelings parkeren",
-                  "Verliezen hun betekenis op 1 juni 2027"
-                ],
-                [
-                  "Oude busstrook-borden en -markeringen",
-                  "Verliezen hun betekenis op 1 juni 2030"
-                ],
-                [
-                  "Oude borden met het opschrift Fietsstraat",
-                  "Verliezen hun betekenis op 1 januari 2035"
-                ],
-                [
-                  "De meeste andere oude borden",
-                  "Verliezen hun betekenis op 1 januari 2045"
+                  "Gepland vanaf 1 januari 2028"
                 ]
               ]
             },
             {
-              "type": "kader",
-              "soort": "letop",
+              "type": "tip",
               "titel": "Wat leer je nu?",
-              "tekst": "Tot 1 juni 2027 geldt de huidige wegcode, dus leer je in deze cursus de huidige borden."
+              "tekst": "Je leert de regels en borden die vandaag gelden, want daarover gaat je examen."
             },
             {
               "type": "oefening",
@@ -2788,7 +2776,11 @@
               ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+            "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+          ]
         }
       ]
     },

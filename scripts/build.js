@@ -622,7 +622,7 @@ pages['index.html'] = shell({
         </ul>
       </article>
     </div>
-    <p class="notice" id="wegcode-note">De huidige wegcode blijft gelden tot 31 mei 2027; op 1 juni 2027 volgt de nieuwe Code van de openbare weg. In deze cursus leer je de regels die nu gelden, met een opmerking waar de nieuwe code iets wijzigt.</p>
+    <p class="notice" id="wegcode-note">De huidige wegcode blijft gelden tot eind 2027. De nieuwe Code van de openbare weg is uitgesteld naar 1 januari 2028. In deze cursus leer je de regels die nu gelden.</p>
   </section>
 </main>`,
 });
