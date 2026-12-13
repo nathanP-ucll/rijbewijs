@@ -52,14 +52,14 @@
               "type": "tekst",
               "alineas": [
                 "Het bord van de autosnelweg staat aan het begin van de autosnelweg en aan elke oprit. Het staat rechts en kan links herhaald worden.",
-                "Een autoweg begint bij het bord autoweg en stopt bij het einde-bord.",
-                "Tussen het begin-bord en het einde-bord gelden de regels uit dit hoofdstuk."
+                "Een autoweg begint bij het bord autoweg en stopt bij het eindbord.",
+                "Tussen het beginbord en het eindbord gelden de regels van die weg. Sommige regels gelden alleen op de autosnelweg, dat lees je verder in dit hoofdstuk."
               ]
             },
             {
               "type": "tip",
-              "titel": "Let op het einde-bord",
-              "tekst": "Na het einde-bord gelden weer de gewone regels van die weg."
+              "titel": "Let op het eindbord",
+              "tekst": "Na het eindbord gelden weer de gewone regels van die weg."
             },
             {
               "type": "oefening",
@@ -87,7 +87,7 @@
             {
               "type": "tekst",
               "alineas": [
-                "Op de autosnelweg mogen geen voetgangers, fietsers, bromfietsen (klasse A en klasse B) en dieren.",
+                "Op de autosnelweg mogen geen voetgangers, fietsers, bromfietsen (ook speed pedelecs en brommobielen) en dieren.",
                 "Ook verboden: voertuigen die op een vlakke weg geen 70 km/u halen, landbouwvoertuigen, vierwielers met motor zonder passagiersruimte en voertuigen die een ander voertuig slepen met een touw of stang.",
                 "Op een autoweg mogen alleen motorvoertuigen en hun aanhangwagens. Bromfietsen, landbouwvoertuigen, vierwielers zonder passagiersruimte en slepen met kermisvoertuigen mogen er niet op.",
                 "Je rijdt de autosnelweg alleen op en af op de plaatsen die daarvoor gemaakt zijn."
@@ -120,14 +120,15 @@
             {
               "type": "schema",
               "afb": "schema-snelweg3-snelheid",
-              "bijschrift": "Op de autosnelweg rijd je minstens 70 en hoogstens 120 km/u."
+              "bijschrift": "Op de autosnelweg rijd je hoogstens 120 km/u en, als het verkeer het toelaat, niet trager dan 70 km/u."
             },
             {
               "type": "tekst",
               "alineas": [
                 "Op de autosnelweg rijd je hoogstens 120 km/u, in elk gewest. Autobussen en voertuigen boven 3,5 ton rijden er hoogstens 90 km/u.",
                 "Je rijdt er ook niet trager dan 70 km/u. Legt een snelheidsbord een lagere snelheid op, dan geldt die.",
-                "Een autoweg heeft geen eigen snelheid en geen minimumsnelheid."
+                "Een autoweg heeft geen eigen snelheid en geen minimumsnelheid. Je volgt de gewone limiet van die plek, tenzij een bord iets anders zegt.",
+                "Buiten de bebouwde kom is dat 120 km/u als er minstens twee rijstroken per richting zijn met een middenberm. Anders is het 70 km/u in Vlaanderen en Brussel en 90 km/u in Wallonië."
               ]
             },
             {
@@ -304,7 +305,7 @@
               "alineas": [
                 "Heeft de autosnelweg drie of meer rijstroken in jouw richting? Dan blijven een autobus, een autocar (touringbus) en een voertuig boven 3,5 ton op een van de twee rechtse rijstroken.",
                 "Ze mogen alleen naar links om de rijstrook of richting te volgen die de borden voorschrijven.",
-                "Met een personenwagen mag je wel naar links, maar alleen om in te halen."
+                "Met een personenwagen mag je wel naar links, maar je gaat terug naar rechts zodra het kan. Links rijden mag om in te halen, om de richting op de borden te volgen of bij druk verkeer in rijen."
               ]
             },
             {
@@ -327,7 +328,6 @@
         {
           "id": "h8-3-3",
           "titel": "Lichten boven de rijstroken",
-          "oefeningNaVerificatie": "L3-SW01",
           "blokken": [
             {
               "type": "schema",
@@ -366,6 +366,12 @@
               "type": "tip",
               "titel": "Rood kruis",
               "tekst": "Zie je een rood kruis boven je rijstrook, ga dan op tijd naar een rijstrook die wel open is."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-SW01"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -388,7 +394,7 @@
             {
               "type": "schema",
               "afb": "schema-ritsen",
-              "bijschrift": "Bij een versmalling voegen de auto's om beurten in, vlak voor het einde van de strook."
+              "bijschrift": "Bij file voegen de auto's om beurten in, vlak voor het einde van de strook."
             },
             {
               "type": "tekst",
@@ -512,7 +518,7 @@
               "alineas": [
                 "Je mag niet keren en niet achteruitrijden. Je mag ook niet tegen de rijrichting in rijden.",
                 "Je mag niet door een opening in de middenberm naar de andere kant rijden.",
-                "Stilstaan en parkeren mag niet, behalve op een parkeerstrook met een parkeerbord.",
+                "Stilstaan en parkeren mag niet, behalve op een parkeerstrook met een parkeerbord. Bij pech of nood stop je op de pechstrook (zie verder).",
                 "Ook optochten, betogingen, sportwedstrijden en iets verkopen zijn er verboden."
               ]
             },
@@ -576,7 +582,6 @@
         {
           "id": "h8-5-3",
           "titel": "Gevarendriehoek en hulp",
-          "oefeningNaVerificatie": "L3-SW02",
           "blokken": [
             {
               "type": "schema",
@@ -587,7 +592,7 @@
               "type": "tekst",
               "alineas": [
                 "Staat je auto stil op de autosnelweg, dan zet je de gevarendriehoek minstens 100 meter achter je auto. Wie nadert, moet hem van ongeveer 50 meter ver zien.",
-                "Op een gewone weg zet je hem minstens 30 meter achter je auto.",
+                "Op een gewone weg, en nu ook nog op een autoweg, zet je hem minstens 30 meter achter je auto.",
                 "In Vlaanderen bel je bij pech op de autosnelweg het nummer 101. De politie stuurt dan een takeldienst. Is er iemand gewond, bel dan 112."
               ]
             },
@@ -595,6 +600,12 @@
               "type": "tip",
               "titel": "Eerst je hesje",
               "tekst": "Trek je fluohesje aan voor je uitstapt om de driehoek te plaatsen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-SW02"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -614,7 +625,6 @@
         {
           "id": "h8-6-1",
           "titel": "De nieuwe Code van de openbare weg",
-          "oefeningNaVerificatie": "L3-SW03",
           "blokken": [
             {
               "type": "schema",
@@ -657,6 +667,12 @@
               "type": "tip",
               "titel": "Nog niet van toepassing",
               "tekst": "Zolang de nieuwe wegcode niet ingaat, volg je in het verkeer de regels van nu."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-SW03"
+              ]
             }
           ],
           "theorieblokken": [],
@@ -670,13 +686,13 @@
     }
   ],
   "samenvatting": [
-    "Een autosnelweg en een autoweg herken je aan hun begin- en einde-bord.",
+    "Een autosnelweg en een autoweg herken je aan hun beginbord en eindbord.",
     "Voetgangers, fietsers, bromfietsen en landbouwvoertuigen mogen er niet op.",
-    "Op de autosnelweg rijd je minstens 70 en hoogstens 120 km/u.",
+    "Op de autosnelweg rijd je hoogstens 120 km/u en, als het kan, niet trager dan 70.",
     "Bij het oprijden verleen je voorrang en rits je niet.",
     "Je rijdt rechts, haalt links in en gaat daarna terug naar rechts.",
     "Keren, achteruitrijden, stilstaan en parkeren zijn verboden.",
     "Bij file maak je een reddingsstrook; op de pechstrook rijd je niet.",
-    "Bij pech: alarmlichten, fluohesje, achter de vangrail en driehoek op 100 meter."
+    "Bij pech: alarmlichten, fluohesje, achter de vangrail en de driehoek minstens 100 meter achter je auto."
   ]
 }

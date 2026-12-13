@@ -642,7 +642,7 @@ mk('schema-snelweg-rijstroken', 'Autosnelweg: rijstroken en inhalen',
     s.route('M300,490 C300,420 100,430 100,360 L100,200 C100,140 300,150 300,100', CAR.blauw);
     card(s, 385, 70, 405, 520, { fill: 'rgba(255,255,255,.95)' });
     const regels = [
-      [GRN, 'Personenwagen', 'Rechterrijstrook. Links enkel om in te halen, daarna terug naar rechts.'],
+      [GRN, 'Personenwagen', 'Rechterrijstrook. Links mag om in te halen, de borden te volgen of bij druk verkeer. Daarna terug naar rechts.'],
       [ORA, 'Bus, autocar en voertuigen boven 3,5 ton', 'Bij drie of meer rijstroken enkel de twee rechtse rijstroken.'],
       [RED, 'Middenstrookrijden', 'Op de middelste strook blijven rijden terwijl rechts vrij is, is een overtreding.']];
     regels.forEach(([kl, t, sub], i) => {
