@@ -1,0 +1,78 @@
+[
+ {
+  "naam": "schema-snelweg3-afrit",
+  "bestand": "img/schemas/schema-snelweg3-afrit.svg",
+  "titel": "De afrit: op tijd naar rechts, afrit gemist is doorrijden",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken naar boven en rechts een afrit die schuin naar rechtsboven wegdraait. Een blauwe auto rijdt op de rechterrijstrook met de rechterrichtingaanwijzer aan en volgt de afrit. Een rode auto op de linkerrijstrook heeft de afrit gemist en rijdt rechtdoor verder, met een groen vinkje: doorrijden tot de volgende afrit. Een rode pijl die achteruit naar de afrit gaat, is doorgekruist.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-nieuwe-code",
+  "bestand": "img/schemas/schema-snelweg3-nieuwe-code.svg",
+  "titel": "Autosnelweg: wat verandert er met de nieuwe wegcode?",
+  "beschrijving": "Een tijdlijn. Links staat: vandaag, de huidige wegcode. Rechts staat: gepland op 1 januari 2028, de nieuwe Code van de openbare weg. Daaronder twee kaarten met de veranderingen: bij pech zijn de alarmlichten verplicht als dat kan, anders zet je de gevarendriehoek; en een motorfiets mag de reddingsstrook gebruiken.",
+  "borden": [],
+  "theorieblok": "snelweg-pech",
+  "bronnen": [
+   "SNWG-006"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-pech",
+  "bestand": "img/schemas/schema-snelweg3-pech.svg",
+  "titel": "Pech op de autosnelweg: zo sta je veilig",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken naar boven, een pechstrook en een vangrail rechts. Een rode auto staat op de pechstrook met alle richtingaanwijzers knipperend. De bestuurder en een passagier staan rechts achter de vangrail in het gras, met een geel fluohesje aan. Labels: alarmlichten aan, fluohesje aan voor je uitstapt, wachten achter de vangrail.",
+  "borden": [],
+  "theorieblok": "snelweg-pech",
+  "bronnen": [
+   "SNWG-002",
+   "SNWG-004",
+   "ONGE-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-pechstrook",
+  "bestand": "img/schemas/schema-snelweg3-pechstrook.svg",
+  "titel": "De pechstrook is geen rijstrook",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken naar boven, rechts daarvan een grijze pechstrook en een vangrail. Op de rijstroken staat file. Op de pechstrook rijdt een gewone auto langs de file: die heeft een rood kruis. Verder vooraan rijdt een ziekenwagen met blauwe lichten op de pechstrook: die heeft een groen vinkje.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-snelheid",
+  "bestand": "img/schemas/schema-snelweg3-snelheid.svg",
+  "titel": "Snelheid op de autosnelweg: minimum 70, maximum 120",
+  "beschrijving": "Een liggende snelheidsbalk van 0 tot 130 km/u. Het stuk van 70 tot 120 km/u is groen: daar mag je rijden op de autosnelweg. Onder 70 km/u is de balk rood met het woord te traag, boven 120 km/u rood met het woord te snel. Onderaan staat dat een snelheidsbord een lagere snelheid kan opleggen.",
+  "borden": [],
+  "theorieblok": "snelweg-toegelaten-voertuigen",
+  "bronnen": [
+   "SNWG-001",
+   "SNEL-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-snelweg3-zwaar",
+  "bestand": "img/schemas/schema-snelweg3-zwaar.svg",
+  "titel": "Drie rijstroken: bussen en zware voertuigen blijven op de twee rechtse",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met drie rijstroken naar boven. Een bus rijdt op de middelste rijstrook en een vrachtwagen op de rechterrijstrook, allebei met een groen vinkje. Een vrachtwagen op de linkerrijstrook heeft een rood kruis. Een personenwagen haalt links in.",
+  "borden": [],
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "uitleg"
+ }
+]

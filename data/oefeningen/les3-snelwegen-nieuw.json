@@ -1,0 +1,85 @@
+[
+ {
+  "id": "L3-SW01",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "type": "meerkeuze",
+  "vraag": "Boven jouw rijstrook op de autosnelweg brandt een rood kruis. Wat betekent dat?",
+  "opties": [
+   "Je mag niet verder op die rijstrook rijden",
+   "Je mag er rijden, maar hoogstens 70 km/u",
+   "Die rijstrook is enkel voor vrachtwagens",
+   "Je mag er rijden als er geen file is"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Een rood kruis boven een rijstrook betekent dat je die rijstrook niet mag volgen. Een groene pijl betekent dat het wel mag.",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-SW02",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-pech",
+  "type": "meerkeuze",
+  "vraag": "Je staat met pech op de pechstrook van de autosnelweg. Waar zet je de gevarendriehoek?",
+  "opties": [
+   "Minstens 100 meter achter je auto",
+   "Minstens 30 meter achter je auto",
+   "Op het dak van je auto",
+   "Vlak voor je auto, in de rijrichting"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Op de autosnelweg zet je de gevarendriehoek minstens 100 meter achter je auto, zodat wie nadert hem van ver ziet. Op een gewone weg is dat minstens 30 meter.",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-004"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L3-SW03",
+  "les": 3,
+  "onderwerp": "T26",
+  "theorieblok": "snelweg-pech",
+  "type": "meerkeuze",
+  "vraag": "Wanneer gaat de nieuwe Code van de openbare weg volgens de planning in?",
+  "opties": [
+   "Op 1 januari 2028",
+   "Op 1 september 2026",
+   "Hij geldt al sinds 2024",
+   "Op 1 januari 2030"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "De nieuwe Code van de openbare weg is gepland voor 1 januari 2028. Hij werd al uitgesteld. Tot dan geldt de huidige wegcode.",
+  "bronnen": [
+   "SNWG-006"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ }
+]

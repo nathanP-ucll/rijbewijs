@@ -1,0 +1,143 @@
+{
+ "h8-1-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Tussen het begin-bord en het einde-bord gelden de regels uit dit hoofdstuk.",
+    "opmerking": "Niet alle regels uit dit hoofdstuk gelden op de autoweg: de minimumsnelheid van 70 km/u (art. 21.2), de twee rechtse rijstroken voor zware voertuigen (art. 21.3) en de gevarendriehoek op 100 m (art. 51.2) gelden alleen op de autosnelweg. Art. 22.2 maakt alleen art. 21.4 en 21.6 (de verboden) van toepassing op de autoweg. Daarnaast: 'begin-bord' en 'einde-bord' schrijf je in het Nederlands aaneen.",
+    "voorstel": "'Tussen het beginbord en het eindbord gelden de regels van die weg. Sommige regels gelden alleen op de autosnelweg, dat lees je verder in dit hoofdstuk.' (en in de tip: 'Na het eindbord ...')",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h8-1-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Op de autosnelweg mogen geen voetgangers, fietsers, bromfietsen (klasse A en klasse B) en dieren.",
+    "opmerking": "Art. 21.1 verbiedt alle bromfietsen. Volgens art. 2.17 is ook de speed pedelec een bromfiets (klasse P), en de vierwielige bromfiets (brommobiel) valt onder klasse B. Door 'klasse A en klasse B' tussen haakjes te zetten kan een leerling denken dat een speed pedelec wel mag. Het schema en de rest van de tekst kloppen.",
+    "voorstel": "'Op de autosnelweg mogen geen voetgangers, fietsers, bromfietsen (ook speed pedelecs en brommobielen) en dieren.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h8-1-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een autoweg heeft geen eigen snelheid en geen minimumsnelheid. / tabel: 'Autoweg | Gewone limiet van die plek of het bord | Geen'",
+    "opmerking": "Juist, maar de leerling weet niet wat 'de gewone limiet' op een autoweg is. Art. 11.2 (Vlaams Gewest): buiten de bebouwde kom 120 km/u op een weg met minstens 2x2 rijstroken waarvan de richtingen anders dan door wegmarkeringen gescheiden zijn (bv. een middenberm), anders 70 km/u (90 km/u alleen met bord C43). Een examenvraag over de snelheid op een autoweg met middenberm kan de leerling zo niet beantwoorden.",
+    "voorstel": "'Een autoweg heeft geen eigen snelheid en geen minimumsnelheid. Je volgt de gewone limiet: buiten de bebouwde kom 120 km/u als er minstens twee rijstroken per richting zijn met een middenberm, anders 70 km/u, tenzij een bord iets anders zegt.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Op de autosnelweg rijd je minstens 70 en hoogstens 120 km/u. (bijschrift schema en samenvatting)",
+    "opmerking": "Te absoluut. Art. 21.2: de minimumsnelheid geldt niet als een bord C43 een lagere snelheid oplegt, en je past je snelheid altijd aan (art. 10.1), bv. bij file of mist. De tekst en de tip zeggen dat wel, maar het bijschrift en de samenvatting niet. Op het examen is 'je mag nooit trager dan 70 km/u rijden' een klassieke valkuil.",
+    "voorstel": "Bijschrift: 'Op de autosnelweg rijd je hoogstens 120 km/u en, als het verkeer het toelaat, niet trager dan 70 km/u.' Samenvatting: 'Op de autosnelweg rijd je hoogstens 120 km/u en niet trager dan 70 km/u, behalve bij file, slecht weer of een lager snelheidsbord.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h8-2-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-3-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Met een personenwagen mag je wel naar links, maar alleen om in te halen.",
+    "opmerking": "Te absoluut. Je mag ook links rijden om de rijstrook of richting te volgen die de borden F13/F15 aangeven (art. 9.3.1), en bij druk verkeer mag je in rijen naast elkaar rijden (art. 9.5). Dat staat op de vorige pagina (h8-3-1) zelf, waardoor de twee pagina's elkaar tegenspreken. Hetzelfde staat in het schema-snelweg-rijstroken ('Links enkel om in te halen').",
+    "voorstel": "'Met een personenwagen mag je wel naar links, maar je gaat terug naar rechts zodra het kan. Links rijden mag om in te halen, om de richting op de borden te volgen of bij druk verkeer in rijen.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h8-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-4-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Bij een versmalling voegen de auto's om beurten in, vlak voor het einde van de strook. (bijschrift schema)",
+    "opmerking": "Art. 12bis: ritsen is alleen verplicht bij sterk vertraagd verkeer. Bij vlot verkeer is van rijstrook veranderen een manoeuvre en verleen je voorrang (art. 12.4). In de tekst staat die voorwaarde, in het bijschrift niet. Dat 'altijd ritsen bij een versmalling' juist is, is een bekende examenvalkuil.",
+    "voorstel": "'Bij file voegen de auto's om beurten in, vlak voor het einde van de strook.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+     "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+    ]
+   }
+  ]
+ },
+ "h8-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-5-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Stilstaan en parkeren mag niet, behalve op een parkeerstrook met een parkeerbord.",
+    "opmerking": "Juist volgens art. 21.4, 4° (parkeerstroken met bord E9a). Maar op de volgende pagina leert de leerling dat hij bij pech op de pechstrook moet stoppen (art. 51). Zonder een verwijzing lijkt dat tegenstrijdig, en 'stoppen op de pechstrook alleen bij pech of nood' is een gewone examenvraag.",
+    "voorstel": "'Stilstaan en parkeren mag niet, behalve op een parkeerstrook met een parkeerbord. Bij pech of nood stop je op de pechstrook (zie verder).'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h8-5-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h8-5-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Op een gewone weg zet je hem minstens 30 meter achter je auto.",
+    "opmerking": "Art. 51.2 kent alleen 'gewone wegen' (minstens 30 m) en 'autosnelwegen' (minstens 100 m). Een autoweg valt nu dus onder de 30 m. Dit hoofdstuk gaat ook over de autoweg, en h8-6-1 zegt dat de 100 m pas met de nieuwe wegcode ook voor de autoweg geldt. Zonder deze uitleg denkt de leerling dat 100 m nu al op de autoweg geldt. Kleine zaak in de samenvatting: 'driehoek op 100 meter' moet 'minstens 100 meter' zijn.",
+    "voorstel": "'Op een gewone weg, en nu ook nog op een autoweg, zet je hem minstens 30 meter achter je auto.' Samenvatting: '... en de driehoek minstens 100 meter achter je auto.'",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+     "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg"
+    ]
+   }
+  ]
+ },
+ "h8-6-1": {
+  "status": "ok",
+  "problemen": []
+ }
+}

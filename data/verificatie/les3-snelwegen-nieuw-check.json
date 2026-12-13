@@ -1,0 +1,24 @@
+{
+  "L3-SW01": {
+    "status": "ok",
+    "opmerking": "Art. 62bis, 1° KB 1/12/1975: het rode kruis boven een rijstrook betekent 'verboden richting' op die rijstrook (behalve voor de gevallen van art. 9.7, zoals prioritaire voertuigen). Optie 0 is het enige juiste antwoord. De andere drie opties zijn duidelijk fout en verraden het antwoord niet. De uitleg klopt met art. 62bis, 2° (groene pijl = toegelaten).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-SW02": {
+    "status": "ok",
+    "opmerking": "Art. 51.2: de gevarendriehoek staat minstens 100 m 'voor het voertuig' op de autosnelweg (dus achter de auto, gezien vanuit wie nadert) en minstens 30 m op een gewone weg. Het is zichtbaar van ongeveer 50 m. Optie 0 is het enige juiste antwoord. De 30 m is een goede afleider en de uitleg zegt er de juiste context bij.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L3-SW03": {
+    "status": "ok",
+    "opmerking": "Op wegcode.be staat in het nieuws van 9 december 2026 dat de Code van de openbare weg uitgesteld wordt naar 1 januari 2028. De eerdere datums waren 1 september 2026 en 1 juni 2027. In de reglementen zelf wordt de datum aangepast bij de volgende wijzigingsbesluiten. Optie 0 is dus het enige juiste antwoord en de uitleg klopt. Opgelet: de pagina van FOD Mobiliteit (mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg) noemt nog 1 juni 2027, en ook site/js/pages.js (lijn 284) zegt nog 'tot 31 mei 2027'. Dat moet gelijk getrokken worden. Kleine zaak aan de metadata: het theorieblok 'snelweg-pech' past niet bij een vraag over de datum van de nieuwe wegcode. Geen examenstof (examen: false): dat is correct zo.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+      "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg"
+    ]
+  }
+}
