@@ -131,12 +131,13 @@ mk('schema-reddingsstrook-3', 'Reddingsstrook bij file: drie of meer rijstroken'
   });
 
 // ---- parkeren
-function street(s, y = 230, h = 150) { hroad(s, y, h); }
+// mid=false: straat zonder middenlijn (een rijbaan met een middenlijn is in rijstroken verdeeld, en daar mag je niet parkeren)
+function street(s, y = 230, h = 150, mid = true) { if (mid) hroad(s, y, h); else s.rect(0, y, 800, h, C.road); }
 mk('schema-stilstaanverbod-zebrapad', 'Stilstaan en parkeren: niet op en niet vlak voor een zebrapad',
   'Een straat met een zebrapad. Op de rijbaan in minder dan 5 meter voor het zebrapad (in de rijrichting) is stilstaan en parkeren verboden: rode gearceerde zones. Een auto die in zo\'n zone staat is fout; een auto die verder weg staat (meer dan 5 meter) mag er staan.',
   'stilstaan-parkeerverbod-plaatsen', ['PLAA-001'], (s) => {
     s.titel('Zebrapad: minder dan 5 m ervoor geen stilstaan of parkeren');
-    street(s, 230, 150);
+    street(s, 230, 150, false);
     s.zebra(400, 230, 60, 150, 'v');
     zone(s, 335, 305, 65, 75); zone(s, 460, 230, 65, 75);
     s.car(365, 345, 90, 'rood', null); cross(s, 365, 345, 34);
@@ -213,10 +214,10 @@ mk('schema-parkeerafstanden', 'Afstanden bij stilstaan en parkeren',
 function dimm(s, x1, y, x2, txt) { s.add(`<g stroke="#fff" stroke-width="2.5"><line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}"/><line x1="${x1}" y1="${y - 6}" x2="${x1}" y2="${y + 6}"/><line x1="${x2}" y1="${y - 6}" x2="${x2}" y2="${y + 6}"/></g>`); s.text((x1 + x2) / 2, y - 10, txt, { size: 16, fill: '#fff' }); }
 
 mk('schema-gele-streep', 'Gele onderbroken streep op de rand van de rijbaan',
-  'Een straat met een gele onderbroken streep langs de rand van de rijbaan. Een auto die langs die streep geparkeerd staat, staat fout: parkeren op de rijbaan langs die streep is verboden. Een auto die op een stuk zonder gele streep geparkeerd staat, staat goed (indien niets anders het verbiedt).',
+  'Een straat zonder middenlijn met een gele onderbroken streep langs de rand van de rijbaan. Een auto die langs die streep geparkeerd staat, staat fout: parkeren op de rijbaan langs die streep is verboden. Een auto die op een stuk zonder gele streep geparkeerd staat, staat goed (indien niets anders het verbiedt).',
   'parkeerverbod-plaatsen', ['PLAA-001'], (s) => {
     s.titel('Gele onderbroken streep: parkeerverbod');
-    street(s, 230, 150);
+    street(s, 230, 150, false);
     s.add(`<line x1="380" y1="372" x2="800" y2="372" stroke="${C.yellow}" stroke-width="6" stroke-dasharray="26 20"/>`);
     s.car(560, 345, 90, 'rood', null); cross(s, 560, 345, 34);
     s.car(190, 345, 90, 'groen', null); tick(s, 190, 345, 34);
@@ -226,14 +227,14 @@ mk('schema-gele-streep', 'Gele onderbroken streep op de rand van de rijbaan',
   });
 
 mk('schema-parkeren-rijbaan', 'Parkeren op de rijbaan: rechts, in één rij',
-  'Een tweerichtingsstraat. Een auto staat geparkeerd aan de rechterkant van de rijbaan, zo ver mogelijk van de middenlijn en evenwijdig met de rand. Een tweede auto die ernaast dubbel geparkeerd staat is fout.',
+  'Een tweerichtingsstraat zonder middenlijn. Een auto staat geparkeerd aan de rechterkant van de rijbaan, tegen en evenwijdig met de rand. Een tweede auto die ernaast dubbel geparkeerd staat is fout.',
   'parkeren-plaats-en-manier', ['PLAA-001'], (s) => {
     s.titel('Parkeren op de rijbaan: één rij, rechts');
-    street(s, 220, 170);
+    street(s, 220, 170, false);
     s.car(250, 365, 90, 'groen', null); tick(s, 250, 395, 30);
     s.car(520, 365, 90, 'blauw', null); s.car(520, 322, 90, 'rood', null); cross(s, 520, 322, 34);
     s.label(520, 460, 'dubbel parkeren\nis verboden', { size: 18, bg: '#fff' });
-    s.label(250, 460, 'zo ver mogelijk van de\nmiddenlijn, evenwijdig\nmet de rand', { size: 17, bg: '#fff' });
+    s.label(250, 460, 'rechts, tegen de rand\nen evenwijdig\nmet de rand', { size: 17, bg: '#fff' });
     s.car(200, 250, 270, 'geel', null);
   });
 
