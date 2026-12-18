@@ -117,7 +117,8 @@ Object.assign(bronnen, readJSON(path.join(DATA, 'bronnen.json'), {}));
 
 // afbeeldingen
 const bordenIndex = readJSON(path.join(DATA, 'borden-index.json'), {});
-const creditsRaw = readJSON(path.join(DATA, 'credits.json'), []);
+const creditsRaw = readJSON(path.join(DATA, 'credits.json'), []).concat(...fs.readdirSync(DATA).filter((f) => /^credits-foto-.+\.json$/.test(f)).sort().map((f) => readJSON(path.join(DATA, f), [])));
+const fotoAlt = {}; // naam -> beschrijving voor foto's (uit de fotoAnalyse van de examenvragen)
 const schemaInfo = {}; // naam -> beschrijving (samengevoegd uit schemas-index.json en schemas-extra-a/b/c.json; ontbrekende bestanden worden overgeslagen)
 function verwerkSchemaIndex(raw) {
   if (!raw) return;
@@ -149,6 +150,7 @@ function dirBases(dir) {
 }
 const bordFiles = dirBases(path.join(SITE, 'img', 'borden'));
 const schemaFiles = dirBases(path.join(SITE, 'img', 'schemas'));
+const fotoFiles = dirBases(path.join(SITE, 'img', 'foto'));
 const demoImgDir = path.join(DATA, '_demo', 'img');
 const demoFiles = DEMO ? dirBases(demoImgDir) : {};
 const afb = {};
@@ -162,6 +164,9 @@ function resolveImg(name) {
     r = { src: 'img/borden/' + bordFiles[name], soort: 'bord', alt: bi.naam_nl || 'Verkeersbord', cat: bi.categorie || null, naam: bi.naam_nl || null };
   } else if (schemaFiles[name]) {
     r = { src: 'img/schemas/' + schemaFiles[name], soort: 'schema', alt: schemaInfo[name] || humanize(name) };
+  } else if (fotoFiles[name]) {
+    const cr = creditByFile['img/foto/' + fotoFiles[name]];
+    r = { src: 'img/foto/' + fotoFiles[name], soort: 'foto', alt: fotoAlt[name] || humanize(name), credit: cr ? { auteur: cr.auteur, licentie: cr.licentie, url: cr.url } : null };
   } else if (demoFiles[name]) {
     r = { src: 'img/_demo/' + demoFiles[name], soort: 'schema', alt: 'Demo-afbeelding ' + name };
   } else if (name in schemaInfo) {
@@ -189,6 +194,7 @@ const credits = creditsRaw.map((c) => ({
   opmerking: c.opmerking || '',
 }));
 const creditByCode = Object.fromEntries(credits.map((c) => [c.code, c]));
+const creditByFile = Object.fromEntries(credits.map((c) => [c.bestand, c]));
 
 // oefeningen
 let verif = null;
@@ -502,7 +508,7 @@ const NAV = [
   ['les2.html', 'Les 2'],
   ['les3.html', 'Les 3'],
   ['les4.html', 'Les 4'],
-  ['examen.html', 'Proefexamen'],
+  ['examen.html', 'Examen'],
   ['oefenbank.html', 'Oefenbank'],
   ['spiekbrief.html', 'Spiekbrief'],
   ['mijnfouten.html', 'Mijn fouten'],
@@ -582,7 +588,7 @@ pages['index.html'] = shell({
   <section aria-labelledby="h-tools">
     <h2 id="h-tools" class="section-title">Oefenen en opzoeken</h2>
     <div class="tool-grid">
-      <a class="tool card" href="examen.html"><span class="tool-ic" aria-hidden="true">${'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>'}</span><h3>Proefexamen</h3><p>Zoals het echte examen: 50 vragen, 50 punten, min 1 of min 5 per fout. Slagen vanaf 41.</p></a>
+      <a class="tool card" href="examen.html"><span class="tool-ic" aria-hidden="true">${'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>'}</span><h3>Examen</h3><p>Zoals het echte examen: foto, voorgelezen vraag, 15 seconden. Of een snel examen van 5 tot 20 minuten.</p></a>
       <a class="tool card" href="oefenbank.html"><span class="tool-ic" aria-hidden="true">${'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>'}</span><h3>Oefenbank</h3><p>Alle oefeningen op één plaats. Filter op les, onderwerp of type en oefen waar je wilt.</p></a>
       <a class="tool card" href="mijnfouten.html"><span class="tool-ic" aria-hidden="true">${'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg>'}</span><h3>Mijn fouten <span class="count-badge" id="fouten-count" hidden></span></h3><p>Alle vragen die je fout had, bij elkaar. Herhaal ze tot ze zitten.</p></a>
       <a class="tool card" href="spiekbrief.html"><span class="tool-ic" aria-hidden="true">${'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg>'}</span><h3>Spiekbrief</h3><p>De belangrijkste regels op één afdrukbaar blad, per les te kiezen.</p></a>
@@ -640,8 +646,8 @@ for (const les of [1, 2, 3, 4]) {
 }
 
 pages['examen.html'] = shell({
-  file: 'examen.html', title: 'Proefexamen', page: 'exam', scripts: ['exercises.js', 'quiz.js', 'pages.js'],
-  main: `<main id="main" class="wrap narrow"><div id="exam-root"><p class="loading">Proefexamen wordt geladen…</p></div></main>`,
+  file: 'examen.html', title: 'Examen', page: 'exam', scripts: ['exercises.js', 'quiz.js', 'examen.js', 'pages.js'],
+  main: `<main id="main" class="wrap"><div id="exam-root"><p class="loading">Examen wordt geladen…</p></div></main>`,
 });
 pages['oefenbank.html'] = shell({
   file: 'oefenbank.html', title: 'Oefenbank', page: 'bank', scripts: ['exercises.js', 'quiz.js', 'pages.js'],

@@ -73,6 +73,68 @@
   function exam() {
     var root = document.getElementById('exam-root');
     var cfgSaved = App.state.examcfg || {};
+    /* Startscherm: echt examen of snel examen (zoals het echte examen), en het oude proefexamen op maat. */
+    function kies() {
+      root.innerHTML = '';
+      var pool = App.examenPool ? App.examenPool() : [];
+      root.appendChild(el('header', { class: 'page-head' }, el('p', { class: 'eyebrow' }, 'Test jezelf'), el('h1', {}, 'Examen'),
+        el('p', { class: 'lead' }, 'Oefen zoals op het echte theorie-examen: een foto, de vraag wordt voorgelezen en je hebt 15 seconden. Pas op het einde zie je wat fout was en waarom.')));
+      var n0 = storageNotice(); if (n0) root.appendChild(n0);
+      var cfg = App.state.xmcfg || { min: 10, audio: true };
+      var audioInp = el('input', { type: 'checkbox', id: 'xm-audio', checked: cfg.audio !== false });
+      var audioRow = el('div', { class: 'form-row' }, audioInp, el('label', { for: 'xm-audio' }, 'Vragen voorlezen (zet je geluid aan, liefst met oortjes)'));
+      if (!window.speechSynthesis) { audioInp.checked = false; audioInp.disabled = true; audioRow.appendChild(el('span', { class: 'muted small' }, ' Je browser kan niet voorlezen.')); }
+      function save(extra) { cfg.audio = audioInp.checked; for (var k in extra) cfg[k] = extra[k]; App.state.xmcfg = cfg; App.save(); }
+      function start(aantal, titel, soort) {
+        var exs = App.kiesExamenvragen(aantal);
+        root.innerHTML = '';
+        var box = el('div'); root.appendChild(box);
+        App.runExamen(box, { exercises: exs, titel: titel, audio: audioInp.checked, restart: kies,
+          onFinish: function (t) {
+            App.state.exam.push({ ts: Date.now(), pts: Math.round(t.n === 50 ? 50 - t.straf : t.op50), max: 50, n: t.n, geslaagd: t.geslaagd, soort: soort });
+            App.state.exam = App.state.exam.slice(-30); App.save();
+          } });
+        window.scrollTo(0, 0);
+      }
+      var tekort = pool.length < 50;
+      var echtBtn = el('button', { type: 'button', class: 'btn btn-primary btn-lg', disabled: tekort }, 'Start het echte examen');
+      echtBtn.addEventListener('click', function () { save({}); start(50, 'Examen', 'echt'); });
+      var slider = el('input', { type: 'range', id: 'xm-min', min: 5, max: 20, step: 1, value: cfg.min || 10, class: 'xm-slider' });
+      var out = el('output', { for: 'xm-min', class: 'xm-out' });
+      var snelBtn = el('button', { type: 'button', class: 'btn btn-primary btn-lg' }, 'Start het snelle examen');
+      function upd() {
+        var m = parseInt(slider.value, 10), k = Math.min(App.snelAantal(m), pool.length);
+        out.textContent = m + ' minuten · ' + k + ' vragen · je mag ' + String(Math.round(9 * k / 50 * 10) / 10).replace('.', ',') + ' strafpunten hebben';
+        snelBtn.disabled = k < 1;
+      }
+      slider.addEventListener('input', upd); upd();
+      snelBtn.addEventListener('click', function () { var m = parseInt(slider.value, 10); save({ min: m }); start(Math.min(App.snelAantal(m), pool.length), 'Snel examen', 'snel'); });
+      root.appendChild(el('div', { class: 'xm-choices' },
+        el('section', { class: 'card xm-choice' }, el('h2', {}, 'Echt examen'),
+          el('ul', { class: 'ticks' },
+            el('li', {}, el('strong', {}, '50 vragen'), ' met een foto of situatie, telkens 2 of 3 antwoorden.'),
+            el('li', {}, 'De vraag wordt voorgelezen. Daarna heb je ', el('strong', {}, '15 seconden'), '.'),
+            el('li', {}, 'Je kan niet terug naar een vorige vraag. Het duurt ongeveer 30 minuten.'),
+            el('li', {}, 'Start met 50 punten: fout −1, zware fout −5. ', el('strong', {}, 'Geslaagd vanaf 41'), '.')),
+          tekort ? el('p', { class: 'notice warn' }, 'Er zijn nog maar ' + pool.length + ' examenvragen. Het echte examen kan pas vanaf 50.') : null,
+          el('div', { class: 'form-actions' }, echtBtn)),
+        el('section', { class: 'card xm-choice' }, el('h2', {}, 'Snel examen'),
+          el('p', {}, 'Zelfde soort vragen en regels, maar korter. Kies hoeveel tijd je hebt.'),
+          el('label', { for: 'xm-min', class: 'xm-slider-lbl' }, 'Tijd'), slider, out,
+          el('p', { class: 'muted small' }, 'Je foutmarge wordt omgerekend: dezelfde verhouding als 9 strafpunten op 50 vragen.'),
+          el('div', { class: 'form-actions' }, snelBtn))));
+      root.appendChild(el('section', { class: 'card form' }, audioRow));
+      root.appendChild(el('p', {}, el('button', { type: 'button', class: 'btn', on: { click: setup } }, 'Liever een proefexamen per les?')));
+      var hist = App.state.exam.slice(-5).reverse();
+      if (hist.length) {
+        root.appendChild(el('section', { class: 'card' }, el('h2', {}, 'Je vorige examens'),
+          el('ul', { class: 'hist' }, hist.map(function (h) {
+            var d = new Date(h.ts);
+            return el('li', {}, el('span', { class: 'badge ' + (h.geslaagd ? 'badge-ok' : 'badge-bad') }, h.geslaagd ? 'Geslaagd' : 'Niet geslaagd'),
+              el('strong', {}, ' ' + h.pts + '/' + h.max), el('span', { class: 'muted' }, ' · ' + (h.soort === 'echt' ? 'echt examen' : h.soort === 'snel' ? 'snel examen' : 'proefexamen per les') + ' · ' + h.n + ' vragen · ' + d.toLocaleDateString('nl-BE') + ' ' + d.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit' })));
+          }))));
+      }
+    }
     function setup() {
       root.innerHTML = '';
       root.appendChild(el('header', { class: 'page-head' }, el('p', { class: 'eyebrow' }, 'Test jezelf'), el('h1', {}, 'Proefexamen'),
@@ -140,7 +202,7 @@
       var q = el('div'); root.appendChild(q);
       App.runQuiz(q, {
         exercises: exs, scoring: 'exam', start: n, passMark: pass, timeLimit: min * 60, showTimer: showTimer || min > 0,
-        restart: setup, restartLabel: 'Nieuw proefexamen',
+        restart: kies, restartLabel: 'Nieuw examen',
         onFinish: function (res) {
           App.state.exam.push({ ts: Date.now(), pts: res.pts, max: n, n: n, geslaagd: res.geslaagd });
           App.state.exam = App.state.exam.slice(-30); App.save();
@@ -148,7 +210,7 @@
       });
       window.scrollTo(0, 0);
     }
-    setup();
+    kies();
   }
 
   /* ================= OEFENBANK ================= */
@@ -160,7 +222,7 @@
       var s = el('select', { id: id, class: 'sel' }, opts.map(function (o) { return el('option', { value: o[0] }, o[1]); }));
       return { s: s, wrap: el('div', { class: 'field' }, el('label', { for: id }, label), s) };
     }
-    var fLes = sel('f-les', 'Les', [['', 'Alle lessen']].concat([1, 2, 3, 4].map(function (l) { return [String(l), 'Les ' + l]; })));
+    var fLes = sel('f-les', 'Les', [['', 'Alle lessen']].concat([1, 2, 3, 4].map(function (l) { return [String(l), 'Les ' + l]; })).concat([['0', 'Examenvragen']]));
     var onderw = C.curriculum.filter(function (c) { return all.some(function (o) { return o.onderwerp === c.id; }); });
     var fOnd = sel('f-ond', 'Onderwerp', [['', 'Alle onderwerpen']].concat(onderw.map(function (c) { return [c.id, c.naam]; })));
     var types = Object.keys(all.reduce(function (m, o) { m[o.type] = 1; return m; }, {}));
@@ -177,7 +239,7 @@
     function apply() {
       var l = fLes.s.value, o = fOnd.s.value, t = fType.s.value, m = fMoei.s.value, z = App.norm(fZoek.value);
       var list = all.filter(function (x) {
-        return (!l || String(x.les) === l) && (!o || x.onderwerp === o) && (!t || x.type === t) && (!m || String(x.moeilijkheid) === m) &&
+        return (!l || (l === '0' ? !!x.examenstijl : String(x.les) === l)) && (!o || x.onderwerp === o) && (!t || x.type === t) && (!m || String(x.moeilijkheid) === m) &&
           (!z || App.norm((x.vraag || '') + ' ' + (x.stelling || '') + ' ' + (x.tekst || '')).indexOf(z) >= 0);
       });
       if (fMix.checked) list = App.shuffle(list);
@@ -275,10 +337,19 @@
   }
 
   /* ================= BRONNEN ================= */
+  /** Licentienaam met link naar de licentietekst. */
+  function licLink(l) {
+    var m = /CC\s*BY(-SA)?\s*(\d\.\d)/i.exec(l || ''), href = null;
+    if (m) href = 'https://creativecommons.org/licenses/by' + (m[1] ? '-sa' : '') + '/' + m[2] + '/deed.nl';
+    else if (/unsplash/i.test(l || '')) href = 'https://unsplash.com/license';
+    return href ? el('a', { href: href, target: '_blank', rel: 'noopener' }, l) : el('span', {}, l);
+  }
   function bronnen() {
     var root = document.getElementById('bronnen-root');
-    var cc = C.credits.filter(function (c) { return !/public domain/i.test(c.licentie); });
-    var pd = C.credits.filter(function (c) { return /public domain/i.test(c.licentie); });
+    var isFoto = function (c) { return /^img\/foto\//.test(c.bestand || ''); };
+    var fotos = C.credits.filter(isFoto);
+    var cc = C.credits.filter(function (c) { return !isFoto(c) && !/public domain/i.test(c.licentie); });
+    var pd = C.credits.filter(function (c) { return !isFoto(c) && /public domain/i.test(c.licentie); });
     root.appendChild(el('section', { class: 'card prose' }, el('h2', {}, 'Hoe is deze cursus gemaakt?'),
       el('p', {}, 'Alle uitleg is in eigen woorden geschreven op basis van officiële en betrouwbare bronnen (hieronder). Bij elke theoriepagina staat een uitklapbaar lijstje met de bronnen die voor die pagina gebruikt zijn.'),
       el('p', {}, 'Regels veranderen: de huidige wegcode blijft gelden tot eind 2027; de nieuwe Code van de openbare weg is uitgesteld naar 1 januari 2028. Controleer belangrijke regels altijd bij de officiële bron voor je examen.')));
@@ -288,14 +359,25 @@
     sec.appendChild(el('p', {}, 'De verkeersborden komen van Wikimedia Commons. ', el('strong', {}, pd.length + ' borden zijn publiek domein'), ' (auteur: Agentschap Wegen en Verkeer of vergelijkbaar), ', el('strong', {}, cc.length + ' borden vragen naamsvermelding'), ' en vallen onder een Creative Commons-licentie. De uitlegschema’s zijn speciaal voor deze cursus getekend.'));
     if (cc.length) {
       sec.appendChild(el('h3', {}, 'Afbeeldingen met naamsvermelding (' + cc.length + ')'));
-      sec.appendChild(el('p', { class: 'muted' }, 'Deze afbeeldingen gebruik je onder de licentie ', el('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl', target: '_blank', rel: 'noopener' }, 'CC BY-SA 4.0'), '. Bij elke afbeelding staat de auteur; alle gegevens vind je ook hier.'));
+      sec.appendChild(el('p', { class: 'muted' }, 'Elke afbeelding valt onder de licentie die erbij staat (klik op de licentie voor de tekst).'));
       var tb = el('tbody');
       cc.forEach(function (c) {
         tb.appendChild(el('tr', {}, el('td', { 'data-label': 'Bord', class: 'cell-sign' }, App.img(c.code, { alt: (App.imgInfo(c.code) || {}).naam || 'Verkeersbord', class: 'sign-thumb' }), el('span', {}, (App.imgInfo(c.code) || {}).naam || '', ' ', el('small', { class: 'muted' }, c.code.replace(/_/g, ' ')))),
-          el('td', { 'data-label': 'Auteur' }, c.auteur), el('td', { 'data-label': 'Licentie' }, c.licentie),
+          el('td', { 'data-label': 'Auteur' }, c.auteur), el('td', { 'data-label': 'Licentie' }, licLink(c.licentie)),
           el('td', { 'data-label': 'Bron' }, el('a', { href: c.url, target: '_blank', rel: 'noopener' }, 'Wikimedia Commons'))));
       });
       sec.appendChild(el('div', { class: 'tbl-wrap' }, el('table', { class: 'tbl' }, el('thead', {}, el('tr', {}, ['Bord', 'Auteur', 'Licentie', 'Bron'].map(function (h) { return el('th', { scope: 'col' }, h); }))), tb)));
+    }
+    if (fotos.length) {
+      sec.appendChild(el('h3', {}, 'Foto\u2019s in de examenvragen (' + fotos.length + ')'));
+      sec.appendChild(el('p', { class: 'muted' }, 'Deze foto\u2019s zijn verkleind tot maximaal 1280 pixels breed en soms bijgesneden. Verder zijn ze niet bewerkt.'));
+      var tf = el('tbody');
+      fotos.forEach(function (c) {
+        tf.appendChild(el('tr', {}, el('td', { 'data-label': 'Foto', class: 'cell-sign' }, App.img(c.code, { alt: '', class: 'foto-thumb' })),
+          el('td', { 'data-label': 'Auteur' }, c.auteur), el('td', { 'data-label': 'Licentie' }, licLink(c.licentie)),
+          el('td', { 'data-label': 'Bron' }, el('a', { href: c.url, target: '_blank', rel: 'noopener' }, /unsplash/i.test(c.url) ? 'Unsplash' : 'Wikimedia Commons'))));
+      });
+      sec.appendChild(el('div', { class: 'tbl-wrap' }, el('table', { class: 'tbl' }, el('thead', {}, el('tr', {}, ['Foto', 'Auteur', 'Licentie', 'Bron'].map(function (h) { return el('th', { scope: 'col' }, h); }))), tf)));
     }
     var det = el('details', { class: 'sources' }, el('summary', {}, 'Alle borden in publiek domein (' + pd.length + ')'));
     var q = el('input', { type: 'search', class: 'txt', placeholder: 'Zoek een bordcode…', 'aria-label': 'Zoek een bordcode' });

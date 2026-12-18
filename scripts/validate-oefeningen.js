@@ -15,8 +15,8 @@ for (const f of fs.readdirSync(path.join(root, 'data', 'bronnen'))) {
 }
 const curr = JSON.parse(fs.readFileSync(path.join(root, 'data', 'curriculum.json'), 'utf8'));
 const currIds = new Set((curr.onderwerpen || curr).map(x => x.id));
-const imgDirs = ['', 'borden', 'schemas'].map(d => path.join(root, 'site', 'img', d));
-const imgExists = n => imgDirs.some(d => fs.existsSync(path.join(d, n + '.svg')) || fs.existsSync(path.join(d, n + '.png')) || fs.existsSync(path.join(d, n)));
+const imgDirs = ['', 'borden', 'schemas', 'foto'].map(d => path.join(root, 'site', 'img', d));
+const imgExists = n => imgDirs.some(d => fs.existsSync(path.join(d, n + '.svg')) || fs.existsSync(path.join(d, n + '.png')) || fs.existsSync(path.join(d, n + '.jpg')) || fs.existsSync(path.join(d, n + '.webp')) || fs.existsSync(path.join(d, n)));
 
 const types = ['meerkeuze', 'invul', 'cloze', 'koppel', 'volgorde', 'waaronwaar', 'situatie', 'hotspot', 'tabel', 'bord', 'reken'];
 const codeRe = /\b[A-F]\d{1,3}[a-z]?\b/;
@@ -46,7 +46,8 @@ for (const file of files) {
       if (!Array.isArray(o.opties) || o.opties.length < 2) err(id, 'opties');
       else if (!Array.isArray(o.correct) || !o.correct.length || o.correct.some(i => !(i >= 0 && i < o.opties.length))) err(id, 'correct');
       if (o.meerdere !== (o.correct && o.correct.length > 1)) err(id, 'meerdere klopt niet met correct');
-      if (o.examen && (o.correct.length !== 1 || o.opties.length < 3 || o.opties.length > 4)) err(id, 'examen vraagt 1 juist antwoord en 3-4 opties');
+      if (o.examen && !o.examenstijl && (o.correct.length !== 1 || o.opties.length < 3 || o.opties.length > 4)) err(id, 'examen vraagt 1 juist antwoord en 3-4 opties');
+      if (o.examenstijl && (o.correct.length !== 1 || o.opties.length < 2 || o.opties.length > 3 || !o.afbeelding)) err(id, 'examenstijl vraagt een beeld, 1 juist antwoord en 2-3 opties (zoals het echte examen)');
       if (o.examen) stats.examenMK++;
     } else if (o.examen) err(id, 'examen enkel voor meerkeuze');
     if (t === 'invul' && !(o.antwoorden && o.antwoorden.length)) err(id, 'antwoorden');
