@@ -34,6 +34,63 @@
   };
   App.foutIds = function () { return Object.keys(state.fouten); };
 
+  /* ---------- vragenrotatie voor tests en examens ----------
+     Per "stapel" (examen, proef, eind) onthouden we welke vragen je in deze ronde JUIST had.
+     Nieuwe vragen en vragen die je fout had, komen eerst. Heb je alle vragen van de stapel juist gehad,
+     dan begint een nieuwe ronde (de lijst wordt gewist). Alles blijft lokaal in deze browser. */
+  function rotStapel(naam) {
+    state.rot = state.rot || {};
+    var r = state.rot[naam];
+    if (!r || typeof r !== 'object' || !r.ok) r = state.rot[naam] = { ok: {}, ronde: 1 };
+    return r;
+  }
+  App.rotatie = {
+    /** Splitst de pool in [nog te doen, al juist], elk willekeurig gemengd. Start een nieuwe ronde als alles juist was. */
+    verdeel: function (naam, pool) {
+      var r = rotStapel(naam);
+      if (pool.length && pool.every(function (o) { return r.ok[o.id]; })) {
+        pool.forEach(function (o) { delete r.ok[o.id]; });
+        r.ronde = (r.ronde || 1) + 1; App.save();
+      }
+      var nieuw = [], oud = [];
+      pool.forEach(function (o) { (r.ok[o.id] ? oud : nieuw).push(o); });
+      return [App.shuffle(nieuw), App.shuffle(oud)];
+    },
+    /** Kiest n vragen: eerst uit wat nog te doen is, aangevuld met al juiste vragen. */
+    kies: function (naam, pool, n) {
+      var d = App.rotatie.verdeel(naam, pool);
+      return App.shuffle(d[0].concat(d[1]).slice(0, n));
+    },
+    noteer: function (naam, id, juist) {
+      var r = rotStapel(naam);
+      if (juist) r.ok[id] = 1; else delete r.ok[id];
+      App.save();
+    },
+    stand: function (naam, pool) {
+      var r = rotStapel(naam);
+      var gedaan = pool.filter(function (o) { return r.ok[o.id]; }).length;
+      if (pool.length && gedaan === pool.length) gedaan = 0; // volgende keer begint een nieuwe ronde
+      return { gedaan: gedaan, totaal: pool.length, ronde: r.ronde || 1 };
+    }
+  };
+
+  /** Geeft een kopie van een meerkeuzevraag met de antwoorden in willekeurige volgorde.
+      Niet bij Ja/Nee, bij antwoorden die naar elkaar verwijzen ("beide", "geen van…") of als de uitleg letters noemt. */
+  App.mengOpties = function (ex) {
+    if (!ex || ex.type !== 'meerkeuze' || ex.vasteVolgorde || !Array.isArray(ex.opties) || ex.opties.length < 2) return ex;
+    var op = ex.opties.map(function (o) { return String(o || ''); });
+    if (/^ja\b/i.test(op[0]) && /^nee\b/i.test(op[1]) && op.length === 2) return ex;
+    if (op.some(function (o) { return /\b(beide|allebei|geen van|alle (drie|antwoorden|bovenstaande))\b|\b[A-D] en [A-D]\b/i.test(o); })) return ex;
+    if (/(\(|\b(antwoord|optie|route|keuze|letter) )[A-D]\b/.test((ex.uitleg || '') + ' ' + (ex.vraag || ''))) return ex;
+    var idx = App.shuffle(op.map(function (_, i) { return i; }));
+    var kopie = {};
+    for (var k in ex) kopie[k] = ex[k];
+    kopie.opties = idx.map(function (i) { return ex.opties[i]; });
+    if (Array.isArray(ex.optiesAfb)) kopie.optiesAfb = idx.map(function (i) { return ex.optiesAfb[i]; });
+    kopie.correct = ex.correct.map(function (c) { return idx.indexOf(c); }).sort();
+    return kopie;
+  };
+
   /* ---------- thema ---------- */
   var root = document.documentElement;
   function applyTheme(t) {

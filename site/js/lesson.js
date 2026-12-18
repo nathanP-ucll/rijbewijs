@@ -144,8 +144,9 @@
       return ex.length >= 5 ? ex : all;
     })();
     function eindVragen() {
-      var vast = App.shuffle(eindVast).slice(0, 20);
-      return vast.concat(App.shuffle(eindPool).slice(0, Math.max(0, 20 - vast.length)));
+      /* rotatie: eerst vragen die je nog niet juist had; antwoorden in willekeurige volgorde */
+      var vast = App.rotatie.kies('eind', eindVast, 20);
+      return App.shuffle(vast.concat(App.rotatie.kies('eind', eindPool, Math.max(0, 20 - vast.length)))).map(App.mengOpties);
     }
     var tocIdx = []; pages.forEach(function (p, i) { if (p.toc) tocIdx.push(i); });
     function rangeEnd(k) { return (k + 1 < tocIdx.length ? tocIdx[k + 1] : N) - 1; }
@@ -255,7 +256,7 @@
       function start() {
         root.innerHTML = ''; if (box) box.remove();
         App.runQuiz(root, {
-          exercises: eindVragen(), scoring: 'simple', showTimer: true, restart: start, restartLabel: 'Eindtest opnieuw',
+          exercises: eindVragen(), scoring: 'simple', showTimer: true, restart: start, restartLabel: 'Eindtest opnieuw', stapel: 'eind',
           onFinish: function (res) { App.state.eind[les] = { score: res.juist, total: res.total, ts: Date.now() }; App.markDone(les, idx); App.save(); paintBar(); }
         });
       }

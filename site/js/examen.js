@@ -66,38 +66,39 @@
     return C.oefeningen.filter(function (o) { return o.examenstijl && o.type === 'meerkeuze' && o.afbeelding && !o.meerdere; });
   };
   /** Kiest n vragen: zo gevarieerd mogelijk (verspreid over onderwerpen, geen dubbel beeld),
-      en bij voorkeur vragen die je het minst vaak kreeg. Vragen met dezelfde "groep" testen hetzelfde:
+      en bij voorkeur vragen die je het minst vaak kreeg. Vragen met dezelfde "groep" (één label of een lijst) testen hetzelfde:
       daarvan komt er hoogstens één per examen (twee bij een lang examen). */
   App.kiesExamenvragen = function (n) {
     var pool = App.examenPool();
-    var seen = App.state.exseen || {};
-    var groups = {};
-    App.shuffle(pool.slice()).forEach(function (o) {
-      var k = String(o.id).split('-').slice(0, 2).join('-') + '|' + (o.onderwerp || '');
-      (groups[k] = groups[k] || []).push(o);
-    });
-    var keys = App.shuffle(Object.keys(groups));
-    keys.forEach(function (k) { groups[k].sort(function (a, b) { return (seen[a.id] || 0) - (seen[b.id] || 0); }); });
-    var out = [], usedImg = {}, usedGroep = {}, guard = 0, maxGroep = n > 25 ? 2 : 1;
-    while (out.length < n && guard++ < 1000) {
-      var progress = false;
-      for (var i = 0; i < keys.length && out.length < n; i++) {
-        var g = groups[keys[i]];
-        while (g.length) {
-          var o = g.shift();
-          if (usedImg[o.afbeelding]) continue;
-          if (o.groep && (usedGroep[o.groep] || 0) >= maxGroep) continue;
-          usedImg[o.afbeelding] = 1; if (o.groep) usedGroep[o.groep] = (usedGroep[o.groep] || 0) + 1;
-          out.push(o); progress = true; break;
+    // eerst vragen die je in deze ronde nog niet juist had (nieuw of fout), daarna aanvullen met de rest
+    var delen = App.rotatie.verdeel('examen', pool);
+    var out = [], usedImg = {}, usedGroep = {}, maxGroep = n > 25 ? 2 : 1;
+    delen.forEach(function (deel) {
+      if (out.length >= n) return;
+      var groups = {};
+      deel.forEach(function (o) {
+        var k = String(o.id).split('-').slice(0, 2).join('-') + '|' + (o.onderwerp || '');
+        (groups[k] = groups[k] || []).push(o);
+      });
+      var keys = App.shuffle(Object.keys(groups)), guard = 0;
+      // om de beurt uit elk onderwerp: zo gevarieerd mogelijk
+      while (out.length < n && guard++ < 1000) {
+        var progress = false;
+        for (var i = 0; i < keys.length && out.length < n; i++) {
+          var g = groups[keys[i]];
+          while (g.length) {
+            var o = g.shift();
+            if (usedImg[o.afbeelding]) continue;
+            var gs = o.groep ? [].concat(o.groep) : []; // één label of een lijst labels
+            if (gs.some(function (g) { return (usedGroep[g] || 0) >= maxGroep; })) continue;
+            usedImg[o.afbeelding] = 1; gs.forEach(function (g) { usedGroep[g] = (usedGroep[g] || 0) + 1; });
+            out.push(o); progress = true; break;
+          }
         }
+        if (!progress) break;
       }
-      if (!progress) break;
-    }
-    // minst geziene eerst gekozen; volgorde door elkaar
-    out = App.shuffle(out);
-    out.forEach(function (o) { seen[o.id] = (seen[o.id] || 0) + 1; });
-    App.state.exseen = seen; App.save();
-    return out;
+    });
+    return App.shuffle(out).map(App.mengOpties);
   };
 
   /** Aantal vragen voor een snel examen van `min` minuten (±30 s per vraag, zoals het echte examen: 50 vragen in ongeveer 30 minuten). */
@@ -222,6 +223,7 @@
       var correct = answered && ex.correct.indexOf(chosen) >= 0;
       rows.push({ ex: ex, answered: answered, correct: correct, keuze: chosen });
       App.recordResult(ex.id, correct);
+      if (cfg.stapel) App.rotatie.noteer(cfg.stapel, ex.id, correct);
       setTimeout(next, 250);
     }
     function onKey(e) { if (container._keys) container._keys(e); }

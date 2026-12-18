@@ -69,6 +69,27 @@
     if (fc && nf) { fc.hidden = false; fc.textContent = nf; }
   }
 
+  /** Kaartje met hoe ver je zit in de rotatie van een stapel vragen. */
+  function rotatieKaart(stapel, pool, woord) {
+    var st = App.rotatie.stand(stapel, pool);
+    var pct = st.totaal ? Math.round(st.gedaan / st.totaal * 100) : 0;
+    var reset = el('button', { type: 'button', class: 'btn btn-sm' }, 'Opnieuw van nul beginnen');
+    var kaart = el('section', { class: 'card rot-card' },
+      el('h2', {}, 'Elke keer andere vragen'),
+      el('p', {}, st.gedaan
+        ? 'Je hebt al ' + st.gedaan + ' van de ' + st.totaal + ' ' + woord + ' juist beantwoord' + (st.ronde > 1 ? ' (ronde ' + st.ronde + ')' : '') + '. Je krijgt eerst de vragen die je nog niet had of fout had. Heb je ze allemaal juist gehad, dan begint de lijst opnieuw.'
+        : 'Er zijn ' + st.totaal + ' ' + woord + '. Je krijgt ze in willekeurige volgorde, ook de antwoorden. Een vraag die je juist had, komt pas terug als je alle andere gehad hebt. Foute vragen komen terug.'),
+      el('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct, 'aria-label': 'Al juist beantwoord' }, el('span', { class: 'progress-fill', style: 'width:' + pct + '%' })),
+      st.gedaan ? el('p', { class: 'form-actions' }, reset) : null);
+    reset.addEventListener('click', function () {
+      if (!window.confirm('Alle vragen opnieuw als "nog niet gehad" zetten?')) return;
+      var r = App.state.rot && App.state.rot[stapel];
+      if (r) { pool.forEach(function (o) { delete r.ok[o.id]; }); App.save(); }
+      kaart.replaceWith(rotatieKaart(stapel, pool, woord));
+    });
+    return kaart;
+  }
+
   /* ================= PROEFEXAMEN ================= */
   function exam() {
     var root = document.getElementById('exam-root');
@@ -89,7 +110,7 @@
         var exs = App.kiesExamenvragen(aantal);
         root.innerHTML = '';
         var box = el('div'); root.appendChild(box);
-        App.runExamen(box, { exercises: exs, titel: titel, audio: audioInp.checked, restart: kies,
+        App.runExamen(box, { exercises: exs, titel: titel, audio: audioInp.checked, restart: kies, stapel: 'examen',
           onFinish: function (t) {
             App.state.exam.push({ ts: Date.now(), pts: Math.round(t.n === 50 ? 50 - t.straf : t.op50), max: 50, n: t.n, geslaagd: t.geslaagd, soort: soort });
             App.state.exam = App.state.exam.slice(-30); App.save();
@@ -123,6 +144,7 @@
           el('label', { for: 'xm-min', class: 'xm-slider-lbl' }, 'Tijd'), slider, out,
           el('p', { class: 'muted small' }, 'Je foutmarge wordt omgerekend: dezelfde verhouding als 9 strafpunten op 50 vragen.'),
           el('div', { class: 'form-actions' }, snelBtn))));
+      root.appendChild(rotatieKaart('examen', pool, 'examenvragen'));
       root.appendChild(el('section', { class: 'card form' }, audioRow));
       root.appendChild(el('p', {}, el('button', { type: 'button', class: 'btn', on: { click: setup } }, 'Liever een proefexamen per les?')));
       var hist = App.state.exam.slice(-5).reverse();
@@ -162,7 +184,8 @@
       function upd() {
         var p = poolNow().length;
         nInp.max = Math.max(1, p);
-        msg.textContent = p ? p + ' vragen beschikbaar in je selectie.' : 'Kies minstens één les met vragen.';
+        var st = App.rotatie.stand('proef', poolNow());
+        msg.textContent = p ? p + ' vragen beschikbaar in je selectie. ' + (st.gedaan ? 'Je had er al ' + st.gedaan + ' juist; die komen pas terug als je de andere gehad hebt.' : 'Je krijgt ze in willekeurige volgorde, nieuwe en foute vragen eerst.') : 'Kies minstens één les met vragen.';
         startBtn.disabled = p === 0;
       }
       var startBtn = el('button', { type: 'button', class: 'btn btn-primary btn-lg' }, 'Start het proefexamen');
@@ -182,7 +205,7 @@
         var n = Math.max(1, Math.min(parseInt(nInp.value, 10) || 50, pool.length));
         var min = Math.max(0, parseInt(tInp.value, 10) || 0);
         App.state.examcfg = { lessen: ls, n: n, min: min, sw: sw.checked }; App.save();
-        run(App.shuffle(pool).slice(0, n), min, sw.checked);
+        run(App.rotatie.kies('proef', pool, n).map(App.mengOpties), min, sw.checked);
       });
       var hist = App.state.exam.slice(-5).reverse();
       if (hist.length) {
@@ -201,7 +224,7 @@
         el('p', { class: 'muted' }, 'Start: ' + n + ' punten · fout -1 · zware fout -5 · slagen vanaf ' + pass + (n !== 50 ? ' (zelfde verhouding als 41 op 50)' : ''))));
       var q = el('div'); root.appendChild(q);
       App.runQuiz(q, {
-        exercises: exs, scoring: 'exam', start: n, passMark: pass, timeLimit: min * 60, showTimer: showTimer || min > 0,
+        exercises: exs, scoring: 'exam', start: n, passMark: pass, timeLimit: min * 60, showTimer: showTimer || min > 0, stapel: 'proef',
         restart: kies, restartLabel: 'Nieuw examen',
         onFinish: function (res) {
           App.state.exam.push({ ts: Date.now(), pts: res.pts, max: n, n: n, geslaagd: res.geslaagd });

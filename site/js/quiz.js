@@ -204,7 +204,7 @@
         var correct = answered && m.ctrl.evaluate();
         return { ex: exs[i], answered: answered, correct: correct };
       });
-      rows.forEach(function (r) { App.recordResult(r.ex.id, r.correct); });
+      rows.forEach(function (r) { App.recordResult(r.ex.id, r.correct); if (cfg.stapel) App.rotatie.noteer(cfg.stapel, r.ex.id, r.correct); });
       var summary = App.renderResults(container, rows, cfg, elapsed);
       if (cfg.onFinish) cfg.onFinish(summary, rows, elapsed);
       container.scrollIntoView({ block: 'start', behavior: App.reducedMotion() ? 'auto' : 'smooth' });
