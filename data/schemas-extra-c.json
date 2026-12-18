@@ -243,7 +243,7 @@
   "naam": "schema-na-het-examen",
   "bestand": "img/schemas/schema-na-het-examen.svg",
   "titel": "Oogtest en je foute antwoorden",
-  "beschrijving": "Drie stappen na het theorie-examen: direct na het examen kun je je foute antwoorden bekijken (later niet meer), na het geslaagde examen volgt een oogtest in het examencentrum, en slaag je daar niet voor dan raadpleeg je een oogarts. Onderaan: op het aanvraagdocument verklaar je zelf dat je medisch in staat bent om veilig te rijden.",
+  "beschrijving": "Drie stappen na het theorie-examen: direct na het examen kun je je foute antwoorden bekijken (later niet meer), na het geslaagde examen volgt een oogtest in het examencentrum, en lukt de oogtest niet, dan ga je eerst naar een oogarts. Onderaan: op het aanvraagdocument verklaar je zelf dat je medisch in staat bent om veilig te rijden.",
   "borden": [],
   "theorieblok": "rijbewijs-geldigheid-verlies",
   "bronnen": [
@@ -291,7 +291,7 @@
   "naam": "schema-ongeval-aangifte",
   "bestand": "img/schemas/schema-ongeval-aangifte.svg",
   "titel": "Aangifte bij de politie",
-  "beschrijving": "Boven: drie stappen. Niemand van de politie te bereiken, ga naar het dichtstbijzijnde politiebureau of dat van je woonplaats, meld het zo snel mogelijk. Onder: twee termijnen. Enkel stoffelijke schade: zodra mogelijk. Met gewonden: binnen 24 uur.",
+  "beschrijving": "Boven: drie stappen. Niemand van de politie te bereiken: met gewonden moet je aangifte doen, op het dichtstbijzijnde politiebureau of dat van je woonplaats; is de benadeelde er niet, geef dan naam en adres op. Onder: twee termijnen. Enkel stoffelijke schade: aangifte mag, zodra mogelijk. Met gewonden: aangifte verplicht, binnen 24 uur.",
   "borden": [],
   "theorieblok": "ongeval-hulpverlening-blijven",
   "bronnen": [
@@ -363,7 +363,7 @@
   "naam": "schema-rijbewijs-geldigheid",
   "bestand": "img/schemas/schema-rijbewijs-geldigheid.svg",
   "titel": "Geldigheid, vernieuwen en verlies",
-  "beschrijving": "Een tijdlijn van 10 jaar (kaartmodel) met de laatste 3 maanden gemarkeerd als moment om te vernieuwen. Daaronder drie kaarten: vernieuwen online via BelDrive of bij je gemeente, gestolen rijbewijs (eerst naar de politie, dan naar je gemeente) en een rijgeschiktheidsattest of verval (geen BelDrive, ga naar het gemeentebestuur).",
+  "beschrijving": "Een tijdlijn van 10 jaar (kaartmodel) met de laatste 3 maanden gemarkeerd als moment om te vernieuwen. Daaronder drie kaarten: vernieuwen online via BelDrive of bij je gemeente, gestolen rijbewijs (eerst naar de politie, dan naar je gemeente) en na een rijverbod (ga naar je gemeente, niet via BelDrive).",
   "borden": [],
   "theorieblok": "rijbewijs-geldigheid-verlies",
   "bronnen": [

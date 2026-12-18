@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Kinderen: de grens van 135 cm</title>
+<desc id="d">Een meetlat met een rode lijn op 135 centimeter. Links een klein kind, kleiner dan 135 cm, in een kinderzitje: groen vinkje. Rechts een groter kind, 135 cm of meer, met de gewone gordel: groen vinkje. Onderaan: een kind jonger dan 18 jaar én kleiner dan 135 cm zit in een zitje dat past bij zijn lengte en gewicht.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="420" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="380" y="138" width="40" height="312" fill="#f7e7b0" stroke="#1c2230" stroke-width="2"/>
+<line x1="380" y1="450" x2="404" y2="450" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="430.5" x2="394" y2="430.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="411" x2="394" y2="411" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="391.5" x2="394" y2="391.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="372" x2="394" y2="372" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="352.5" x2="404" y2="352.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="333" x2="394" y2="333" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="313.5" x2="394" y2="313.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="294" x2="394" y2="294" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="274.5" x2="394" y2="274.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="255" x2="404" y2="255" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="235.5" x2="394" y2="235.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="216" x2="394" y2="216" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="196.5" x2="394" y2="196.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="177" x2="394" y2="177" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="157.5" x2="404" y2="157.5" stroke="#1c2230" stroke-width="2" />
+<line x1="380" y1="138" x2="394" y2="138" stroke="#1c2230" stroke-width="2" />
+<line x1="60" y1="186.75" x2="740" y2="186.75" stroke="#d63a3a" stroke-width="4" stroke-dasharray="14 8"/>
+<rect x="357.4" y="152.75" width="85.2" height="33.6" rx="9" fill="#fff" stroke="#d63a3a" stroke-width="2" opacity="0.95"/>
+<text x="400" y="174.75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#d63a3a" text-anchor="middle" ><tspan x="400" dy="0">135 cm</tspan></text>
+<circle cx="210" cy="253.5" r="18" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/><rect x="190" y="273.5" width="40" height="90.09" rx="10" fill="#e0782a" stroke="#1c2230" stroke-width="2.5"/><rect x="193" y="363.59" width="14" height="86.41" rx="5" fill="#3c4558"/><rect x="213" y="363.59" width="14" height="86.41" rx="5" fill="#3c4558"/>
+<circle cx="590" cy="185.25" r="18" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/><rect x="570" y="205.25" width="40" height="118.76" rx="10" fill="#2ea36b" stroke="#1c2230" stroke-width="2.5"/><rect x="573" y="324.01" width="14" height="126" rx="5" fill="#3c4558"/><rect x="593" y="324.01" width="14" height="126" rx="5" fill="#3c4558"/>
+<line x1="60" y1="450" x2="740" y2="450" stroke="#1c2230" stroke-width="3" />
+<text x="200" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="200" dy="0">kleiner dan 135 cm</tspan></text>
+<text x="590" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="590" dy="0">135 cm of meer</tspan></text>
+<circle cx="310" cy="98" r="14" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M303.7,98 L307.9,103.04 L316.3,93.59" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="680" cy="98" r="14" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M673.7,98 L677.9,103.04 L686.3,93.59" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="494" width="374" height="94" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<rect x="410" y="494" width="374" height="94" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="203" y="532" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="203" dy="0">Kinderzitje</tspan></text>
+<text x="203" y="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="203" dy="0">dat past bij lengte en gewicht</tspan></text>
+<text x="597" y="532" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="597" dy="0">Gewone gordel</tspan></text>
+<text x="597" y="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="597" dy="0">zoals een volwassene</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Kinderen: de grens van 135 cm</tspan></text>
+</svg>

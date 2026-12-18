@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 395" width="800" height="395" role="img" aria-labelledby="t d">
+<title id="t">Wat zeg je aan de telefoon?</title>
+<desc id="d">Vier kaarten met wat de operator van 112 wil weten: waar het is (de juiste plaats), wat er gebeurd is, of er gewonden zijn en wie jij bent. Daaronder: op de autosnelweg geef je de rijrichting, de dichtstbijzijnde afrit en de kilometerpaal. Onderaan in rood: haak niet in, anders sta je opnieuw achteraan in de wachtrij.</desc>
+
+<rect width="800" height="395" fill="#fffdf7"/>
+<rect x="30" y="70" width="174" height="170.88" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="66" width="174" height="170.88" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(83 80) scale(0.64)"><path d="M50 94 C30 64 22 54 22 38 A28 28 0 0 1 78 38 C78 54 70 64 50 94 Z" fill="#d63a3a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="38" r="11" fill="#fff"/></g>
+<text x="115" y="171.95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="115" dy="0">Waar?</tspan></text>
+<text x="115" y="194.75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="115" dy="0">De juiste plaats.</tspan></text>
+<circle cx="48" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="48" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="48" dy="0">1</tspan></text>
+<rect x="220" y="70" width="174" height="170.88" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="218" y="66" width="174" height="170.88" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(273 80) scale(0.64)"><path d="M6 64 V52 Q6 46 12 45 L24 42 L35 27 Q37 25 41 25 H63 Q67 25 69 28 L79 41 L89 44 Q95 45 95 52 V64 Z" fill="#d64545" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M39 30 H48 V41 H31 Z M54 30 H64 L72 41 H54 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="27" cy="67" r="10" fill="#1c2230"/><circle cx="27" cy="67" r="4" fill="#ccc"/><circle cx="75" cy="67" r="10" fill="#1c2230"/><circle cx="75" cy="67" r="4" fill="#ccc"/></g>
+<text x="305" y="171.95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="305" dy="0">Wat?</tspan></text>
+<text x="305" y="194.75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="305" dy="0">Wat er gebeurd is.</tspan></text>
+<circle cx="238" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="238" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="238" dy="0">2</tspan></text>
+<rect x="410" y="70" width="174" height="170.88" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="408" y="66" width="174" height="170.88" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(463 80) scale(0.64)"><rect x="5" y="32" width="62" height="42" rx="5" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M67 42 H85 L95 57 V74 H67 Z" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M73 46 H83 L89 56 H73 Z" fill="#cfe6f7"/><rect x="31" y="40" width="8" height="26" fill="#d63a3a"/><rect x="22" y="49" width="26" height="8" fill="#d63a3a"/><rect x="40" y="24" width="14" height="8" rx="2" fill="#2f6fd6"/><circle cx="24" cy="76" r="9" fill="#1c2230"/><circle cx="24" cy="76" r="3.5" fill="#ccc"/><circle cx="80" cy="76" r="9" fill="#1c2230"/><circle cx="80" cy="76" r="3.5" fill="#ccc"/></g>
+<text x="495" y="171.95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="495" dy="0">Gewonden?</tspan></text>
+<text x="495" y="194.75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="495" dy="0">Hoeveel en hoe</tspan><tspan x="495" dy="19.52">ernstig.</tspan></text>
+<circle cx="428" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="428" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="428" dy="0">3</tspan></text>
+<rect x="600" y="70" width="174" height="170.88" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="598" y="66" width="174" height="170.88" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(653 80) scale(0.64)"><g transform="translate(50 56) scale(1.1)"><circle cx="0" cy="-30" r="11" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.727272727272727" stroke-linejoin="round" stroke-linecap="round"/><path d="M-22 22 V-6 A22 22 0 0 1 22 -6 V22 Z" fill="#2d4a8a" stroke="#1c2230" stroke-width="2.727272727272727" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<text x="685" y="171.95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="685" dy="0">Wie ben je?</tspan></text>
+<text x="685" y="194.75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="685" dy="0">Je naam.</tspan></text>
+<circle cx="618" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="618" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="618" dy="0">4</tspan></text>
+<rect x="30" y="256.88" width="744" height="66" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="252.88" width="744" height="66" rx="14" fill="#eef4ff" stroke="#2f6fd6" stroke-width="2.5"/>
+<text x="400" y="280.88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#2f6fd6" text-anchor="middle"><tspan x="400" dy="0">Op de autosnelweg</tspan></text>
+<text x="400" y="304.88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="middle"><tspan x="400" dy="0">rijrichting, dichtstbijzijnde afrit en kilometerpaal</tspan></text>
+<rect x="28" y="332.88" width="744" height="43.96" rx="12" fill="#d63a3a"/>
+<text x="400" y="360.98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle"><tspan x="400" dy="0">Haak niet in: anders sta je opnieuw achteraan in de wachtrij.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Wat zeg je aan de telefoon?</tspan></text>
+</svg>

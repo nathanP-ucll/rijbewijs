@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Werken al je lichten?</title>
+<desc id="d">Een auto van voren en van achteren gezien. Vooraan: dimlicht, grootlicht en richtingaanwijzers. Achteraan: achterlichten, remlichten, richtingaanwijzers en het licht boven de nummerplaat. Onderaan: kijk regelmatig of alles werkt. Voor de remlichten vraag je iemand om mee te kijken.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="370" height="410" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="205" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="205" dy="0">Vooraan</tspan></text>
+<path d="M55 310 L55 250 Q57 230 85 220 L115 160 Q121 150 135 150 L275 150 Q289 150 295 160 L325 220 Q353 230 355 250 L355 310 Z" fill="#d4dae4" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/>
+<path d="M127 162 L283 162 L309 214 L101 214 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/>
+<rect x="65" y="310" width="40" height="26" fill="#2a2f38" rx="5"/>
+<rect x="305" y="310" width="40" height="26" fill="#2a2f38" rx="5"/>
+<ellipse cx="100" cy="256" rx="30" ry="17" fill="#fff3a8" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="68" y="280" width="14" height="12" fill="#ff9d00" stroke="#1c2230" stroke-width="1.5" rx="2"/>
+<ellipse cx="310" cy="256" rx="30" ry="17" fill="#fff3a8" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="328" y="280" width="14" height="12" fill="#ff9d00" stroke="#1c2230" stroke-width="1.5" rx="2"/>
+<rect x="165" y="280" width="80" height="22" fill="#fff" stroke="#1c2230" stroke-width="2" rx="3"/>
+<rect x="51.72" y="362" width="116.56" height="47.76" rx="9" fill="#ffffff" stroke="#5b6577" stroke-width="2" opacity="0.95"/>
+<text x="110" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="110" dy="0">dimlicht en</tspan><tspan x="110" dy="18.88">grootlicht</tspan></text>
+<line x1="108" y1="352" x2="100" y2="272" stroke="#5b6577" stroke-width="2" />
+<rect x="255.68" y="362" width="98.64" height="47.76" rx="9" fill="#ffffff" stroke="#5b6577" stroke-width="2" opacity="0.95"/>
+<text x="305" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="305" dy="0">richting-</tspan><tspan x="305" dy="18.88">aanwijzer</tspan></text>
+<line x1="305" y1="352" x2="335" y2="292" stroke="#5b6577" stroke-width="2" />
+<rect x="410" y="62" width="370" height="410" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="595" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="595" dy="0">Achteraan</tspan></text>
+<path d="M445 310 L445 250 Q447 230 475 220 L505 160 Q511 150 525 150 L665 150 Q679 150 685 160 L715 220 Q743 230 745 250 L745 310 Z" fill="#d4dae4" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/>
+<path d="M517 162 L673 162 L699 214 L491 214 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/>
+<rect x="455" y="310" width="40" height="26" fill="#2a2f38" rx="5"/>
+<rect x="695" y="310" width="40" height="26" fill="#2a2f38" rx="5"/>
+<rect x="462" y="242" width="56" height="22" fill="#ff3b30" stroke="#1c2230" stroke-width="2.5" rx="5"/>
+<rect x="462" y="264" width="56" height="12" fill="#ff9d00" stroke="#1c2230" stroke-width="1.5" rx="3"/>
+<rect x="672" y="242" width="56" height="22" fill="#ff3b30" stroke="#1c2230" stroke-width="2.5" rx="5"/>
+<rect x="672" y="264" width="56" height="12" fill="#ff9d00" stroke="#1c2230" stroke-width="1.5" rx="3"/>
+<rect x="580" y="166" width="30" height="7" fill="#ff3b30" rx="3"/>
+<rect x="555" y="280" width="80" height="22" fill="#fff" stroke="#1c2230" stroke-width="2" rx="3"/>
+<circle cx="595" cy="276" r="4" fill="#fff3a8" stroke="#1c2230" stroke-width="1.5"/>
+<rect x="446.2" y="142" width="107.6" height="28.88" rx="9" fill="#ffffff" stroke="#d63a3a" stroke-width="2" opacity="0.95"/>
+<text x="500" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="500" dy="0">remlichten</tspan></text>
+<line x1="500" y1="164" x2="580" y2="168" stroke="#d63a3a" stroke-width="2" />
+<line x1="500" y1="164" x2="490" y2="242" stroke="#d63a3a" stroke-width="2" />
+<rect x="419.6" y="373" width="160.8" height="45.4" rx="9" fill="#ffffff" stroke="#5b6577" stroke-width="2" opacity="0.95"/>
+<text x="500" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="500" dy="0">achterlicht en</tspan><tspan x="500" dy="17.7">richtingaanwijzer</tspan></text>
+<line x1="500" y1="362" x2="490" y2="274" stroke="#5b6577" stroke-width="2" />
+<rect x="644.8" y="373" width="110.4" height="45.4" rx="9" fill="#ffffff" stroke="#5b6577" stroke-width="2" opacity="0.95"/>
+<text x="700" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="700" dy="0">licht</tspan><tspan x="700" dy="17.7">nummerplaat</tspan></text>
+<line x1="700" y1="362" x2="599" y2="278" stroke="#5b6577" stroke-width="2" />
+<rect x="20" y="492" width="760" height="56" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="526" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Remlichten? Vraag iemand om achter de auto te kijken.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Werken al je lichten?</tspan></text>
+</svg>

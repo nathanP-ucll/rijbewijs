@@ -1,0 +1,156 @@
+[
+ {
+  "naam": "schema-ongeval4-aed",
+  "bestand": "img/schemas/schema-ongeval4-aed.svg",
+  "titel": "De AED gebruiken",
+  "beschrijving": "Links een bovenlichaam met de 2 elektroden van de AED op de ontblote borstkas: een rechts boven op de borst, onder het sleutelbeen, en een links opzij, onder de oksel. Rechts vier stappen: 1 activeer de AED en volg wat hij zegt, 2 kleef de 2 elektroden op de ontblote borstkas, 3 analyseert de AED of geeft hij een schok, dan raakt niemand het slachtoffer aan, 4 hervat daarna de reanimatie: 30 borstcompressies en 2 beademingen.",
+  "borden": [],
+  "theorieblok": "ongeval-reanimatie-aed",
+  "bronnen": [
+   "ONGE-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-bewusteloos",
+  "bestand": "img/schemas/schema-ongeval4-bewusteloos.svg",
+  "titel": "Reageert het slachtoffer niet?",
+  "beschrijving": "Stroomschema. Bovenaan: controleer het bewustzijn, schud zacht aan de schouders en vraag luid of het gaat. Reageert het slachtoffer niet: roep om hulp en bel 112. Daarna: open de luchtweg (hoofd achterover, kin omhoog) en controleer de ademhaling door te kijken, te luisteren en te voelen, hoogstens 10 seconden. Links, groen: ademt normaal, dan stabiele zijligging en elke minuut de ademhaling controleren. Rechts, rood: ademt niet normaal, dan reanimeren en een AED laten halen.",
+  "borden": [],
+  "theorieblok": "ongeval-ehbo-stappen",
+  "bronnen": [
+   "ONGE-004",
+   "ONGE-008"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-bloeding",
+  "bestand": "img/schemas/schema-ongeval4-bloeding.svg",
+  "titel": "Eerste hulp bij bloedingen",
+  "beschrijving": "Links de zeven stappen bij een ernstige bloeding volgens het Rode Kruis-Vlaanderen (mei 2026): laat het slachtoffer zelf op de wonde drukken, trek wegwerphandschoenen aan, laat het slachtoffer neerliggen, alarmeer 112, druk 10 minuten op de bloeding, leg een drukverband aan of druk met een propere doek, en blijf drukken tot de hulpdiensten er zijn. Rechts drie stappen bij een bloedneus: voorovergebogen laten zitten, de neus goed laten snuiten en de neus 10 minuten dichtknijpen.",
+  "borden": [],
+  "theorieblok": "ongeval-bloeding",
+  "bronnen": [
+   "ONGE-007"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-brandwonden",
+  "bestand": "img/schemas/schema-ongeval4-brandwonden.svg",
+  "titel": "Eerste hulp bij brandwonden",
+  "beschrijving": "Vier genummerde stappen volgens het Rode Kruis-Vlaanderen (mei 2026): 1 was of ontsmet je handen en trek wegwerphandschoenen aan, 2 koel de brandwonde 20 minuten met stromend water, 3 is het een ernstige brandwonde, alarmeer dan 112, 4 bedek de brandwonde met gepast verbandmateriaal. Onderaan: bij een ernstige brandwonde leg je een nat verband aan of dek je af met plastic folie.",
+  "borden": [],
+  "theorieblok": "ongeval-brandwonden",
+  "bronnen": [
+   "ONGE-006"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-nieuwe-code",
+  "bestand": "img/schemas/schema-ongeval4-nieuwe-code.svg",
+  "titel": "Pech of ongeval: wat verandert er?",
+  "beschrijving": "Een tijdlijn: nu gelden de regels uit dit boek; de nieuwe wegcode, de Code van de openbare weg, is gepland voor 1 januari 2028. Daaronder drie kaarten met wat de nieuwe wegcode verandert bij pech of een ongeval: kan je auto niet weg of staat hij waar stilstaan en parkeren verboden zijn, dan worden de alarmlichten verplicht als dat kan; kan dat niet, dan plaats je de gevarendriehoek, op ongeveer 100 meter op wegen met 2 rijstroken per richting en een middenberm; het fluohesje wordt ook verplicht in tunnels, bij pech en na een ongeval. Onderaan: tot de nieuwe wegcode start, gelden de regels uit dit boek.",
+  "borden": [],
+  "theorieblok": "ongeval-gevarendriehoek",
+  "bronnen": [
+   "BORD-2028",
+   "SNWG-006"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-noodoproep",
+  "bestand": "img/schemas/schema-ongeval4-noodoproep.svg",
+  "titel": "Wat zeg je aan de telefoon?",
+  "beschrijving": "Vier kaarten met wat de operator van 112 wil weten: waar het is (de juiste plaats), wat er gebeurd is, of er gewonden zijn en wie jij bent. Daaronder: op de autosnelweg geef je de rijrichting, de dichtstbijzijnde afrit en de kilometerpaal. Onderaan in rood: haak niet in, anders sta je opnieuw achteraan in de wachtrij.",
+  "borden": [],
+  "theorieblok": "ongeval-noodoproep",
+  "bronnen": [
+   "ONGE-002",
+   "ONGE-015"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-nummers",
+  "bestand": "img/schemas/schema-ongeval4-nummers.svg",
+  "titel": "Welk nummer bel je?",
+  "beschrijving": "Drie kaarten. 112: ambulance en brandweer, gratis, dag en nacht, ook in de rest van Europa. 101: dringende politiehulp. De app 112 BE: je belt de hulpdiensten en de app stuurt je locatie mee; ben je doof, slechthorend of heb je een spraakstoornis, dan kan je chatten. Onderaan, met een gsm: langs de autosnelweg staan geen praatpalen meer, neem een opgeladen gsm mee.",
+  "borden": [],
+  "theorieblok": "ongeval-alarmnummers",
+  "bronnen": [
+   "ONGE-002",
+   "ONGE-003",
+   "ONGE-009"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-plichten",
+  "bestand": "img/schemas/schema-ongeval4-plichten.svg",
+  "titel": "Je plichten na een ongeval",
+  "beschrijving": "Twee kolommen. Links, enkel schade aan voertuigen of spullen: zorg voor de veiligheid van het verkeer, toon je identiteitskaart als iemand erom vraagt en je ouder bent dan 15, blijf ter plaatse om samen de feiten vast te stellen of tot de politie dat doet. Rechts, er is iemand gewond: help de gewonden of haal hulp, toon je identiteitskaart, blijf ter plaatse tot de politie de vaststellingen gedaan heeft; je hoeft je auto niet te verplaatsen. Onderaan: even weggaan om hulp te halen mag, als je eerst je naam en adres aan iemand ter plaatse geeft.",
+  "borden": [],
+  "theorieblok": "ongeval-hulpverlening-blijven",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-veilig",
+  "bestand": "img/schemas/schema-ongeval4-veilig.svg",
+  "titel": "Na een ongeval: iedereen in veiligheid",
+  "beschrijving": "Bovenaanzicht van een gewone weg met verkeer in twee richtingen; het verkeer rijdt rechts. Rechts op de rijbaan staan twee auto's na een aanrijding, met de alarmlichten aan. Minstens 30 meter achter de auto's staat de gevarendriehoek, tussen de auto's en het naderende verkeer. Een bestuurder met een fluohesje (verplicht op autosnelweg en autoweg) staat aan de rand van de weg. De andere mensen wachten op het gras, ver van de rijbaan. Een naderende auto komt van onderen. Rechts vier genummerde stappen en een kader: op de autosnelweg wacht je achter de vangrail en staat de driehoek minstens 100 meter achter je auto.",
+  "borden": [],
+  "theorieblok": "ongeval-stappenplan",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-009",
+   "ONGE-015"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-vier-stappen",
+  "bestand": "img/schemas/schema-ongeval4-vier-stappen.svg",
+  "titel": "Eerste hulp in vier stappen",
+  "beschrijving": "Vier genummerde kaarten zoals het Rode Kruis-Vlaanderen ze aanleert (affiche mei 2026). 1 Zorg voor veiligheid: van jezelf, van het slachtoffer en van de omstanders. 2 Beoordeel de toestand van het slachtoffer: controleer het bewustzijn. 3 Raadpleeg gespecialiseerde hulp: bel 112 (waar, wat, wie), open de luchtweg en controleer de ademhaling. 4 Verleen verdere eerste hulp.",
+  "borden": [],
+  "theorieblok": "ongeval-ehbo-stappen",
+  "bronnen": [
+   "ONGE-005",
+   "ONGE-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-vluchtmisdrijf",
+  "bestand": "img/schemas/schema-ongeval4-vluchtmisdrijf.svg",
+  "titel": "Vluchtmisdrijf: nooit doorrijden",
+  "beschrijving": "Bovenaan een auto die na een aanrijding wegrijdt, met een groot rood kruis. Drie kaarten: ook als het ongeval niet jouw schuld is, is wegrijden strafbaar; je riskeert een hoge boete en een rijverbod; zijn er gewonden of doden, dan zijn de straffen zwaarder: je riskeert ook een gevangenisstraf, een rijverbod van minstens 3 maanden en opnieuw examens om je rijbewijs terug te krijgen.",
+  "borden": [],
+  "theorieblok": "ongeval-vluchtmisdrijf",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-016"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-ongeval4-zijligging",
+  "bestand": "img/schemas/schema-ongeval4-zijligging.svg",
+  "titel": "Stabiele zijligging",
+  "beschrijving": "Tekening van bovenaf van een slachtoffer dat op de zij op de grond ligt: het hoofd iets achterover, de bovenste hand onder de wang, het bovenste been gebogen zodat het slachtoffer niet omrolt. Daaronder drie kaarten: wanneer (het slachtoffer reageert niet maar ademt normaal), waarom (de luchtweg blijft open en het slachtoffer kan niet omrollen) en daarna (elke minuut de ademhaling controleren). Een oranje kader: vermoed je een letsel aan de rug of nek, draai het slachtoffer dan niet op de zij.",
+  "borden": [],
+  "theorieblok": "ongeval-stabiele-zijligging",
+  "bronnen": [
+   "ONGE-008",
+   "ONGE-004"
+  ],
+  "type": "uitleg"
+ }
+]

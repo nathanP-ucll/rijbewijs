@@ -1,0 +1,426 @@
+[
+ {
+  "id": "L4-RB01",
+  "les": 4,
+  "onderwerp": "T37",
+  "theorieblok": "rijbewijs-theorie-examen-verloop",
+  "type": "meerkeuze",
+  "vraag": "Je begrijpt Frans beter dan Nederlands. Wat kan je doen op het theorie-examen in Vlaanderen?",
+  "opties": [
+   "Je vraagt audiovertaling: je hoort elke vraag eerst in het Nederlands en daarna in het Frans",
+   "Je brengt een eigen tolk mee die de vragen vertaalt",
+   "Je krijgt 30 seconden per vraag in plaats van 15",
+   "Je legt het examen gratis af op papier, in het Frans"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Audiovertaling kan in het Frans, het Duits of het Engels. Je hoort eerst het Nederlands en dan je eigen taal. Dat kost 43 euro extra. Een eigen tolk meebrengen mag niet meer.",
+  "bronnen": [
+   "RIJB-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB02",
+  "les": 4,
+  "onderwerp": "T37",
+  "theorieblok": "rijbewijs-theorie-examen-herkansing-geldigheid",
+  "type": "meerkeuze",
+  "vraag": "Je wilt in 2027 je praktijkexamen doen in een Vlaams examencentrum. Waar moet je theorie-examen afgelegd zijn?",
+  "opties": [
+   "In een Vlaams examencentrum",
+   "In om het even welk examencentrum in België",
+   "In een examencentrum in Brussel of Wallonië",
+   "Dat maakt niet uit, als het minder dan 3 jaar geleden is"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Vanaf 1 januari 2027 doe je theorie en praktijk in hetzelfde gewest. Wil je praktijkexamen doen in Vlaanderen, dan moet je theorie-examen ook in Vlaanderen gehaald zijn. Er is geen overgangsregeling.",
+  "bronnen": [
+   "RIJB-001",
+   "RIJB-004"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB03",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-voorlopig-modellen",
+  "type": "meerkeuze",
+  "vraag": "Je hebt een voorlopig rijbewijs zonder begeleider (M18). Wie mag met je meerijden?",
+  "opties": [
+   "Hoogstens 2 passagiers die voldoen aan de voorwaarden van een begeleider",
+   "Je vriend van 19 die 1 jaar zijn rijbewijs heeft",
+   "Tot 4 vrienden, als je overdag rijdt",
+   "Niemand, je rijdt altijd alleen"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Met een M18 mag je alleen rijden. Je mag hoogstens 2 passagiers meenemen. Zij voldoen aan dezelfde voorwaarden als een begeleider, zoals minstens 8 jaar rijbewijs.",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB04",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "type": "meerkeuze",
+  "vraag": "Je doet praktijkexamen met je eigen auto en je begeleider. Wat moet in orde zijn aan de auto?",
+  "opties": [
+   "Een goed zichtbaar L-teken achteraan",
+   "Een tweede achteruitkijkspiegel voor de begeleider",
+   "Een systeem dat de auto automatisch inparkeert",
+   "Een spiegel in de zonneklep, als tweede spiegel"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "meerdere": true,
+  "uitleg": "De examenauto heeft een L-teken en een tweede achteruitkijkspiegel. De spiegel in de zonneklep telt niet. Een systeem dat zelf parkeert, mag niet: je moet zelf rijden.",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB05",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "type": "meerkeuze",
+  "vraag": "Op de gevaarherkenningstest haal je 5 op 10. Wat betekent dat?",
+  "opties": [
+   "Dat onderdeel krijgt een voorbehoud, maar je bent niet meteen gezakt",
+   "Je bent meteen gezakt voor het hele praktijkexamen",
+   "Je mag de rit op de weg niet meer doen",
+   "Je moet eerst opnieuw theorie-examen doen"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Je hebt minstens 6 op 10 nodig. Haal je minder, dan krijgt dat onderdeel een voorbehoud. De examinator telt het mee met de 12 onderdelen van de rit.",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB06",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "type": "koppel",
+  "vraag": "Koppel elk deel van de rit aan de regel.",
+  "paren": [
+   {
+    "links": "Zelfstandig rijden",
+    "rechts": "Met gps of wegwijzers, samen minstens 10 tot 15 minuten"
+   },
+   {
+    "links": "Manoeuvres",
+    "rechts": "2, gekozen door loting"
+   },
+   {
+    "links": "Je begeleider in de auto",
+    "rechts": "Mag je niet helpen, geen tips en geen tekens"
+   }
+  ],
+  "uitleg": "De examinator kijkt of je zelfstandig, veilig en vlot rijdt. De verkeersregels gaan altijd voor op de gps.",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB07",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "type": "tabel",
+  "vraag": "De examinator geeft je deze beoordeling. Er was geen gevaarlijke fout. Ben je geslaagd?",
+  "kolommen": [
+   "Resultaat"
+  ],
+  "rijen": [
+   {
+    "label": "1 onderdeel 'slecht', de rest 'goed'",
+    "cellen": [
+     {
+      "correct": "Niet geslaagd",
+      "opties": [
+       "Geslaagd",
+       "Niet geslaagd"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "3 onderdelen 'voorbehoud', de rest 'goed'",
+    "cellen": [
+     {
+      "correct": "Geslaagd",
+      "opties": [
+       "Geslaagd",
+       "Niet geslaagd"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "4 onderdelen 'voorbehoud', de rest 'goed'",
+    "cellen": [
+     {
+      "correct": "Niet geslaagd",
+      "opties": [
+       "Geslaagd",
+       "Niet geslaagd"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "1 onderdeel 'onvoldoende' en 2 'voorbehoud'",
+    "cellen": [
+     {
+      "correct": "Niet geslaagd",
+      "opties": [
+       "Geslaagd",
+       "Niet geslaagd"
+      ]
+     }
+    ]
+   }
+  ],
+  "uitleg": "Je zakt bij 1 keer 'slecht', 2 keer 'onvoldoende', 1 keer 'onvoldoende' met 2 keer 'voorbehoud' of 4 keer 'voorbehoud'. Een fout die iemand meteen in gevaar brengt, doet je ook zakken.",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "moeilijkheid": 3,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB08",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "type": "meerkeuze",
+  "vraag": "Je bent net geslaagd voor je praktijkexamen. Je krijgt het formulier 'Aanvraag om een rijbewijs'. Wat klopt?",
+  "opties": [
+   "Het formulier is geen rijbewijs: je vraagt je rijbewijs aan bij je gemeente of via BelDrive",
+   "Het formulier is 3 jaar geldig als rijbewijs",
+   "Met het formulier mag je alleen rijden, maar niet in het buitenland",
+   "Je rijbewijs komt vanzelf met de post"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Het formulier is 3 jaar geldig, maar het is geen rijbewijs. Daarmee vraag je je rijbewijs aan bij je gemeente of online via BelDrive.",
+  "bronnen": [
+   "RIJB-004",
+   "RIJB-005"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB09",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-traject",
+  "type": "meerkeuze",
+  "vraag": "Welke voertuigen mag je rijden met rijbewijs B?",
+  "opties": [
+   "Een bestelwagen met een maximaal toegelaten massa van 3.500 kg",
+   "Een auto met 5 zitplaatsen voor passagiers",
+   "Een minibus met 12 zitplaatsen voor passagiers",
+   "Een vrachtwagen met een maximaal toegelaten massa van 7.500 kg"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "meerdere": true,
+  "uitleg": "Met rijbewijs B rijd je een voertuig van hoogstens 3.500 kg maximaal toegelaten massa, met hoogstens 8 zitplaatsen voor passagiers, de bestuurder niet meegeteld.",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB10",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-traject",
+  "type": "tabel",
+  "vraag": "Je trekt een aanhangwagen. Welk rijbewijs heb je nodig? (Alle gewichten zijn maximaal toegelaten massa.)",
+  "kolommen": [
+   "Rijbewijs"
+  ],
+  "rijen": [
+   {
+    "label": "Aanhangwagen van 600 kg",
+    "cellen": [
+     {
+      "correct": "B",
+      "opties": [
+       "B",
+       "B met code 96",
+       "BE"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Aanhangwagen van 1.000 kg, samen met de auto 3.200 kg",
+    "cellen": [
+     {
+      "correct": "B",
+      "opties": [
+       "B",
+       "B met code 96",
+       "BE"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Aanhangwagen van 1.200 kg, samen met de auto 4.000 kg",
+    "cellen": [
+     {
+      "correct": "B met code 96",
+      "opties": [
+       "B",
+       "B met code 96",
+       "BE"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Aanhangwagen van 2.500 kg, samen met de auto 5.000 kg",
+    "cellen": [
+     {
+      "correct": "BE",
+      "opties": [
+       "B",
+       "B met code 96",
+       "BE"
+      ]
+     }
+    ]
+   }
+  ],
+  "uitleg": "Tot 750 kg aanhangwagen, of samen tot 3.500 kg: rijbewijs B. Aanhangwagen van meer dan 750 kg en samen meer dan 3.500 kg tot 4.250 kg: B met code 96. Aanhangwagen tot 3.500 kg en samen tot 7.000 kg: BE.",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "moeilijkheid": 3,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB11",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-verval-intrekking",
+  "type": "meerkeuze",
+  "vraag": "Je hebt 1 jaar je rijbewijs B. De rechter veroordeelt je voor rijden onder invloed van alcohol. Wat gebeurt er?",
+  "opties": [
+   "Je krijgt een rijverbod en je moet opnieuw slagen voor een theorie- of praktijkexamen",
+   "Je krijgt alleen een boete, want je bent nog beginner",
+   "Je moet het terugkommoment opnieuw volgen, verder niets",
+   "Er gebeurt niets, die regel geldt pas na 2 jaar rijbewijs"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Heb je minder dan 2 jaar rijbewijs B en word je veroordeeld voor een zware overtreding die tot een rijverbod kan leiden? Dan moet de rechter een rijverbod uitspreken. Je mag pas weer rijden als je opnieuw slaagt voor een theorie- of praktijkexamen.",
+  "bronnen": [
+   "RIJB-009"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-RB12",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-traject",
+  "type": "meerkeuze",
+  "vraag": "Wat bestaat vandaag al voor wie in Vlaanderen rijbewijs B haalt?",
+  "opties": [
+   "Het verplichte terugkommoment voor nieuwe bestuurders in Vlaanderen",
+   "Een rijbewijs met punten",
+   "Een voorlopig rijbewijs waarmee je in het buitenland mag oefenen",
+   "Een praktijkexamen B in Vlaanderen zonder gevaarherkenningstest"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Het terugkommoment is verplicht. Een rijbewijs met punten bestaat in België niet. Met een voorlopig rijbewijs rijd je alleen in België, en het praktijkexamen B in Vlaanderen heeft een gevaarherkenningstest.",
+  "bronnen": [
+   "RIJB-005",
+   "RIJB-002",
+   "RIJB-004"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ }
+]

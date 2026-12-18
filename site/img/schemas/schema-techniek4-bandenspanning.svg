@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Bandenspanning: zie het aan de slijtage</title>
+<desc id="d">Drie loopvlakken van boven gezien. Links de juiste spanning: het profiel slijt gelijkmatig. In het midden te lage spanning: de buitenkanten zijn het meest versleten. Rechts te hoge spanning: het midden is het meest versleten. Onderaan: meet de spanning elke maand en voor een lange rit, met koude banden. De juiste waarde staat op een sticker in het portier of de tankklep, of in de handleiding.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="245" height="380" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="142.5" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">Juiste spanning</tspan></text>
+<rect x="70" y="116" width="145" height="230" rx="26.1" fill="#2f343c" stroke="#1c2230" stroke-width="3"/>
+<rect x="78" y="126" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="134" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="126" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="134" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="152" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="160" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="152" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="160" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="178" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="186" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="178" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="186" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="204" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="212" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="204" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="212" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="230" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="238" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="230" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="238" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="256" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="264" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="256" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="264" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="282" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="290" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="282" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="290" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="78" y="308" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="112" y="316" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="146" y="308" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="180" y="316" width="27" height="16" rx="3" fill="#575d67"/>
+<text x="142.5" y="384" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f9d55" text-anchor="middle" ><tspan x="142.5" dy="0">gelijk versleten</tspan></text>
+<circle cx="142.5" cy="418" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M135.75,418 L140.25,423.4 L149.25,413.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="277" y="62" width="245" height="380" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="399.5" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">Te lage spanning</tspan></text>
+<rect x="327" y="116" width="145" height="230" rx="26.1" fill="#2f343c" stroke="#1c2230" stroke-width="3"/>
+<rect x="335" y="126" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="134" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="126" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="134" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="152" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="160" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="152" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="160" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="178" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="186" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="178" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="186" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="204" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="212" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="204" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="212" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="230" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="238" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="230" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="238" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="256" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="264" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="256" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="264" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="282" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="290" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="282" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="290" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="335" y="308" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="369" y="316" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="403" y="308" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="437" y="316" width="27" height="16" rx="3" fill="#8b929c"/>
+<text x="399.5" y="384" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#d63a3a" text-anchor="middle" ><tspan x="399.5" dy="0">buitenkanten versleten</tspan></text>
+<circle cx="399.5" cy="418" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="392.75" y1="411.25" x2="406.25" y2="424.75"/><line x1="406.25" y1="411.25" x2="392.75" y2="424.75"/></g>
+<rect x="534" y="62" width="245" height="380" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="656.5" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="656.5" dy="0">Te hoge spanning</tspan></text>
+<rect x="584" y="116" width="145" height="230" rx="26.1" fill="#2f343c" stroke="#1c2230" stroke-width="3"/>
+<rect x="592" y="126" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="134" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="126" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="134" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="152" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="160" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="152" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="160" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="178" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="186" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="178" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="186" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="204" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="212" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="204" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="212" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="230" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="238" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="230" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="238" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="256" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="264" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="256" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="264" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="282" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="290" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="282" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="290" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="592" y="308" width="27" height="16" rx="3" fill="#575d67"/>
+<rect x="626" y="316" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="660" y="308" width="27" height="16" rx="3" fill="#8b929c"/>
+<rect x="694" y="316" width="27" height="16" rx="3" fill="#575d67"/>
+<text x="656.5" y="384" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#d63a3a" text-anchor="middle" ><tspan x="656.5" dy="0">midden versleten</tspan></text>
+<circle cx="656.5" cy="418" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="649.75" y1="411.25" x2="663.25" y2="424.75"/><line x1="663.25" y1="411.25" x2="649.75" y2="424.75"/></g>
+<rect x="20" y="456" width="760" height="132" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="2.5"/>
+<text x="400" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Meet elke maand en voor een lange rit.</tspan></text>
+<text x="400" y="524" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Meet met koude banden.</tspan></text>
+<text x="400" y="558" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">Juiste waarde: sticker in het portier of de tankklep, of de handleiding.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Bandenspanning: zie het aan de slijtage</tspan></text>
+</svg>

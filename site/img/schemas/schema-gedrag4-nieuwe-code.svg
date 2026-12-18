@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">De nieuwe wegcode en dit hoofdstuk</title>
+<desc id="d">Een tijdlijn. Nu en tot 1 januari 2028 gelden de regels van dit hoofdstuk. Vanaf 1 januari 2028 is de nieuwe Code van de openbare weg gepland. Daaronder drie wijzigingen: het gsm-verbod geldt ook voor wie een leerling begeleidt; op wegen waar je sneller dan 50 km/u mag, is minstens 2 seconden afstand een regel; in de bebouwde kom hoeven de lichten van een geparkeerde auto niet meer aan.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="170" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<line x1="60" y1="150" x2="740" y2="150" stroke="#1c2230" stroke-width="5" />
+<rect x="60" y="136" width="430" height="28" fill="#1f9d55" rx="6"/>
+<rect x="490" y="136" width="250" height="28" fill="#2f6fd6" rx="6" opacity="0.8"/>
+<text x="275" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="275" dy="0">Nu: tot 1 januari 2028</tspan></text>
+<text x="275" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="275" dy="0">de regels van dit hoofdstuk</tspan></text>
+<line x1="490" y1="120" x2="490" y2="180" stroke="#1c2230" stroke-width="4" />
+<text x="615" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="615" dy="0">Vanaf 1 januari 2028</tspan></text>
+<text x="615" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="615" dy="0">nieuwe wegcode (gepland)</tspan></text>
+<rect x="16" y="246" width="246.67" height="342" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(139.33 316) scale(1)"><rect x="-17" y="-32" width="34" height="64" rx="7" fill="#1c2230"/><rect x="-13" y="-25" width="26" height="46" rx="2" fill="#8fd0ff"/><circle cx="0" cy="26" r="2.5" fill="#fff"/></g>
+<text x="139.33" y="406" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="139.33" dy="0">Gsm</tspan></text>
+<text x="139.33" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="139.33" dy="0">verbod ook voor</tspan><tspan x="139.33" dy="18.88">de begeleider</tspan></text>
+<rect x="276.67" y="246" width="246.67" height="342" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(400 316) scale(1)"><circle r="30" fill="#fff" stroke="#1c2230" stroke-width="3.5"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(0)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(90)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(180)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(270)"/><line x1="0" y1="0" x2="0" y2="-18" stroke="#1c2230" stroke-width="3.5" stroke-linecap="round"/><line x1="0" y1="0" x2="13" y2="6" stroke="#1c2230" stroke-width="3.5" stroke-linecap="round"/><circle r="3" fill="#1c2230"/></g>
+<text x="400" y="406" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Volgafstand</tspan></text>
+<text x="400" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">minstens 2 seconden</tspan><tspan x="400" dy="18.88">waar je sneller dan</tspan><tspan x="400" dy="18.88">50 km/u mag</tspan></text>
+<rect x="537.33" y="246" width="246.67" height="342" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(660.67 316) scale(1)"><rect x="-26" y="-30" width="52" height="60" rx="8" fill="#2f6fd6" stroke="#fff" stroke-width="3"/><text x="0" y="16" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">P</text></g>
+<text x="660.67" y="406" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="660.67" dy="0">Lichten bij parkeren</tspan></text>
+<text x="660.67" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="660.67" dy="0">in de bebouwde kom</tspan><tspan x="660.67" dy="18.88">niet meer verplicht</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De nieuwe wegcode en dit hoofdstuk</tspan></text>
+</svg>

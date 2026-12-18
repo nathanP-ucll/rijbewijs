@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">De alcoholgrens</title>
+<desc id="d">Een horizontale schaal van 0 tot meer dan 1,2 promille alcohol in het bloed, met daaronder dezelfde punten in milligram per liter uitgeademde lucht. Bij 0,2 promille (0,09 mg/l) begint de grens voor professionele bestuurders, zoals bestuurders van een vrachtwagen of bus. Bij 0,5 promille (0,22 mg/l) begint de grens voor alle andere bestuurders, ook beginners en begeleiders. Vanaf 0,8 promille (0,35 mg/l) ben je je rijbewijs meestal meteen 15 dagen kwijt.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="526" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="120" y="228" width="90" height="44" fill="#bfe8c9" />
+<rect x="210" y="228" width="135" height="44" fill="#ffe3a8" />
+<rect x="345" y="228" width="135" height="44" fill="#ffc18a" />
+<rect x="480" y="228" width="270" height="44" fill="#f6a3a3" />
+<rect x="120" y="228" width="630" height="44" fill="none" stroke="#1c2230" stroke-width="2.5"/>
+<text x="104" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="104" dy="0">bloed</tspan></text>
+<text x="104" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="104" dy="0">adem</tspan></text>
+<line x1="120" y1="220" x2="120" y2="280" stroke="#1c2230" stroke-width="3" />
+<text x="120" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="120" dy="0">0</tspan></text>
+<text x="120" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="120" dy="0">0</tspan></text>
+<line x1="210" y1="220" x2="210" y2="280" stroke="#1c2230" stroke-width="3" />
+<text x="210" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="210" dy="0">0,2 ‰</tspan></text>
+<text x="210" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="210" dy="0">0,09 mg/l</tspan></text>
+<line x1="345" y1="220" x2="345" y2="280" stroke="#1c2230" stroke-width="3" />
+<text x="345" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="345" dy="0">0,5 ‰</tspan></text>
+<text x="345" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="345" dy="0">0,22 mg/l</tspan></text>
+<line x1="480" y1="220" x2="480" y2="280" stroke="#1c2230" stroke-width="3" />
+<text x="480" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="480" dy="0">0,8 ‰</tspan></text>
+<text x="480" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="480" dy="0">0,35 mg/l</tspan></text>
+<line x1="660" y1="220" x2="660" y2="280" stroke="#1c2230" stroke-width="3" />
+<text x="660" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">1,2 ‰</tspan></text>
+<text x="660" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="660" dy="0">0,50 mg/l</tspan></text>
+<rect x="146" y="110" width="128" height="70" rx="10" fill="#ffe3a8" stroke="#1c2230" stroke-width="1.5"/>
+<text x="210" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="210" dy="0">Professioneel</tspan></text>
+<text x="210" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="210" dy="0">vanaf 0,2 ‰</tspan></text>
+<rect x="281" y="110" width="128" height="70" rx="10" fill="#ffc18a" stroke="#1c2230" stroke-width="1.5"/>
+<text x="345" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="345" dy="0">Iedereen</tspan></text>
+<text x="345" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="345" dy="0">vanaf 0,5 ‰</tspan></text>
+<rect x="460" y="110" width="260" height="70" rx="10" fill="#f6a3a3" stroke="#1c2230" stroke-width="1.5"/>
+<text x="590" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="590" dy="0">Vanaf 0,8</tspan></text>
+<text x="590" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="590" dy="0">rijbewijs meestal 15 dagen kwijt</tspan></text>
+<line x1="210" y1="180" x2="210" y2="188" stroke="#1c2230" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="345" y1="180" x2="345" y2="188" stroke="#1c2230" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="50" y="372" width="20" height="20" rx="4" fill="#ffe3a8" stroke="#1c2230" stroke-width="1.5"/>
+<text x="84" y="388" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">Professionele bestuurder: grens 0,2 ‰</tspan></text>
+<text x="84" y="412" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="84" dy="0">Bijvoorbeeld: met een vrachtwagen of bus, of een taxichauffeur met klanten.</tspan></text>
+<rect x="50" y="442" width="20" height="20" rx="4" fill="#ffc18a" stroke="#1c2230" stroke-width="1.5"/>
+<text x="84" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">Alle andere bestuurders: grens 0,5 ‰</tspan></text>
+<text x="84" y="482" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="84" dy="0">Ook beginners, en ook wie een leerling begeleidt.</tspan></text>
+<rect x="50" y="512" width="20" height="20" rx="4" fill="#f6a3a3" stroke="#1c2230" stroke-width="1.5"/>
+<text x="84" y="528" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">Vanaf 0,8 ‰: zwaardere straffen</tspan></text>
+<text x="84" y="552" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="84" dy="0">Je rijbewijs is meestal meteen 15 dagen kwijt.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De alcoholgrens</tspan></text>
+</svg>

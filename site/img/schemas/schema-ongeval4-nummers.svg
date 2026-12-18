@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 385" width="800" height="385" role="img" aria-labelledby="t d">
+<title id="t">Welk nummer bel je?</title>
+<desc id="d">Drie kaarten. 112: ambulance en brandweer, gratis, dag en nacht, ook in de rest van Europa. 101: dringende politiehulp. De app 112 BE: je belt de hulpdiensten en de app stuurt je locatie mee; ben je doof, slechthorend of heb je een spraakstoornis, dan kan je chatten. Onderaan, met een gsm: langs de autosnelweg staan geen praatpalen meer, neem een opgeladen gsm mee.</desc>
+
+<rect width="800" height="385" fill="#fffdf7"/>
+<rect x="30" y="70" width="236" height="214.04" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="66" width="236" height="214.04" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(104 76) scale(0.84)"><rect x="26" y="6" width="48" height="88" rx="9" fill="#1c2230"/><rect x="31" y="16" width="38" height="62" rx="2" fill="#cfe6f7"/><text x="50" y="55" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230">112</text><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="146" y="190.8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#d63a3a" text-anchor="middle"><tspan x="146" dy="0">112</tspan></text>
+<text x="146" y="214.65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="146" dy="0">Ambulance en brandweer.</tspan><tspan x="146" dy="20.74">Gratis, dag en nacht, in</tspan><tspan x="146" dy="20.74">heel Europa.</tspan></text>
+<rect x="284" y="70" width="236" height="214.04" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="282" y="66" width="236" height="214.04" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="3"/>
+<g transform="translate(358 76) scale(0.84)"><rect x="26" y="6" width="48" height="88" rx="9" fill="#1c2230"/><rect x="31" y="16" width="38" height="62" rx="2" fill="#cfe6f7"/><text x="50" y="55" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230">101</text><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="400" y="190.8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#2f6fd6" text-anchor="middle"><tspan x="400" dy="0">101</tspan></text>
+<text x="400" y="214.65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="400" dy="0">Dringende hulp van de</tspan><tspan x="400" dy="20.74">politie.</tspan></text>
+<rect x="538" y="70" width="236" height="214.04" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="536" y="66" width="236" height="214.04" rx="14" fill="#fff" stroke="#2f9e5a" stroke-width="3"/>
+<g transform="translate(612 76) scale(0.84)"><rect x="26" y="6" width="48" height="88" rx="9" fill="#1c2230"/><rect x="31" y="16" width="38" height="62" rx="2" fill="#cfe6f7"/><rect x="36" y="22" width="12" height="12" rx="3" fill="#d63a3a"/><rect x="52" y="22" width="12" height="12" rx="3" fill="#2f9e5a"/><rect x="36" y="40" width="12" height="12" rx="3" fill="#2f6fd6"/><rect x="52" y="40" width="12" height="12" rx="3" fill="#f08a1c"/><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="654" y="190.8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#2f9e5a" text-anchor="middle"><tspan x="654" dy="0">App 112 BE</tspan></text>
+<text x="654" y="214.65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="654" dy="0">Bellen, en de app stuurt je</tspan><tspan x="654" dy="20.74">locatie mee. Doof? Dan</tspan><tspan x="654" dy="20.74">kan je chatten.</tspan></text>
+<rect x="30" y="300.04" width="744" height="70" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="296.04" width="744" height="70" rx="14" fill="#fff8e6" stroke="#f08a1c" stroke-width="2.5"/>
+<g transform="translate(44 305.04) scale(0.52)"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1c2230"/><rect x="33" y="16" width="34" height="62" rx="2" fill="#cfe6f7"/><rect x="40" y="30" width="20" height="36" rx="3" fill="#fff" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="46" y="25" width="8" height="5" rx="1" fill="#1c2230"/><rect x="43" y="40" width="14" height="23" rx="1.5" fill="#2f9e5a"/><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="110" y="338.04" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="start"><tspan x="110" dy="0">Geen praatpalen meer: neem een opgeladen gsm mee.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Welk nummer bel je?</tspan></text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" width="800" height="530" role="img" aria-labelledby="t d">
+<title id="t">Het terugkommoment</title>
+<desc id="d">Een tijdlijn die start op de dag dat je je rijbewijs krijgt, bijvoorbeeld 15 maart. De eerste 6 maanden kan je nog niet. Daarna heb je 3 maanden om het terugkommoment te volgen, groen gekleurd: van 15 september tot 14 december. Te laat betaal je een toeslag en riskeer je een boete. Onderaan het programma van 4 uur: een korte inleiding, oefeningen op een afgesloten terrein en een groepsgesprek. Er is geen examen.</desc>
+
+<rect width="800" height="530" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="530" fill="#e9edf3" />
+<rect x="60" y="144" width="400" height="32" fill="#c9d1de" rx="8"/>
+<rect x="460" y="144" width="200" height="32" fill="#1f9d55" rx="8"/>
+<rect x="660" y="144" width="100" height="32" fill="#d63a3a" rx="8" opacity="0.8"/>
+<text x="260" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="260" dy="0">eerste 6 maanden: nog niet</tspan></text>
+<text x="560" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="560" dy="0">3 maanden</tspan></text>
+<text x="710" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="710" dy="0">te laat</tspan></text>
+<g transform="translate(70 100)"><rect x="-30" y="-20" width="60" height="40" rx="6" fill="#fff" stroke="#1c2230" stroke-width="4"/><rect x="-22" y="-11" width="16" height="20" rx="3" fill="#f2c9a6" stroke="#1c2230" stroke-width="2"/><g stroke="#1c2230" stroke-width="3" stroke-linecap="round"><line x1="0" y1="-8" x2="22" y2="-8"/><line x1="0" y1="0" x2="22" y2="0"/><line x1="0" y1="8" x2="14" y2="8"/></g></g>
+<text x="110" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="110" dy="0">Je krijgt je rijbewijs</tspan></text>
+<text x="110" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="110" dy="0">bijvoorbeeld 15 maart</tspan></text>
+<line x1="460" y1="178" x2="460" y2="210" stroke="#1c2230" stroke-width="2" />
+<line x1="660" y1="178" x2="660" y2="210" stroke="#1c2230" stroke-width="2" />
+<text x="460" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="460" dy="0">15 september</tspan></text>
+<text x="660" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">14 december</tspan></text>
+<text x="720" y="268" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#d63a3a" text-anchor="middle" ><tspan x="720" dy="0">toeslag en</tspan></text>
+<text x="720" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#d63a3a" text-anchor="middle" ><tspan x="720" dy="0">mogelijk een boete</tspan></text>
+<text x="400" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">4 uur, in een groep, zonder examen</tspan></text>
+<rect x="25" y="350" width="240" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="39" y="350" width="212" height="6" fill="#2f6fd6" rx="3"/>
+<g transform="translate(145 400) scale(1)"><circle cx="0" cy="-16" r="11" fill="#f2c9a6" stroke="#1c2230" stroke-width="3"/><path d="M-18 22 Q-18 -2 0 -2 Q18 -2 18 22 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/></g>
+<text x="145" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="145" dy="0">Inleiding</tspan></text>
+<text x="145" y="482" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="145" dy="0">kort gesprek</tspan></text>
+<rect x="280" y="350" width="240" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="294" y="350" width="212" height="6" fill="#f08a1c" rx="3"/>
+<g transform="translate(400 400)" fill="none" stroke="#1c2230" stroke-width="5"><circle r="24"/><circle r="5" fill="#1c2230"/><line x1="-24" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="24" y2="0"/><line x1="0" y1="5" x2="0" y2="24"/></g>
+<text x="400" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Oefeningen</tspan></text>
+<text x="400" y="482" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">op een afgesloten terrein</tspan></text>
+<rect x="535" y="350" width="240" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="549" y="350" width="212" height="6" fill="#1f9d55" rx="3"/>
+<circle cx="633" cy="388" r="9" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M620 418 Q620 398 633 398 Q646 398 646 418 Z" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/>
+<circle cx="677" cy="388" r="9" fill="#f0b47a" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M664 418 Q664 398 677 398 Q690 398 690 418 Z" fill="#f0b47a" stroke="#1c2230" stroke-width="2.5"/>
+<circle cx="655" cy="388" r="9" fill="#9fd3a8" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M642 418 Q642 398 655 398 Q668 398 668 418 Z" fill="#9fd3a8" stroke="#1c2230" stroke-width="2.5"/>
+<text x="655" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="655" dy="0">Groepsgesprek</tspan></text>
+<text x="655" y="482" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="655" dy="0">over je rijgedrag</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Het terugkommoment</tspan></text>
+</svg>

@@ -1,0 +1,122 @@
+{
+  "L4-OG01": {
+    "status": "ok",
+    "opmerking": "Volgorde bewustzijn - geen reactie: om hulp roepen en 112 - luchtweg openen - ademhaling controleren (kijken, luisteren, voelen) volgt de affiche Reanimeren en defibrilleren (mei 2026) en stap 2/3 van de affiche Vier stappen. Enig juiste volgorde; uitleg klopt.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+      "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
+    ]
+  },
+  "L4-OG02": {
+    "status": "ok",
+    "opmerking": "Reageert niet en ademt niet normaal: reanimeren met 30 borstcompressies en 2 beademingen, steeds afwisselen, AED laten halen (affiche 2026). Zijligging is voor wie normaal ademt; wachten en 2:30 zijn fout. Eén juist antwoord.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf"
+    ]
+  },
+  "L4-OG03": {
+    "status": "twijfel",
+    "opmerking": "Paar 1 maakt van de aangifte bij alleen schade een plicht. Art. 52.2, 2° KB 1/12/1975: bij alleen stoffelijke schade stel je eerst samen de feiten vast; alleen als jullie het niet eens zijn en de politie niet bereikbaar is, MOGEN de betrokkenen zodra mogelijk aangifte doen. Met gewonden MOET je aangifte doen binnen 24 uur (art. 52.3). Fix: paren = [{\"links\":\"Alleen schade, jullie zijn het niet eens\",\"rechts\":\"Je mag aangifte doen zodra het kan\"},{\"links\":\"Er is iemand gewond\",\"rechts\":\"Je moet aangifte doen, uiterlijk binnen 24 uur\"},{\"links\":\"De eigenaar van de geraakte auto is er niet\",\"rechts\":\"Laat je naam en adres achter en verwittig hem zo snel mogelijk\"}]; uitleg: \"Is er alleen schade en raken jullie het niet eens, dan mag je zodra het kan aangifte doen. Is er iemand gewond, dan moet je uiterlijk binnen 24 uur aangifte doen, op het dichtstbijzijnde politiekantoor of dat van je woonplaats. Is de benadeelde er niet, dan laat je je naam en adres achter en verwittig je hem zo snel mogelijk, zelf of via de politie.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L4-OG04": {
+    "status": "ok",
+    "opmerking": "De BA vergoedt de slachtoffers; de verzekeraar kan verhaal uitoefenen op de bestuurder tot 31.000 euro, als hij aantoont dat het ongeval aan de dronkenschap te wijten was (Test-Aankoop, Assuralia). Eigen voertuigschade valt nooit onder de BA. Eén juist antwoord; uitleg klopt.",
+    "bronnen": [
+      "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/rijden-onder-invloed"
+    ]
+  },
+  "L4-OG05": {
+    "status": "ok",
+    "opmerking": "Art. 52, § 2 en § 3 Code van de openbare weg (KB 3 juni 2024; start uitgesteld naar 1 januari 2028): alarmlichten verplicht \"indien mogelijk\", de driehoek alleen als dat onmogelijk is; het hesje blijft (en geldt ook in tunnels). Enig juist antwoord. Kleine verfijning in de uitleg, niet verplicht: \"Kan je auto niet weg, of staat hij waar stilstaan en parkeren verboden zijn, dan worden de alarmlichten verplicht als dat kan. Lukt dat niet, dan plaats je de gevarendriehoek. Tot 1 januari 2028 gelden de huidige regels.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry",
+      "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+    ]
+  },
+  "L4-OG06": {
+    "status": "twijfel",
+    "opmerking": "De volgorde volgt de affiche Eerste hulp bij brandwonden (mei 2026) letterlijk: handen wassen/handschoenen, 20 minuten koelen, bij een ernstige brandwonde 112, bedekken met nat verband of plastic folie. Maar bij een ernstige brandwonde kan een leerling met goede reden 112 eerder plaatsen (direct bellen of laten bellen tijdens het koelen). Dan is er niet maar één verdedigbare volgorde. Fix: vraag = \"Zet de stappen van het Rode Kruis bij een ernstige brandwonde in de juiste volgorde.\"; uitleg = \"Zo staat het op de affiche van het Rode Kruis: eerst je handen, dan 20 minuten koelen met stromend water. Bij een ernstige brandwonde alarmeer je 112; laat liefst iemand anders bellen terwijl jij koelt. Daarna bedek je de wonde met een nat verband of plastic folie.\" Alternatief: het item \"Alarmeer 112\" weglaten (3 items) en 112 alleen in de uitleg vermelden.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+  },
+  "L4-037": {
+    "status": "fout",
+    "opmerking": "Huidige tekst plaatst luchtweg openen en ademhaling controleren onder \"het beoordelen van het slachtoffer\" (stap 2), zonder 112. Op de affiches van 2026 komt eerst het bewustzijn (stap 2), dan bij geen reactie om hulp roepen en 112 (stap 3), en pas dan luchtweg en ademhaling. Het voorstel van de auteur klopt. Fix: tekst = \"Reageert het slachtoffer niet? Dan bel je 112, open je de {{1}} en controleer je de ademhaling door te kijken, te luisteren en te {{2}}.\" (gaten ongewijzigd: luchtweg / voelen); uitleg = \"Reageert het slachtoffer niet, dan roep je om hulp en bel je 112. Daarna open je de luchtweg en controleer je de ademhaling: kijken, luisteren en voelen, hoogstens 10 seconden.\"",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+      "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
+    ]
+  },
+  "L4-M31": {
+    "status": "twijfel",
+    "opmerking": "Volgorde (handen/handschoenen, koelen, bedekken) klopt met de affiche 2026. De uitleg (\"Geen ijs of zalf en prik blaren niet open\") legt de volgorde niet uit en noemt de 20 minuten en 112 niet. Fix: item 2 = \"Koel de brandwonde 20 minuten met stromend water\"; uitleg (voorstel auteur, aangevuld) = \"Koel 20 minuten met stromend water; bel 112 bij een ernstige brandwonde. Daarna bedek je de wonde met gepast verbandmateriaal.\"",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+  },
+  "L4-040": {
+    "status": "ok",
+    "opmerking": "Koelen met stromend water en afdekken met gepast verbandmateriaal zijn juist (affiche 2026); boter/olie, blaren openprikken en niet koelen zijn fout. Optioneel in de uitleg \"20 minuten\" toevoegen: \"Koel 20 minuten met stromend water en bedek de wonde met gepast verbandmateriaal. Smeer er geen boter of olie op en prik blaren niet open.\"",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+  },
+  "L4-034": {
+    "status": "ok",
+    "opmerking": "Art. 51.4 KB 1/12/1975: op autosnelwegen en autowegen moet de bestuurder van een pechvoertuig op een plek waar hij niet mag stoppen of parkeren het hesje dragen \"zodra hij zijn voertuig verlaat\". Je moet het dus al aanhebben op het moment dat je uitstapt: \"Voor je uitstapt\" is het enige juiste antwoord. Kleine fix in de uitleg, met de nuance: \"Op autosnelwegen en autowegen moet je het hesje dragen zodra je je auto verlaat. Trek het dus al in de auto aan. Leg het binnen handbereik, niet in de koffer.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L4-M33": {
+    "status": "ok",
+    "opmerking": "De paren volgen art. 52.1-52.3 KB 1/12/1975: \"het voertuig moet evenwel niet verplaatst worden\" bij lichamelijk letsel = \"hoeft niet verplaatst te worden\" (geen verbod). De uitleg \"laat het staan ..., tenzij er gevaar is\" gaat iets verder dan de wet, maar is niet fout. Optionele fix van de uitleg: \"Bij gewonden moet je het voertuig niet verplaatsen. Is er alleen schade, dan zorg je voor de veiligheid en zet je de auto zo nodig aan de kant. Is de benadeelde er niet, dan laat je je naam en adres achter en verwittig je hem zo snel mogelijk.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L4-033": {
+    "status": "ok",
+    "opmerking": "Art. 51.2: minstens 100 m op de autosnelweg, 30 m op gewone wegen. Eén juist antwoord.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L4-035": {
+    "status": "ok",
+    "opmerking": "112 (ambulance en brandweer, Europees noodnummer), 101 (dringende politiehulp) en 070 245 245 (Antigifcentrum) zijn correct. Het Antigifcentrum staat niet in de tekst van h10-2-1; de oefening wordt op geen pagina gebruikt, dus geen tegenspraak.",
+    "bronnen": [
+      "https://www.112.be",
+      "https://www.antigifcentrum.be"
+    ]
+  },
+  "L4-047": {
+    "status": "ok",
+    "opmerking": "Art. 52.2 KB 1/12/1975: is de benadeelde niet aanwezig, dan geef je zo mogelijk ter plaatse je naam en adres op en deel je die zo snel mogelijk mee, rechtstreeks of via de politie. Eén juist antwoord; wegrijden om de vaststellingen te ontlopen is vluchtmisdrijf (art. 33 wegverkeerswet).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
+    ]
+  },
+  "L4-M27": {
+    "status": "ok",
+    "opmerking": "Waar? / Wat? / Gewonden? zijn de vragen van de noodcentrale (Rode Kruis: Waar? Wat? Wie?). Uitleg (wie je bent, niet inhaken) klopt met h10-2-2.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf",
+      "https://www.vlaanderen.be/noodoproepen"
+    ]
+  },
+  "L4-M26": {
+    "status": "fout",
+    "opmerking": "Wordt gebruikt op h10-2-1. Paar 3 \"Hulp roepen langs de weg - Praatpaal\" is achterhaald: alle praatpalen langs de Vlaamse snelwegen zijn verwijderd (vlaanderen.be); in tunnels is er een intercom. Fix: paar 3 = {\"links\":\"Bellen of chatten als je doof bent\",\"rechts\":\"App 112 BE\"}; uitleg = \"Bij een ongeval met gewonden bel je 112, voor dringende politiehulp 101. Ben je doof of slechthorend, dan kan je via de app 112 BE chatten.\"",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/wegen/beheer-van-de-wegbermen-in-vlaanderen",
+      "https://112.be/en/mobile-application",
+      "https://112.be/en/SMS"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Stopafstand = reactieafstand + remafstand</title>
+<desc id="d">Twee balken, niet op schaal in meter maar wel in verhouding. Bij 50 km/u: een blauw stuk reactieafstand van bijna 14 meter en een rood stuk remafstand. Bij 100 km/u: de reactieafstand is dubbel zo lang, bijna 28 meter, en de remafstand is ongeveer vier keer zo lang. Samen vormen ze de stopafstand. Onderaan: op een nat of glad wegdek wordt de remafstand nog veel langer.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="526" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="80" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="80" dy="0">50 km/u</tspan></text>
+<rect x="140" y="148" width="106.4" height="44" fill="#2f6fd6" opacity="0.75"/>
+<rect x="246.4" y="148" width="98.8" height="44" fill="#d63a3a" opacity="0.75"/>
+<rect x="140" y="148" width="205.2" height="44" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="193.2" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="193.2" dy="0">bijna 14 m</tspan></text>
+<text x="295.8" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="295.8" dy="0">remmen</tspan></text>
+<text x="80" y="328" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="80" dy="0">100 km/u</tspan></text>
+<rect x="140" y="298" width="212.8" height="44" fill="#2f6fd6" opacity="0.75"/>
+<rect x="352.8" y="298" width="395.2" height="44" fill="#d63a3a" opacity="0.75"/>
+<rect x="140" y="298" width="608" height="44" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="246.4" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="246.4" dy="0">bijna 28 m (x 2)</tspan></text>
+<text x="550.4" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="550.4" dy="0">remmen: ongeveer x 4</tspan></text>
+<rect x="70" y="420" width="24" height="24" fill="#2f6fd6" opacity="0.75"/>
+<text x="106" y="439" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="106" dy="0">reactieafstand: je rijdt door tot je remt</tspan></text>
+<rect x="70" y="460" width="24" height="24" fill="#d63a3a" opacity="0.75"/>
+<text x="106" y="479" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="106" dy="0">remafstand: van remmen tot stilstand</tspan></text>
+<text x="400" y="540" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="400" dy="0">Nat of glad wegdek? Dan is de remafstand nog veel langer.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Stopafstand = reactie + remmen</tspan></text>
+</svg>

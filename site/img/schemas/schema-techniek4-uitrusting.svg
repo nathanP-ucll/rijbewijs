@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Dit moet altijd in je auto</title>
+<desc id="d">Vier kaarten: een gevarendriehoek, een blustoestel dat verzegeld is, niet vervallen en dat je makkelijk kan nemen, een verbanddoos, en een fluohesje dat je binnen handbereik bewaart zodat je het aantrekt voor je uitstapt.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="178" height="440" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<path d="M109 130 L171 240 L47 240 Z" fill="none" stroke="#d63a3a" stroke-width="16" stroke-linejoin="round"/>
+<text x="109" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="109" dy="0">Gevaren-</tspan><tspan x="109" dy="23.6">driehoek</tspan></text>
+<text x="109" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="109" dy="0">voor pech of</tspan><tspan x="109" dy="18.88">ongeval</tspan></text>
+<circle cx="109" cy="470" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M100.9,470 L106.3,476.48 L117.1,464.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="214" y="62" width="178" height="440" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="273" y="140" width="60" height="120" rx="20" fill="#d63a3a" stroke="#1c2230" stroke-width="3"/><rect x="291" y="112" width="24" height="30" fill="#1c2230"/><path d="M313 120 L353 106" stroke="#1c2230" stroke-width="6" stroke-linecap="round"/><rect x="283" y="180" width="40" height="40" rx="4" fill="#fff"/>
+<text x="303" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="303" dy="0">Blustoestel</tspan></text>
+<text x="303" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="303" dy="0">bereikbaar en</tspan><tspan x="303" dy="18.88">niet vervallen</tspan></text>
+<circle cx="303" cy="470" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M294.9,470 L300.3,476.48 L311.1,464.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="408" y="62" width="178" height="440" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="435" y="145" width="124" height="96" rx="12" fill="#fff" stroke="#1c2230" stroke-width="3"/><rect x="488" y="160" width="18" height="66" fill="#1f9d55"/><rect x="464" y="184" width="66" height="18" fill="#1f9d55"/><rect x="477" y="130" width="40" height="16" rx="6" fill="none" stroke="#1c2230" stroke-width="3"/>
+<text x="497" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="497" dy="0">Verbanddoos</tspan></text>
+<text x="497" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="497" dy="0">volledig en</tspan><tspan x="497" dy="18.88">in orde</tspan></text>
+<circle cx="497" cy="470" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M488.9,470 L494.3,476.48 L505.1,464.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="602" y="62" width="178" height="440" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<path d="M641 120 L671 120 Q691 150 711 120 L741 120 L751 260 L631 260 Z" fill="#d9f02c" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><rect x="633" y="200" width="116" height="14" fill="#c9ced6"/><rect x="631" y="230" width="120" height="14" fill="#c9ced6"/>
+<text x="691" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="691" dy="0">Fluohesje</tspan></text>
+<text x="691" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="691" dy="0">binnen</tspan><tspan x="691" dy="18.88">handbereik</tspan></text>
+<circle cx="691" cy="470" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M682.9,470 L688.3,476.48 L699.1,464.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="518" width="760" height="56" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="552" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Het hesje en de blusser horen niet onderaan in de koffer.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Dit moet altijd in je auto</tspan></text>
+</svg>

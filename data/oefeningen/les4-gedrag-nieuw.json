@@ -1,0 +1,88 @@
+[
+ {
+  "id": "L4-GD01",
+  "les": 4,
+  "onderwerp": "T29",
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "type": "meerkeuze",
+  "vraag": "Je hebt gisteravond laat nog veel gedronken en je moet straks rijden. Wat helpt om weer nuchter te worden?",
+  "opties": [
+   "Alleen tijd: je lichaam breekt de alcohol langzaam af",
+   "Sterke koffie drinken",
+   "Een koude douche nemen",
+   "Een wandeling in de frisse lucht"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Koffie, een douche of frisse lucht veranderen niets aan de alcohol in je bloed. Je lichaam heeft gemiddeld ongeveer anderhalf uur nodig per standaardglas. Alleen tijd helpt.",
+  "bronnen": [
+   "GEDR-016"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-GD02",
+  "les": 4,
+  "onderwerp": "T29",
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "type": "koppel",
+  "vraag": "Koppel elk begrip aan de juiste uitleg.",
+  "paren": [
+   {
+    "links": "Ademtest",
+    "rechts": "Een snelle test: je blaast in een klein toestel"
+   },
+   {
+    "links": "Ademanalyse",
+    "rechts": "Een meting van de alcohol in je adem die als bewijs telt"
+   },
+   {
+    "links": "De test weigeren",
+    "rechts": "12 uur rijverbod en een zware straf"
+   }
+  ],
+  "uitleg": "Na een positieve ademtest volgt een ademanalyse: dat resultaat is het bewijs. Je mag een tweede analyse vragen. Weigeren mag niet.",
+  "bronnen": [
+   "GEDR-003"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-GD03",
+  "les": 4,
+  "onderwerp": "T30",
+  "theorieblok": "gedrag-gsm",
+  "type": "meerkeuze",
+  "vraag": "De nieuwe Code van de openbare weg is gepland voor 1 januari 2028. Wat verandert er dan?",
+  "opties": [
+   "Ook wie een leerling begeleidt, mag geen gsm in de hand nemen",
+   "Waar je sneller dan 50 km/u mag, houd je minstens 2 seconden afstand",
+   "De alcoholgrens voor iedereen wordt 0,8 promille",
+   "Een kind kleiner dan 135 cm mag zonder zitje vooraan zitten"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "meerdere": true,
+  "uitleg": "Met de nieuwe wegcode geldt het gsm-verbod ook voor de begeleider, en wordt 2 seconden afstand een regel waar je sneller dan 50 km/u mag. Tot dan gelden de regels van nu.",
+  "bronnen": [
+   "GEDR-002"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ }
+]

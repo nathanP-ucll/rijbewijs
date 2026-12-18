@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">De kleur van een lampje</title>
+<desc id="d">Vier dashboardlampjes met hun kleur. Rood, hier het lampje van de oliedruk: stop zodra het veilig kan. Oranje, hier het lampje van de motor: laat het snel nakijken. Groen, hier de richtingaanwijzers: een systeem staat aan. Blauw: het grootlicht staat aan.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="178" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="125" width="130" height="130" rx="20.8" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="109" cy="190" r="46.8" fill="#ff3b30" opacity=".14"/>
+<g transform="translate(109 190) scale(1.58) translate(-32 -32)"><g fill="none" stroke="#ff3b30" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27 H44 V47 a3 3 0 0 1-3 3 H19 a3 3 0 0 1-3-3 Z"/><path d="M44 31 H52 L58 24"/><path d="M16 31 L5 22"/><path d="M16 27 L22 21 H34"/></g><path d="M5 31 C2 36 2 40 5 40 C8 40 8 36 5 31 Z" fill="#ff3b30"/></g>
+<text x="109" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="109" dy="0">Rood</tspan></text>
+<text x="109" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="109" dy="0">stop zodra het</tspan><tspan x="109" dy="21.24">veilig kan</tspan></text>
+<rect x="214" y="62" width="178" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="238" y="125" width="130" height="130" rx="20.8" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="303" cy="190" r="46.8" fill="#ffa31a" opacity=".14"/>
+<g transform="translate(303 190) scale(1.58) translate(-32 -32)"><g fill="none" stroke="#ffa31a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 24 H22 L25 19 H39 V24 H46 L50 28 H56 V42 H50 L46 48 H20 L14 42 Z"/><path d="M6 30 V40"/><path d="M6 35 H14"/><path d="M30 19 V15 H36"/></g></g>
+<text x="303" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="303" dy="0">Oranje</tspan></text>
+<text x="303" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="303" dy="0">laat het snel</tspan><tspan x="303" dy="21.24">nakijken</tspan></text>
+<rect x="408" y="62" width="178" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="432" y="125" width="130" height="130" rx="20.8" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="497" cy="190" r="46.8" fill="#2fd36b" opacity=".14"/>
+<g transform="translate(497 190) scale(1.58) translate(-32 -32)"><g fill="#2fd36b"><path d="M6 32 L26 14 V24 H30 V40 H26 V50 Z"/><path d="M58 32 L38 14 V24 H34 V40 H38 V50 Z"/></g></g>
+<text x="497" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="497" dy="0">Groen</tspan></text>
+<text x="497" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="497" dy="0">een systeem</tspan><tspan x="497" dy="21.24">staat aan</tspan></text>
+<rect x="602" y="62" width="178" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="626" y="125" width="130" height="130" rx="20.8" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="691" cy="190" r="46.8" fill="#3d8bff" opacity=".14"/>
+<g transform="translate(691 190) scale(1.58) translate(-32 -32)"><g fill="none" stroke="#3d8bff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M34 14 C22 14 14 22 14 32 C14 42 22 50 34 50 Z"/><line x1="42" y1="18" x2="58" y2="14"/><line x1="42" y1="26" x2="58" y2="24"/><line x1="42" y1="34" x2="58" y2="34"/><line x1="42" y1="42" x2="58" y2="44"/></g></g>
+<text x="691" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="691" dy="0">Blauw</tspan></text>
+<text x="691" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="691" dy="0">het grootlicht</tspan><tspan x="691" dy="21.24">staat aan</tspan></text>
+<rect x="20" y="546" width="760" height="46" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="575" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Rood is het ernstigst, daarna oranje.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De kleur van een lampje</tspan></text>
+</svg>

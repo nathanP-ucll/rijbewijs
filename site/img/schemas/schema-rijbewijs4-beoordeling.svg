@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="t d">
+<title id="t">Praktijkexamen: geslaagd of niet?</title>
+<desc id="d">Bovenaan vier kleuren voor elk van de 13 onderdelen (12 op de weg en de gevaarherkenningstest): goed (groen), voorbehoud (geel, kleine fout), onvoldoende (oranje, fout die gevaarlijk kan worden) en slecht (rood, fout die meteen gevaarlijk is). Onderaan wanneer je zakt: 1 keer slecht, of 2 keer onvoldoende, of 1 keer onvoldoende en 2 keer voorbehoud, of 4 keer voorbehoud, of een fout die meteen gevaar geeft.</desc>
+
+<rect width="800" height="480" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="480" fill="#e9edf3" />
+<text x="400" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">De examinator geeft elk van de 13 onderdelen een kleur.</tspan></text>
+<rect x="25" y="108" width="180" height="96" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="25" y="108" width="180" height="36" fill="#1f9d55" rx="14"/>
+<rect x="25" y="128" width="180" height="16" fill="#1f9d55" />
+<text x="115" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="115" dy="0">Goed</tspan></text>
+<text x="115" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="115" dy="0">veilig, volgens de regels</tspan></text>
+<rect x="215" y="108" width="180" height="96" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="215" y="108" width="180" height="36" fill="#e8b10e" rx="14"/>
+<rect x="215" y="128" width="180" height="16" fill="#e8b10e" />
+<text x="305" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="305" dy="0">Voorbehoud</tspan></text>
+<text x="305" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="305" dy="0">een kleine fout</tspan></text>
+<rect x="405" y="108" width="180" height="96" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="405" y="108" width="180" height="36" fill="#f08a1c" rx="14"/>
+<rect x="405" y="128" width="180" height="16" fill="#f08a1c" />
+<text x="495" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="495" dy="0">Onvoldoende</tspan></text>
+<text x="495" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="495" dy="0">kan gevaarlijk worden</tspan></text>
+<rect x="595" y="108" width="180" height="96" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="595" y="108" width="180" height="36" fill="#d63a3a" rx="14"/>
+<rect x="595" y="128" width="180" height="16" fill="#d63a3a" />
+<text x="685" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="685" dy="0">Slecht</tspan></text>
+<text x="685" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="685" dy="0">meteen gevaarlijk</tspan></text>
+<text x="400" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="400" dy="0">Je zakt bij:</tspan></text>
+<rect x="25" y="270" width="180" height="110" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<circle cx="115" cy="310" r="13" fill="#d63a3a" stroke="#1c2230" stroke-width="2"/>
+<text x="115" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="115" dy="0">1 keer slecht</tspan></text>
+<rect x="215" y="270" width="180" height="110" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<circle cx="290" cy="310" r="13" fill="#f08a1c" stroke="#1c2230" stroke-width="2"/>
+<circle cx="320" cy="310" r="13" fill="#f08a1c" stroke="#1c2230" stroke-width="2"/>
+<text x="305" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="305" dy="0">2 keer onvoldoende</tspan></text>
+<rect x="405" y="270" width="180" height="110" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<circle cx="465" cy="310" r="13" fill="#f08a1c" stroke="#1c2230" stroke-width="2"/>
+<circle cx="495" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<circle cx="525" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<text x="495" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="495" dy="0">1 onvoldoende</tspan><tspan x="495" dy="17.7">+ 2 voorbehoud</tspan></text>
+<rect x="595" y="270" width="180" height="110" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<circle cx="640" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<circle cx="670" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<circle cx="700" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<circle cx="730" cy="310" r="13" fill="#e8b10e" stroke="#1c2230" stroke-width="2"/>
+<text x="685" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="685" dy="0">4 keer voorbehoud</tspan></text>
+<rect x="30" y="400" width="740" height="50" rx="12" fill="#d63a3a"/>
+<text x="400" y="432" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Je zakt ook bij een fout die iemand meteen in gevaar brengt.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Geslaagd of niet?</tspan></text>
+</svg>

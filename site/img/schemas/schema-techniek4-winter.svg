@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Winterbanden, kettingen en spijkers</title>
+<desc id="d">Drie kaarten. Links een thermometer onder 7 graden: winterbanden zijn in België niet verplicht, maar wel aangeraden bij koud weer. In het midden een band met sneeuwkettingen: alleen toegelaten bij sneeuw of ijzel. Rechts een band met spijkers, doorgestreept: spijkerbanden zijn verboden.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="245" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="142.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">Winterbanden</tspan></text>
+<rect x="128.5" y="130" width="28" height="180" rx="14" fill="#fff" stroke="#1c2230" stroke-width="3"/><circle cx="142.5" cy="322" r="26" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><rect x="136.5" y="230" width="12" height="90" fill="#2f6fd6"/>
+<line x1="162.5" y1="230" x2="192.5" y2="230" stroke="#1c2230" stroke-width="3" />
+<text x="198.5" y="237" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="198.5" dy="0">7 °C</tspan></text>
+<text x="142.5" y="392" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">niet verplicht</tspan></text>
+<text x="142.5" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="142.5" dy="0">wel aangeraden</tspan></text>
+<text x="142.5" y="444" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="142.5" dy="0">als het koud is</tspan></text>
+<circle cx="142.5" cy="492" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M134.4,492 L139.8,498.48 L150.6,486.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="277" y="62" width="245" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="399.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">Sneeuwkettingen</tspan></text>
+<rect x="351.5" y="140" width="96" height="180" rx="30" fill="#2f343c" stroke="#1c2230" stroke-width="3"/>
+<rect x="363.5" y="154" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="363.5" y="182" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="363.5" y="210" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="363.5" y="238" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="363.5" y="266" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="363.5" y="294" width="72" height="12" rx="3" fill="#575d67"/>
+<path d="M349.5 150 L449.5 180 M449.5 150 L349.5 180 M349.5 185 L449.5 215 M449.5 185 L349.5 215 M349.5 220 L449.5 250 M449.5 220 L349.5 250 M349.5 255 L449.5 285 M449.5 255 L349.5 285 M349.5 290 L449.5 320 M449.5 290 L349.5 320 " stroke="#c9ced6" stroke-width="5" fill="none" stroke-dasharray="8 4"/>
+<text x="399.5" y="392" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">alleen bij</tspan></text>
+<text x="399.5" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">sneeuw of ijzel</tspan></text>
+<circle cx="399.5" cy="492" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M391.4,492 L396.8,498.48 L407.6,486.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="535" y="62" width="245" height="470" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="657.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">Spijkerbanden</tspan></text>
+<rect x="609.5" y="140" width="96" height="180" rx="30" fill="#2f343c" stroke="#1c2230" stroke-width="3"/>
+<rect x="621.5" y="154" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="621.5" y="182" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="621.5" y="210" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="621.5" y="238" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="621.5" y="266" width="72" height="12" rx="3" fill="#575d67"/>
+<rect x="621.5" y="294" width="72" height="12" rx="3" fill="#575d67"/>
+<circle cx="633.5" cy="160" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="160" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="160" r="4" fill="#e8ecf3" />
+<circle cx="633.5" cy="188" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="188" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="188" r="4" fill="#e8ecf3" />
+<circle cx="633.5" cy="216" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="216" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="216" r="4" fill="#e8ecf3" />
+<circle cx="633.5" cy="244" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="244" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="244" r="4" fill="#e8ecf3" />
+<circle cx="633.5" cy="272" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="272" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="272" r="4" fill="#e8ecf3" />
+<circle cx="633.5" cy="300" r="4" fill="#e8ecf3" />
+<circle cx="657.5" cy="300" r="4" fill="#e8ecf3" />
+<circle cx="681.5" cy="300" r="4" fill="#e8ecf3" />
+<line x1="587.5" y1="130" x2="727.5" y2="330" stroke="#d63a3a" stroke-width="10" stroke-linecap="round"/>
+<text x="657.5" y="392" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="657.5" dy="0">verboden</tspan></text>
+<circle cx="657.5" cy="492" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="649.4" y1="483.9" x2="665.6" y2="500.1"/><line x1="665.6" y1="483.9" x2="649.4" y2="500.1"/></g>
+<rect x="20" y="546" width="760" height="46" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="575" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Ook voor winterbanden is het minimum 1,6 mm profiel.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Winterbanden, kettingen en spijkers</tspan></text>
+</svg>

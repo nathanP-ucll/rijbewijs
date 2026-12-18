@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 364" width="800" height="364" role="img" aria-labelledby="t d">
+<title id="t">Eerste hulp bij brandwonden</title>
+<desc id="d">Vier genummerde stappen volgens het Rode Kruis-Vlaanderen (mei 2026): 1 was of ontsmet je handen en trek wegwerphandschoenen aan, 2 koel de brandwonde 20 minuten met stromend water, 3 is het een ernstige brandwonde, alarmeer dan 112, 4 bedek de brandwonde met gepast verbandmateriaal. Onderaan: bij een ernstige brandwonde leg je een nat verband aan of dek je af met plastic folie.</desc>
+
+<rect width="800" height="364" fill="#fffdf7"/>
+<rect x="30" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(78.5 80) scale(0.7)"><rect x="26" y="46" width="48" height="42" rx="14" fill="#6cc4e8" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><g fill="#6cc4e8" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="26" y="14" width="11" height="40" rx="5.5"/><rect x="39" y="8" width="11" height="44" rx="5.5"/><rect x="52" y="10" width="11" height="42" rx="5.5"/><rect x="65" y="18" width="11" height="36" rx="5.5"/></g></g>
+<text x="113.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="113.5" dy="0">Handen proper</tspan></text>
+<text x="113.5" y="198.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="113.5" dy="0">Was of ontsmet je</tspan><tspan x="113.5" dy="19.52">handen. Trek</tspan><tspan x="113.5" dy="19.52">handschoenen aan.</tspan></text>
+<circle cx="48" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="48" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="48" dy="0">1</tspan></text>
+<path d="M204 163.56 L215 174.56 L204 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="219" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="3"/>
+<g transform="translate(269.5 80) scale(0.7)"><path d="M10 30 H52 Q66 30 66 44 V50" fill="none" stroke="#1c2230" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="48" width="28" height="9" rx="3" fill="#8a8f98" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 30 V18 M12 18 H32" fill="none" stroke="#1c2230" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><g fill="#2f6fd6" stroke="#1c2230" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M66 62 C60 72 60 78 66 78 C72 78 72 72 66 62 Z"/><path d="M66 82 C61 90 61 95 66 95 C71 95 71 90 66 82 Z"/><path d="M50 74 C46 80 46 85 50 85 C54 85 54 80 50 74 Z"/></g></g>
+<text x="304.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f6fd6" text-anchor="middle"><tspan x="304.5" dy="0">20 minuten</tspan><tspan x="304.5" dy="23.18">koelen</tspan></text>
+<text x="304.5" y="222.03" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="304.5" dy="0">Met stromend</tspan><tspan x="304.5" dy="19.52">water.</tspan></text>
+<circle cx="239" cy="86" r="15" fill="#2f6fd6" stroke="#fff" stroke-width="2.5"/>
+<text x="239" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="239" dy="0">2</tspan></text>
+<path d="M395 163.56 L406 174.56 L395 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="412" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="410" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(460.5 80) scale(0.7)"><rect x="26" y="6" width="48" height="88" rx="9" fill="#1c2230"/><rect x="31" y="16" width="38" height="62" rx="2" fill="#cfe6f7"/><text x="50" y="55" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230">112</text><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="495.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#d63a3a" text-anchor="middle"><tspan x="495.5" dy="0">Ernstig? Bel</tspan><tspan x="495.5" dy="23.18">112</tspan></text>
+<text x="495.5" y="222.03" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="495.5" dy="0">Alarmeer 112 bij</tspan><tspan x="495.5" dy="19.52">een ernstige</tspan><tspan x="495.5" dy="19.52">brandwonde.</tspan></text>
+<circle cx="430" cy="86" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<text x="430" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="430" dy="0">3</tspan></text>
+<path d="M586 163.56 L597 174.56 L586 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="601" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#d9d4c4" stroke-width="2"/>
+<g transform="translate(651.5 80) scale(0.7)"><ellipse cx="50" cy="60" rx="34" ry="22" fill="#fff" stroke="#1c2230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="52" rx="34" ry="22" fill="#fff" stroke="#1c2230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="52" rx="14" ry="8" fill="#e6e8ec" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 52 L96 80 L72 78" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="686.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle"><tspan x="686.5" dy="0">Bedekken</tspan></text>
+<text x="686.5" y="198.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="686.5" dy="0">Met gepast</tspan><tspan x="686.5" dy="19.52">verband­materiaal.</tspan></text>
+<circle cx="621" cy="86" r="15" fill="#1c2230" stroke="#fff" stroke-width="2.5"/>
+<text x="621" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="621" dy="0">4</tspan></text>
+<rect x="28" y="301.12" width="744" height="43.96" rx="12" fill="#1c2230"/>
+<text x="400" y="329.22" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle"><tspan x="400" dy="0">Ernstige brandwonde: leg een nat verband aan of dek af met plastic folie.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Eerste hulp bij brandwonden</tspan></text>
+</svg>

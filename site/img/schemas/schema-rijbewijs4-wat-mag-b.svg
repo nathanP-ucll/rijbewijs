@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="800" height="580" role="img" aria-labelledby="t d">
+<title id="t">Wat mag je rijden met rijbewijs B?</title>
+<desc id="d">Links een auto en een bestelwagen: met rijbewijs B mag je een voertuig rijden met een maximaal toegelaten massa (MTM) van hoogstens 3.500 kg. Rechts een rij zitjes: hoogstens 8 passagiers plus de bestuurder. Onderaan twee voorbeelden die niet mogen: een minibus met meer dan 8 plaatsen voor passagiers en een vrachtwagen zwaarder dan 3.500 kg. Uitleg: de MTM is het hoogste gewicht dat het voertuig met lading mag hebben.</desc>
+
+<rect width="800" height="580" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="580" fill="#e9edf3" />
+<rect x="25" y="64" width="370" height="260" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="39" y="64" width="342" height="6" fill="#1f9d55" rx="3"/>
+<g transform="translate(120 200) scale(0.9)"><path d="M-66 0 L-66 -24 L-42 -28 L-24 -48 L26 -48 L44 -28 L66 -22 L66 0 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><path d="M-20 -43 L-2 -43 L-2 -29 L-34 -29 Z M3 -43 L22 -43 L36 -29 L3 -29 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/></g>
+<g transform="translate(290 200) scale(0.95)"><path d="M-70 0 L-70 -58 L30 -58 L52 -30 L70 -26 L70 0 Z" fill="#ececec" stroke="#1c2230" stroke-width="3"/><path d="M34 -52 L50 -30 L34 -30 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/></g>
+<text x="210" y="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="210" dy="0">hoogstens 3.500 kg</tspan></text>
+<text x="210" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="210" dy="0">maximaal toegelaten massa (MTM)</tspan></text>
+<rect x="405" y="64" width="370" height="260" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="419" y="64" width="342" height="6" fill="#1f9d55" rx="3"/>
+<g transform="translate(470 130)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#1c2230" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#1c2230" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(530 120)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(580 120)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(630 120)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(680 120)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(530 172)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(580 172)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(630 172)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<g transform="translate(680 172)"><rect x="-14" y="-18" width="28" height="22" rx="6" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/><rect x="-14" y="4" width="28" height="12" rx="4" fill="#7aa6e0" stroke="#1c2230" stroke-width="2.5"/></g>
+<text x="470" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="470" dy="0">jij</tspan></text>
+<text x="590" y="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="590" dy="0">8 passagiers + jij</tspan></text>
+<text x="590" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="590" dy="0">meer zitplaatsen mag niet</tspan></text>
+<rect x="25" y="340" width="370" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="39" y="340" width="342" height="6" fill="#d63a3a" rx="3"/>
+<g transform="translate(120 445) scale(0.9)"><path d="M-70 0 L-70 -58 L30 -58 L52 -30 L70 -26 L70 0 Z" fill="#f0b429" stroke="#1c2230" stroke-width="3"/><path d="M34 -52 L50 -30 L34 -30 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/></g>
+<circle cx="365" cy="370" r="16" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round"><line x1="357.8" y1="362.8" x2="372.2" y2="377.2"/><line x1="372.2" y1="362.8" x2="357.8" y2="377.2"/></g>
+<text x="300" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="300" dy="0">Minibus</tspan></text>
+<text x="300" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="300" dy="0">meer dan 8 passagiers</tspan></text>
+<rect x="405" y="340" width="370" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="419" y="340" width="342" height="6" fill="#d63a3a" rx="3"/>
+<g transform="translate(500 445) scale(0.85)"><rect x="-80" y="-70" width="110" height="64" rx="4" fill="#c9d1de" stroke="#1c2230" stroke-width="3"/><path d="M32 -6 L32 -54 L58 -54 L76 -30 L76 -6 Z" fill="#d63a3a" stroke="#1c2230" stroke-width="3"/><circle cx="-56" cy="0" r="12" fill="#1c2230"/><circle cx="-20" cy="0" r="12" fill="#1c2230"/><circle cx="54" cy="0" r="12" fill="#1c2230"/></g>
+<circle cx="745" cy="370" r="16" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round"><line x1="737.8" y1="362.8" x2="752.2" y2="377.2"/><line x1="752.2" y1="362.8" x2="737.8" y2="377.2"/></g>
+<text x="680" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="680" dy="0">Vrachtwagen</tspan></text>
+<text x="680" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="680" dy="0">zwaarder dan 3.500 kg</tspan></text>
+<rect x="30" y="510" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="542" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">MTM: het hoogste gewicht dat het voertuig met lading mag hebben.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Wat mag je rijden met rijbewijs B?</tspan></text>
+</svg>

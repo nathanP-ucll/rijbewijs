@@ -1,0 +1,319 @@
+{
+ "h11-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-1-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Begin je op 17 jaar met een begeleider? Dan heb je op je 18de al veel geoefend en kan je meteen praktijkexamen doen.",
+    "opmerking": "Te absoluut: praktijkexamen kan pas na minstens 5 maanden oefenen met een voorlopig rijbewijs. Wie zijn M36 pas 2 maanden voor zijn 18de krijgt, kan op zijn 18de nog niet meteen examen doen.",
+    "voorstel": "Begin je op 17 jaar met een begeleider? Dan heb je op je 18de al veel geoefend. Oefen je dan al minstens 5 maanden, dan kan je meteen praktijkexamen doen.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-2-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-2-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-2-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-2-5": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-2-6": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-na-het-examen, kaart 3: \"Niet geslaagd? Dan raadpleeg je een oogarts.\"",
+    "opmerking": "Onduidelijk: na kaart 2 (\"Direct na het geslaagde examen\") kan een leerling \"Niet geslaagd?\" lezen als \"niet geslaagd voor het theorie-examen\". Bedoeld is: niet geslaagd voor de oogtest (Vlaanderen.be: lukt de oogtest niet, dan naar de oogarts).",
+    "voorstel": "Kaart 3, titel: \"Oogtest niet geslaagd?\" Tekst: \"Dan ga je eerst naar een oogarts.\"",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-2-7": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Bronnen van de pagina (geen tekst voor de leerling).",
+    "opmerking": "De regel is niet alleen een principieel akkoord (3 juli 2026) maar definitief: besluit van de Vlaamse Regering van 30 oktober 2026, gepubliceerd in het Belgisch Staatsblad op 16 november 2026, geldt voor alle rijbewijscategorieen, zonder overgangsmaatregelen. De tekst op de pagina klopt. Brussel en Wallonie eisen dit al voor categorie B, dus \"theorie en praktijk doe je in hetzelfde gewest\" klopt ook voor B.",
+    "voorstel": "Geen tekstwijziging nodig. Eventueel de bron toevoegen en in de tekst: \"Dat staat in een besluit van de Vlaamse Regering (Belgisch Staatsblad, 16 november 2026).\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/nieuws/vanaf-1-januari-is-vlaams-theorieattest-nodig-voor-vlaams-praktijkexamen~nsnkqnmko9",
+     "https://www.gocavlaanderen.be/news-item/wijziging-regelgeving-theorie-examens-vanaf-1-januari-2027",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-3-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je vraagt je voorlopig rijbewijs aan bij je gemeente. Je neemt het aanvraagdocument van het examencentrum en je identiteitskaart mee.",
+    "opmerking": "Onvolledig: volgens Vlaanderen.be kan je een voorlopig rijbewijs ook online aanvragen via BelDrive (voor een M18 staat dat ook op de pagina over de oefenperiode).",
+    "voorstel": "Je vraagt je voorlopig rijbewijs aan bij je gemeente of online via BelDrive. Je hebt het aanvraagdocument van het examencentrum en je identiteitskaart nodig.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-3-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De auto heeft een tweede achteruitkijkspiegel voor de begeleider. Andere passagiers mogen niet mee.",
+    "opmerking": "Met een M36 mag naast de begeleider(s) ook een erkende instructeur mee (Vlaanderen.be; h11-3-4 en het schema zeggen dat ook). \"Andere passagiers\" kan als \"niemand behalve de begeleider\" gelezen worden.",
+    "voorstel": "De auto heeft een tweede achteruitkijkspiegel voor de begeleider. Alleen je begeleider of een erkende instructeur mag mee, geen andere passagiers.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-3-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-3-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je oefent minstens 5 maanden met je voorlopig rijbewijs voor je praktijkexamen mag doen.",
+    "opmerking": "Voor een M12 geldt de minimale oefenperiode van 5 maanden niet (Vlaanderen.be praktijkexamen; oefening L4-M42 en het schema op h11-3-7 zeggen dat ook). Kleine inconsistentie.",
+    "voorstel": "Je oefent minstens 5 maanden met je voorlopig rijbewijs voor je praktijkexamen mag doen. Alleen met een M12 hoeft dat niet.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-3-6": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-3-7": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-4-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Parkeersensoren en een camera mogen. Een systeem dat zelf parkeert, mag niet.",
+    "opmerking": "Vlaanderen.be: parkeerhulp en camera mogen alleen als ze originele uitrusting van de auto zijn; elk systeem dat een deel van het rijden overneemt, mag niet. Ook een defect remlicht (ook het derde) maakt dat de auto geweigerd wordt.",
+    "voorstel": "Parkeersensoren en een camera die in de auto ingebouwd zijn, mogen. Een systeem dat zelf parkeert of een deel van het rijden overneemt, mag niet.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-4-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Voor je vertrekt, stel je je zetel, je gordel en je spiegels in. Je toont ook enkele knoppen, zoals de lichten en de ruitenwissers.",
+    "opmerking": "Onvolledig: de computer kiest ook 1 controle van het voertuig (bandenslijtage van een voorband, tonen hoe je de bandenspanning controleert, of de motorkap openen en het reservoir voor ruitensproeiervloeistof tonen).",
+    "voorstel": "Voor je vertrekt, stel je je zetel, je hoofdsteun, je gordel en je spiegels in. Je toont ook enkele knoppen, zoals de lichten en de ruitenwissers. Je doet ook 1 controle aan de auto, bijvoorbeeld van de banden of onder de motorkap.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-4-4": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-rijbewijs4-beoordeling, onderste balk: \"Je zakt ook meteen bij een fout die iemand in gevaar brengt.\"",
+    "opmerking": "Vlaanderen.be: je zakt bij een fout die iemand METEEN in gevaar brengt. Een fout die tot een gevaarlijke situatie KAN leiden, is \"onvoldoende\" en doet je niet altijd zakken. Zonder \"meteen\" botst de balk met de kaart \"Onvoldoende: kan gevaarlijk worden\". De tekst op de pagina zegt het wel juist.",
+    "voorstel": "Je zakt ook bij een fout die iemand meteen in gevaar brengt.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b"
+    ]
+   }
+  ]
+ },
+ "h11-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h11-5-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Het voertuig weegt met lading hoogstens 3.500 kg. Dat is de maximaal toegelaten massa (MTM).",
+    "opmerking": "Misleidend: het gaat niet om wat het voertuig vandaag weegt, maar om de MTM op het inschrijvingsbewijs. Een bestelwagen met een MTM van 3.800 kg mag je met rijbewijs B niet besturen, ook niet als hij leeg is en minder dan 3.500 kg weegt. Het schema en de tip op h11-5-3 zeggen het wel juist.",
+    "voorstel": "De maximaal toegelaten massa (MTM) van het voertuig is hoogstens 3.500 kg. De MTM is het hoogste gewicht dat het voertuig met lading mag hebben. Het staat op het inschrijvingsbewijs.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+    ]
+   }
+  ]
+ },
+ "h11-5-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-rijbewijs4-aanhangwagen, rij 3: \"samen meer dan 3.500 kg / tot 4.250 kg: B + code 96\".",
+    "opmerking": "Code 96 is alleen nodig bij een aanhangwagen van meer dan 750 kg. Een auto van 3.500 kg MTM met een aanhangwagen van 750 kg weegt samen 4.250 kg, maar daarvoor volstaat rijbewijs B. De rij noemt die voorwaarde niet (rij 2 wel).",
+    "voorstel": "Rij 3: \"aanhangwagen meer dan 750 kg / samen meer dan 3.500 kg, tot 4.250 kg\". Tekst alinea 2 eventueel: \"Weegt een aanhangwagen van meer dan 750 kg samen met de auto meer dan 3.500 kg, tot 4.250 kg? Dan heb je code 96 nodig.\"",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+    ]
+   }
+  ]
+ },
+ "h11-5-4": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-rijbewijs-geldigheid, kaart \"Attest of verval: Geen BelDrive: ga naar het gemeentebestuur.\"",
+    "opmerking": "Onduidelijk voor een leerling: niet uitgelegd welk \"attest\" bedoeld is, en de pagina-tekst zegt er niets over. Op h11-5-1 staat bovendien dat je je eerste rijbewijs met het formulier (een attest) wel via BelDrive kan aanvragen.",
+    "voorstel": "Kaart weglaten, of: \"Na een rijverbod: ga naar je gemeente, niet via BelDrive.\"",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+     "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/rijbewijs-hernieuwen/rijbewijs-hernieuwen"
+    ]
+   }
+  ]
+ },
+ "h11-6-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Je oefent op een afgesloten terrein en je praat in groep over afleiding, remafstand, alcohol en drugs. Er is geen examen.",
+    "opmerking": "Volgens Vlaanderen.be zijn afleiding, remafstand (bij 50 km/u) en alcohol en drugs de praktijkoefeningen op het terrein. Het groepsgesprek gaat over je houding in het verkeer, zoals groepsdruk als Bob en sportief rijden.",
+    "voorstel": "Je doet oefeningen op een afgesloten terrein, over afleiding, remafstand en alcohol en drugs. Daarna praat je in groep over je rijgedrag. Er is geen examen.",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/terugkommoment-voor-rijbewijs-b",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap"
+    ]
+   }
+  ]
+ },
+ "h11-6-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Sinds 1 juli 2026 geldt dit ook met een voorlopig rijbewijs.",
+    "opmerking": "De regel zelf klopt (art. 38, par. 5 Wegverkeerswet, gewijzigd door de wet van 25 mei 2026, BS 8 juni 2026: \"hetzij houder is van een als zodanig geldend bewijs\"). FOD Mobiliteit en GOCA noemen 1 juli 2026, maar Justel geeft bij die wijziging (art. 20 van de wet) als inwerkingtreding 1 september 2026. In december 2026 geldt de regel hoe dan ook. Een datum is voor het examen niet nodig.",
+    "voorstel": "Dit geldt nu ook voor wie met een voorlopig rijbewijs rijdt.",
+    "bronnen": [
+     "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+     "https://mobilit.belgium.be/nl/news/verkeersregels-binnenkort-treden-verschillende-wijzigingen-werking",
+     "https://www.gocavlaanderen.be/news-item/wijziging-van-de-wet-betreffende-de-politie-over-het-wegverkeer",
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/strengere-straffen-voor-beginnende-chauffeurs"
+    ]
+   }
+  ]
+ },
+ "h11-6-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Verval van het recht tot sturen noem je ook een rijverbod. Alleen een rechter spreekt het uit.",
+    "opmerking": "Kan verwarren met het tijdelijk rijverbod dat de politie oplegt bij alcohol (vanaf 0,5 promille), drugs of weigering van de test (sinds 1 juli 2026: 12 uur, art. 60 en 61ter Wegverkeerswet). Dat heet ook \"rijverbod\" maar is geen verval.",
+    "voorstel": "Verval van het recht tot sturen noem je ook een rijverbod. Alleen een rechter spreekt het uit. Het is iets anders dan het tijdelijk rijverbod van enkele uren dat de politie je kan geven, bijvoorbeeld na een positieve ademtest.",
+    "bronnen": [
+     "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+     "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/rijbewijs-hernieuwen/verval-het-recht-tot-sturen",
+     "https://www.gocavlaanderen.be/news-item/wijziging-van-de-wet-betreffende-de-politie-over-het-wegverkeer"
+    ]
+   }
+  ]
+ },
+ "h11-6-4": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De politierechtbank kan die tijd verlengen, met hoogstens 3 maanden.",
+    "opmerking": "Art. 55bis Wegverkeerswet: de politierechtbank verlengt met hoogstens 3 maanden per beschikking, en die verlenging kan hernieuwd worden (telkens hoogstens 3 maanden). \"Met hoogstens 3 maanden\" klinkt als een absoluut maximum. Hetzelfde in het schema schema-rijbewijs4-verval-intrekking (\"door de politierechtbank, tot 3 maanden\").",
+    "voorstel": "De politierechtbank kan die tijd verlengen, telkens met hoogstens 3 maanden. Schema: \"door de politierechtbank, telkens tot 3 maanden\".",
+    "bronnen": [
+     "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel"
+    ]
+   }
+  ]
+ },
+ "h11-6-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een rijbewijs met punten bestaat in België niet. Er werd over gepraat, maar het kwam er niet.",
+    "opmerking": "Juist dat het niet bestaat, maar het staat al sinds 1990 in de Wegverkeerswet (art. 24-25, hoofdstuk \"Rijbewijs met punten\"), met inwerkingtreding \"onbepaald\". De regering koos in 2025 voor strengere straffen voor veelplegers in plaats van punten. De 0,2 promille voor wie minder dan 3 jaar rijbewijs heeft is in december 2026 nog een aankondiging (6 oktober 2026), geen wet: dat klopt.",
+    "voorstel": "Een rijbewijs met punten bestaat in België niet. Het staat al lang in de wet, maar het werd nooit ingevoerd.",
+    "bronnen": [
+     "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+     "https://www.vrt.be/vrtnws/nl/2025/02/03/alcohol-en-rijbewijsslot-na-teveel-overtredingen-kleine-treins/",
+     "https://www.vrt.be/vrtnws/nl/2026/10/06/federale-regering-voert-in-2027-nultolerantie-in-voor-beginnende/"
+    ]
+   }
+  ]
+ },
+ "_samenvatting": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Vanaf 2027 doe je theorie en praktijk allebei in Vlaanderen.",
+    "opmerking": "Te absoluut: de regel geldt alleen voor wie praktijkexamen in Vlaanderen doet. Je mag nog altijd een examencentrum in een ander gewest kiezen (dan ook de theorie daar).",
+    "voorstel": "Vanaf 1 januari 2027: praktijkexamen in Vlaanderen? Dan moet je theorie-examen ook in Vlaanderen gehaald zijn.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/nieuws/vanaf-1-januari-is-vlaams-theorieattest-nodig-voor-vlaams-praktijkexamen~nsnkqnmko9",
+     "https://www.gocavlaanderen.be/news-item/wijziging-regelgeving-theorie-examens-vanaf-1-januari-2027"
+    ]
+   }
+  ]
+ }
+}

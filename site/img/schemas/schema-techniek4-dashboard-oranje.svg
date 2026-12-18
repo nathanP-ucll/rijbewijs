@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Oranje lampjes: laten nakijken</title>
+<desc id="d">Drie oranje dashboardlampjes. Een motorblok: een storing aan de motor. Een cirkel met de letters ABS: het antiblokkeersysteem werkt niet, je remt nog wel. Een zittende persoon met een bal voor zich: een storing aan de airbag. Onderaan: je mag rustig verder rijden, maar laat het snel nakijken. Knippert het motorlampje, dan stop je veilig.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="245" height="400" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="67.5" y="125" width="150" height="150" rx="24" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="142.5" cy="200" r="54" fill="#ffa31a" opacity=".14"/>
+<g transform="translate(142.5 200) scale(1.83) translate(-32 -32)"><g fill="none" stroke="#ffa31a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 24 H22 L25 19 H39 V24 H46 L50 28 H56 V42 H50 L46 48 H20 L14 42 Z"/><path d="M6 30 V40"/><path d="M6 35 H14"/><path d="M30 19 V15 H36"/></g></g>
+<text x="142.5" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">Motorstoring</tspan></text>
+<text x="142.5" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="142.5" dy="0">knippert het: stop</tspan></text>
+<rect x="277" y="62" width="245" height="400" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="324.5" y="125" width="150" height="150" rx="24" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="399.5" cy="200" r="54" fill="#ffa31a" opacity=".14"/>
+<g transform="translate(399.5 200) scale(1.83) translate(-32 -32)"><g fill="none" stroke="#ffa31a" stroke-width="3.6" stroke-linecap="round"><circle cx="32" cy="32" r="14"/><path d="M13 20 A22 22 0 0 0 13 44"/><path d="M51 20 A22 22 0 0 1 51 44"/></g><text x="32" y="36.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffa31a">ABS</text></g>
+<text x="399.5" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">ABS</tspan></text>
+<text x="399.5" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="399.5" dy="0">je remt nog wel</tspan></text>
+<rect x="534" y="62" width="245" height="400" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="581.5" y="125" width="150" height="150" rx="24" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="656.5" cy="200" r="54" fill="#ffa31a" opacity=".14"/>
+<g transform="translate(656.5 200) scale(1.83) translate(-32 -32)"><g fill="none" stroke="#ffa31a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="16" r="5" fill="#ffa31a"/><path d="M22 23 L26 38 H42"/><path d="M26 38 L22 52"/><path d="M24 28 L36 32"/><circle cx="46" cy="30" r="12"/></g></g>
+<text x="656.5" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="656.5" dy="0">Airbag</tspan></text>
+<text x="656.5" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="656.5" dy="0">werkt misschien niet</tspan></text>
+<rect x="20" y="478" width="760" height="110" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="3"/>
+<text x="400" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Je mag rustig verder rijden.</tspan></text>
+<text x="400" y="556" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Laat het zo snel mogelijk nakijken.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Oranje lampjes: laten nakijken</tspan></text>
+</svg>

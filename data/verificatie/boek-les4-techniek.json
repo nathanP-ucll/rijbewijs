@@ -1,0 +1,137 @@
+{
+ "h12-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-1-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-2-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Het profiel van je band moet minstens 1,6 mm diep zijn. / Liggen ze gelijk met het loopvlak, dan zit je op 1,6 mm.",
+    "opmerking": "Art. 34 §3, 2° technisch reglement (KB 15 maart 1968): de profieldiepte bedraagt \"meer dan 1,6 mm over de drie vierden van het loopvlak\"; de slijtage-indicatoren zitten in de brede groeven van het centrale driekwart. Een band op precies 1,6 mm (indicator gelijk met het loopvlak) voldoet dus niet meer. Het examenantwoord \"1,6 mm\" blijft juist; alleen de zin over de indicator kan een leerling doen denken dat hij dan nog mag rijden. De plaats (middelste driekwart) klopt.",
+    "voorstel": "Tweede alinea: \"In die groeven zitten kleine blokjes: de slijtage-indicatoren. Liggen ze gelijk met het loopvlak, dan zit je op de wettelijke grens van 1,6 mm: laat de band dan vervangen.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+     "https://www.test-aankoop.be/mobiliteit/banden/dossier/wat-zegt-de-belgische-wet"
+    ]
+   }
+  ]
+ },
+ "h12-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-2-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-3-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-5-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-6-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Is het samen meer, dan heb je een extra opleiding of rijbewijs BE nodig. (ook schema: \"samen meer dan 3500 kg: extra opleiding of rijbewijs BE\")",
+    "opmerking": "De extra opleiding (code 96 op rijbewijs B) geldt alleen tot een samenstel van 4250 kg. Is het samen meer dan 4250 kg, dan is rijbewijs BE nodig. Zonder die grens kan een leerling denken dat code 96 voor elke zwaardere combinatie volstaat. Rest klopt: 750 kg / 3500 kg (FOD Mobiliteit), aanhangwagen tot 750 kg met reproductie van de nummerplaat van het trekkend voertuig, zwaarder: eigen inschrijving (Q-plaat) via de verzekeraar.",
+    "voorstel": "Is het samen meer dan 3500 kg, dan heb je code 96 nodig (een extra opleiding, tot 4250 kg samen) of rijbewijs BE.",
+    "bronnen": [
+     "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-categorie-b",
+     "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-aanhangwagen-categorie-be"
+    ]
+   }
+  ]
+ },
+ "h12-7-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-7-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-7-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-7-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h12-8-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een plug-inhybride laad je op met een kabel. Hij rijdt tot ongeveer 50 km elektrisch. (schema: \"laden met kabel, tot 50 km\")",
+    "opmerking": "\"tot ongeveer 50 km\" klinkt als een maximum; veel recente plug-inhybrides halen 60 tot meer dan 100 km elektrisch. Geen examenregel, maar het is te absoluut.",
+    "voorstel": "Een plug-inhybride laad je op met een kabel. Hij kan enkele tientallen kilometers elektrisch rijden, vaak 50 km of meer. (schema: \"laden met kabel, vaak 50 km of meer\")",
+    "bronnen": [
+     "https://www.test-aankoop.be/mobiliteit/auto-s/dossier/hybride-auto-plug-in-full-hybride"
+    ]
+   }
+  ]
+ },
+ "h12-8-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "_samenvatting": {
+  "hoofdstuk": "h12 Techniek en milieu (les 4, thema techniek)",
+  "paginas": 20,
+  "ok": 20,
+  "fout": 0,
+  "twijfel": 0,
+  "kleine_problemen": [
+   "h12-2-1: 'minstens 1,6 mm' / indicator gelijk = nog op 1,6 mm; wet zegt 'meer dan 1,6 mm'",
+   "h12-6-1: code 96 alleen tot 4250 kg samen",
+   "h12-8-1: plug-in 'tot ongeveer 50 km' te absoluut"
+  ],
+  "gecontroleerd": "Boorddocumenten (originelen, verzekeringsbewijs digitaal sinds 1/7/2020, GVA, deel 1/deel 2, digitaal rijbewijs pas EU-plan tegen 2030); keuring Vlaanderen vanaf 1/9/2026 (4 jaar, daarna om de 2 jaar voor alle personenwagens; lesvoertuig/taxi/ambulance jaarlijks; herkeuring binnen 2 maanden); art. 34 TR (1,6 mm, middelste driekwart, scheuren/barsten vervangen); art. 81.4.4 wegcode (kettingen alleen bij sneeuw/ijzel, spijkerbanden verboden behalve ministeriële uitzondering); art. 70, 70bis, 71 TR (blustoestel binnen bereik bestuurder, verzegeld, geldigheidsdatum; driehoek; vest; verbandetui); art. 51.2 wegcode (30 m/100 m); LEZ (alleen Antwerpen en Gent in Vlaanderen; diesel Euro 5+/benzine Euro 2+; verstrenging ingetrokken door Vlaamse regering 28/11/2025; buitenlandse voertuigen altijd registreren); F117/F118; AVAS tot 20 km/u (Vo. 540/2014); zuinig rijden-cijfers (Touring: <2500/<2000 toeren, 100 kg ~5 %, dakkoffer 10-15 %, motor uit >30 s). Alle 19 schema's en F117/F118 gerenderd en bekeken: kloppen met de tekst, rechts verkeer.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen/nieuwe-regels-voor-de-technische-keuring-vanaf-1-september-2026",
+   "https://www.vlaanderen.be/lez",
+   "https://stad.gent/nl/mobiliteit-openbare-werken/lage-emissiezone/toelatingsvoorwaarden-voor-de-lage-emissiezone",
+   "https://www.touring.be/nl/node/5354",
+   "https://www.touring.be/nl/node/5986",
+   "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/boorddocumenten"
+  ]
+ }
+}

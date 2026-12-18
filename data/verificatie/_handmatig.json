@@ -62,5 +62,71 @@
       "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
       "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
     ]
+  },
+  "L4-RB12": {
+    "status": "ok",
+    "opmerking": "Vraag, optie 4 en uitleg letterlijk vervangen door het voorstel van les4-rijbewijs-nieuw-check.",
+    "bronnen": [
+      "https://www.vlaanderen.be/rijbewijs"
+    ]
+  },
+  "L4-OG03": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "L4-OG06": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+  },
+  "L4-M26": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/wegen/beheer-van-de-wegbermen-in-vlaanderen",
+      "https://112.be/en/mobile-application",
+      "https://112.be/en/SMS"
+    ]
+  },
+  "L4-037": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+      "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
+    ]
+  },
+  "L4-M31": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+    "bronnen": [
+      "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+  },
+  "L4-059": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-060": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-064": {
+    "status": "ok",
+    "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
+    "bronnen": [
+      "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+    ]
   }
 }

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Van brandstof naar elektrisch</title>
+<desc id="d">Vijf rijen, van weinig naar veel elektrisch. Micro-hybride: alleen een start-stopsysteem. Mild hybrid: een kleine elektromotor helpt de brandstofmotor. Full hybrid: rijdt kort elektrisch, de batterij laadt tijdens het rijden en het remmen. Plug-inhybride: een grotere batterij die je met een kabel laadt, vaak 50 km of meer elektrisch. Elektrisch: alleen een batterij en een elektromotor, geen uitlaat. Een balk per rij toont hoeveel elektrisch.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="760" height="94" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="40" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Micro-hybride</tspan></text>
+<text x="40" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="40" dy="0">alleen start-stop</tspan></text>
+<rect x="380" y="94" width="300" height="30" fill="#f0c27a" rx="8"/>
+<rect x="380" y="94" width="15" height="30" fill="#59b3e8" rx="8"/>
+<rect x="380" y="94" width="300" height="30" rx="8" fill="none" stroke="#1c2230" stroke-width="2"/>
+<rect x="20" y="166" width="760" height="94" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="40" y="206" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Mild hybrid</tspan></text>
+<text x="40" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="40" dy="0">kleine elektromotor helpt</tspan></text>
+<rect x="380" y="198" width="300" height="30" fill="#f0c27a" rx="8"/>
+<rect x="380" y="198" width="60" height="30" fill="#59b3e8" rx="8"/>
+<rect x="380" y="198" width="300" height="30" rx="8" fill="none" stroke="#1c2230" stroke-width="2"/>
+<rect x="20" y="270" width="760" height="94" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="40" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Full hybrid</tspan></text>
+<text x="40" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="40" dy="0">laadt bij rijden en remmen</tspan></text>
+<rect x="380" y="302" width="300" height="30" fill="#f0c27a" rx="8"/>
+<rect x="380" y="302" width="120" height="30" fill="#59b3e8" rx="8"/>
+<rect x="380" y="302" width="300" height="30" rx="8" fill="none" stroke="#1c2230" stroke-width="2"/>
+<rect x="20" y="374" width="760" height="94" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="40" y="414" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Plug-inhybride</tspan></text>
+<text x="40" y="444" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="40" dy="0">laden met kabel, vaak 50 km of meer</tspan></text>
+<rect x="380" y="406" width="300" height="30" fill="#f0c27a" rx="8"/>
+<rect x="380" y="406" width="195" height="30" fill="#59b3e8" rx="8"/>
+<rect x="380" y="406" width="300" height="30" rx="8" fill="none" stroke="#1c2230" stroke-width="2"/>
+<g transform="translate(710 421)"><rect x="-14" y="-12" width="24" height="24" rx="4" fill="#1c2230"/><line x1="10" y1="-6" x2="20" y2="-6" stroke="#1c2230" stroke-width="4"/><line x1="10" y1="6" x2="20" y2="6" stroke="#1c2230" stroke-width="4"/><path d="M-14 0 Q-30 0 -30 20" fill="none" stroke="#1c2230" stroke-width="4"/></g>
+<rect x="20" y="478" width="760" height="94" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="40" y="518" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Elektrisch</tspan></text>
+<text x="40" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="40" dy="0">alleen batterij, geen uitlaat</tspan></text>
+<rect x="380" y="510" width="300" height="30" fill="#f0c27a" rx="8"/>
+<rect x="380" y="510" width="300" height="30" fill="#59b3e8" rx="8"/>
+<rect x="380" y="510" width="300" height="30" rx="8" fill="none" stroke="#1c2230" stroke-width="2"/>
+<g transform="translate(710 525)"><rect x="-14" y="-12" width="24" height="24" rx="4" fill="#1c2230"/><line x1="10" y1="-6" x2="20" y2="-6" stroke="#1c2230" stroke-width="4"/><line x1="10" y1="6" x2="20" y2="6" stroke="#1c2230" stroke-width="4"/><path d="M-14 0 Q-30 0 -30 20" fill="none" stroke="#1c2230" stroke-width="4"/></g>
+<rect x="380" y="582" width="20" height="12" fill="#f0c27a" rx="3"/>
+<text x="406" y="593" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="406" dy="0">brandstof</tspan></text>
+<rect x="500" y="582" width="20" height="12" fill="#59b3e8" rx="3"/>
+<text x="526" y="593" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="526" dy="0">elektrisch</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Van brandstof naar elektrisch</tspan></text>
+</svg>

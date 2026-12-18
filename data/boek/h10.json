@@ -4,419 +4,295 @@
   "titel": "Ongeval en EHBO",
   "les": 4,
   "intro": {
-    "tekst": "Een ongeval kan iedereen overkomen. In dit hoofdstuk leer je wat je doet, in welke volgorde en wie je belt.",
+    "tekst": "Een ongeval kan iedereen overkomen. In dit hoofdstuk leer je wat je dan doet: de plaats beveiligen, hulp roepen, eerste hulp geven en de papieren in orde brengen.",
     "doelen": [
-      "Je kent het stappenplan bij een ongeval.",
-      "Je weet wanneer en waar je de gevarendriehoek plaatst.",
-      "Je weet welke nummers je belt en wat je zegt.",
-      "Je kent de basis van eerste hulp.",
-      "Je weet wat je doet bij een aanrijding met enkel blikschade."
+      "Je weet hoe je de plaats van een ongeval beveiligt.",
+      "Je weet welk nummer je belt en wat je zegt.",
+      "Je kent de vier stappen van eerste hulp.",
+      "Je kent je plichten na een ongeval en weet hoe het aanrijdingsformulier werkt."
     ]
   },
   "paragrafen": [
     {
       "nr": "10.1",
-      "titel": "Het stappenplan en je plichten",
+      "titel": "Eerst veiligheid",
+      "intro": "Na een ongeval zorg je eerst dat er geen nieuwe ongevallen gebeuren. Pas daarna help je de slachtoffers.",
       "paginas": [
         {
           "id": "h10-1-1",
-          "titel": "Het stappenplan bij een ongeval",
-          "intro": "Bij een ongeval ga je rustig en in vaste volgorde te werk.",
+          "titel": "Wat doe je bij een ongeval?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Stap 1: beveilig de plaats.",
-                "Stap 2: breng mensen in veiligheid.",
-                "Stap 3: alarmeer 112.",
-                "Stap 4: verleen eerste hulp.",
-                "Stap 5: blijf ter plaatse."
+              "type": "schema",
+              "afb": "schema-ongeval-stappenplan",
+              "bijschrift": "Vijf stappen: eerst veiligheid, dan hulp."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij een ongeval volg je vijf stappen. Eerst beveilig je de plaats. Dan breng je de mensen in veiligheid. Daarna bel je 112.",
+                "Dan geef je eerste hulp. Tot slot blijf je ter plaatse. Zijn er gewonden, dan wacht je tot de hulpdiensten en de politie er zijn.",
+                "Blijf rustig. Help pas als het voor jou veilig is. Zo voorkom je dat er nog meer slachtoffers vallen."
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Eerst zorg je dat er niet nog meer slachtoffers vallen, dan roep je hulp, en pas dan help je zelf verder."
+              "type": "tip",
+              "titel": "Eerst jezelf",
+              "tekst": "Word je zelf aangereden, dan kan je niemand meer helpen. Denk dus altijd eerst aan je eigen veiligheid."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Veiligheid is een plicht",
-              "tekst": "Iedereen die bij een ongeval betrokken is, moet de nodige maatregelen nemen om de veiligheid en vlotheid van het verkeer te verzekeren."
+              "type": "oefening",
+              "ids": [
+                "L4-032"
+              ]
             }
           ],
           "theorieblokken": [
             "ongeval-stappenplan"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf",
+            "https://www.touring.be/nl/artikels/ongeval-wat-te-doen",
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
           ]
         },
         {
           "id": "h10-1-2",
-          "titel": "Stap 1 en 2: beveiligen",
-          "intro": "Eerst maak je de plaats van het ongeval veilig.",
+          "titel": "Iedereen in veiligheid",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Zet je voertuig veilig of scherm het verkeer ermee af.",
-                "Schakel de alarmlichten in.",
-                "Draag een fluohesje.",
-                "Plaats zo nodig de gevarendriehoek.",
-                "Laat passagiers en omstanders uit de gevarenzone gaan."
+              "type": "schema",
+              "afb": "schema-ongeval4-veilig",
+              "bijschrift": "Alarmlichten aan, driehoek achter de auto's en iedereen weg van de rijbaan."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Breng iedereen naar een veilige plek, weg van de rijbaan. Op de autosnelweg is dat achter de vangrail.",
+                "Een zwaargewonde verplaats je niet. Doe dat alleen bij echt gevaar, bijvoorbeeld als de auto brandt.",
+                "Is er iemand gewond, dan hoef je je auto niet te verplaatsen. Is er alleen blikschade? Neem snel foto's en zet de auto's als het kan aan de kant."
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Wacht met passagiers en omstanders op een veilige plaats, bijvoorbeeld achter de vangrail."
+              "type": "tip",
+              "titel": "Niets eten of drinken",
+              "tekst": "Geef een slachtoffer niets te eten of te drinken tot de hulpdiensten er zijn."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Voertuig niet verplaatsen bij gewonden",
-              "tekst": "Is er lichamelijk letsel, dan mag je het voertuig niet verplaatsen; pas bij enkel blikschade haal je de voertuigen indien mogelijk uit het verkeer."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h10-1-3",
-          "titel": "Je plichten na een ongeval",
-          "intro": "Welke plichten je hebt, hangt af van het soort ongeval.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Zorg altijd voor de veiligheid van het verkeer.",
-                "Toon je identiteitskaart als je ouder bent dan 15.",
-                "Blijf ter plaatse tot de vaststellingen gedaan zijn.",
-                "Is er een gewonde, dan verleen of haal je hulp."
+              "type": "oefening",
+              "ids": [
+                "L4-M23",
+                "L4-M25"
               ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Soort ongeval",
-                "Plichten"
-              ],
-              "rijen": [
-                [
-                  "Enkel stoffelijke schade",
-                  "Veiligheid, identiteitskaart tonen, ter plaatse blijven"
-                ],
-                [
-                  "Lichamelijk letsel",
-                  "Dezelfde plichten, zo nodig hulp verlenen en het voertuig niet verplaatsen"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Even weggaan mag",
-              "tekst": "Wie tijdelijk weggaat om hulp te verlenen of de politie te bereiken, schendt de plicht om te blijven niet, als hij eerst naam en adres aan een aanwezige geeft."
             }
           ],
           "theorieblokken": [
+            "ongeval-stappenplan",
             "ongeval-hulpverlening-blijven"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://www.touring.be/nl/artikels/ongeval-wat-te-doen",
+            "https://www.assuralia.be/nl/artikel/checklist-aanrijding",
+            "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
+          ]
+        },
+        {
+          "id": "h10-1-3",
+          "titel": "Alarmlichten en fluohesje",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-alarmlichten-hesje",
+              "bijschrift": "Alarmlichten aan en het fluohesje binnen handbereik."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij pech of een ongeval mag je alle richtingaanwijzers tegelijk laten knipperen. Dat zijn je alarmlichten. Zo zien anderen meteen dat er iets mis is.",
+                "Sta je stil op een autosnelweg of autoweg, op een plek waar stilstaan verboden is? Dan draag je een fluohesje zodra je uitstapt. Trek het dus al in de auto aan.",
+                "Op andere wegen hoef je het hesje niet te dragen, maar het is wel slim. Zeker 's nachts of bij slecht zicht."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Hesje binnen handbereik",
+              "tekst": "Leg je fluohesje in de deur of in het handschoenkastje, niet in de koffer."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-034"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-alarmlichten-hesje"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
           ]
         },
         {
           "id": "h10-1-4",
-          "titel": "Aangifte bij de politie",
-          "intro": "Is er niemand te bereiken, dan doe je aangifte.",
+          "titel": "De gevarendriehoek",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Is er niemand van de politie te bereiken, doe dan aangifte.",
-                "Ga naar het dichtstbijzijnde politiebureau of dat van je woonplaats.",
-                "Is de benadeelde niet aanwezig, geef dan naam en adres op.",
-                "Meld het zo snel mogelijk, rechtstreeks of via de politie."
+              "type": "schema",
+              "afb": "schema-gevarendriehoek-afstand",
+              "bijschrift": "Minstens 30 m op een gewone weg, minstens 100 m op de autosnelweg."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Kan je auto niet weg, of staat hij waar stilstaan verboden is? Dan plaats je de gevarendriehoek. Alarmlichten vervangen de driehoek niet.",
+                "Zet de driehoek rechtop, minstens 30 m achter je auto. Op de autosnelweg is dat minstens 100 m. Bestuurders moeten hem zien van op ongeveer 50 m.",
+                "Lukt 30 m niet in de bebouwde kom? Dan zet je hem dichterbij of op je auto.",
+                "Doen je lichten het niet meer en zie je je auto niet goed van op ongeveer 100 m? Ook dan plaats je de driehoek."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Soort ongeval",
-                "Wanneer aangifte?"
-              ],
-              "rijen": [
-                [
-                  "Enkel stoffelijke schade",
-                  "Zodra mogelijk"
-                ],
-                [
-                  "Met gewonden",
-                  "Binnen 24 uur"
-                ]
+              "type": "tip",
+              "titel": "Eerst je hesje",
+              "tekst": "Trek je fluohesje aan voor je met de driehoek langs de weg loopt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M24"
               ]
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je beschadigt een geparkeerde auto en de eigenaar is er niet: geef ter plaatse zoveel mogelijk naam en adres op en meld het snel."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h10-1-5",
-          "titel": "Vluchtmisdrijf: nooit doorrijden",
-          "intro": "Na een ongeval rijd je nooit zomaar door.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Blijf ter plaatse, zeker als er gewonden zijn.",
-                "Je moet je naam en identiteit kunnen geven.",
-                "Vluchtmisdrijf is strafbaar.",
-                "Mogelijke straffen zijn gevangenisstraf, geldboete en rijverbod."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Doorrijden na een ongeval",
-              "tekst": "Niet ter plaatse blijven na een ongeval, zeker niet bij gewonden, is een zware fout omdat je gewonden zonder hulp achterlaat."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Slachtoffers van een gevluchte of onverzekerde bestuurder kunnen mogelijk terecht bij het Belgisch Gemeenschappelijk Waarborgfonds."
             }
           ],
           "theorieblokken": [
-            "ongeval-vluchtmisdrijf"
+            "ongeval-gevarendriehoek"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+          ]
+        },
+        {
+          "id": "h10-1-5",
+          "titel": "Wat moet in je auto?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-uitrusting-ongeval",
+              "bijschrift": "Driehoek, blustoestel en verbandkist horen in elke auto. Ook een fluohesje moet erin liggen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "In elke auto moeten liggen: een gevarendriehoek, een of twee blustoestellen, een verbandkist of verbandetui en een fluohesje.",
+                "Het fluohesje staat niet in de wegcode, maar in de technische regels voor auto's. Het aanrijdingsformulier is niet verplicht, maar wel slim om mee te hebben."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Weet waar alles ligt",
+              "tekst": "Zoek nu al op waar de driehoek, het blustoestel, de verbandkist en het hesje in je auto liggen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-043",
+                "L4-M34"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-uitrusting"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://www.assuralia.be/nl/faq/mobiliteit/ik-hoor-zeggen-dat-het-gebruik-van-het-aanrijdingsformulier-niet-verplicht-is-en-dat",
+            "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+            "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
           ]
         }
       ]
     },
     {
       "nr": "10.2",
-      "titel": "Signaleren en alarmeren",
+      "titel": "Hulp roepen",
+      "intro": "Zijn er gewonden, dan bel je zo snel mogelijk de hulpdiensten. Je moet weten welk nummer je belt en wat je zegt.",
       "paginas": [
         {
           "id": "h10-2-1",
-          "titel": "De gevarendriehoek: wanneer?",
-          "intro": "De gevarendriehoek waarschuwt het naderend verkeer.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Plaats hem als je auto niet verplaatst kan worden.",
-                "Plaats hem ook als je staat waar stilstaan verboden is.",
-                "Zet hem ongeveer rechtop, tussen je voertuig en het naderend verkeer.",
-                "Naderende bestuurders moeten hem van ongeveer 50 meter zien."
-              ]
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je auto valt stil op een plaats waar stilstaan verboden is: dan zet je de gevarendriehoek neer."
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Ook bij defecte lichten",
-              "tekst": "Een auto of aanhangwagen met defecte verlichting die niet duidelijk zichtbaar is van op ongeveer 100 meter, moet op dezelfde manier gesignaleerd worden."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h10-2-2",
-          "titel": "De gevarendriehoek: op welke afstand?",
-          "intro": "Op de snelweg rijdt het verkeer harder, dus staat de driehoek verder.",
+          "titel": "Welk nummer bel je?",
           "blokken": [
             {
               "type": "schema",
-              "afb": "schema-gevarendriehoek-afstand",
-              "bijschrift": "Links een gewone weg met de driehoek op 30 meter, rechts een autosnelweg met de driehoek op minstens 100 meter.",
-              "punten": [
-                "Gewone weg: minstens 30 meter.",
-                "Autosnelweg: minstens 100 meter."
+              "afb": "schema-ongeval4-nummers",
+              "bijschrift": "112 voor ambulance en brandweer, 101 voor de politie."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bel 112 voor een ambulance of de brandweer. Het nummer is gratis en werkt dag en nacht, ook in de andere landen van Europa.",
+                "Heb je dringend de politie nodig? Bel dan 101.",
+                "Met de app 112 BE bel je de hulpdiensten en stuurt de app meteen je locatie door. Ben je doof, slechthorend of heb je een spraakstoornis? Dan kan je via de app chatten.",
+                "Langs de autosnelweg staan geen praatpalen meer. Neem dus altijd een opgeladen gsm mee. In een tunnel kan je met een noodknop (intercom) het Vlaams Verkeerscentrum bereiken."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Wegtype",
-                "Minimale afstand"
-              ],
-              "rijen": [
-                [
-                  "Gewone weg",
-                  "30 meter"
-                ],
-                [
-                  "Autosnelweg",
-                  "100 meter"
-                ],
-                [
-                  "Bebouwde kom, waar 30 m niet kan",
-                  "Kleinere afstand, eventueel op het voertuig zelf"
-                ]
+              "type": "tip",
+              "titel": "Zet de app op je gsm",
+              "tekst": "Installeer de app 112 BE nu al. In nood heb je daar geen tijd voor."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M26"
               ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Geheugensteun",
-              "tekst": "30 op de gewone weg, 100 op de autosnelweg: op de snelweg heeft het verkeer meer afstand nodig om te reageren."
-            }
-          ],
-          "theorieblokken": [
-            "ongeval-gevarendriehoek"
-          ]
-        },
-        {
-          "id": "h10-2-3",
-          "titel": "Uitrusting in de auto",
-          "intro": "In elke auto moet een minimum aan veiligheidsmateriaal zitten.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Elke auto heeft een gevaarsdriehoek.",
-                "Elke auto heeft een of twee blustoestellen.",
-                "Elke auto heeft een verbandkist of -etui.",
-                "Dit materiaal moet aan het technisch reglement voldoen."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Toebehoren",
-                "Waarvoor?"
-              ],
-              "rijen": [
-                [
-                  "Gevaarsdriehoek",
-                  "Voertuig of hindernis op afstand signaleren"
-                ],
-                [
-                  "Blustoestel",
-                  "Een beginnende brand blussen"
-                ],
-                [
-                  "Verbandkist of -etui",
-                  "Eerste hulp bij kleine verwondingen"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Blustoestel",
-              "tekst": "Een beginnende brand kan je met het blustoestel proberen te blussen, maar bij brand- of ontploffingsgevaar breng je zwaargewonden uit de gevarenzone en bel je 112."
-            }
-          ],
-          "theorieblokken": [
-            "ongeval-uitrusting"
-          ]
-        },
-        {
-          "id": "h10-2-4",
-          "titel": "Alarmlichten en fluohesje",
-          "intro": "Alarmlichten en een hesje maken jou en je auto zichtbaar.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Alarmlichten zijn alle richtingaanwijzers die tegelijk knipperen.",
-                "Je mag ook een draagbaar oranjegeel knipperlicht plaatsen.",
-                "Alarmlichten vervangen de gevarendriehoek niet.",
-                "Op een autosnelweg of autoweg draag je een fluohesje zodra je uitstapt."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Hesje aan vóór je uitstapt",
-              "tekst": "Op autosnelwegen en autowegen draag je het hesje zodra je het voertuig verlaat, dus houd het binnen handbereik en niet in de koffer."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je valt stil op de autosnelweg: alarmlichten aan, hesje aan, uitstappen en wachten achter de vangrail."
-            }
-          ],
-          "theorieblokken": [
-            "ongeval-alarmlichten-hesje"
-          ]
-        },
-        {
-          "id": "h10-2-5",
-          "titel": "Alarmnummers: 112, 100 en 101",
-          "intro": "Bij een ongeval met gewonden bel je 112.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "112 is het gratis Europese noodnummer voor ambulance en brandweer.",
-                "Het nummer 100 komt bij dezelfde noodcentrale uit.",
-                "101 is voor dringende politiehulp.",
-                "Je kan bellen met een vast toestel, een gsm of de 112-app.",
-                "Je kan ook de praatpaal langs de weg gebruiken."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Nummer",
-                "Voor wie?"
-              ],
-              "rijen": [
-                [
-                  "112",
-                  "Ambulance en brandweer, gratis"
-                ],
-                [
-                  "100",
-                  "Komt bij dezelfde noodcentrale uit als 112"
-                ],
-                [
-                  "101",
-                  "Dringende politiehulp, gratis"
-                ],
-                [
-                  "1722",
-                  "Geen noodnummer: niet-dringende brandweerinterventies bij extreem weer"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Politie rechtstreeks bellen",
-              "tekst": "Vraag je via 112 de politie, dan word je doorverbonden naar 101, dus bel bij een zuivere politievraag liefst rechtstreeks 101."
             }
           ],
           "theorieblokken": [
             "ongeval-alarmnummers"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/noodoproepen",
+            "https://www.112.be",
+            "https://112.be/en/mobile-application",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/wegen/beheer-van-de-wegbermen-in-vlaanderen",
+            "https://www.assuralia.be/nl/artikel/checklist-aanrijding"
           ]
         },
         {
-          "id": "h10-2-6",
-          "titel": "Wat vertel je bij een noodoproep?",
-          "intro": "De operator stelt vragen; geef rustig en duidelijk antwoord.",
+          "id": "h10-2-2",
+          "titel": "Wat zeg je aan de telefoon?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Waar: de exacte locatie.",
-                "Wat: wat er gebeurd is en hoeveel voertuigen betrokken zijn.",
-                "Wie: zijn er gewonden, hoeveel en hoe zijn ze eraan toe?",
-                "Jij: wie je bent."
+              "type": "schema",
+              "afb": "schema-ongeval4-noodoproep",
+              "bijschrift": "Waar, wat, hoeveel gewonden en wie je bent."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De operator stelt je vragen. Zeg eerst waar je bent: de straat en de gemeente, of een plek die opvalt.",
+                "Op de autosnelweg zeg je de rijrichting, de dichtstbijzijnde afrit en de kilometerpaal.",
+                "Zeg dan wat er gebeurd is, hoeveel gewonden er zijn en hoe het met hen gaat. Geef ook je naam.",
+                "Haak niet in, ook als het lang duurt. Anders sta je weer achteraan in de wachtrij."
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Op de autosnelweg geef je de kilometerpaal, de dichtstbijzijnde afrit en de rijrichting; op een gewone weg de gemeente, straat of het kruispunt."
+              "type": "tip",
+              "titel": "Rustig en duidelijk",
+              "tekst": "Spreek rustig en duidelijk. Antwoord op de vragen van de operator."
             },
             {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Niet ophangen",
-              "tekst": "Hang niet op voor de operator klaar is, want anders beland je opnieuw aan het begin van de wachtlijst."
+              "type": "oefening",
+              "ids": [
+                "L4-036"
+              ]
             }
           ],
           "theorieblokken": [
             "ongeval-noodoproep"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/noodoproepen",
+            "https://www.touring.be/nl/artikels/ongeval-wat-te-doen"
           ]
         }
       ]
@@ -424,443 +300,591 @@
     {
       "nr": "10.3",
       "titel": "Eerste hulp",
+      "intro": "Eerste hulp is de hulp die je geeft tot de hulpdiensten er zijn. Het Rode Kruis-Vlaanderen leert dat in vier stappen.",
       "paginas": [
         {
           "id": "h10-3-1",
-          "titel": "EHBO: de vier stappen",
-          "intro": "Het Rode Kruis leert eerste hulp in vier stappen.",
+          "titel": "Eerste hulp in vier stappen",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Stap 1: zorg voor veiligheid, van jezelf, het slachtoffer en de omstanders.",
-                "Stap 2: beoordeel de toestand van het slachtoffer.",
-                "Stap 3: alarmeer 112.",
-                "Stap 4: verleen verdere hulp.",
-                "Begin pas als de plaats beveiligd is."
+              "type": "schema",
+              "afb": "schema-ongeval4-vier-stappen",
+              "bijschrift": "De vier stappen van het Rode Kruis-Vlaanderen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Stap 1: zorg voor veiligheid. Dat is de veiligheid van jezelf, van het slachtoffer en van de omstanders.",
+                "Stap 2: beoordeel de toestand van het slachtoffer. Je kijkt of het slachtoffer bij bewustzijn is.",
+                "Stap 3: raadpleeg gespecialiseerde hulp. Je belt 112. Reageert het slachtoffer niet, dan open je ook de luchtweg en controleer je de ademhaling.",
+                "Stap 4: verleen verdere eerste hulp, bijvoorbeeld bij een bloeding of een brandwonde."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Stap 2: beoordelen",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Bewustzijn",
-                  "Reageert het slachtoffer?"
-                ],
-                [
-                  "Luchtweg",
-                  "Open de luchtweg"
-                ],
-                [
-                  "Ademhaling",
-                  "Kijken, luisteren en voelen, maximaal 10 seconden"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Twijfel je? Bel toch",
+              "tekst": "Weet je niet zeker of het ernstig is? Bel 112. De operator helpt je verder."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Zwaargewonden",
-              "tekst": "Verplaats zwaargewonden niet, tenzij er brand- of ontploffingsgevaar is, en geef slachtoffers niets te eten of te drinken."
+              "type": "oefening",
+              "ids": [
+                "L4-M28"
+              ]
             }
           ],
           "theorieblokken": [
             "ongeval-ehbo-stappen"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
           ]
         },
         {
           "id": "h10-3-2",
-          "titel": "Stabiele zijligging",
-          "intro": "Een bewusteloos slachtoffer dat normaal ademt, leg je op zijn zij.",
+          "titel": "Reageert het slachtoffer?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Het slachtoffer is bewusteloos maar ademt normaal.",
-                "Zo blijft de luchtweg open.",
-                "Het slachtoffer kan niet stikken in braaksel of speeksel.",
-                "Laat 112 alarmeren.",
-                "Controleer elke minuut de ademhaling."
+              "type": "schema",
+              "afb": "schema-ongeval4-bewusteloos",
+              "bijschrift": "Reageert het slachtoffer niet? Bel 112 en kijk of het normaal ademt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Schud zacht aan de schouders en vraag luid: \"Gaat het?\" Reageert het slachtoffer niet, dan roep je om hulp en bel je 112.",
+                "Open dan de luchtweg: duw het hoofd achterover en til de kin op. Kijk, luister en voel of het slachtoffer ademt. Doe dat hoogstens 10 seconden.",
+                "Ademt het slachtoffer normaal? Leg het dan in stabiele zijligging. Ademt het niet normaal? Start dan met reanimeren."
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Een slachtoffer reageert niet maar ademt normaal: zijligging, 112 laten bellen en elke minuut de ademhaling controleren."
+              "type": "tip",
+              "titel": "Laat iemand anders bellen",
+              "tekst": "Zijn er omstanders? Laat een van hen 112 bellen. Dan kan jij bij het slachtoffer blijven."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Wanneer niet",
-              "tekst": "Leg een slachtoffer niet in zijligging bij vermoeden van wervelletsel, bijvoorbeeld na een zware val of botsing."
+              "type": "oefening",
+              "ids": [
+                "L4-OG01"
+              ]
             }
           ],
           "theorieblokken": [
-            "ongeval-stabiele-zijligging"
+            "ongeval-ehbo-stappen"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+            "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
           ]
         },
         {
           "id": "h10-3-3",
-          "titel": "Reanimatie en AED",
-          "intro": "Reageert het slachtoffer niet en ademt het niet normaal, dan reanimeer je.",
+          "titel": "Stabiele zijligging",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Alarmeer 112 en laat een AED halen.",
-                "Start met 30 borstcompressies in het midden van de borstkas.",
-                "Geef daarna 2 beademingen.",
-                "Wissel 30 borstcompressies en 2 beademingen af."
+              "type": "schema",
+              "afb": "schema-ongeval4-zijligging",
+              "bijschrift": "Op de zij blijft de luchtweg open."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Reageert het slachtoffer niet, maar ademt het normaal? Leg het dan op de zij, in stabiele zijligging. Zo blijft de luchtweg open.",
+                "Blijf bij het slachtoffer en controleer elke minuut of het nog normaal ademt. Ademt het niet meer normaal? Start dan met reanimeren.",
+                "Denk je dat de rug of de nek gekwetst is? Draai het slachtoffer dan niet op de zij."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
-                [
-                  "Verhouding",
-                  "30 borstcompressies, dan 2 beademingen"
-                ],
-                [
-                  "AED",
-                  "Activeren, aanwijzingen volgen, 2 elektroden op de ontblote borstkas"
-                ],
-                [
-                  "Tijdens analyse of schok",
-                  "Niemand raakt het slachtoffer aan"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Oefen het",
+              "tekst": "Hoe je iemand veilig op de zij draait, leer je het best in een cursus eerste hulp."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Telefonische begeleiding",
-              "tekst": "Volg de instructies van de operator van de noodcentrale."
+              "type": "oefening",
+              "ids": [
+                "L4-M29"
+              ]
             }
           ],
           "theorieblokken": [
-            "ongeval-reanimatie-aed"
+            "ongeval-stabiele-zijligging"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
           ]
         },
         {
           "id": "h10-3-4",
-          "titel": "Brandwonden",
-          "intro": "Bij een brandwonde koel je snel en lang.",
+          "titel": "Reanimeren",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Was of ontsmet je handen en trek handschoenen aan.",
-                "Koel de brandwonde 20 minuten met stromend water.",
-                "Bedek de wonde met verbandmateriaal.",
-                "Bij een ernstige brandwonde bel je 112.",
-                "Leg een nat verband aan of dek af met plastic folie."
+              "type": "schema",
+              "afb": "schema-reanimatie-aed",
+              "bijschrift": "30 borstcompressies, dan 2 beademingen, en zo verder."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Ademt het slachtoffer niet normaal? Dan start je met reanimeren. Laat iemand een AED halen als er een in de buurt is.",
+                "Je geeft 30 borstcompressies en daarna 2 beademingen.",
+                "Zo blijf je afwisselen: 30 compressies, 2 beademingen. Is de AED er, dan zet je hem aan en volg je wat hij zegt."
               ]
             },
             {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Geen ijs en geen zalf",
-              "tekst": "Gebruik geen ijs of ijskoud water en geen zalf, en prik blaren niet open."
+              "type": "tip",
+              "titel": "Elke minuut telt",
+              "tekst": "Hoe sneller je begint, hoe groter de kans dat het slachtoffer het overleeft."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je brandt je hand aan een heet voorwerp: houd de hand 20 minuten onder stromend water."
+              "type": "oefening",
+              "ids": [
+                "L4-OG02"
+              ]
             }
           ],
           "theorieblokken": [
-            "ongeval-brandwonden"
+            "ongeval-reanimatie-aed"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf"
           ]
         },
         {
           "id": "h10-3-5",
-          "titel": "Ernstige bloeding en bloedneus",
-          "intro": "Bij een bloeding druk je op de wonde.",
+          "titel": "De AED",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Trek handschoenen aan en laat het slachtoffer neerliggen.",
-                "Alarmeer 112.",
-                "Druk 10 minuten op de bloeding.",
-                "Gebruik een drukverband of een propere doek.",
-                "Blijf drukken tot de hulpdiensten aankomen."
+              "type": "schema",
+              "afb": "schema-ongeval4-aed",
+              "bijschrift": "De AED zegt zelf wat je moet doen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een AED is een toestel dat het hart een elektrische schok kan geven.",
+                "Zet de AED aan en volg wat hij zegt. Kleef de 2 elektroden op de ontblote borstkas.",
+                "Analyseert de AED het hart of geeft hij een schok? Dan raakt niemand het slachtoffer aan. Daarna ga je verder met reanimeren: 30 compressies en 2 beademingen."
               ]
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Bloedneus",
-              "tekst": "Laat het slachtoffer voorovergebogen zitten en knijp de neus 10 minuten dicht."
+              "type": "tip",
+              "titel": "Durf hem te gebruiken",
+              "tekst": "De AED geeft zelf aanwijzingen. Je hoeft geen dokter te zijn om hem te gebruiken."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Het slachtoffer kan zelf drukken op de bloeding als dat lukt."
+              "type": "oefening",
+              "ids": [
+                "L4-039",
+                "L4-M30"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-reanimatie-aed"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf"
+          ]
+        },
+        {
+          "id": "h10-3-6",
+          "titel": "Bloedingen",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-ongeval4-bloeding",
+              "bijschrift": "Bij een ernstige bloeding blijf je drukken."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij een ernstige bloeding laat je het slachtoffer eerst zelf op de wonde drukken. Trek wegwerphandschoenen aan en laat het slachtoffer neerliggen.",
+                "Alarmeer 112. Druk 10 minuten op de bloeding. Leg een drukverband aan of druk met een propere doek. Blijf drukken tot de hulpdiensten er zijn.",
+                "Een bloedneus? Laat het slachtoffer voorovergebogen zitten en de neus goed snuiten. Knijp daarna de neus 10 minuten dicht."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Het slachtoffer helpt mee",
+              "tekst": "Het slachtoffer kan meteen zelf op de wonde drukken. Zo win je tijd."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M32",
+                "L4-041"
+              ]
             }
           ],
           "theorieblokken": [
             "ongeval-bloeding"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-bloedingen.pdf"
+          ]
+        },
+        {
+          "id": "h10-3-7",
+          "titel": "Brandwonden",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-ongeval4-brandwonden",
+              "bijschrift": "Koel een brandwonde 20 minuten met stromend water."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Was of ontsmet eerst je handen en trek wegwerphandschoenen aan.",
+                "Koel de brandwonde 20 minuten met stromend water. Begin daar zo snel mogelijk mee.",
+                "Is de brandwonde ernstig? Alarmeer dan 112. Laat liefst iemand anders bellen, dan kan jij blijven koelen. Bedek daarna de brandwonde met gepast verbandmateriaal. Bij een ernstige brandwonde is dat een nat verband of plastic folie."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "20 minuten is lang",
+              "tekst": "Stop niet te vroeg. Koel echt 20 minuten, ook als de pijn minder wordt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-OG06"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-brandwonden"
+          ],
+          "bronnen": [
+            "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
           ]
         }
       ]
     },
     {
       "nr": "10.4",
-      "titel": "Aanrijding en verzekering",
+      "titel": "Na het ongeval",
+      "intro": "Na een ongeval heb je plichten. Je blijft ter plaatse en je helpt om de feiten vast te stellen.",
       "paginas": [
         {
           "id": "h10-4-1",
-          "titel": "Het aanrijdingsformulier",
-          "intro": "Bij enkel blikschade vul je samen met de andere partij een formulier in.",
+          "titel": "Ter plaatse blijven",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Gebruik het formulier bij een aanrijding met enkel stoffelijke schade.",
-                "Je vindt het op papier of digitaal in de Crashform-app.",
-                "Vermelden van de feiten is geen erkenning van aansprakelijkheid.",
-                "De verzekeraars beslissen wie verantwoordelijk is."
+              "type": "schema",
+              "afb": "schema-ongeval4-plichten",
+              "bijschrift": "Blijf ter plaatse en toon je identiteitskaart als men erom vraagt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Ben je betrokken bij een ongeval, dan blijf je ter plaatse. Vraagt een andere betrokkene je identiteitskaart, dan toon je die als je ouder bent dan 15 jaar.",
+                "Is er alleen schade? Dan stel je samen de feiten vast, of je wacht op de politie.",
+                "Is er iemand gewond? Dan help je of haal je hulp. Je blijft tot de politie er is.",
+                "Moet je even weg om hulp te halen? Dat mag, als je eerst je naam en adres geeft aan iemand ter plaatse."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
-                [
-                  "Voorzijde",
-                  "Samen invullen en ondertekenen"
-                ],
-                [
-                  "Keerzijde",
-                  "Elke partij apart invullen"
-                ],
-                [
-                  "Bij onenigheid",
-                  "Eigen versie in Opmerkingen en Aansprakelijkheden"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Getuigen",
+              "tekst": "Noteer de naam en het adres van getuigen. Dat helpt later bij de verzekering."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Niet wettelijk verplicht",
-              "tekst": "Het aanrijdingsformulier is geen wettelijk verplicht boorddocument, maar wel sterk aanbevolen."
+              "type": "oefening",
+              "ids": [
+                "L4-042"
+              ]
             }
           ],
           "theorieblokken": [
-            "ongeval-aanrijdingsformulier"
+            "ongeval-hulpverlening-blijven"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://www.assuralia.be/nl/artikel/checklist-aanrijding"
           ]
         },
         {
           "id": "h10-4-2",
-          "titel": "Zo vul je het formulier in",
-          "intro": "Op de voorzijde noteer je de feiten, op de keerzijde je mening.",
+          "titel": "Aangifte bij de politie",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Voorzijde: datum, plaats, voertuigen, verzekeringen en bestuurders.",
-                "Noteer ook getuigen, omstandigheden, zichtbare schade en een schets.",
-                "Keerzijde: politiegegevens, technische gegevens en je eigen mening.",
-                "In de app teken je en voeg je foto's toe."
+              "type": "schema",
+              "afb": "schema-ongeval-aangifte",
+              "bijschrift": "Geen politie te bereiken? Met gewonden doe je zelf aangifte binnen 24 uur."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Soms is er niemand van de politie te bereiken. Is er iemand gewond, dan moet je zelf aangifte doen, uiterlijk binnen 24 uur: in het dichtstbijzijnde politiekantoor of in dat van je woonplaats.",
+                "Is er alleen schade en raken jullie het niet eens? Dan mag je daar zodra het kan aangifte doen.",
+                "Heb je een auto geraakt en is de eigenaar er niet? Laat je naam en adres achter. Verwittig hem ook zo snel mogelijk, zelf of via de politie."
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Na ondertekening in de Crashform-app gaat het formulier naar jou, je verzekeraar en je tussenpersoon."
+              "type": "tip",
+              "titel": "Een briefje achterlaten",
+              "tekst": "Leg je naam en adres goed zichtbaar achter de ruitenwisser van de geraakte auto."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Bewijs verzamelen",
-              "tekst": "Neem foto's van de situatie, de nummerplaten, de schade en relevante verkeersborden, en noteer naam en adres van getuigen."
+              "type": "oefening",
+              "ids": [
+                "L4-OG03"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [
+            "ongeval-hulpverlening-blijven"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+          ]
         },
         {
           "id": "h10-4-3",
-          "titel": "Wanneer het formulier niet volstaat",
-          "intro": "Bij gewonden is een formulier alleen niet genoeg.",
+          "titel": "Vluchtmisdrijf",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Zijn er gewonden, haal dan de politie erbij.",
-                "De politie maakt een proces-verbaal op.",
-                "Roep eerst hulp (112) en help de gewonden als je kan.",
-                "Komt de politie, vraag dan of ze je met het formulier helpt."
+              "type": "schema",
+              "afb": "schema-ongeval4-vluchtmisdrijf",
+              "bijschrift": "Rij nooit weg na een ongeval."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Rij je weg na een ongeval om de vaststellingen te ontlopen? Dan pleeg je vluchtmisdrijf. Dat geldt ook als het ongeval niet jouw fout was.",
+                "Vluchtmisdrijf wordt zwaar bestraft. Je riskeert een hoge geldboete, en de rechter kan je een rijverbod geven.",
+                "Zijn er gewonden of doden? Dan zijn de straffen nog zwaarder. Je riskeert een gevangenisstraf en een rijverbod van minstens 3 maanden. Om weer te mogen rijden, moet je opnieuw examens afleggen."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Situatie",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Enkel blikschade",
-                  "Formulier samen invullen"
-                ],
-                [
-                  "Gewonden",
-                  "112 bellen, politie erbij, proces-verbaal"
-                ],
-                [
-                  "Onbekende of onverzekerde tegenpartij",
-                  "Vraag uitleg aan je verzekeraar"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Ook bij een geparkeerde auto",
+              "tekst": "Raak je een geparkeerde auto? Rij dan niet zomaar weg. Laat je naam en adres achter."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Schade snel melden",
-              "tekst": "Meld de schade zo snel mogelijk aan je verzekeraar, want hij neemt je schade meestal over en verhaalt ze achteraf op de aansprakelijke partij."
+              "type": "oefening",
+              "ids": [
+                "L4-M38"
+              ]
             }
           ],
           "theorieblokken": [
-            "ongeval-formulier-wanneer-niet"
-          ]
-        },
-        {
-          "id": "h10-4-4",
-          "titel": "De BA-verzekering",
-          "intro": "Elk motorvoertuig moet verzekerd zijn voor burgerlijke aansprakelijkheid.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "De BA-verzekering is verplicht.",
-                "Ze vergoedt de schade die jij aan anderen veroorzaakt.",
-                "Je eigen schade is niet door de BA-verzekering gedekt.",
-                "Daarvoor heb je bijvoorbeeld een omnium of een bestuurdersverzekering."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Verzekering",
-                "Wat dekt ze?"
-              ],
-              "rijen": [
-                [
-                  "BA (burgerlijke aansprakelijkheid)",
-                  "Schade die jij aan anderen berokkent (verplicht)"
-                ],
-                [
-                  "Omnium",
-                  "Eigen voertuigschade, volgens contract"
-                ],
-                [
-                  "Bestuurders- of ongevallenverzekering",
-                  "Eigen letsels"
-                ]
-              ]
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je rijdt tegen een geparkeerde auto: de BA-verzekering betaalt de schade aan die auto, niet de schade aan jouw eigen wagen."
-            }
+            "ongeval-vluchtmisdrijf"
           ],
-          "theorieblokken": [
-            "ongeval-verzekering"
+          "bronnen": [
+            "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj",
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
           ]
-        },
-        {
-          "id": "h10-4-5",
-          "titel": "Verzekeringsbewijs en alcohol",
-          "intro": "Je moet kunnen bewijzen dat je verzekerd bent.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Het bewijs heet het verzekeringsbewijs, vroeger de groene kaart.",
-                "Het is een verplicht boorddocument.",
-                "Toon het bij een controle.",
-                "Het mag ook elektronisch zijn.",
-                "Het vermeldt in welke landen en welke periode je gedekt bent."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Alcohol en verhaal",
-              "tekst": "Veroorzaak je een ongeval onder invloed, dan vergoedt de BA-verzekering nog steeds de slachtoffers, maar de verzekeraar kan het bedrag nadien op jou verhalen als hij bewijst dat je dronkenschap de oorzaak was."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Na zo'n ongeval zijn je eigen letsels niet gedekt en kan je premie stijgen of je polis opgezegd worden."
-            }
-          ],
-          "theorieblokken": []
         }
       ]
     },
     {
       "nr": "10.5",
-      "titel": "Wat verandert er in 2027?",
+      "titel": "Formulier en verzekering",
+      "intro": "Na een aanrijding regel je de schade met je verzekeraar. Het aanrijdingsformulier helpt je daarbij.",
       "paginas": [
         {
           "id": "h10-5-1",
-          "titel": "Wat verandert er in 2027?",
-          "intro": "Op 1 juni 2027 gaat de nieuwe Code van de openbare weg in.",
+          "titel": "Het aanrijdingsformulier",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Tot 1 juni 2027 gelden de regels uit dit hoofdstuk.",
-                "Volgens de nieuwe wegcode is de driehoek niet meer altijd verplicht.",
-                "Eerst gebruik je alle alarmlichten.",
-                "Kan dat niet, dan plaats je nog een driehoek.",
-                "Op autosnelwegen staat die op 100 meter."
+              "type": "schema",
+              "afb": "schema-aanrijdingsformulier",
+              "bijschrift": "De voorzijde vul je samen in, de keerzijde elk apart."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Na een aanrijding vul je samen met de andere bestuurder het Europees aanrijdingsformulier in. Het is niet verplicht, maar wel sterk aangeraden. Je kan ook de app Crashform gebruiken.",
+                "Op de voorzijde noteer je samen de feiten en een schets. Jullie ondertekenen allebei. De keerzijde vult elk apart in.",
+                "Ben je het niet eens? Schrijf je eigen versie in het vak Opmerkingen. Met je handtekening erken je geen schuld. De verzekeraars beslissen wie aansprakelijk is."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderwerp",
-                "Nu",
-                "Vanaf 1 juni 2027"
-              ],
-              "rijen": [
-                [
-                  "Gevarendriehoek",
-                  "Plaatsen als je niet weg kan",
-                  "Eerst alarmlichten, driehoek enkel als dat niet kan"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Neem foto's",
+              "tekst": "Neem foto's van de plaats, de schade, de nummerplaten en de verkeersborden."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Leer de huidige regels",
-              "tekst": "Leer voor het examen de huidige regels, want tot 1 juni 2027 blijft de gevarendriehoek gewoon van toepassing zoals je hier leerde."
+              "type": "oefening",
+              "ids": [
+                "L4-044",
+                "L4-M35"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [
+            "ongeval-aanrijdingsformulier"
+          ],
+          "bronnen": [
+            "https://www.assuralia.be/nl/artikel/checklist-aanrijding",
+            "https://www.assuralia.be/nl/faq/mobiliteit/ik-hoor-zeggen-dat-het-gebruik-van-het-aanrijdingsformulier-niet-verplicht-is-en-dat",
+            "https://www.wikifin.be/nl/budget-betalen-lenen-en-verzekeren/verzekeren/auto-en-fietsverzekering/wat-moet-je-doen-na-een",
+            "https://cms.assuralia.be/sites/default/files/2024-04/assuralia-autoverzekering.pdf"
+          ]
+        },
+        {
+          "id": "h10-5-2",
+          "titel": "Wanneer volstaat het formulier niet?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-formulier-beslissing",
+              "bijschrift": "Bij gewonden haal je altijd de politie erbij."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Is er alleen blikschade en zijn jullie het eens? Dan volstaat het formulier. De politie hoeft dan niet te komen.",
+                "Is er iemand gewond? Bel 112 en laat de politie komen. Zij maakt een proces-verbaal op.",
+                "Is de andere bestuurder gevlucht of niet verzekerd? Vraag je verzekeraar wat je moet doen. Het Gemeenschappelijk Motorwaarborgfonds kan de schade dan (gedeeltelijk) betalen.",
+                "Meld de schade altijd zo snel mogelijk aan je verzekeraar."
+              ]
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-045",
+                "L4-M36"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-formulier-wanneer-niet"
+          ],
+          "bronnen": [
+            "https://www.assuralia.be/nl/artikel/checklist-aanrijding",
+            "https://www.assuralia.be/nl/faq/mobiliteit/ik-hoor-zeggen-dat-het-gebruik-van-het-aanrijdingsformulier-niet-verplicht-is-en-dat",
+            "https://cms.assuralia.be/sites/default/files/2024-04/assuralia-autoverzekering.pdf"
+          ]
+        },
+        {
+          "id": "h10-5-3",
+          "titel": "Welke verzekering betaalt?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-verzekeringen",
+              "bijschrift": "De BA betaalt de schade die jij aan anderen veroorzaakt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Elke auto op de openbare weg moet een BA-verzekering hebben. BA staat voor burgerlijke aansprakelijkheid. Die betaalt de schade die jij aan anderen veroorzaakt, ook aan je passagiers.",
+                "Je eigen schade betaalt de BA niet. Voor schade aan je eigen auto heb je een omnium nodig. Voor je eigen letsels als bestuurder heb je een bestuurdersverzekering nodig.",
+                "Een omnium en een bestuurdersverzekering zijn niet verplicht."
+              ]
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-046",
+                "L4-M37"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-verzekering"
+          ],
+          "bronnen": [
+            "https://cms.assuralia.be/sites/default/files/2024-04/assuralia-autoverzekering.pdf"
+          ]
+        },
+        {
+          "id": "h10-5-4",
+          "titel": "Het verzekeringsbewijs",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-verzekeringsbewijs",
+              "bijschrift": "Je verzekeringsbewijs heb je altijd bij."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het verzekeringsbewijs toont dat je auto verzekerd is. Vroeger was dat de groene kaart. Je hebt het altijd bij en toont het bij een controle. Het mag ook digitaal.",
+                "Op het bewijs staat in welke landen en voor welke periode je verzekerd bent.",
+                "Veroorzaak je dronken een ongeval? De BA betaalt de slachtoffers. Maar de verzekeraar kan dat geld nadien bij jou terugvragen, meestal tot hoogstens 31.000 euro."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Op reis met de auto",
+              "tekst": "Ga je met de auto naar het buitenland? Kijk dan of dat land op je verzekeringsbewijs staat."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-OG04"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-verzekering"
+          ],
+          "bronnen": [
+            "https://press.assuralia.be/autoverzekering-je-groene-kaart-wordt-wit-of-elektronisch",
+            "https://cms.assuralia.be/sites/default/files/2024-04/assuralia-autoverzekering.pdf",
+            "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/rijden-onder-invloed"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.6",
+      "titel": "De nieuwe wegcode",
+      "intro": "Er komt een nieuwe wegcode. Die is gepland voor 1 januari 2028. Tot dan gelden de regels uit dit hoofdstuk.",
+      "paginas": [
+        {
+          "id": "h10-6-1",
+          "titel": "Pech of ongeval: wat verandert er?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-ongeval4-nieuwe-code",
+              "bijschrift": "De nieuwe wegcode is gepland op 1 januari 2028."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De nieuwe wegcode heet de Code van de openbare weg. Hij start volgens de planning op 1 januari 2028. Tot dan gelden de regels die je in dit hoofdstuk leerde.",
+                "Kan je auto niet weg, of staat hij waar stilstaan en parkeren verboden zijn? Dan worden je alarmlichten verplicht, als dat kan. Kan dat niet, dan plaats je de gevarendriehoek.",
+                "Op een weg met minstens twee rijstroken per richting en een middenberm, zoals de autosnelweg, zet je hem op ongeveer 100 m. Op andere wegen op ongeveer 30 m.",
+                "Het fluohesje wordt ook verplicht in tunnels, bij pech en na een ongeval."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Vandaag geldt de huidige wegcode",
+              "tekst": "De nieuwe regels gelden nog niet. Tot de start volg je de regels die je in dit boek leert."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-OG05"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "ongeval-gevarendriehoek"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm",
+            "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg",
+            "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry"
+          ]
         }
       ]
     }
   ],
   "samenvatting": [
-    "Stappenplan: beveilig, breng mensen in veiligheid, alarmeer 112, verleen eerste hulp, blijf ter plaatse.",
-    "Gevarendriehoek: 30 meter op een gewone weg, 100 meter op de autosnelweg.",
-    "Op autosnelwegen en autowegen draag je het fluohesje zodra je uitstapt.",
-    "112 is het gratis noodnummer; 101 is voor dringende politiehulp.",
-    "Bij een noodoproep geef je waar, wat, wie en jij, en hang je niet op.",
-    "EHBO: veiligheid, toestand beoordelen, 112 alarmeren, verder helpen.",
-    "Bij enkel blikschade vul je samen het aanrijdingsformulier in; bij gewonden komt de politie.",
-    "Na een ongeval rijd je nooit door: vluchtmisdrijf is strafbaar."
+    "Bij een ongeval: eerst veiligheid, dan 112 bellen, eerste hulp geven en ter plaatse blijven.",
+    "De driehoek staat minstens 30 m achter je auto, op de autosnelweg minstens 100 m.",
+    "Pech op autosnelweg of autoweg, waar stoppen verboden is? Draag je fluohesje zodra je uitstapt.",
+    "Bel 112 voor ambulance en brandweer, en 101 voor dringende politiehulp.",
+    "Reageert het slachtoffer niet? Bel 112, open de luchtweg en controleer de ademhaling.",
+    "Normale ademhaling: stabiele zijligging. Geen normale ademhaling: reanimeren met 30 compressies en 2 beademingen.",
+    "Een brandwonde koel je 20 minuten. Bij een bloeding blijf je drukken.",
+    "Wegrijden na een ongeval is vluchtmisdrijf. Het formulier is geen erkenning van schuld."
   ]
 }

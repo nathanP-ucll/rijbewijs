@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Lichten van een geparkeerde auto</title>
+<desc id="d">Bovenaanzicht van een straat in de bebouwde kom bij nacht. Het verkeer rijdt rechts. Rechts aan de stoeprand staat een geparkeerde auto evenwijdig met de rijbaan. Alleen aan de kant van de rijbaan, de linkerkant van de auto, brandt het parkeerlicht: wit vooraan en rood achteraan. Onderaan: buiten de bebouwde kom standlichten vooraan en rode lichten achteraan; het hoeft niet als de straatverlichting je auto op ongeveer 100 meter duidelijk toont.</desc>
+<defs><marker id="ahfff" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#fff"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="360" rx="14" fill="#232a3a" stroke="#c9d1de" stroke-width="2"/>
+<rect x="30" y="110" width="740" height="220" fill="#4a4f57" />
+<rect x="30" y="330" width="740" height="40" fill="#9a9a94" />
+<text x="400" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">trottoir</tspan></text>
+<line x1="30" y1="220" x2="770" y2="220" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<g transform="translate(400 296) rotate(90) scale(1.4)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#9aa3ad" stroke="#111" stroke-width="2"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6"/></g>
+<circle cx="440" cy="279" r="7" fill="#fffbe0" stroke="#fff" stroke-width="2"/><circle cx="440" cy="279" r="16" fill="#fffbe0" opacity="0.35"/>
+<circle cx="360" cy="279" r="7" fill="#ff2d2d" stroke="#fff" stroke-width="2"/><circle cx="360" cy="279" r="16" fill="#ff2d2d" opacity="0.35"/>
+<line x1="120" y1="270" x2="220" y2="270" stroke="#fff" stroke-width="5" stroke-linecap="round" marker-end="url(#ahfff)"/>
+<text x="170" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="170" dy="0">rijrichting</tspan></text>
+<rect x="194.44" y="140" width="411.12" height="31.24" rx="9" fill="#fff" stroke="#f08a1c" stroke-width="2" opacity="0.95"/>
+<text x="400" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">parkeerlicht aan de kant van de rijbaan</tspan></text>
+<line x1="400" y1="168" x2="400" y2="268" stroke="#f08a1c" stroke-width="3" />
+<text x="400" y="404" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Bebouwde kom: één parkeerlicht mag (evenwijdig, zonder aanhangwagen)</tspan></text>
+<rect x="16" y="434" width="768" height="154" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="400" y="472" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Gewoon: standlichten vooraan en rode lichten achteraan.</tspan></text>
+<text x="400" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">Niet verplicht als de straatverlichting je auto</tspan></text>
+<text x="400" y="536" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">op ongeveer 100 meter duidelijk zichtbaar maakt.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Lichten van een geparkeerde auto</tspan></text>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 437" width="800" height="437" role="img" aria-labelledby="t d">
+<title id="t">Pech of ongeval: wat verandert er?</title>
+<desc id="d">Een tijdlijn: nu gelden de regels uit dit boek; de nieuwe wegcode, de Code van de openbare weg, is gepland voor 1 januari 2028. Daaronder drie kaarten met wat de nieuwe wegcode verandert bij pech of een ongeval: kan je auto niet weg of staat hij waar stilstaan en parkeren verboden zijn, dan worden de alarmlichten verplicht als dat kan; kan dat niet, dan plaats je de gevarendriehoek, op ongeveer 100 meter op wegen met 2 rijstroken per richting en een middenberm; het fluohesje wordt ook verplicht in tunnels, bij pech en na een ongeval. Onderaan: tot de nieuwe wegcode start, gelden de regels uit dit boek.</desc>
+
+<rect width="800" height="437" fill="#fffdf7"/>
+<rect x="80" y="95" width="380" height="14" rx="7" fill="#2f6fd6"/>
+<path d="M 460 95 L 680 95 L 720 102 L 680 109 L 460 109 Z" fill="#f08a1c"/>
+<circle cx="200" cy="102" r="15" fill="#fff" stroke="#2f6fd6" stroke-width="6"/>
+<text x="200" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#2f6fd6" text-anchor="middle"><tspan x="200" dy="0">nu</tspan></text>
+<text x="200" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2f6fd6" text-anchor="middle"><tspan x="200" dy="0">de regels uit dit boek</tspan></text>
+<circle cx="460" cy="102" r="20" fill="#fff" stroke="#1c2230" stroke-width="7"/>
+<text x="460" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle"><tspan x="460" dy="0">1 januari 2028 (gepland)</tspan></text>
+<text x="590" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f08a1c" text-anchor="middle"><tspan x="590" dy="0">nieuwe wegcode</tspan></text>
+<rect x="30" y="172" width="236" height="190.32" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="168" width="236" height="190.32" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="3"/>
+<g transform="translate(111 178) scale(0.7)"><rect x="12" y="42" width="76" height="36" rx="10" fill="#d64545" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 42 L30 20 H70 L76 42 Z" fill="#d64545" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 24 H67 L71 40 H29 Z" fill="#cfe6f7"/><rect x="10" y="52" width="16" height="12" rx="4" fill="#f08a1c" stroke="#1c2230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="74" y="52" width="16" height="12" rx="4" fill="#f08a1c" stroke="#1c2230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="38" y="58" width="24" height="12" rx="2" fill="#fff" stroke="#1c2230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="18" y="78" width="14" height="10" rx="3" fill="#1c2230"/><rect x="68" y="78" width="14" height="10" rx="3" fill="#1c2230"/><g stroke="#f08a1c" stroke-width="3.5" stroke-linecap="round"><path d="M4 50 L-2 46 M4 58 L-3 58 M96 50 L102 46 M96 58 L103 58"/></g></g>
+<text x="146" y="274.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f08a1c" text-anchor="middle"><tspan x="146" dy="0">Alarmlichten verplicht</tspan></text>
+<text x="146" y="296.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="146" dy="0">Als je auto niet weg kan of</tspan><tspan x="146" dy="19.52">staat waar stilstaan</tspan><tspan x="146" dy="19.52">verboden is, als dat kan.</tspan></text>
+<rect x="284" y="172" width="236" height="190.32" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="282" y="168" width="236" height="190.32" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(365 178) scale(0.7)"><polygon points="50,10 93,86 7,86" fill="#d63a3a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="50,36 72,75 28,75" fill="#fff" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="400" y="274.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#d63a3a" text-anchor="middle"><tspan x="400" dy="0">Anders de driehoek</tspan></text>
+<text x="400" y="296.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="400" dy="0">Op ongeveer 100 m op</tspan><tspan x="400" dy="19.52">wegen met 2 rijstroken per</tspan><tspan x="400" dy="19.52">richting en een middenberm.</tspan></text>
+<rect x="538" y="172" width="236" height="190.32" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="536" y="168" width="236" height="190.32" rx="14" fill="#fff" stroke="#2f9e5a" stroke-width="3"/>
+<g transform="translate(619 178) scale(0.7)"><path d="M6 90 V52 A44 44 0 0 1 94 52 V90 Z" fill="#9aa3ad" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 90 V56 A28 28 0 0 1 78 56 V90 Z" fill="#1c2230"/><path d="M50 62 V90" stroke="#f2c230" stroke-width="4" stroke-dasharray="7 6"/></g>
+<text x="654" y="274.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f9e5a" text-anchor="middle"><tspan x="654" dy="0">Fluohesje</tspan></text>
+<text x="654" y="296.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="654" dy="0">Ook verplicht in tunnels, bij</tspan><tspan x="654" dy="19.52">pech en na een ongeval.</tspan></text>
+<rect x="28" y="374.32" width="744" height="43.96" rx="12" fill="#1c2230"/>
+<text x="400" y="402.42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle"><tspan x="400" dy="0">Tot de nieuwe wegcode start, gelden de regels uit dit boek.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Pech of ongeval: wat verandert er?</tspan></text>
+</svg>

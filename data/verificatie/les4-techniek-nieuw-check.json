@@ -1,0 +1,97 @@
+{
+  "L4-TK01": {
+    "status": "ok",
+    "opmerking": "Klopt: sinds 1 juli 2020 mag de verzekeraar het verzekeringsbewijs (witte kaart) digitaal bezorgen; de andere boorddocumenten neem je als origineel mee. Een digitaal rijbewijs is pas een EU-plan tegen 2030. Eén juist antwoord.",
+    "bronnen": [
+      "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/boorddocumenten",
+      "https://www.test-aankoop.be/geld/autoverzekeringen/nieuws/digitale-groene-kaart",
+      "https://www.vrt.be/vrtnws/nl/2025/10/24/nieuwe-rijbewijsregels-eu/"
+    ]
+  },
+  "L4-TK02": {
+    "status": "ok",
+    "opmerking": "Art. 34 §3, 2° TR: meer dan 1,6 mm over de drie vierden van het loopvlak; indicatoren in de brede groeven van het centrale driekwart. Eén juist antwoord.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-TK03": {
+    "status": "ok",
+    "opmerking": "Geen winterbandenplicht in België (Touring, Test-Aankoop). Uitleg over kettingen en spijkerbanden volgt art. 81.4.4 wegcode.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.touring.be/nl/node/5354"
+    ]
+  },
+  "L4-TK04": {
+    "status": "ok",
+    "opmerking": "Eén defensibel antwoord; past bij h12-3-1.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-TK05": {
+    "status": "ok",
+    "opmerking": "Remafstand evenredig met het kwadraat van de snelheid; reactieafstand evenredig met de snelheid. Eén juist antwoord.",
+    "bronnen": [
+      "https://www.vias.be/publications/Gedragsmeting%20volgafstanden%20op%20autosnelwegen/Gedragsmeting_volgafstanden_op_autosnelwegen.pdf"
+    ]
+  },
+  "L4-TK06": {
+    "status": "ok",
+    "opmerking": "Juist: blijven duwen en sturen; pompend remmen en loslaten zijn fout met ABS.",
+    "bronnen": [
+      "https://www.anwb.nl/auto/onderhoud-en-reparatie/auto-onderdelen/abs"
+    ]
+  },
+  "L4-TK07": {
+    "status": "ok",
+    "opmerking": "Koppels kloppen met FOD Mobiliteit (MTM aanhangwagen <= 750 kg of samenstel <= 3500 kg; anders code 96 of BE) en met de inschrijvingsregels (<= 750 kg: reproductie van de kentekenplaat van het trekkend voertuig; zwaarder: eigen Q-plaat). Kleine verfijning (optioneel, zelfde als h12-6-1): derde koppel rechts \"Code 96 (extra opleiding, tot 4250 kg samen) of rijbewijs BE nodig\".",
+    "bronnen": [
+      "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-categorie-b",
+      "https://mobilit.belgium.be/nl/weg/inschrijven/inschrijven/een-aanhangwagen-caravan-inschrijven"
+    ]
+  },
+  "L4-TK08": {
+    "status": "ok",
+    "opmerking": "Cijfers komen overeen met Touring (dakkoffer 10 tot 15 %, 100 kg ongeveer 5 %, bandenspanning maandelijks). Koppels ondubbelzinnig.",
+    "bronnen": [
+      "https://www.touring.be/nl/node/5986"
+    ]
+  },
+  "L4-059": {
+    "status": "fout",
+    "opmerking": "Uitleg \"over de volledige breedte van het loopvlak\" is fout: art. 34 §3, 2° TR zegt \"over de drie vierden van het loopvlak\", met de slijtage-indicatoren in de brede groeven van het centrale driekwart. Vraag, opties en juist antwoord (1,6 mm) zijn goed. Fix uitleg: \"Het wettelijk minimum is 1,6 mm, gemeten in de brede hoofdgroeven op het middelste driekwart van het loopvlak.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-060": {
+    "status": "twijfel",
+    "opmerking": "Koppels 1 en 2 kloppen. Koppel 3 (\"bult in de flank\" -> \"laten nakijken of vervangen\") staat niet in de boektekst en is te vrijblijvend. Voorgestelde vervanging klopt letterlijk met art. 34 §3, 1° TR (\"Banden die scheuren of barsten vertonen, worden vervangen\") en met h12-2-1. Fix: paar 3 = {\"links\": \"Scheur of barst in de band\", \"rechts\": \"Band vervangen\"}; uitleg: \"Slijtage vertelt je veel over de bandenspanning. Een band met scheuren of barsten moet je vervangen.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+    ]
+  },
+  "L4-M54": {
+    "status": "ok",
+    "opmerking": "De vijf beelden tech-lampje-*-oefening.svg opnieuw gerenderd: alleen het symbool, geen <text>-elementen; title is overal \"Dashboardlampje (oefening)\" en desc noemt alleen de kleur. Niets verraadt het antwoord. Kleuren kloppen met de uitleg (olie en remmen rood, motor oranje, grootlicht blauw, richtingaanwijzer groen).",
+    "bronnen": [
+      "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+    ]
+  },
+  "L4-M55": {
+    "status": "ok",
+    "opmerking": "De drie koppels kloppen met h12-7-1/h12-7-2 en Touring (anticiperen -> minder remmen en optrekken; vroeg opschakelen -> lager toerental en verbruik; dakkoffer en ballast weg -> minder luchtweerstand en gewicht) en zijn ondubbelzinnig. Optioneel: \"ballast\" vervangen door \"onnodig gewicht\" (woord van de boektekst).",
+    "bronnen": [
+      "https://www.touring.be/nl/node/5986"
+    ]
+  },
+  "L4-064": {
+    "status": "fout",
+    "opmerking": "Het beeld tech-dashboard-kleuren toont letterlijk \"ROOD - Gevaar of veiligheid: veilig stoppen en nagaan\": dat is het antwoord. Fix: het veld \"afbeelding\": \"tech-dashboard-kleuren\" schrappen (of vervangen door een rood lampje zonder tekst dat niet in een andere vraag gebruikt wordt). Uitleg ook verduidelijken (\"gevaar of veiligheid\" is onduidelijk): \"Een rood lampje wijst op een ernstig probleem. Stop zodra het veilig kan en zoek de oorzaak.\"",
+    "bronnen": [
+      "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" width="800" height="590" role="img" aria-labelledby="t d">
+<title id="t">Verval of onmiddellijke intrekking?</title>
+<desc id="d">Twee kolommen. Links onmiddellijke intrekking: de procureur of in sommige gevallen de politie neemt je rijbewijs meteen af, langs de weg. Je krijgt het na 15 dagen terug, tenzij de politierechtbank verlengt, telkens met hoogstens 3 maanden. Het is een tijdelijke maatregel. Rechts verval van het recht tot sturen, ook rijverbod genoemd: de rechter spreekt het uit, voor minstens 8 dagen tot levenslang. Je levert je rijbewijs in bij de griffie. Soms moet je eerst opnieuw slagen voor een examen of een onderzoek.</desc>
+<defs><marker id="ahf08a1c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#f08a1c"/></marker></defs>
+<rect width="800" height="590" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="590" fill="#e9edf3" />
+<rect x="25" y="64" width="360" height="430" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="39" y="64" width="332" height="6" fill="#f08a1c" rx="3"/>
+<text x="205" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="205" dy="0">Onmiddellijke intrekking</tspan></text>
+<text x="205" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="205" dy="0">tijdelijk, meteen</tspan></text>
+<g transform="translate(175 190)"><rect x="-30" y="-20" width="60" height="40" rx="6" fill="#fff" stroke="#1c2230" stroke-width="4"/><rect x="-22" y="-11" width="16" height="20" rx="3" fill="#f2c9a6" stroke="#1c2230" stroke-width="2"/><g stroke="#1c2230" stroke-width="3" stroke-linecap="round"><line x1="0" y1="-8" x2="22" y2="-8"/><line x1="0" y1="0" x2="22" y2="0"/><line x1="0" y1="8" x2="14" y2="8"/></g></g>
+<path d="M209 190 L249 190" stroke="#f08a1c" stroke-width="6" marker-end="url(#ahf08a1c)"/>
+<g transform="translate(275 194) scale(1.1)"><circle cx="0" cy="-16" r="11" fill="#f2c9a6" stroke="#1c2230" stroke-width="3"/><path d="M-18 22 Q-18 -2 0 -2 Q18 -2 18 22 Z" fill="#2f4f8f" stroke="#1c2230" stroke-width="3"/></g>
+<circle cx="55" cy="256" r="6" fill="#f08a1c" />
+<text x="71" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">Wie?</tspan></text>
+<text x="71" y="284" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="71" dy="0">de procureur, soms de politie</tspan></text>
+<circle cx="55" cy="314" r="6" fill="#f08a1c" />
+<text x="71" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">Wanneer?</tspan></text>
+<text x="71" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="71" dy="0">meteen, bij de controle</tspan></text>
+<circle cx="55" cy="372" r="6" fill="#f08a1c" />
+<text x="71" y="378" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">Hoe lang?</tspan></text>
+<text x="71" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="71" dy="0">15 dagen, tenzij verlengd</tspan></text>
+<circle cx="55" cy="430" r="6" fill="#f08a1c" />
+<text x="71" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">Verlengen</tspan></text>
+<text x="71" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="71" dy="0">politierechtbank, telkens tot 3 maanden</tspan></text>
+<rect x="415" y="64" width="360" height="430" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="429" y="64" width="332" height="6" fill="#d63a3a" rx="3"/>
+<text x="595" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="595" dy="0">Verval (rijverbod)</tspan></text>
+<text x="595" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="595" dy="0">een uitspraak van de rechter</tspan></text>
+<g transform="translate(595 190) rotate(-30)"><rect x="-40" y="-14" width="56" height="28" rx="6" fill="#a8743a" stroke="#1c2230" stroke-width="3"/><rect x="-10" y="14" width="10" height="44" rx="3" fill="#a8743a" stroke="#1c2230" stroke-width="3"/></g>
+<rect x="585" y="226" width="80" height="14" fill="#a8743a" rx="4" stroke="#1c2230" stroke-width="3"/>
+<circle cx="445" cy="256" r="6" fill="#d63a3a" />
+<text x="461" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">Wie?</tspan></text>
+<text x="461" y="284" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="461" dy="0">de rechter</tspan></text>
+<circle cx="445" cy="314" r="6" fill="#d63a3a" />
+<text x="461" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">Hoe lang?</tspan></text>
+<text x="461" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="461" dy="0">minstens 8 dagen, tot levenslang</tspan></text>
+<circle cx="445" cy="372" r="6" fill="#d63a3a" />
+<text x="461" y="378" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">Rijbewijs?</tspan></text>
+<text x="461" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="461" dy="0">je levert het in bij de griffie</tspan></text>
+<circle cx="445" cy="430" r="6" fill="#d63a3a" />
+<text x="461" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">Terug rijden?</tspan></text>
+<text x="461" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="461" dy="0">soms pas na een examen of onderzoek</tspan></text>
+<rect x="30" y="512" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="544" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Intrekking is tijdelijk. Verval is een uitspraak van de rechter.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Intrekking of verval?</tspan></text>
+</svg>

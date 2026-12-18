@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 364" width="800" height="364" role="img" aria-labelledby="t d">
+<title id="t">Eerste hulp in vier stappen</title>
+<desc id="d">Vier genummerde kaarten zoals het Rode Kruis-Vlaanderen ze aanleert (affiche mei 2026). 1 Zorg voor veiligheid: van jezelf, van het slachtoffer en van de omstanders. 2 Beoordeel de toestand van het slachtoffer: controleer het bewustzijn. 3 Raadpleeg gespecialiseerde hulp: bel 112 (waar, wat, wie), open de luchtweg en controleer de ademhaling. 4 Verleen verdere eerste hulp.</desc>
+
+<rect width="800" height="364" fill="#fffdf7"/>
+<rect x="30" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(78.5 80) scale(0.7)"><polygon points="50,10 93,86 7,86" fill="#d63a3a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="50,36 72,75 28,75" fill="#fff" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="113.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#d63a3a" text-anchor="middle"><tspan x="113.5" dy="0">Zorg voor</tspan><tspan x="113.5" dy="23.18">veiligheid</tspan></text>
+<text x="113.5" y="222.03" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="113.5" dy="0">Van jezelf, het</tspan><tspan x="113.5" dy="19.52">slachtoffer en de</tspan><tspan x="113.5" dy="19.52">omstanders.</tspan></text>
+<circle cx="48" cy="86" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<text x="48" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="48" dy="0">1</tspan></text>
+<path d="M204 163.56 L215 174.56 L204 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="219" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="3"/>
+<g transform="translate(269.5 80) scale(0.7)"><path d="M6 50 Q50 8 94 50 Q50 92 6 50 Z" fill="#fff" stroke="#1c2230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="17" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="7" fill="#1c2230"/></g>
+<text x="304.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f08a1c" text-anchor="middle"><tspan x="304.5" dy="0">Beoordeel het</tspan><tspan x="304.5" dy="23.18">slachtoffer</tspan></text>
+<text x="304.5" y="222.03" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="304.5" dy="0">Controleer het</tspan><tspan x="304.5" dy="19.52">bewustzijn.</tspan></text>
+<circle cx="239" cy="86" r="15" fill="#f08a1c" stroke="#fff" stroke-width="2.5"/>
+<text x="239" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="239" dy="0">2</tspan></text>
+<path d="M395 163.56 L406 174.56 L395 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="412" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="410" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="3"/>
+<g transform="translate(460.5 80) scale(0.7)"><rect x="26" y="6" width="48" height="88" rx="9" fill="#1c2230"/><rect x="31" y="16" width="38" height="62" rx="2" fill="#cfe6f7"/><text x="50" y="55" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230">112</text><circle cx="50" cy="86" r="3.5" fill="#888"/></g>
+<text x="495.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f6fd6" text-anchor="middle"><tspan x="495.5" dy="0">Raadpleeg hulp</tspan></text>
+<text x="495.5" y="198.85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="495.5" dy="0">Bel 112. Open de</tspan><tspan x="495.5" dy="19.52">luchtweg en</tspan><tspan x="495.5" dy="19.52">controleer de</tspan><tspan x="495.5" dy="19.52">ademhaling.</tspan></text>
+<circle cx="430" cy="86" r="15" fill="#2f6fd6" stroke="#fff" stroke-width="2.5"/>
+<text x="430" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="430" dy="0">3</tspan></text>
+<path d="M586 163.56 L597 174.56 L586 185.56" fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="70" width="171" height="217.12" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="601" y="66" width="171" height="217.12" rx="14" fill="#fff" stroke="#2f9e5a" stroke-width="3"/>
+<g transform="translate(651.5 80) scale(0.7)"><path d="M14 56 H58 Q66 56 66 48 Q66 40 58 40 H40 L52 30 Q56 24 50 20 Q46 18 42 22 L20 40 Q14 46 14 56 Z" fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 56 V72 Q14 82 26 82 H66 Q74 82 74 76 Q74 70 66 70 H78 Q86 70 86 63 Q86 56 78 56 H66" fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="686.5" y="176.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f9e5a" text-anchor="middle"><tspan x="686.5" dy="0">Verleen verdere</tspan><tspan x="686.5" dy="23.18">eerste hulp</tspan></text>
+<text x="686.5" y="222.03" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="686.5" dy="0">Bijvoorbeeld een</tspan><tspan x="686.5" dy="19.52">bloeding stoppen.</tspan></text>
+<circle cx="621" cy="86" r="15" fill="#2f9e5a" stroke="#fff" stroke-width="2.5"/>
+<text x="621" y="91.55" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.25" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="621" dy="0">4</tspan></text>
+<rect x="28" y="301.12" width="744" height="43.96" rx="12" fill="#1c2230"/>
+<text x="400" y="329.22" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle"><tspan x="400" dy="0">Begin pas met helpen als het voor jou veilig is.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Eerste hulp in vier stappen</tspan></text>
+</svg>

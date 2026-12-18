@@ -4,1068 +4,846 @@
   "titel": "Techniek en milieu",
   "les": 4,
   "intro": {
-    "tekst": "In dit hoofdstuk leer je je auto kennen. Je ziet hoe je hem veilig houdt, wat de lampjes op het dashboard zeggen en hoe je zuinig en milieubewust rijdt.",
+    "tekst": "In dit hoofdstuk leer je je auto kennen. Je ziet welke papieren en spullen in je auto horen, hoe je banden en lichten controleert en wat de lampjes op het dashboard zeggen. Je leert ook zuinig rijden en wat een lage-emissiezone is.",
     "doelen": [
-      "Je weet hoe je banden controleert en wanneer je ze vervangt.",
-      "Je kent het onderhoud, de technische keuring en de verplichte uitrusting.",
-      "Je begrijpt de kleurcode van de dashboardlampjes en weet wat je moet doen.",
-      "Je kunt zuinig rijden en kent het verschil tussen soorten hybride auto's.",
-      "Je weet wat een lage-emissiezone is."
+      "Je weet welke papieren in je auto moeten zijn en wanneer je auto naar de keuring gaat.",
+      "Je kunt je banden, lichten en vloeistoffen controleren.",
+      "Je weet wat de kleur van een dashboardlampje betekent en wat je dan doet.",
+      "Je begrijpt waarom je stopafstand langer wordt als je sneller rijdt.",
+      "Je weet wat je met rijbewijs B mag trekken.",
+      "Je kunt zuinig rijden en kent de lage-emissiezones en de soorten hybride auto's."
     ]
   },
   "paragrafen": [
     {
       "nr": "12.1",
-      "titel": "Banden",
+      "titel": "Papieren en keuring",
+      "intro": "Bij een controle toon je je papieren. En vanaf 4 jaar moet je auto naar de keuring.",
       "paginas": [
         {
           "id": "h12-1-1",
-          "titel": "Profieldiepte van je banden",
-          "intro": "Je banden zijn het enige contact tussen jouw auto en de weg.",
+          "titel": "Deze papieren horen in je auto",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Goede banden bepalen hoe snel je stilstaat.",
-                "Het wettelijk minimum is 1,6 mm profiel.",
-                "Dat geldt over de volledige breedte van het loopvlak.",
-                "Het geldt voor zomer-, winter- en allseasonbanden.",
-                "Zijn de indicatoren gelijk met het loopvlak, dan zit je op 1,6 mm."
+              "type": "schema",
+              "afb": "schema-techniek4-documenten",
+              "bijschrift": "Vijf papieren: je rijbewijs, het inschrijvingsbewijs, het verzekeringsbewijs, het keuringsbewijs en het gelijkvormigheidsattest."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij een controle vraagt de politie je boorddocumenten. Dat zijn je rijbewijs, deel 1 van het inschrijvingsbewijs, het verzekeringsbewijs, het keuringsbewijs en het gelijkvormigheidsattest.",
+                "Het keuringsbewijs heb je pas nodig als je auto 4 jaar oud is. Het gelijkvormigheidsattest blijft altijd bij de auto, ook als je hem verkoopt.",
+                "Neem de originelen mee, geen kopieën. Alleen het verzekeringsbewijs mag je ook digitaal tonen.",
+                "Een rijbewijs op je smartphone is een Europees plan voor 2030. Nu neem je je rijbewijs nog altijd mee."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Band",
-                "Wanneer vervangen?"
-              ],
-              "rijen": [
-                [
-                  "Wettelijk minimum",
-                  "1,6 mm"
-                ],
-                [
-                  "Zomerband (aanbevolen)",
-                  "Rond 3 mm"
-                ],
-                [
-                  "Winterband (aanbevolen)",
-                  "Onder 4 mm"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Deel 2 blijft thuis",
+              "tekst": "Het inschrijvingsbewijs heeft twee delen. Deel 1 hoort in de auto, deel 2 bewaar je thuis."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Vervang liever vroeger",
-              "tekst": "Met minder profiel is je remweg op nat wegdek langer en kun je sneller aquaplanen."
+              "type": "oefening",
+              "ids": [
+                "L4-TK01"
+              ]
             }
           ],
-          "theorieblokken": [
-            "techniek-banden"
+          "theorieblokken": [],
+          "bronnen": [
+            "https://web.archive.org/web/20211118184145/https://www.politie.be/5415/vragen/verkeer/welke-boorddocumenten-moet-ik-kunnen-voorleggen-bij-een-controle",
+            "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+            "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/boorddocumenten",
+            "https://www.touring.be/nl/node/2148",
+            "https://www.vrt.be/vrtnws/nl/2025/10/24/nieuwe-rijbewijsregels-eu/"
           ]
         },
         {
           "id": "h12-1-2",
-          "titel": "Bandenspanning",
-          "intro": "De juiste spanning maakt je banden veiliger en zuiniger.",
+          "titel": "De technische keuring",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Controleer de spanning minstens eens per maand.",
-                "Controleer ze ook voor een lange rit.",
-                "Meet altijd bij koude banden.",
-                "Warme banden geven een te hoge waarde."
+              "type": "schema",
+              "afb": "schema-techniek4-keuring",
+              "bijschrift": "In Vlaanderen gaat een personenwagen voor het eerst naar de keuring op 4 jaar, daarna om de 2 jaar."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij de technische keuring kijken ze of je auto veilig is en niet te veel vervuilt.",
+                "In Vlaanderen gaat een personenwagen voor het eerst naar de keuring als hij 4 jaar oud is. Daarna gaat hij om de 2 jaar. Sinds 1 september 2026 geldt dat voor alle personenwagens, ook de oudere.",
+                "Een lesvoertuig, een taxi en een ziekenwagen gaan elk jaar.",
+                "Vindt de keuring een groot gebrek? Laat het herstellen en kom binnen 2 maanden terug. Rijd je zonder geldig keuringsbewijs, dan riskeer je een boete."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Vraag",
-                "Antwoord"
-              ],
-              "rijen": [
-                [
-                  "Hoe vaak controleren?",
-                  "Maandelijks, bij koude banden"
-                ],
-                [
-                  "Waar vind je de juiste waarde?",
-                  "Op een sticker (bestuurdersportier of tankdop) of in het instructieboekje"
-                ],
-                [
-                  "Is de waarde altijd gelijk?",
-                  "Nee, ze kan verschillen voor voor- en achterbanden en bij zware belading"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Dit is de Vlaamse regel",
+              "tekst": "Brussel en Wallonië hebben hun eigen regels voor de keuring. Woon je in Vlaanderen, dan volg je de Vlaamse."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Koud meten",
-              "tekst": "Meet de spanning altijd bij koude banden, want warme banden geven een te hoge waarde."
+              "type": "oefening",
+              "ids": [
+                "L4-M51",
+                "L4-062"
+              ]
             }
           ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-1-3",
-          "titel": "Slijtage van banden lezen",
-          "intro": "De manier waarop een band slijt, vertelt wat er mis is.",
-          "blokken": [
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Wat zie je?",
-                "Wat is er aan de hand?"
-              ],
-              "rijen": [
-                [
-                  "Buitenkanten versleten",
-                  "De spanning is te laag."
-                ],
-                [
-                  "Middenstuk versleten",
-                  "De spanning is te hoog."
-                ],
-                [
-                  "Ongelijke slijtage of trillend stuur",
-                  "Onbalans, ophanging of uitlijning nakijken."
-                ],
-                [
-                  "Bult of bobbel in de flank of het loopvlak",
-                  "De band moet vervangen worden."
-                ]
-              ]
-            },
-            {
-              "type": "punten",
-              "items": [
-                "Kijk regelmatig naar het profiel van je banden.",
-                "Ongelijke slijtage vraagt om een nazicht.",
-                "Een bult in de band is gevaarlijk."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Bult in de band",
-              "tekst": "Een bult of bobbel in de flank betekent dat je de band moet vervangen."
-            }
+          "theorieblokken": [
+            "techniek-keuring"
           ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-1-4",
-          "titel": "Leeftijd van banden en winterbanden",
-          "intro": "Een band veroudert, ook als hij nog niet versleten is.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "De productiedatum staat als viercijferige code op de flank.",
-                "De eerste twee cijfers zijn de week, de laatste twee het jaar.",
-                "Na 4 à 5 jaar laat je banden best nakijken.",
-                "Na 10 jaar vervang je ze, ook al zijn ze niet versleten."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Winterbanden",
-                "Wat moet je weten?"
-              ],
-              "rijen": [
-                [
-                  "Verplicht?",
-                  "Niet in België, wel aanbevolen"
-                ],
-                [
-                  "Waarom aanbevolen?",
-                  "Ze grijpen beter onder ongeveer 7 graden en op nat, koud wegdek"
-                ],
-                [
-                  "Minimum profiel",
-                  "Ook 1,6 mm"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Winterbanden",
-              "tekst": "Winterbanden zijn in België niet wettelijk verplicht en voor hen geldt hetzelfde minimum van 1,6 mm."
-            }
-          ],
-          "theorieblokken": []
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen/wanneer-naar-de-technische-keuring",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen/technische-keuring-wordt-eenvoudiger-en-minder-frequent-vanaf-september-2026",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen/nieuwe-regels-voor-de-technische-keuring-vanaf-1-september-2026",
+            "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+          ]
         }
       ]
     },
     {
       "nr": "12.2",
-      "titel": "Onderhoud, keuring en uitrusting",
+      "titel": "Banden",
+      "intro": "Je banden zijn het enige stuk van je auto dat de weg raakt. Goede banden helpen je sneller stoppen.",
       "paginas": [
         {
           "id": "h12-2-1",
-          "titel": "Vloeistoffen: olie, rem en koeling",
-          "intro": "Met een paar eenvoudige controles voorkom je pech en gevaarlijke situaties.",
+          "titel": "Profiel: minstens 1,6 mm",
           "blokken": [
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Motorolie",
-                  "Peil maandelijks nakijken"
-                ],
-                [
-                  "Remvloeistof",
-                  "Meestal om de twee jaar vervangen"
-                ],
-                [
-                  "Koelvloeistof",
-                  "Peil controleren en de juiste soort gebruiken"
-                ]
+              "type": "schema",
+              "afb": "schema-techniek4-bandprofiel",
+              "bijschrift": "De brede groeven in het midden van het loopvlak moeten minstens 1,6 mm diep zijn."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het profiel van je band moet minstens 1,6 mm diep zijn. Dat geldt voor de brede groeven op het middelste driekwart van het loopvlak.",
+                "In die groeven zitten kleine blokjes: de slijtage-indicatoren. Liggen ze gelijk met het loopvlak, dan zit je op de wettelijke grens van 1,6 mm: laat de band dan vervangen.",
+                "Zie je het weefsel van de band, of heeft de band scheuren of barsten? Dan moet hij vervangen worden.",
+                "Met minder profiel rem je slechter op een nat wegdek. Vervang een zomerband daarom liever al rond 3 mm en een winterband onder 4 mm."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Controleer de olie bij een stilstaande wagen op een vlakke ondergrond.",
-                "Het peil hoort halverwege tussen minimum en maximum.",
-                "Remvloeistof neemt vocht op en kookt dan bij een lagere temperatuur.",
-                "Niet alle koelvloeistoffen zijn mengbaar."
-              ]
+              "type": "tip",
+              "titel": "1,6 mm is een minimum",
+              "tekst": "1,6 mm is de grens van de wet, geen goed profiel. Wacht niet tot je eraan zit."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Waarom remvloeistof vervangen?",
-              "tekst": "Door opgenomen vocht ontstaan dampbellen bij zwaar remmen, waardoor je rem minder goed werkt."
+              "type": "oefening",
+              "ids": [
+                "L4-TK02"
+              ]
             }
           ],
           "theorieblokken": [
-            "techniek-onderhoud"
+            "techniek-banden"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+            "https://www.test-aankoop.be/mobiliteit/banden/antwoord-van-expert/bandengrip-verkeersveiligheid",
+            "https://www.test-aankoop.be/mobiliteit/banden/dossier/wat-zegt-de-belgische-wet"
           ]
         },
         {
           "id": "h12-2-2",
-          "titel": "Zicht, lichten en accu",
-          "intro": "Wie goed ziet en gezien wordt, rijdt veiliger.",
+          "titel": "Bandenspanning en leeftijd",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Vervang ruitenwissers die strepen trekken of stuiteren.",
-                "Vul de sproeiervloeistof regelmatig bij.",
-                "Gebruik in de winter vorstbestendige vloeistof.",
-                "Controleer of alle lichten werken, ook de remlichten.",
-                "Laat je accu tijdig doormeten."
+              "type": "schema",
+              "afb": "schema-techniek4-bandenspanning",
+              "bijschrift": "Te lage spanning: de buitenkanten slijten. Te hoge spanning: het midden slijt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Controleer de spanning van je banden elke maand en voor een lange rit. Meet met koude banden, want warme banden geven een te hoge waarde.",
+                "De juiste waarde staat op een sticker in het portier of in de tankklep, of in de handleiding. Ze kan anders zijn voor de voor- en achterbanden en als je auto zwaar geladen is.",
+                "Een band wordt ook oud. Laat hem na 4 à 5 jaar nakijken. Is hij ouder dan 10 jaar, dan vervang je hem, ook als hij nog niet versleten is."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Actie"
-              ],
-              "rijen": [
-                [
-                  "Ruitenwissers",
-                  "Vervangen bij strepen of stuiteren"
-                ],
-                [
-                  "Sproeiervloeistof",
-                  "Bijvullen, in de winter vorstbestendig"
-                ],
-                [
-                  "Lichten",
-                  "Regelmatig controleren, ook de remlichten"
-                ],
-                [
-                  "Accu",
-                  "Tijdig laten doormeten"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Zachte banden kosten geld",
+              "tekst": "Met te zachte banden verbruik je meer, slijten ze sneller en is de kans op een klapband groter."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Pech in de winter",
-              "tekst": "De meeste pech in de winter komt door een slechte accu."
+              "type": "oefening",
+              "ids": [
+                "L4-M49"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/onderhoud-banden",
+            "https://www.test-aankoop.be/mobiliteit/banden/antwoord-van-expert/bandengrip-verkeersveiligheid"
+          ]
         },
         {
           "id": "h12-2-3",
-          "titel": "De technische keuring",
-          "intro": "De keuring controleert of je auto veilig en niet te vervuilend is.",
+          "titel": "Winterbanden, kettingen en spijkers",
           "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "De eerste keuring is 4 jaar na de eerste inschrijving.",
-                "Daarna keurt je wagen in Vlaanderen om de 2 jaar.",
-                "Sinds 1 september 2026 geldt dat voor alle personenwagens.",
-                "Taxi's en ziekenwagens gaan jaarlijks."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Situatie",
-                "Termijn"
-              ],
-              "rijen": [
-                [
-                  "Eerste keuring personenwagen",
-                  "4 jaar na eerste inschrijving"
-                ],
-                [
-                  "Daarna (Vlaanderen)",
-                  "Om de 2 jaar"
-                ],
-                [
-                  "Taxi of ziekenwagen",
-                  "Jaarlijks"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "gewest",
-              "titel": "Keuring per gewest",
-              "tekst": "De tweejaarlijkse keuring na de eerste keuring is een Vlaamse regeling.",
-              "gewest": {
-                "vlaanderen": "Eerste keuring na 4 jaar, daarna om de 2 jaar.",
-                "wallonie": "Eigen regels, de Vlaamse termijnen gelden daar niet.",
-                "brussel": "Eigen regels, de Vlaamse termijnen gelden daar niet."
-              }
-            }
-          ],
-          "theorieblokken": [
-            "techniek-keuring"
-          ]
-        },
-        {
-          "id": "h12-2-4",
-          "titel": "Keuring van hybride en elektrische wagens",
-          "intro": "Ook elektrische en hybride auto's gaan naar de keuring.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Ook elektrische en hybride wagens gaan voor het eerst na 4 jaar.",
-                "Een volledig elektrische auto heeft geen uitlaat.",
-                "Daarom krijgt hij geen uitstoottest.",
-                "Een plug-inhybride heeft ook een verbrandingsmotor.",
-                "Die krijgt wel een uitstoottest."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Type wagen",
-                "Uitstoottest bij de keuring?"
-              ],
-              "rijen": [
-                [
-                  "Volledig elektrisch",
-                  "Nee, er is geen uitlaat"
-                ],
-                [
-                  "Plug-inhybride",
-                  "Ja, want er is een verbrandingsmotor"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Onthoud",
-              "tekst": "Elektrisch heeft geen uitstoottest en een plug-inhybride wel."
-            }
-          ],
-          "theorieblokken": [
-            "techniek-hybride-elektrisch"
-          ]
-        },
-        {
-          "id": "h12-2-5",
-          "titel": "Verplichte uitrusting in de auto",
-          "intro": "In een personenwagen moeten vier zaken aan boord zijn.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Een gevarendriehoek.",
-                "Een brandblusser van minstens 1 kg.",
-                "Minstens één fluohesje.",
-                "Een verbanddoos."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Voorwerp",
-                "Wat moet je weten?"
-              ],
-              "rijen": [
-                [
-                  "Gevarendriehoek",
-                  "Verplicht aan boord"
-                ],
-                [
-                  "Brandblusser",
-                  "Minstens 1 kg, goedgekeurd, bereikbaar en niet vervallen"
-                ],
-                [
-                  "Fluohesje",
-                  "Minstens één, aantrekken voor je uitstapt"
-                ],
-                [
-                  "Verbanddoos",
-                  "Minstens één per voertuig, volledig"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "zwarefout",
-              "titel": "Hesje in de koffer",
-              "tekst": "Bewaar het hesje binnen handbereik, want in de koffer trek je het pas aan als je al op de gevaarlijke plek staat."
-            }
-          ],
-          "theorieblokken": [
-            "techniek-uitrusting"
-          ]
-        },
-        {
-          "id": "h12-2-6",
-          "titel": "De gevarendriehoek plaatsen",
-          "intro": "Bij pech of een ongeval waarschuw je het verkeer met de driehoek.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Gebruik hem bij pech, ongeval of verloren lading.",
-                "Op een gewone weg plaats je hem 30 m achter het voertuig.",
-                "Op de autosnelweg plaats je hem 100 m achter het voertuig."
-              ]
-            },
             {
               "type": "schema",
-              "afb": "schema-gevarendriehoek-afstand",
-              "bijschrift": "Links een gewone weg met de driehoek op 30 m, rechts een autosnelweg met de driehoek op minstens 100 m.",
-              "punten": []
+              "afb": "schema-techniek4-winter",
+              "bijschrift": "Winterbanden zijn niet verplicht, sneeuwkettingen mogen alleen bij sneeuw of ijzel en spijkerbanden zijn verboden."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Afstand van de driehoek",
-              "tekst": "30 meter achter het voertuig buiten de autosnelweg, 100 meter op de autosnelweg."
+              "type": "tekst",
+              "alineas": [
+                "In België zijn winterbanden niet verplicht. Ze zijn wel aangeraden als het koud is, vaak zegt men onder ongeveer 7 °C.",
+                "Ook voor een winterband is het minimum 1,6 mm profiel.",
+                "Sneeuwkettingen mag je alleen gebruiken bij sneeuw of ijzel. Spijkerbanden zijn verboden."
+              ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Bij pech op de autosnelweg trek je het hesje aan, stap je uit langs de kant van de berm en plaats je de driehoek. Daarna wacht je achter de vangrail."
+              "type": "tip",
+              "titel": "Naar het buitenland?",
+              "tekst": "In sommige landen zijn winterbanden of kettingen in de winter wel verplicht. Kijk dat na voor je vertrekt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-TK03"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.touring.be/nl/node/5315",
+            "https://www.test-aankoop.be/mobiliteit/banden/dossier/wat-zegt-de-belgische-wet",
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+          ]
         }
       ]
     },
     {
       "nr": "12.3",
-      "titel": "Dashboardlampjes",
+      "titel": "Onderhoud en uitrusting",
+      "intro": "Met een paar korte controles voorkom je pech. En een paar spullen moeten altijd in je auto liggen.",
       "paginas": [
         {
           "id": "h12-3-1",
-          "titel": "De kleurcode van de lampjes",
-          "intro": "De kleur van een controlelampje zegt hoe dringend het is.",
+          "titel": "Werken al je lichten?",
           "blokken": [
             {
               "type": "schema",
-              "afb": "tech-dashboard-kleuren",
-              "bijschrift": "Vier kleuren: rood, oranje, groen en blauw.",
-              "punten": [
-                "Rood: gevaar, veilig stoppen en de oorzaak nagaan.",
-                "Oranje: een systeem moet nagekeken worden.",
-                "Groen: een systeem staat aan en werkt.",
-                "Blauw: enkel het grootlicht is aan."
+              "afb": "schema-techniek4-lichten",
+              "bijschrift": "Kijk voor en achter: dimlicht, grootlicht, richtingaanwijzers, achterlichten, remlichten en het licht van de nummerplaat."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De lichten en de rest van de uitrusting van je auto moeten altijd goed werken.",
+                "Wandel geregeld rond je auto en kijk of alle lichten branden. Je remlichten zie je zelf niet: vraag iemand om mee te kijken.",
+                "Werkt een lamp niet? Laat ze zo snel mogelijk vervangen."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Kleur",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Rood",
-                  "Veilig stoppen en nagaan"
-                ],
-                [
-                  "Oranje of geel",
-                  "Snel naar de garage"
-                ],
-                [
-                  "Groen",
-                  "Niets, het systeem werkt"
-                ],
-                [
-                  "Blauw",
-                  "Grootlicht uitschakelen bij tegenliggers"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Ook overdag",
+              "tekst": "Je remlichten en richtingaanwijzers gebruik je ook overdag. Controleer ze dus niet alleen in de winter."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Rood = stoppen",
-              "tekst": "Bij een rood lampje zet je de wagen veilig aan de kant en zoek je de oorzaak, of bel je pechhulp."
+              "type": "oefening",
+              "ids": [
+                "L4-TK04"
+              ]
             }
           ],
-          "theorieblokken": [
-            "techniek-dashboard-kleuren"
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
           ]
         },
         {
           "id": "h12-3-2",
-          "titel": "Rood: veilig stoppen",
-          "intro": "Een rood lampje wil zeggen dat doorrijden gevaar of schade kan geven.",
+          "titel": "Olie, koeling, remmen en ruiten",
           "blokken": [
             {
               "type": "schema",
-              "afb": "tech-dashboard-rood",
-              "bijschrift": "Twee rode lampjes: oliedruk (oliekannetje) en remmen.",
-              "punten": [
-                "Oliedruk: vaak een laag oliepeil. Stop en controleer het peil.",
-                "Remmen: remsysteem of handrem nog aan. Controleer eerst de handrem."
+              "afb": "schema-techniek4-vloeistoffen",
+              "bijschrift": "Onder de motorkap controleer je vier vloeistoffen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Kijk geregeld het oliepeil na, ongeveer elke maand. Zet de auto stil op een vlakke plek. Het peil ligt tussen min en max.",
+                "Gebruik altijd de juiste koelvloeistof. Open de dop niet als de motor heet is.",
+                "Remvloeistof neemt vocht op uit de lucht. Daardoor kookt ze sneller en remt je auto slechter. Ze wordt meestal om de 2 jaar vervangen.",
+                "Vul de ruitensproeier bij, in de winter met vloeistof die niet bevriest. Vervang ruitenwissers die strepen trekken of springen."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Accu of laadcircuit: het lampje moet na het starten doven.",
-                "Blijft het branden, stop dan op een veilige plek.",
-                "Koelvloeistof of temperatuur: de motor is te warm.",
-                "Stop en laat de motor afkoelen."
-              ]
+              "type": "tip",
+              "titel": "Vaak bijvullen?",
+              "tekst": "Moet je vaak olie, koelvloeistof of remvloeistof bijvullen? Dan is er misschien een lek. Laat het nakijken."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Oververhitte motor",
-              "tekst": "Open de dop niet zolang alles heet is."
+              "type": "oefening",
+              "ids": [
+                "L4-061",
+                "L4-M50"
+              ]
             }
           ],
           "theorieblokken": [
-            "techniek-dashboard-symbolen"
+            "techniek-onderhoud"
+          ],
+          "bronnen": [
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/auto-onderdelen/remvloeistof",
+            "https://radar.avrotros.nl/artikel/auto-onderhoud-deze-7-dingen-kun-je-zelf-doen-61201"
           ]
         },
         {
           "id": "h12-3-3",
-          "titel": "Oranje: laten nakijken (deel 1)",
-          "intro": "Een oranje lampje betekent dat je niet onmiddellijk moet stoppen, maar het wel moet laten nakijken.",
+          "titel": "Dit moet altijd in je auto",
           "blokken": [
             {
               "type": "schema",
-              "afb": "tech-dashboard-oranje",
-              "bijschrift": "Een oranje lampje: motorstoring (motorblok).",
-              "punten": [
-                "Motorstoring: storing in de motor of de elektronica.",
-                "Knippert het lampje, dan stop je veilig."
+              "afb": "schema-techniek4-uitrusting",
+              "bijschrift": "Gevarendriehoek, blustoestel, verbanddoos en fluohesje horen altijd in je auto."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "In elke auto moeten een gevarendriehoek, een blustoestel en een verbanddoos zijn. Ook een fluohesje is verplicht.",
+                "Het blustoestel staat op een plek die je makkelijk bereikt. Het is verzegeld en de datum is niet voorbij.",
+                "Bewaar het fluohesje binnen handbereik. Zo trek je het aan voor je uitstapt.",
+                "De gevarendriehoek zet je bij pech minstens 30 m achter je auto. Op de autosnelweg is dat minstens 100 m."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Airbag: de airbag of gordelspanner werkt mogelijk niet.",
-                "Laat de airbag snel nakijken.",
-                "ABS: je remt nog, maar zonder antiblokkeersysteem.",
-                "Rij rustig en laat het nakijken."
-              ]
+              "type": "tip",
+              "titel": "Niet onderaan in de koffer",
+              "tekst": "Ligt je hesje onder de bagage, dan sta je al op de weg voor je het aanhebt."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Knipperen is ernstiger",
-              "tekst": "Een knipperend motorlampje is ernstiger dan een brandend lampje."
+              "type": "oefening",
+              "ids": [
+                "L4-063",
+                "L4-M52"
+              ]
             }
           ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-3-4",
-          "titel": "Oranje: laten nakijken (deel 2)",
-          "intro": "Nog vijf lampjes die je laat nakijken.",
-          "blokken": [
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Lampje",
-                "Wat betekent het?"
-              ],
-              "rijen": [
-                [
-                  "ESP of ESC",
-                  "Knipperend: het systeem grijpt in. Blijft het branden: storing."
-                ],
-                [
-                  "Dieselfilter",
-                  "Het roetfilter is verstopt of defect."
-                ],
-                [
-                  "Stuurbekrachtiging",
-                  "Het stuur wordt zwaarder."
-                ],
-                [
-                  "Verlichting",
-                  "Een lamp, ook een remlicht, is defect."
-                ],
-                [
-                  "Bandenspanning",
-                  "De spanning in een of meer banden is te laag."
-                ]
-              ]
-            },
-            {
-              "type": "punten",
-              "items": [
-                "Knippert het ESP-lampje? Rij dan rustiger, het wegdek is glad.",
-                "Bij duidelijk vermogensverlies van een dieselwagen rijd je niet verder.",
-                "Bij lage bandenspanning controleer je de banden en pomp je ze op."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Kleur kan verschillen",
-              "tekst": "Niet elk merk toont dezelfde kleur voor dezelfde functie, dus leer de betekenis en raadpleeg de handleiding."
-            }
+          "theorieblokken": [
+            "techniek-uitrusting"
           ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-3-5",
-          "titel": "Groen en blauw: alles in orde",
-          "intro": "Deze lampjes zijn geen waarschuwing.",
-          "blokken": [
-            {
-              "type": "schema",
-              "afb": "tech-dashboard-groen-blauw",
-              "bijschrift": "Groen: de richtingaanwijzer. Blauw: het grootlicht.",
-              "punten": [
-                "Groen: de richtingaanwijzer of alarmlichten staan aan.",
-                "Blauw: het grootlicht brandt, schakel het uit bij tegenliggers."
-              ]
-            },
-            {
-              "type": "punten",
-              "items": [
-                "Groen betekent dat een systeem aan staat en werkt.",
-                "Voorbeelden zijn richtingaanwijzer, stadslichten en cruisecontrol.",
-                "Blauw wil enkel zeggen dat je grootlicht brandt."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Blauw is geen waarschuwing",
-              "tekst": "Een blauw lampje wil gewoon zeggen dat je grootlicht brandt."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-3-6",
-          "titel": "Zelftest, knipperen en gloeibougie",
-          "intro": "Soms gaat een lampje even aan zonder dat er iets mis is.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Veel lampjes branden even bij het contact zetten als zelftest.",
-                "Daarna doven ze.",
-                "Blijft er één branden, dan is er iets aan de hand.",
-                "Een knipperend motorlampje is ernstiger dan een brandend lampje."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Lampje",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Gloeibougie (diesel) brandt",
-                  "Wacht tot het gedoofd is voor je start"
-                ],
-                [
-                  "Gloeibougie knippert of blijft branden tijdens het rijden",
-                  "Er is een storing: naar de garage"
-                ],
-                [
-                  "Motorlampje knippert",
-                  "Veilig stoppen"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Handleiding",
-              "tekst": "Symbolen kunnen per merk en model verschillen, dus de handleiding van de auto is de laatste referentie."
-            }
-          ],
-          "theorieblokken": []
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+            "https://www.vias.be/nl/newsroom/bijna-de-helft-van-de-mensen-die-stoppen-op-de-pechstrook-respecteren-de-veiligheidsvoorschriften-niet/"
+          ]
         }
       ]
     },
     {
       "nr": "12.4",
-      "titel": "Zuinig rijden en milieu",
+      "titel": "Dashboardlampjes",
+      "intro": "Een lampje op je dashboard vertelt je iets over je auto. De kleur zegt hoe dringend het is.",
       "paginas": [
         {
           "id": "h12-4-1",
-          "titel": "Zuinig rijden: de rijstijl",
-          "intro": "Met de juiste rijstijl bespaar je ongeveer 10 % brandstof.",
+          "titel": "De kleur van een lampje",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Anticipeer en kijk ver vooruit.",
-                "Rij gelijkmatig en hou een constante snelheid aan.",
-                "Schakel vroeg op, rond 2.000 à 2.500 toeren.",
-                "Laat de auto uitrollen in plaats van terug te schakelen.",
-                "Zet de motor uit bij langere stops."
+              "type": "schema",
+              "afb": "schema-techniek4-dashboard-kleuren",
+              "bijschrift": "Rood: stoppen. Oranje: laten nakijken. Groen: iets staat aan. Blauw: grootlicht aan."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Rood betekent gevaar. Stop zodra het veilig kan en zoek de oorzaak.",
+                "Oranje betekent dat iets niet goed werkt. Je mag rustig verder, maar laat het snel nakijken.",
+                "Groen betekent dat iets aan staat en werkt, zoals je richtingaanwijzers.",
+                "Blauw betekent dat je grootlicht aan staat. Zet het uit als er iemand aankomt."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Tip",
-                "Effect"
-              ],
-              "rijen": [
-                [
-                  "Anticiperen en gelijkmatig rijden",
-                  "Minder remmen en optrekken"
-                ],
-                [
-                  "Vroeg opschakelen",
-                  "Lager toerental, lager verbruik"
-                ],
-                [
-                  "Uitrollen i.p.v. terugschakelen",
-                  "Geen brandstof nodig tijdens het uitrollen"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Even aan bij het starten",
+              "tekst": "Bij het starten gaan veel lampjes even aan en weer uit: de auto test ze. Blijft er een branden, dan is er iets."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Zuinig is niet traag",
-              "tekst": "Hou je aan de snelheidsregels en rij gelijkmatig mee met de verkeersstroom."
+              "type": "oefening",
+              "ids": [
+                "L4-M53",
+                "L4-064"
+              ]
             }
           ],
           "theorieblokken": [
-            "techniek-zuinig-rijden"
+            "techniek-dashboard-kleuren"
+          ],
+          "bronnen": [
+            "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/wat-betekenen-de-lichtjes-op-uw-dashboard/",
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
           ]
         },
         {
           "id": "h12-4-2",
-          "titel": "Zuinig rijden: de auto",
-          "intro": "Ook je auto zelf bepaalt hoeveel je verbruikt.",
+          "titel": "Rode lampjes: veilig stoppen",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Controleer de bandenspanning maandelijks.",
-                "Zachte banden rollen zwaarder en verhogen het verbruik.",
-                "Haal onnodige lading uit de auto.",
-                "Haal een lege dakkoffer eraf.",
-                "Gebruik de airco bewust."
+              "type": "schema",
+              "afb": "schema-techniek4-dashboard-rood",
+              "bijschrift": "Oliedruk, remmen en een te warme motor: stop op een veilige plek."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het oliekannetje: de oliedruk is te laag. Stop, zet de motor uit en kijk het oliepeil na.",
+                "Het uitroepteken in een cirkel: er is iets met de remmen. Kijk eerst of je handrem nog op staat.",
+                "De thermometer: je motor is te warm. Stop en laat hem afkoelen.",
+                "Lost het probleem niet op? Rijd niet verder en bel pechhulp."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Tip",
-                "Effect"
-              ],
-              "rijen": [
-                [
-                  "Bandenspanning maandelijks controleren",
-                  "Minder rolweerstand"
-                ],
-                [
-                  "Dakkoffer en ballast weg",
-                  "Minder luchtweerstand en gewicht"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Doorrijden kost veel",
+              "tekst": "Rijd je door met een rood lampje, dan kan je motor kapot gaan of remt je auto niet goed meer."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Hulpmiddelen",
-              "tekst": "Een toerenteller, cruisecontrol of boordcomputer helpt je op koers te blijven."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h12-4-3",
-          "titel": "Uitstoot: Euronorm en CO2",
-          "intro": "Een brandstofmotor stoot gassen uit die slecht zijn voor je gezondheid of voor het klimaat.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "De Euronormen leggen grenzen vast voor schadelijke uitstoot.",
-                "Een hoger Euro-cijfer betekent een schonere auto.",
-                "CO2 ontstaat bij het verbranden van benzine en diesel.",
-                "Hoe minder je verbruikt, hoe minder CO2 je uitstoot.",
-                "Een roetfilter houdt fijn stof vast bij dieselwagens."
+              "type": "oefening",
+              "ids": [
+                "L4-065"
               ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Begrip",
-                "Betekenis"
-              ],
-              "rijen": [
-                [
-                  "Euronorm",
-                  "Europese grenswaarden voor onder meer stikstofoxiden en fijn stof"
-                ],
-                [
-                  "Waar staat de Euronorm?",
-                  "Op het inschrijvingsbewijs en op de Car-Pass"
-                ],
-                [
-                  "CO2",
-                  "Een broeikasgas, het neemt af met lager verbruik"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Waar vind je de Euronorm?",
-              "tekst": "Op het inschrijvingsbewijs en op de Car-Pass van de wagen."
             }
           ],
           "theorieblokken": [
-            "techniek-milieu-euronorm"
+            "techniek-dashboard-symbolen"
+          ],
+          "bronnen": [
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes",
+            "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/wat-betekenen-de-lichtjes-op-uw-dashboard/"
           ]
         },
         {
-          "id": "h12-4-4",
-          "titel": "Hybride en elektrische auto's",
-          "intro": "Een elektromotor kan het verbruik en de uitstoot verlagen.",
+          "id": "h12-4-3",
+          "titel": "Oranje lampjes: laten nakijken",
           "blokken": [
             {
-              "type": "tabel",
-              "kolommen": [
-                "Type",
-                "Kenmerk"
-              ],
-              "rijen": [
-                [
-                  "Micro-hybride",
-                  "Enkel een start-stopsysteem"
-                ],
-                [
-                  "Mild hybrid",
-                  "Een kleine elektromotor ondersteunt de brandstofmotor"
-                ],
-                [
-                  "Full hybrid",
-                  "De batterij laadt tijdens het rijden en het remmen"
-                ],
-                [
-                  "Plug-inhybride",
-                  "Opladen met een kabel, tot ongeveer 50 km elektrisch"
-                ],
-                [
-                  "Elektrisch",
-                  "Geen uitlaatgassen"
-                ]
+              "type": "schema",
+              "afb": "schema-techniek4-dashboard-oranje",
+              "bijschrift": "Motorstoring, ABS en airbag: je mag rustig verder, maar laat het snel nakijken."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het motorblok: er is een storing aan de motor. Brandt het lampje, rijd dan rustig naar de garage. Knippert het, stop dan veilig.",
+                "ABS: het antiblokkeersysteem werkt niet. Je remt nog gewoon, maar zonder ABS.",
+                "Airbag: de airbag werkt misschien niet bij een ongeval. Laat het snel nakijken.",
+                "Niet elk merk gebruikt dezelfde kleur en hetzelfde teken. Kijk bij twijfel in de handleiding."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Bij het afremmen werkt de elektromotor als generator.",
-                "De energie wordt in de batterij opgeslagen.",
-                "Een plug-in heeft enkel zin als je hem regelmatig oplaadt."
-              ]
+              "type": "tip",
+              "titel": "Knipperen is ernstiger",
+              "tekst": "Een knipperend motorlampje is ernstiger dan een lampje dat gewoon brandt."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Regeneratief remmen",
-              "tekst": "Bij afremmen wint de auto energie terug en slaat die op in de batterij."
+              "type": "oefening",
+              "ids": [
+                "L4-066"
+              ]
             }
           ],
-          "theorieblokken": []
-        },
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes",
+            "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/wat-betekenen-de-lichtjes-op-uw-dashboard/",
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/auto-onderdelen/abs"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.5",
+      "titel": "Remmen en stopafstand",
+      "intro": "Je auto staat niet meteen stil als je gevaar ziet. Hoe sneller je rijdt, hoe langer het duurt.",
+      "paginas": [
         {
-          "id": "h12-4-5",
-          "titel": "Wat is een lage-emissiezone?",
-          "intro": "In een lage-emissiezone mogen enkel voertuigen met een voldoende lage uitstoot vrij rijden.",
+          "id": "h12-5-1",
+          "titel": "Stopafstand: reactie en remmen",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "In Vlaanderen hebben Antwerpen en Gent een LEZ.",
-                "Ook Brussel is bijna volledig een LEZ.",
-                "Wallonië heeft geen regionale LEZ meer.",
-                "Een LEZ geldt 24 uur op 24, 7 dagen op 7."
+              "type": "schema",
+              "afb": "schema-techniek4-stopafstand",
+              "bijschrift": "Twee keer zo snel: de reactieafstand wordt twee keer zo lang, de remafstand ongeveer vier keer."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je ziet gevaar. Voor je remt, rijd je nog even door: dat is de reactieafstand.",
+                "Daarna rem je. De afstand tot je stilstaat is de remafstand.",
+                "Samen zijn ze de stopafstand.",
+                "Rijd je twee keer zo snel, dan is je reactieafstand twee keer zo lang. Je remafstand wordt ongeveer vier keer zo lang.",
+                "Op een nat of glad wegdek, met versleten banden of met zware lading wordt je remafstand nog langer."
               ]
             },
             {
-              "type": "kaarten",
+              "type": "tip",
+              "titel": "Snelheid telt dubbel",
+              "tekst": "Een beetje sneller rijden maakt je remafstand veel langer. Pas je snelheid aan en houd genoeg afstand."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-TK05"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vias.be/publications/Gedragsmeting%20volgafstanden%20op%20autosnelwegen/Gedragsmeting_volgafstanden_op_autosnelwegen.pdf"
+          ]
+        },
+        {
+          "id": "h12-5-2",
+          "titel": "Noodstop met ABS",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-techniek4-abs",
+              "bijschrift": "Duw hard op de rem en blijf duwen. Met ABS kan je nog sturen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De meeste auto's hebben ABS. Dat zorgt ervoor dat je wielen niet blokkeren als je hard remt.",
+                "Bij een noodstop duw je hard op het rempedaal en je blijft duwen. Het pedaal trilt dan: dat is normaal.",
+                "Omdat de wielen blijven draaien, kan je nog sturen en om het gevaar heen rijden.",
+                "Brandt het ABS-lampje? Je remt nog gewoon, maar zonder ABS. Laat het nakijken."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Laat niet los",
+              "tekst": "Schrik niet van het trillen en laat het rempedaal niet los."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-TK06"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.anwb.nl/auto/onderhoud-en-reparatie/auto-onderdelen/abs"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.6",
+      "titel": "Een aanhangwagen trekken",
+      "intro": "Met rijbewijs B mag je een aanhangwagen trekken, maar niet elke.",
+      "paginas": [
+        {
+          "id": "h12-6-1",
+          "titel": "Aanhangwagen met rijbewijs B",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-techniek4-aanhangwagen",
+              "bijschrift": "Het gaat om de maximaal toegelaten massa van de aanhangwagen en van auto en aanhangwagen samen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Met rijbewijs B mag je een aanhangwagen tot 750 kg trekken. Je kijkt naar de maximaal toegelaten massa, niet naar wat er nu in ligt.",
+                "Een zwaardere aanhangwagen mag ook, als auto en aanhangwagen samen hoogstens 3500 kg zijn. Is het samen meer dan 3500 kg, dan heb je code 96 nodig (een extra opleiding, tot 4250 kg samen) of rijbewijs BE.",
+                "Een aanhangwagen tot 750 kg krijgt een kopie van de nummerplaat van je auto. Een zwaardere heeft een eigen nummerplaat en een eigen verzekering."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Langer en zwaarder",
+              "tekst": "Met een aanhangwagen rem je minder snel en heb je meer plaats nodig in de bocht. Rijd rustig en houd meer afstand."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-TK07"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-categorie-b",
+            "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-aanhangwagen-categorie-be",
+            "https://mobilit.belgium.be/nl/weg/inschrijven/inschrijven/een-aanhangwagen-caravan-inschrijven",
+            "https://web.archive.org/web/20211118184145/https://www.politie.be/5415/vragen/verkeer/welke-boorddocumenten-moet-ik-kunnen-voorleggen-bij-een-controle"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.7",
+      "titel": "Zuinig rijden en lage-emissiezones",
+      "intro": "Zuinig rijden is goed voor je portemonnee en voor de lucht. In een lage-emissiezone mogen alleen auto's die schoon genoeg zijn.",
+      "paginas": [
+        {
+          "id": "h12-7-1",
+          "titel": "Zuinig rijden: je rijstijl",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-techniek4-toerental",
+              "bijschrift": "Schakel vroeg naar een hogere versnelling: met benzine voor 2500 toeren, met diesel voor 2000."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Kijk ver vooruit. Zo zie je op tijd dat je moet vertragen en hoef je minder te remmen en op te trekken.",
+                "Rijd rustig en aan een gelijke snelheid.",
+                "Schakel vroeg naar een hogere versnelling, rond 2000 à 2500 toeren.",
+                "Moet je vertragen? Laat het gaspedaal op tijd los en laat de auto uitrollen in zijn versnelling.",
+                "Zo verbruik je al snel ongeveer 10 % minder."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Zuinig is ook veilig",
+              "tekst": "Wie ver vooruitkijkt en rustig rijdt, schrikt minder en remt minder bruusk."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-067"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "techniek-zuinig-rijden"
+          ],
+          "bronnen": [
+            "https://www.touring.be/nl/node/5986",
+            "https://www.belfius.be/retail/nl/sleutelmomenten/mobiliteit/dagelijks-gebruik/vragen-antwoorden/energiezuiniger-rijden/index.aspx"
+          ]
+        },
+        {
+          "id": "h12-7-2",
+          "titel": "Zuinig rijden: je auto",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-techniek4-zuinig-auto",
+              "bijschrift": "Banden op spanning, geen onnodig gewicht, geen lege dakkoffer en de motor uit als je lang wacht."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Controleer je bandenspanning elke maand. Te zachte banden rollen zwaarder.",
+                "Haal wat je niet nodig hebt uit de koffer. Elke 100 kg extra kost ongeveer 5 % meer brandstof.",
+                "Gebruik je je dakkoffer niet? Haal hem eraf. Hij kan je verbruik met 10 à 15 % verhogen.",
+                "Moet je langer dan 30 seconden wachten, zet dan de motor uit. Gebruik de airco alleen als het nodig is."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Minder verbruik, minder CO2",
+              "tekst": "Hoe minder brandstof je verbruikt, hoe minder CO2 je auto uitstoot."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-TK08"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.touring.be/nl/node/5986",
+            "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/onderhoud-banden"
+          ]
+        },
+        {
+          "id": "h12-7-3",
+          "titel": "Wat is een lage-emissiezone?",
+          "blokken": [
+            {
+              "type": "grid",
+              "kolommen": 2,
               "items": [
                 {
                   "afb": "F117",
                   "naam": "Begin van een lage-emissiezone",
-                  "uitleg": "Hier begint de zone met speciale regels."
+                  "uitleg": "Vanaf hier mag je alleen binnen als je auto toegelaten is."
                 },
                 {
                   "afb": "F118",
                   "naam": "Einde van een lage-emissiezone",
-                  "uitleg": "Hier eindigt de zone."
+                  "uitleg": "Hier stopt de lage-emissiezone."
                 }
               ]
             },
             {
-              "type": "kader",
-              "soort": "gewest",
-              "titel": "LEZ per gewest",
-              "tekst": "De regels verschillen per gewest.",
-              "gewest": {
-                "vlaanderen": "LEZ in Antwerpen en Gent.",
-                "wallonie": "Geen regionale LEZ meer.",
-                "brussel": "Bijna heel Brussel is een LEZ, met strengere voorwaarden."
-              }
+              "type": "tekst",
+              "alineas": [
+                "In een lage-emissiezone mogen alleen voertuigen rijden die weinig vervuilen.",
+                "In Vlaanderen hebben Antwerpen en Gent een lage-emissiezone. Ook bijna heel Brussel is er een, met eigen regels.",
+                "De zone geldt 24 uur op 24 en 7 dagen op 7. Je herkent ze aan de borden bij het begin en het einde.",
+                "Rijd je binnen met een auto die niet mag, dan krijg je een boete."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Kijk het na voor je vertrekt",
+              "tekst": "Ga je naar Antwerpen, Gent of Brussel? Kijk eerst of je auto er binnen mag."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-069"
+              ]
             }
           ],
           "theorieblokken": [
             "techniek-lez"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/lez",
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+            "https://lez.brussels"
           ]
         },
         {
-          "id": "h12-4-6",
-          "titel": "Wie mag een lage-emissiezone in?",
-          "intro": "Of je binnen mag, hangt af van je voertuig.",
+          "id": "h12-7-4",
+          "titel": "Wie mag de lage-emissiezone in?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Het hangt af van voertuigcategorie, brandstof en Euronorm.",
-                "Soms telt de datum van eerste inschrijving.",
-                "De regels gelden voor auto's op diesel, benzine, gas of hybride.",
-                "Elektrische en waterstofvoertuigen mogen altijd binnen.",
-                "Bromfietsen, motorfietsen en hulpdiensten mogen ook altijd binnen."
+              "type": "schema",
+              "afb": "schema-techniek4-lez",
+              "bijschrift": "In Antwerpen en Gent mogen diesels vanaf Euro 5 en benzinewagens vanaf Euro 2 vrij binnen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Of je binnen mag, hangt af van je brandstof en je Euronorm. Hoe hoger het Euro-cijfer, hoe schoner je auto.",
+                "Nu mogen in Antwerpen en Gent een diesel vanaf Euro 5 en een benzinewagen vanaf Euro 2 vrij binnen. De strengere regels die voor 2026 gepland waren, zijn geschrapt.",
+                "Elektrische auto's en auto's op waterstof mogen altijd binnen.",
+                "Heb je een buitenlandse nummerplaat, dan registreer je je auto eerst. Voor oudere auto's kan je soms een betalende toelating of dagpas kopen."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Voertuig",
-                "Toegang"
-              ],
-              "rijen": [
-                [
-                  "Elektrisch of waterstof",
-                  "Altijd welkom"
-                ],
-                [
-                  "Bromfiets of motorfiets",
-                  "Altijd welkom"
-                ],
-                [
-                  "Diesel, benzine, gas of hybride",
-                  "Hangt af van de Euronorm"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Twijfel je?",
+              "tekst": "Op de website van de stad vul je de gegevens van je inschrijvingsbewijs in. Dan zie je of je auto binnen mag."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Normen kunnen veranderen",
-              "tekst": "De toegangsvoorwaarden worden regelmatig aangepast, dus controleer ze voor je vertrekt op de website van de stad of het gewest."
+              "type": "oefening",
+              "ids": [
+                "L4-M56"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [
+            "techniek-milieu-euronorm"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/lez",
+            "https://stad.gent/nl/mobiliteit-openbare-werken/lage-emissiezone/toelatingsvoorwaarden-voor-de-lage-emissiezone",
+            "https://www.ayvens.com/nl-be/over-ayvens/blog/mobiliteit/waar-in-belgie-geldt-een-lage-emissiezone/"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.8",
+      "titel": "Hybride en elektrische auto's",
+      "intro": "Steeds meer auto's rijden deels of helemaal elektrisch. Ze rijden anders dan een auto met alleen een brandstofmotor.",
+      "paginas": [
+        {
+          "id": "h12-8-1",
+          "titel": "Soorten hybride auto's",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-techniek4-hybride",
+              "bijschrift": "Van een beetje naar helemaal elektrisch: micro-hybride, mild hybrid, full hybrid, plug-inhybride en elektrisch."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een micro-hybride heeft alleen een start-stopsysteem. De motor gaat uit als je stilstaat.",
+                "Bij een mild hybrid helpt een kleine elektromotor de brandstofmotor.",
+                "Een full hybrid kan korte stukken elektrisch rijden. De batterij laadt op tijdens het rijden en het remmen.",
+                "Een plug-inhybride laad je op met een kabel. Hij kan enkele tientallen kilometers elektrisch rijden, vaak 50 km of meer.",
+                "Een elektrische auto heeft alleen een batterij en een elektromotor, en geen uitlaat."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Plug-in: opladen!",
+              "tekst": "Een plug-inhybride is alleen zuinig als je hem vaak oplaadt. Anders rijd je vooral op brandstof."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-070"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "techniek-hybride-elektrisch"
+          ],
+          "bronnen": [
+            "https://www.test-aankoop.be/mobiliteit/auto-s/dossier/hybride-auto-plug-in-full-hybride"
+          ]
         },
         {
-          "id": "h12-4-7",
-          "titel": "Buitenlandse voertuigen, dagpas en risico",
-          "intro": "Ook met een buitenlandse nummerplaat gelden de regels.",
+          "id": "h12-8-2",
+          "titel": "Rijden met een elektrische auto",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Voertuigen met een buitenlandse nummerplaat moeten zich registreren.",
-                "Die registratie geldt voor Gent en Antwerpen samen, niet voor Brussel.",
-                "Mag je voertuig er niet in, dan koop je soms een dagpas.",
-                "Rijd je zonder toelating binnen, dan riskeer je een boete."
+              "type": "schema",
+              "afb": "schema-techniek4-elektrisch",
+              "bijschrift": "Remmen laadt de batterij op, je auto is stil en hij mag altijd in een lage-emissiezone."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Als je vertraagt, werkt de elektromotor als een dynamo. Hij laadt de batterij op. Dat heet regeneratief remmen.",
+                "Een elektrische auto is erg stil. Nieuwe elektrische en hybride auto's maken daarom tot 20 km/u een waarschuwingsgeluid.",
+                "Een elektrische auto heeft geen uitlaat. Hij mag altijd in een lage-emissiezone."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
-                [
-                  "Buitenlandse nummerplaat",
-                  "Registreren"
-                ],
-                [
-                  "Registratie",
-                  "Geldt voor Gent en Antwerpen samen, niet voor Brussel"
-                ],
-                [
-                  "Dagpas",
-                  "Geldt enkel in de stad waar je ze kocht"
-                ],
-                [
-                  "Dagpas in Brussel",
-                  "35 euro"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Let op voetgangers",
+              "tekst": "Voetgangers en fietsers horen je soms niet aankomen. Houd er rekening mee, zeker op parkings en in woonstraten."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je koopt een dagpas in Gent. Die pas geldt dan niet in Antwerpen."
+              "type": "oefening",
+              "ids": [
+                "L4-M58"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.test-aankoop.be/mobiliteit/auto-s/dossier/hybride-auto-plug-in-full-hybride",
+            "https://eur-lex.europa.eu/eli/reg/2014/540/oj",
+            "https://www.vlaanderen.be/lez"
+          ]
         }
       ]
     }
   ],
   "samenvatting": [
-    "Het wettelijk minimum profiel is 1,6 mm, maar vervang liever vroeger.",
-    "Controleer de bandenspanning maandelijks en bij koude banden.",
-    "Eerste keuring na 4 jaar, daarna in Vlaanderen om de 2 jaar.",
-    "Verplicht aan boord: gevarendriehoek, brandblusser, fluohesje en verbanddoos.",
-    "De gevarendriehoek staat op 30 m, op de autosnelweg op 100 m.",
-    "Rood: veilig stoppen. Oranje: laten nakijken. Groen: werkt. Blauw: grootlicht.",
-    "Zuinig rijden: anticiperen, gelijkmatig rijden, vroeg opschakelen en banden op spanning.",
-    "Een LEZ geldt 24 uur op 24; elektrische auto's mogen altijd binnen."
+    "In je auto: rijbewijs, inschrijvingsbewijs, verzekeringsbewijs, keuringsbewijs en gelijkvormigheidsattest.",
+    "Vlaanderen: eerste keuring op 4 jaar, daarna om de 2 jaar.",
+    "Je banden hebben minstens 1,6 mm profiel; winterbanden zijn niet verplicht.",
+    "Controleer elke maand je bandenspanning, met koude banden.",
+    "Rood lampje: veilig stoppen. Oranje: laten nakijken. Groen: aan. Blauw: grootlicht.",
+    "Twee keer zo snel: ongeveer vier keer zo lange remafstand.",
+    "Met rijbewijs B: aanhangwagen tot 750 kg, of samen hoogstens 3500 kg.",
+    "Antwerpen en Gent hebben een lage-emissiezone; elektrische auto's mogen er altijd in."
   ]
 }

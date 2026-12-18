@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Mistlichten</title>
+<desc id="d">Twee kaarten. Links het symbool van het voormistlicht, groen: het mag bij mist, sneeuwval of felle regen, in plaats van of samen met het dimlicht of grootlicht. Rechts het symbool van het achtermistlicht, oranje: het moet aan bij mist of sneeuw met een zicht van minder dan 100 meter en bij felle regen, als je auto er een heeft. In alle andere gevallen moet het uit, want het verblindt wie achter je rijdt.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="372" height="526" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<g transform="translate(202 150) scale(2)"><path d="M6 -20 Q32 -20 32 0 Q32 20 6 20 Z" fill="none" stroke="#1f9d55" stroke-width="4.5" stroke-linejoin="round"/><line x1="6" y1="-20" x2="6" y2="20" stroke="#1f9d55" stroke-width="4.5"/><line x1="-2" y1="-14" x2="-28" y2="-8" stroke="#1f9d55" stroke-width="4" stroke-linecap="round"/><line x1="-2" y1="-5" x2="-28" y2="1" stroke="#1f9d55" stroke-width="4" stroke-linecap="round"/><line x1="-2" y1="4" x2="-28" y2="10" stroke="#1f9d55" stroke-width="4" stroke-linecap="round"/><line x1="-2" y1="13" x2="-28" y2="19" stroke="#1f9d55" stroke-width="4" stroke-linecap="round"/><path d="M-15 -24 Q-9 -16 -15 -8 Q-21 0 -15 8 Q-9 16 -15 24" fill="none" stroke="#1f9d55" stroke-width="3.5"/></g>
+<text x="202" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="202" dy="0">Voormistlicht</tspan></text>
+<rect x="112" y="270" width="180" height="44" rx="22" fill="#1f9d55"/>
+<text x="202" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="202" dy="0">mag</tspan></text>
+<text x="202" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="202" dy="0">bij mist, sneeuwval</tspan><tspan x="202" dy="21.24">of felle regen</tspan></text>
+<rect x="412" y="62" width="372" height="526" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="3"/>
+<g transform="translate(598 150) scale(2)"><g transform="scale(-1 1)"><path d="M6 -20 Q32 -20 32 0 Q32 20 6 20 Z" fill="none" stroke="#f2a20c" stroke-width="4.5" stroke-linejoin="round"/><line x1="6" y1="-20" x2="6" y2="20" stroke="#f2a20c" stroke-width="4.5"/></g><line x1="2" y1="-14" x2="28" y2="-14" stroke="#f2a20c" stroke-width="4" stroke-linecap="round"/><line x1="2" y1="-5" x2="28" y2="-5" stroke="#f2a20c" stroke-width="4" stroke-linecap="round"/><line x1="2" y1="4" x2="28" y2="4" stroke="#f2a20c" stroke-width="4" stroke-linecap="round"/><line x1="2" y1="13" x2="28" y2="13" stroke="#f2a20c" stroke-width="4" stroke-linecap="round"/><path d="M15 -24 Q9 -16 15 -8 Q21 0 15 8 Q9 16 15 24" fill="none" stroke="#f2a20c" stroke-width="3.5"/></g>
+<text x="598" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="598" dy="0">Achtermistlicht</tspan></text>
+<rect x="508" y="270" width="180" height="44" rx="22" fill="#f08a1c"/>
+<text x="598" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="598" dy="0">moet</tspan></text>
+<text x="598" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="598" dy="0">bij zicht minder dan 100 m</tspan><tspan x="598" dy="21.24">door mist of sneeuw,</tspan><tspan x="598" dy="21.24">en bij felle regen</tspan></text>
+<rect x="436" y="470" width="324" height="94" rx="12" fill="#fde3e3" stroke="#d63a3a" stroke-width="2"/>
+<text x="598" y="508" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="598" dy="0">Anders: uit!</tspan><tspan x="598" dy="21.24">Het verblindt achterliggers.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Mistlichten</tspan></text>
+</svg>

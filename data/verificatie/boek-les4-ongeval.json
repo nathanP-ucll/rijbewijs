@@ -1,0 +1,211 @@
+{
+ "h10-1-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Tot slot blijf je ter plaatse tot de hulpdiensten en de politie er zijn.",
+    "opmerking": "Te absoluut zonder context: bij een ongeval met alleen stoffelijke schade hoeft de politie niet te komen als de partijen samen de feiten vaststellen (art. 52.2 KB 1/12/1975; zie ook h10-5-2). Het stappenplan gaat over een ongeval met slachtoffers; zeg dat.",
+    "voorstel": "Tot slot blijf je ter plaatse. Zijn er gewonden, dan wacht je tot de hulpdiensten en de politie er zijn.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h10-1-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-1-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-1-4": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-gevarendriehoek-afstand, linkerweg (\"Gewone weg\"): de witte pijl \"verkeer komt van onder\" staat op x=200, links van de middenlijn (x=210).",
+    "opmerking": "De gewone weg is getekend als tweerichtingsweg met een onderbroken middenlijn. Een pijl naar boven in de linkerrijstrook toont links rijden. De pech-auto, de driehoek en de maatlijn staan wel correct rechts. Verder overlappen de witte titels (\"Gewone weg: minstens 30 m\", \"Autosnelweg: minstens 100 m\", y 62-93) de voorkant van de rode auto's (y 80-140).",
+    "voorstel": "In de SVG de eerste pijl verplaatsen naar de rechterrijstrook: <line x1=\"265\" y1=\"590\" x2=\"265\" y2=\"560\" .../>. De twee titelkaders iets hoger zetten of de auto's lager (bv. translate(285 150) en translate(280 150), en de maatlijnen en driehoeken mee verschuiven).",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h10-1-5": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een fluohesje en het aanrijdingsformulier zijn slim om mee te hebben. Ze staan niet in die lijst van de wegcode.",
+    "opmerking": "Klopt (art. 81.2 KB 1/12/1975 noemt alleen driehoek, blustoestel(len) en verbandkist). Maar een leerling leest niet duidelijk dat een hesje in België niet verplicht in de auto moet liggen, terwijl je het in bepaalde gevallen wel moet dragen (art. 51.4). Dat is een klassieke examenvraag.",
+    "voorstel": "Een fluohesje en het aanrijdingsformulier moeten niet in de auto liggen. Neem ze toch mee: op de autosnelweg en de autoweg moet je bij pech soms een fluohesje dragen.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h10-2-1": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Langs de autosnelweg kan je ook een praatpaal gebruiken. (tekst) / schema-ongeval4-nummers: oranje kader \"Langs de autosnelweg kan je ook de praatpaal gebruiken.\"",
+    "opmerking": "Achterhaald. Vlaanderen.be: alle praatpalen langs de Vlaamse snelwegen zijn verwijderd (sinds 2016-2017; Wallonië sinds 2021). Bij pech of een ongeval roep je zelf hulp in met je gsm. In tunnels zijn ze vervangen door een intercom met een noodknop die je verbindt met het Vlaams Verkeerscentrum. Ook oefening L4-M26 gebruikt de praatpaal.",
+    "voorstel": "Tekst: \"Langs de autosnelweg staan geen praatpalen meer. Neem dus altijd een opgeladen gsm mee. In een tunnel kan je met een noodknop (intercom) het Vlaams Verkeerscentrum bereiken.\" Schema: oranje kader vervangen door \"Geen praatpalen meer: neem een opgeladen gsm mee.\" (icoon gsm i.p.v. praatpaal).",
+    "bronnen": [
+     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/wegen/beheer-van-de-wegbermen-in-vlaanderen"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Met de app 112 BE kan je de hulpdiensten bellen of een bericht sturen. Dat is handig als je doof bent. (schema: \"Bellen of een bericht sturen, ook als je doof bent.\")",
+    "opmerking": "112.be: na registratie bel je via de app ambulance, brandweer of politie, en je locatie wordt meegestuurd. De chat start automatisch voor wie als doof, slechthorend of met een spraakstoornis geregistreerd is; voor anderen kan de operator chat alleen uitzonderlijk activeren. \"een bericht sturen\" klinkt alsof iedereen gewoon kan sms'en/chatten. De app werkt alleen in België.",
+    "voorstel": "Met de app 112 BE bel je de hulpdiensten en stuurt de app meteen je locatie door. Ben je doof, slechthorend of heb je een spraakstoornis? Dan kan je via de app chatten.",
+    "bronnen": [
+     "https://112.be/en/mobile-application",
+     "https://112.be/en/SMS"
+    ]
+   }
+  ]
+ },
+ "h10-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-5": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-6": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-3-7": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Koel de brandwonde 20 minuten met stromend water. Begin daar zo snel mogelijk mee. Is de brandwonde ernstig? Alarmeer dan 112.",
+    "opmerking": "Volgt de affiche van het Rode Kruis (2026) letterlijk. Toch kan een leerling denken dat hij pas na 20 minuten koelen 112 mag bellen. Een korte verduidelijking voorkomt dat; ook nuttig voor oefening L4-OG06.",
+    "voorstel": "Is de brandwonde ernstig? Alarmeer dan 112. Laat liefst iemand anders bellen, dan kan jij blijven koelen.",
+    "bronnen": [
+     "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+    ]
+   }
+  ]
+ },
+ "h10-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-4-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Soms is er niemand van de politie te bereiken. Dan doe je zelf aangifte: in het dichtstbijzijnde politiekantoor of in dat van je woonplaats. Is er alleen schade, dan doe je dat zodra het kan. Is er iemand gewond, dan uiterlijk binnen 24 uur. (schema-ongeval-aangifte: \"Niemand van de politie te bereiken? Dan doe je aangifte.\" / \"Enkel stoffelijke schade: Aangifte zodra mogelijk.\")",
+    "opmerking": "Art. 52.2, 2° KB 1/12/1975: bij alleen stoffelijke schade stel je eerst samen de feiten vast; alleen als jullie het niet eens zijn en de politie niet binnen redelijke tijd te bereiken is, MOGEN de betrokkenen zodra mogelijk aangifte doen. Alleen bij gewonden (art. 52.3, 3°) MOET je aangifte doen, uiterlijk binnen 24 uur. De tekst en het schema maken van de aangifte bij schade een plicht.",
+    "voorstel": "Tekst: \"Soms is er niemand van de politie te bereiken. Is er iemand gewond, dan moet je zelf aangifte doen, uiterlijk binnen 24 uur: in het dichtstbijzijnde politiekantoor of in dat van je woonplaats. Is er alleen schade en raken jullie het niet eens? Dan mag je daar zodra het kan aangifte doen.\" Schema: kader 1 \"Niemand van de politie te bereiken? Met gewonden moet je aangifte doen.\"; blauw kader \"Enkel stoffelijke schade: aangifte mag, zodra mogelijk.\"; rood kader \"Met gewonden: aangifte verplicht, binnen 24 uur.\" Bijschrift: \"Geen politie te bereiken? Met gewonden doe je zelf aangifte binnen 24 uur.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h10-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-5-2": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Een speciaal fonds kan de schade dan betalen.",
+    "opmerking": "Juist, maar de naam ontbreekt. Het gaat om het Gemeenschappelijk Motorwaarborgfonds; bij een onbekende (gevluchte) dader vergoedt het vooral lichamelijke schade, stoffelijke schade maar beperkt. \"kan\" is dus terecht.",
+    "voorstel": "Het Gemeenschappelijk Motorwaarborgfonds kan de schade dan (gedeeltelijk) betalen.",
+    "bronnen": []
+   }
+  ]
+ },
+ "h10-5-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-5-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h10-6-1": {
+  "status": "fout",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Op de autosnelweg en de autoweg zet je hem op 100 m. (schema-ongeval4-nieuwe-code: \"Op 100 m op de autosnelweg en de autoweg.\")",
+    "opmerking": "Art. 52, § 3 Code van de openbare weg (KB 3 juni 2024): de driehoek komt op ongeveer 100 m \"op de openbare wegen verdeeld in vier of meer rijstroken waarvan er ten minste twee bestemd zijn voor iedere rijrichting, voor zover de rijrichtingen anders dan door wegmarkeringen gescheiden zijn\", en op ongeveer 30 m op de andere wegen. Een autoweg met 1 rijstrook per richting valt dus onder 30 m; een gewone 2x2-weg met middenberm onder 100 m. Ook: \"minstens\" wordt \"ongeveer\".",
+    "voorstel": "Tekst: \"Op een weg met minstens twee rijstroken per richting en een middenberm, zoals de autosnelweg, zet je hem op ongeveer 100 m. Op andere wegen op ongeveer 30 m.\" Schema: \"Op ongeveer 100 m op wegen met 2 rijstroken per richting en een middenberm.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Bij pech of een ongeval worden je alarmlichten verplicht, als dat kan. (schema: \"Alarmlichten verplicht. Bij pech of een ongeval, als dat kan.\")",
+    "opmerking": "Art. 52, § 2 COW: de plicht geldt wanneer het voertuig niet kan worden verplaatst of alleen kan staan op een plaats waar stilstaan en parkeren verboden zijn. Kan je de auto gewoon parkeren (art. 52, § 1), dan geldt die plicht niet.",
+    "voorstel": "Kan je auto niet weg, of staat hij waar stilstaan en parkeren verboden zijn? Dan worden je alarmlichten verplicht, als dat kan.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Het fluohesje wordt bij pech ook verplicht in tunnels. (schema: \"Bij pech ook verplicht in tunnels.\")",
+    "opmerking": "Art. 52, § 4 COW: verplicht op autosnelwegen, autowegen en in tunnels, voor de bestuurder van een defect voertuig, van een voertuig betrokken in een ongeval of bij ladingverlies, als hij staat waar hij niet mag stilstaan of parkeren, zodra hij uitstapt. Niet alleen bij pech.",
+    "voorstel": "Het fluohesje wordt ook verplicht in tunnels, bij pech en na een ongeval.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry"
+    ]
+   }
+  ]
+ },
+ "_samenvatting": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Op autosnelweg en autoweg draag je een fluohesje zodra je uitstapt.",
+    "opmerking": "Art. 51.4: alleen als je met pech (of na een ongeval) stilstaat op een plek waar je niet mag stoppen of parkeren. Zonder die voorwaarde is het te absoluut (bv. op een parking langs de autosnelweg).",
+    "voorstel": "Sta je met pech stil op de autosnelweg of autoweg, waar stoppen verboden is? Dan draag je een fluohesje zodra je uitstapt.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ],
+  "overzicht": "22 pagina's gecontroleerd tegen KB 1/12/1975 (art. 32bis, 51, 52, 81), de wegverkeerswet (art. 33, 38, versie met strafniveaus van het nieuwe Strafwetboek), de Code van de openbare weg (KB 3/6/2024, art. 47 en 52), de affiches van het Rode Kruis-Vlaanderen (mei 2026), 112.be, vlaanderen.be, Assuralia en Test-Aankoop. 22 schema's gerenderd en bekeken. Fout: h10-2-1 (praatpalen bestaan niet meer), h10-6-1 (100 m op \"autoweg\" klopt niet in de nieuwe code). Twijfel: h10-1-4 (pijl links in schema), h10-4-2 (aangifte bij alleen schade is een mogelijkheid, geen plicht). De eerste-hulpstappen (vier stappen, bewustzijn, 112, luchtweg, ademhaling, zijligging, 30:2, AED, bloeding, bloedneus, brandwonden) kloppen met de affiches van 2026. Vluchtmisdrijf, ID boven 15 jaar, 24 uur, uitrusting art. 81.2, verhaal tot 31.000 euro en de datum 1 januari 2028 kloppen."
+ }
+}

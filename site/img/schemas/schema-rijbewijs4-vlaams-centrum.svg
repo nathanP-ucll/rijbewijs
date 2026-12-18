@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550" role="img" aria-labelledby="t d">
+<title id="t">Vanaf 1 januari 2027: theorie en praktijk in Vlaanderen</title>
+<desc id="d">Drie rijen. Theorie-examen in een Vlaams examencentrum, dan praktijkexamen in Vlaanderen: mag (groen vinkje). Theorie-examen in Brussel, dan praktijkexamen in Vlaanderen: mag niet meer (rood kruis). Theorie-examen in Wallonië, dan praktijkexamen in Vlaanderen: mag niet meer (rood kruis). Onderaan: er is geen overgangsregeling.</desc>
+<defs><marker id="ah1f9d55" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#1f9d55"/></marker><marker id="ahd63a3a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#d63a3a"/></marker></defs>
+<rect width="800" height="550" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="550" fill="#e9edf3" />
+<text x="400" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Praktijkexamen in Vlaanderen? Dan ook je theorie-examen in Vlaanderen.</tspan></text>
+<rect x="40" y="120" width="300" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(95 165)"><rect x="-30" y="-24" width="60" height="40" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="4"/><rect x="-5" y="16" width="10" height="8" fill="#1c2230"/><rect x="-16" y="23" width="32" height="5" rx="2" fill="#1c2230"/><text x="0" y="5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle" fill="#1c2230">?</text></g>
+<text x="140" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="140" dy="0">Theorie-examen</tspan></text>
+<text x="140" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1f9d55" text-anchor="start" ><tspan x="140" dy="0">in Vlaanderen</tspan></text>
+<line x1="352" y1="165" x2="440" y2="165" stroke="#1f9d55" stroke-width="7" stroke-linecap="round" marker-end="url(#ah1f9d55)"/>
+<rect x="455" y="120" width="230" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(505 165)" fill="none" stroke="#1c2230" stroke-width="5"><circle r="24"/><circle r="5" fill="#1c2230"/><line x1="-24" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="24" y2="0"/><line x1="0" y1="5" x2="0" y2="24"/></g>
+<text x="545" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="545" dy="0">Praktijkexamen</tspan></text>
+<text x="545" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="545" dy="0">in Vlaanderen</tspan></text>
+<circle cx="730" cy="165" r="24" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M719.2,165 L726.4,173.64 L740.8,157.44" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="235" width="300" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(95 280)"><rect x="-30" y="-24" width="60" height="40" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="4"/><rect x="-5" y="16" width="10" height="8" fill="#1c2230"/><rect x="-16" y="23" width="32" height="5" rx="2" fill="#1c2230"/><text x="0" y="5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle" fill="#1c2230">?</text></g>
+<text x="140" y="273" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="140" dy="0">Theorie-examen</tspan></text>
+<text x="140" y="301" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#d63a3a" text-anchor="start" ><tspan x="140" dy="0">in Brussel</tspan></text>
+<line x1="352" y1="280" x2="440" y2="280" stroke="#d63a3a" stroke-width="7" stroke-linecap="round" marker-end="url(#ahd63a3a)"/>
+<rect x="455" y="235" width="230" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(505 280)" fill="none" stroke="#1c2230" stroke-width="5"><circle r="24"/><circle r="5" fill="#1c2230"/><line x1="-24" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="24" y2="0"/><line x1="0" y1="5" x2="0" y2="24"/></g>
+<text x="545" y="273" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="545" dy="0">Praktijkexamen</tspan></text>
+<text x="545" y="301" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="545" dy="0">in Vlaanderen</tspan></text>
+<circle cx="730" cy="280" r="24" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="6" stroke-linecap="round"><line x1="719.2" y1="269.2" x2="740.8" y2="290.8"/><line x1="740.8" y1="269.2" x2="719.2" y2="290.8"/></g>
+<rect x="40" y="350" width="300" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(95 395)"><rect x="-30" y="-24" width="60" height="40" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="4"/><rect x="-5" y="16" width="10" height="8" fill="#1c2230"/><rect x="-16" y="23" width="32" height="5" rx="2" fill="#1c2230"/><text x="0" y="5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle" fill="#1c2230">?</text></g>
+<text x="140" y="388" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="140" dy="0">Theorie-examen</tspan></text>
+<text x="140" y="416" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#d63a3a" text-anchor="start" ><tspan x="140" dy="0">in Wallonië</tspan></text>
+<line x1="352" y1="395" x2="440" y2="395" stroke="#d63a3a" stroke-width="7" stroke-linecap="round" marker-end="url(#ahd63a3a)"/>
+<rect x="455" y="350" width="230" height="90" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(505 395)" fill="none" stroke="#1c2230" stroke-width="5"><circle r="24"/><circle r="5" fill="#1c2230"/><line x1="-24" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="24" y2="0"/><line x1="0" y1="5" x2="0" y2="24"/></g>
+<text x="545" y="388" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="545" dy="0">Praktijkexamen</tspan></text>
+<text x="545" y="416" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="545" dy="0">in Vlaanderen</tspan></text>
+<circle cx="730" cy="395" r="24" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="6" stroke-linecap="round"><line x1="719.2" y1="384.2" x2="740.8" y2="405.8"/><line x1="740.8" y1="384.2" x2="719.2" y2="405.8"/></g>
+<rect x="30" y="470" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="502" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Er is geen overgangsregeling.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Vanaf 1 januari 2027</tspan></text>
+</svg>

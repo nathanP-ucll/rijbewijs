@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Positief geblazen: wat nu?</title>
+<desc id="d">Drie kolommen, van licht naar zwaar. Van 0,5 tot 0,8 promille: 12 uur rijverbod en een boete. Van 0,8 tot 1,2 promille: 12 uur rijverbod, je rijbewijs is meestal 15 dagen kwijt en de boete is hoger. Vanaf 1,2 promille: 12 uur rijverbod, rijbewijs meestal 15 dagen kwijt en je moet voor de rechter komen. De rechter kan je het recht om te rijden voor een tijd afnemen en een alcoholslot opleggen.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="248" height="526" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="16" y="62" width="248" height="54" rx="14" fill="#ffe3a8" stroke="#c9d1de" stroke-width="2"/>
+<text x="140" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="140" dy="0">0,5 tot 0,8 ‰</tspan></text>
+<g transform="translate(140 180) scale(0.95)"><path d="M-18 -30 L18 -30 L18 -26 Q18 -10 4 0 Q18 10 18 26 L18 30 L-18 30 L-18 26 Q-18 10 -4 0 Q-18 -10 -18 -26 Z" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-10 -18 L10 -18 Q8 -10 0 -4 Q-8 -10 -10 -18 Z" fill="#f2c230"/><path d="M-12 26 Q0 14 12 26 Z" fill="#f2c230"/></g>
+<text x="140" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="140" dy="0">12 uur rijverbod</tspan></text>
+<g transform="translate(140 320) scale(0.95)"><rect x="-34" y="-18" width="68" height="36" rx="4" fill="#bfe3c4" stroke="#1c2230" stroke-width="3"/><circle r="11" fill="none" stroke="#1c2230" stroke-width="3"/><text x="0" y="6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#1c2230" text-anchor="middle">€</text></g>
+<text x="140" y="382" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="140" dy="0">boete</tspan></text>
+<rect x="276" y="62" width="248" height="526" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="276" y="62" width="248" height="54" rx="14" fill="#ffc18a" stroke="#c9d1de" stroke-width="2"/>
+<text x="400" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">0,8 tot 1,2 ‰</tspan></text>
+<g transform="translate(400 180) scale(0.95)"><path d="M-18 -30 L18 -30 L18 -26 Q18 -10 4 0 Q18 10 18 26 L18 30 L-18 30 L-18 26 Q-18 10 -4 0 Q-18 -10 -18 -26 Z" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-10 -18 L10 -18 Q8 -10 0 -4 Q-8 -10 -10 -18 Z" fill="#f2c230"/><path d="M-12 26 Q0 14 12 26 Z" fill="#f2c230"/></g>
+<text x="400" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">12 uur rijverbod</tspan></text>
+<g transform="translate(400 320) scale(0.95)"><rect x="-34" y="-22" width="68" height="44" rx="6" fill="#f4c6d3" stroke="#1c2230" stroke-width="3"/><rect x="-26" y="-12" width="18" height="22" rx="2" fill="#fff" stroke="#1c2230" stroke-width="1.5"/><line x1="0" y1="-8" x2="26" y2="-8" stroke="#1c2230" stroke-width="3"/><line x1="0" y1="2" x2="22" y2="2" stroke="#1c2230" stroke-width="3"/><line x1="0" y1="12" x2="18" y2="12" stroke="#1c2230" stroke-width="3"/></g>
+<text x="400" y="382" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">rijbewijs meestal</tspan><tspan x="400" dy="20.06">15 dagen kwijt</tspan></text>
+<g transform="translate(400 460) scale(0.95)"><rect x="-34" y="-18" width="68" height="36" rx="4" fill="#bfe3c4" stroke="#1c2230" stroke-width="3"/><circle r="11" fill="none" stroke="#1c2230" stroke-width="3"/><text x="0" y="6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#1c2230" text-anchor="middle">€</text></g>
+<text x="400" y="522" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">hogere boete</tspan></text>
+<rect x="536" y="62" width="248" height="526" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="536" y="62" width="248" height="54" rx="14" fill="#f6a3a3" stroke="#c9d1de" stroke-width="2"/>
+<text x="660" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">vanaf 1,2 ‰</tspan></text>
+<g transform="translate(660 180) scale(0.95)"><path d="M-18 -30 L18 -30 L18 -26 Q18 -10 4 0 Q18 10 18 26 L18 30 L-18 30 L-18 26 Q-18 10 -4 0 Q-18 -10 -18 -26 Z" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-10 -18 L10 -18 Q8 -10 0 -4 Q-8 -10 -10 -18 Z" fill="#f2c230"/><path d="M-12 26 Q0 14 12 26 Z" fill="#f2c230"/></g>
+<text x="660" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">12 uur rijverbod</tspan></text>
+<g transform="translate(660 320) scale(0.95)"><rect x="-34" y="-22" width="68" height="44" rx="6" fill="#f4c6d3" stroke="#1c2230" stroke-width="3"/><rect x="-26" y="-12" width="18" height="22" rx="2" fill="#fff" stroke="#1c2230" stroke-width="1.5"/><line x1="0" y1="-8" x2="26" y2="-8" stroke="#1c2230" stroke-width="3"/><line x1="0" y1="2" x2="22" y2="2" stroke="#1c2230" stroke-width="3"/><line x1="0" y1="12" x2="18" y2="12" stroke="#1c2230" stroke-width="3"/></g>
+<text x="660" y="382" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">rijbewijs meestal</tspan><tspan x="660" dy="20.06">15 dagen kwijt</tspan></text>
+<g transform="translate(660 460) scale(0.95)"><rect x="-6" y="-8" width="40" height="14" rx="4" fill="#8a5a3a" stroke="#1c2230" stroke-width="2.5" transform="rotate(-30)"/><rect x="-2" y="0" width="7" height="36" rx="3" fill="#8a5a3a" stroke="#1c2230" stroke-width="2" transform="rotate(-30)"/><rect x="-34" y="20" width="40" height="10" rx="3" fill="#6b4226" stroke="#1c2230" stroke-width="2"/></g>
+<text x="660" y="522" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">naar de rechter</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Positief geblazen: wat nu?</tspan></text>
+</svg>

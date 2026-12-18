@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Technische keuring in Vlaanderen</title>
+<desc id="d">Tijdlijn van een personenwagen in Vlaanderen. Op jaar 0 is de auto nieuw. Als hij 4 jaar oud is, gaat hij voor het eerst naar de keuring. Daarna om de 2 jaar: op 6, 8, 10 en 12 jaar enzovoort. Onderaan: een lesvoertuig, een taxi en een ziekenwagen gaan elk jaar naar de keuring. Vindt de keuring een groot gebrek, dan laat je het herstellen en kom je binnen 2 maanden terug.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<line x1="70" y1="250" x2="760" y2="250" stroke="#1c2230" stroke-width="6" stroke-linecap="round"/>
+<line x1="70" y1="240" x2="70" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="70" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="70" dy="0">0</tspan></text>
+<line x1="125.83" y1="240" x2="125.83" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="125.83" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="125.83" dy="0">1</tspan></text>
+<line x1="181.67" y1="240" x2="181.67" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="181.67" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="181.67" dy="0">2</tspan></text>
+<line x1="237.5" y1="240" x2="237.5" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="237.5" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="237.5" dy="0">3</tspan></text>
+<line x1="293.33" y1="240" x2="293.33" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="293.33" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="293.33" dy="0">4</tspan></text>
+<line x1="349.17" y1="240" x2="349.17" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="349.17" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="349.17" dy="0">5</tspan></text>
+<line x1="405" y1="240" x2="405" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="405" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="405" dy="0">6</tspan></text>
+<line x1="460.83" y1="240" x2="460.83" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="460.83" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="460.83" dy="0">7</tspan></text>
+<line x1="516.67" y1="240" x2="516.67" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="516.67" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="516.67" dy="0">8</tspan></text>
+<line x1="572.5" y1="240" x2="572.5" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="572.5" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="572.5" dy="0">9</tspan></text>
+<line x1="628.33" y1="240" x2="628.33" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="628.33" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="628.33" dy="0">10</tspan></text>
+<line x1="684.17" y1="240" x2="684.17" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="684.17" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="684.17" dy="0">11</tspan></text>
+<line x1="740" y1="240" x2="740" y2="260" stroke="#1c2230" stroke-width="3" />
+<text x="740" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="740" dy="0">12</tspan></text>
+<text x="750" y="314" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="end" ><tspan x="750" dy="0">jaar</tspan></text>
+<g transform="translate(30 220) scale(0.6)"><path d="M0 -14 L0 -34 Q2 -40 12 -42 L38 -44 L58 -66 Q62 -70 70 -70 L104 -70 Q112 -70 118 -64 L136 -44 Q150 -42 150 -32 L150 -14 Z" fill="#2ea36b" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M64 -62 L74 -62 L74 -46 L48 -46 Z M82 -62 L104 -62 Q108 -62 112 -58 L124 -46 L82 -46 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><rect x="142" y="-40" width="8" height="7" rx="2" fill="#fff3a8" stroke="#1c2230" stroke-width="1.5"/><rect x="0" y="-38" width="6" height="8" rx="2" fill="#ff5a4e" stroke="#1c2230" stroke-width="1.5"/><circle cx="34" cy="-12" r="15" fill="#2a2f38"/><circle cx="34" cy="-12" r="6" fill="#c9ced6"/><circle cx="118" cy="-12" r="15" fill="#2a2f38"/><circle cx="118" cy="-12" r="6" fill="#c9ced6"/></g>
+<text x="76" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="76" dy="0">nieuw</tspan></text>
+<circle cx="293.33" cy="250" r="17" fill="#f08a1c" stroke="#fff" stroke-width="3"/>
+<path d="M286.33 250 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="405" cy="250" r="17" fill="#2f6fd6" stroke="#fff" stroke-width="3"/>
+<path d="M398 250 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="516.67" cy="250" r="17" fill="#2f6fd6" stroke="#fff" stroke-width="3"/>
+<path d="M509.67 250 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="628.33" cy="250" r="17" fill="#2f6fd6" stroke="#fff" stroke-width="3"/>
+<path d="M621.33 250 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="740" cy="250" r="17" fill="#2f6fd6" stroke="#fff" stroke-width="3"/>
+<path d="M733 250 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="213.77" y="160" width="159.12" height="52.48" rx="9" fill="#ffffff" stroke="#f08a1c" stroke-width="2" opacity="0.95"/>
+<text x="293.33" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="293.33" dy="0">eerste keuring</tspan><tspan x="293.33" dy="21.24">op 4 jaar</tspan></text>
+<rect x="467.74" y="160" width="209.52" height="31.24" rx="9" fill="#ffffff" stroke="#2f6fd6" stroke-width="2" opacity="0.95"/>
+<text x="572.5" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="572.5" dy="0">daarna om de 2 jaar</tspan></text>
+<path d="M305.33 228 Q 349.17 200 393 228" fill="none" stroke="#2f6fd6" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M417 228 Q 460.83 200 504.67 228" fill="none" stroke="#2f6fd6" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M528.67 228 Q 572.5 200 616.33 228" fill="none" stroke="#2f6fd6" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M640.33 228 Q 684.17 200 728 228" fill="none" stroke="#2f6fd6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="20" y="340" width="370" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="205" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="205" dy="0">Elk jaar</tspan></text>
+<text x="205" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="205" dy="0">lesvoertuig, taxi</tspan></text>
+<text x="205" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="205" dy="0">en ziekenwagen</tspan></text>
+<rect x="410" y="340" width="370" height="150" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="595" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="595" dy="0">Groot gebrek?</tspan></text>
+<text x="595" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595" dy="0">laten herstellen en binnen</tspan></text>
+<text x="595" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595" dy="0">2 maanden terug naar de keuring</tspan></text>
+<rect x="20" y="510" width="760" height="56" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="544" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Zonder geldig keuringsbewijs riskeer je een boete.</tspan></text>
+<rect x="0" y="0" width="800" height="66" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Technische keuring in Vlaanderen</tspan></text>
+<text x="400" y="57" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#d6dbe6" text-anchor="middle" ><tspan x="400" dy="0">personenwagen</tspan></text>
+</svg>

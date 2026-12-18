@@ -64,7 +64,7 @@
       "curriculum": ["T34"],
       "titel": "Alarmnummers: 112, 100 en 101",
       "titelKort": "Alarmnummers",
-      "kort": ["112: ambulance en brandweer, gratis","100: komt bij dezelfde noodcentrale uit","101: dringende politiehulp","Ook via praatpaal of 112-app"],
+      "kort": ["112: ambulance en brandweer, gratis","100: komt bij dezelfde noodcentrale uit","101: dringende politiehulp","Ook via de 112 BE-app"],
       "uitleg": "Bij een ongeval met gewonden bel je **112**. Dat is het gratis Europese noodnummer, dag en nacht bereikbaar, voor brandweer en ambulance. Het oude nummer **100** komt bij dezelfde noodcentrales (EC112) uit. Voor dringende politiehulp bel je **101**.",
       "regels": [
         { "nummer": "112", "voor": "Ambulance en brandweer, Europees noodnummer, gratis" },
@@ -74,7 +74,7 @@
       ],
       "kaders": [
         { "type": "tip", "titel": "Politie rechtstreeks bellen", "tekst": "Als je via 112 de politie vraagt, word je doorverbonden naar 101. Bel bij een zuivere politievraag dus liefst rechtstreeks 101.", "kort": "Via 112 de politie vragen: je wordt doorverbonden naar 101." },
-        { "type": "tip", "titel": "Praatpalen", "tekst": "Je kan ook de praatpaal langs de weg gebruiken om hulp te roepen.", "kort": "Gebruik de praatpaal langs de weg om hulp te roepen." },
+        { "type": "tip", "titel": "Geen praatpalen meer", "tekst": "Langs de Vlaamse autosnelwegen staan geen praatpalen meer. Neem altijd een opgeladen gsm mee.", "kort": "Geen praatpalen meer: neem een gsm mee." },
         { "type": "regel", "titel": "Bellen kan op meerdere manieren", "tekst": "Vanaf een vast toestel, een gsm (SIM-kaart nodig) of via de 112-app.", "kort": "Bellen kan met vast toestel, gsm of de 112-app." }
       ],
       "afbeeldingen": [],

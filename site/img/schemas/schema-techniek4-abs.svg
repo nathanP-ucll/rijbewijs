@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Noodstop met ABS</title>
+<desc id="d">Links een voet die het rempedaal hard indrukt, met de tekst: duw hard en blijf duwen. Het pedaal trilt: dat is normaal. In het midden een auto die tijdens het remmen nog kan uitwijken: met ABS blokkeren de wielen niet en kan je blijven sturen. Rechts het oranje ABS-lampje: brandt het, dan rem je nog gewoon, maar zonder ABS. Laat het nakijken.</desc>
+<defs><marker id="ahd63a3a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#d63a3a"/></marker><marker id="ah1f9d55" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#1f9d55"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="142.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">Duw hard</tspan></text>
+<path d="M132.5 150 L162.5 300" stroke="#8a8f98" stroke-width="12" stroke-linecap="round"/><rect x="132.5" y="290" width="70" height="26" rx="6" fill="#3a3f47" transform="rotate(-20 167.5 303)"/>
+<line x1="212.5" y1="170" x2="182.5" y2="262" stroke="#d63a3a" stroke-width="8" stroke-linecap="round" marker-end="url(#ahd63a3a)"/>
+<path d="M78.5 300 l8 -8 l-8 -8 l8 -8" fill="none" stroke="#f08a1c" stroke-width="3" stroke-linecap="round"/>
+<path d="M86.5 300 l8 -8 l-8 -8 l8 -8" fill="none" stroke="#f08a1c" stroke-width="3" stroke-linecap="round"/>
+<text x="142.5" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">en blijf duwen</tspan></text>
+<text x="142.5" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="142.5" dy="0">het pedaal trilt:</tspan></text>
+<text x="142.5" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="142.5" dy="0">dat is normaal</tspan></text>
+<rect x="277" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="399.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">Je kan sturen</tspan></text>
+<rect x="307" y="120" width="185" height="300" fill="#4a4f57" rx="8"/>
+<line x1="399.5" y1="125" x2="399.5" y2="415" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<rect x="409.5" y="150" width="50" height="40" rx="6" fill="#c9a36b" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M 434.5 380 Q 434.5 280 369.5 220 L 369.5 150" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 434.5 380 Q 434.5 280 369.5 220 L 369.5 150" fill="none" stroke="#1f9d55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ah1f9d55)"/>
+<g transform="translate(434.5 380) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="-13" y="28" width="7" height="3" fill="#ff2d2d"/><rect x="6" y="28" width="7" height="3" fill="#ff2d2d"/></g>
+<text x="399.5" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="399.5" dy="0">de wielen blokkeren niet</tspan></text>
+<rect x="535" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="657.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">ABS-lampje aan?</tspan></text>
+<rect x="587.5" y="150" width="140" height="140" rx="22.4" fill="#171b22" stroke="#2c323d" stroke-width="3"/>
+<circle cx="657.5" cy="220" r="50.4" fill="#ffa31a" opacity=".14"/>
+<g transform="translate(657.5 220) scale(1.71) translate(-32 -32)"><g fill="none" stroke="#ffa31a" stroke-width="3.6" stroke-linecap="round"><circle cx="32" cy="32" r="14"/><path d="M13 20 A22 22 0 0 0 13 44"/><path d="M51 20 A22 22 0 0 1 51 44"/></g><text x="32" y="36.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffa31a">ABS</text></g>
+<text x="657.5" y="350" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">je remt nog gewoon,</tspan></text>
+<text x="657.5" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">maar zonder ABS</tspan></text>
+<text x="657.5" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="657.5" dy="0">laat het nakijken</tspan></text>
+<rect x="20" y="552" width="760" height="38" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="577" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">ABS helpt je sturen. Hou toch altijd genoeg afstand.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Noodstop met ABS</tspan></text>
+</svg>

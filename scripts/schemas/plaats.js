@@ -290,7 +290,7 @@ mk('schema-gevarendriehoek-afstand', 'Gevarendriehoek: 30 m op een gewone weg, 1
       s.add(`<g transform="translate(${ox} 0)">`);
       if (snel) { s.rect(20, 0, 220, 600, C.road); s.line(130, 0, 130, 600, '#fff', 3, 'stroke-dasharray="16 14"'); s.rect(240, 0, 80, 600, '#6a707a'); s.line(240, 0, 240, 600, '#fff', 3); }
       else { s.rect(100, 0, 220, 600, C.road); s.line(210, 0, 210, 600, '#fff', 3, 'stroke-dasharray="16 14"'); }
-      const cx = snel ? 280 : 285, cy = 110;
+      const cx = snel ? 280 : 285, cy = 130;
       s.car(cx, cy, 0, 'rood', null, { blink: 'W' });
       driehoek(s, cx, cy + afst * k + 30, 1.5);
       s.add(`<g stroke="#fff" stroke-width="3"><line x1="${cx + 40}" y1="${cy + 30}" x2="${cx + 40}" y2="${cy + 30 + afst * k}" stroke-dasharray="8 6"/><line x1="${cx + 32}" y1="${cy + 30}" x2="${cx + 48}" y2="${cy + 30}"/><line x1="${cx + 32}" y1="${cy + 30 + afst * k}" x2="${cx + 48}" y2="${cy + 30 + afst * k}"/></g>`);
@@ -298,7 +298,7 @@ mk('schema-gevarendriehoek-afstand', 'Gevarendriehoek: 30 m op een gewone weg, 1
       s.label(200, 82, txt, { size: 18, bg: '#fff' });
       s.add('</g>');
     }
-    s.arrow(200, 590, 200, 560, '#fff', 4); s.arrow(600, 590, 600, 560, '#fff', 4);
+    s.arrow(265, 590, 265, 560, '#fff', 4); s.arrow(600, 590, 600, 560, '#fff', 4);
     s.text(400, 596, 'verkeer komt van onder', { size: 14, fill: '#fff', weight: 500 });
   }, { opt: { bg: '#5d8f48' } });
 

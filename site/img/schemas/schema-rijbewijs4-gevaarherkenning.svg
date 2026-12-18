@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">De gevaarherkenningstest</title>
+<desc id="d">Links een computerscherm met een filmpje vanuit de plaats van de bestuurder: een weg met rechts geparkeerde auto’s, een bal die tussen de auto’s rolt, een fietser voor je op de rijbaan en een auto in de binnenspiegel. Je ziet ook de snelheidsmeter en de spiegels. Rode cirkels tonen mogelijke gevaren. Rechts de afspraken: 7 filmpjes, waarvan 2 om te oefenen en 5 die meetellen; per vraag 4 antwoorden, waarvan 1 tot 3 juist; je hebt minstens 6 op 10 nodig. Haal je minder, dan krijgt dit onderdeel een voorbehoud, maar ben je niet meteen gezakt.</desc>
+
+<rect width="800" height="560" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="560" fill="#e9edf3" />
+<rect x="25" y="70" width="440" height="330" rx="14" fill="#1c2230"/>
+<clipPath id="scr"><rect x="40" y="85" width="410" height="300" rx="6"/></clipPath>
+<g clip-path="url(#scr)"><rect x="40" y="85" width="410" height="300" fill="#bfe0f5"/><rect x="40" y="195" width="410" height="190" fill="#86b96b"/><path d="M120 385 L235 195 L255 195 L440 385 Z" fill="#4a4f57"/><path d="M245 200 L245 225 M245 245 L244 280 M243 300 L242 345" stroke="#fff" stroke-width="4"/><path d="M440 385 L255 195 L262 195 L450 360 Z" fill="#c9c9c4"/></g>
+<g transform="translate(300 250) scale(0.55)"><rect x="-40" y="-34" width="80" height="44" rx="10" fill="#9aa3ad" stroke="#1c2230" stroke-width="3"/><rect x="-30" y="-28" width="60" height="16" rx="4" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><rect x="-36" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="22" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="-36" y="10" width="14" height="10" rx="3" fill="#1c2230"/><rect x="22" y="10" width="14" height="10" rx="3" fill="#1c2230"/></g>
+<g transform="translate(350 315) scale(0.85)"><rect x="-40" y="-34" width="80" height="44" rx="10" fill="#d64545" stroke="#1c2230" stroke-width="3"/><rect x="-30" y="-28" width="60" height="16" rx="4" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><rect x="-36" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="22" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="-36" y="10" width="14" height="10" rx="3" fill="#1c2230"/><rect x="22" y="10" width="14" height="10" rx="3" fill="#1c2230"/></g>
+<circle cx="318" cy="290" r="9" fill="#f0b429" stroke="#1c2230" stroke-width="2"/>
+<g transform="translate(262 238) scale(0.8)"><rect x="-3" y="-4" width="6" height="26" rx="3" fill="#1c2230"/><circle cx="0" cy="-16" r="7" fill="#f2c9a6" stroke="#1c2230" stroke-width="2"/><rect x="-9" y="-10" width="18" height="18" rx="5" fill="#2f9e5a" stroke="#1c2230" stroke-width="2"/></g>
+<circle cx="318" cy="290" r="30" fill="none" stroke="#d63a3a" stroke-width="4"/>
+<circle cx="262" cy="236" r="24" fill="none" stroke="#d63a3a" stroke-width="4"/>
+<rect x="40" y="345" width="410" height="40" fill="#2a303c"/>
+<g transform="translate(110 380)"><path d="M-30 0 A30 30 0 0 1 30 0" fill="#fff" stroke="#1c2230" stroke-width="3"/><line x1="0" y1="0" x2="-12" y2="-22" stroke="#d63a3a" stroke-width="3"/></g>
+<text x="110" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="110" dy="0">50</tspan></text>
+<rect x="205" y="92" width="80" height="26" rx="8" fill="#cfe6f7" stroke="#333" stroke-width="3"/>
+<g transform="translate(245 112) scale(0.22)"><rect x="-40" y="-34" width="80" height="44" rx="10" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><rect x="-30" y="-28" width="60" height="16" rx="4" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><rect x="-36" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="22" y="-6" width="14" height="7" fill="#d63a3a"/><rect x="-36" y="10" width="14" height="10" rx="3" fill="#1c2230"/><rect x="22" y="10" width="14" height="10" rx="3" fill="#1c2230"/></g>
+<rect x="44" y="290" width="50" height="34" rx="8" fill="#cfe6f7" stroke="#333" stroke-width="3"/><rect x="396" y="290" width="50" height="34" rx="8" fill="#cfe6f7" stroke="#333" stroke-width="3"/>
+<text x="245" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="245" dy="0">Je ziet de weg zoals de bestuurder.</tspan></text>
+<text x="245" y="454" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="245" dy="0">Duid de gevaren aan: voor, naast en achter je.</tspan></text>
+<rect x="490" y="70" width="285" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="504" y="70" width="257" height="6" fill="#2f6fd6" rx="3"/>
+<text x="515" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#2f6fd6" text-anchor="start" ><tspan x="515" dy="0">7 filmpjes</tspan></text>
+<text x="515" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="515" dy="0">2 om te oefenen, 5 tellen mee</tspan></text>
+<rect x="490" y="185" width="285" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="504" y="185" width="257" height="6" fill="#f08a1c" rx="3"/>
+<text x="515" y="237" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#f08a1c" text-anchor="start" ><tspan x="515" dy="0">4 antwoorden</tspan></text>
+<text x="515" y="265" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="515" dy="0">per vraag: 1 tot 3 zijn juist</tspan></text>
+<rect x="490" y="300" width="285" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="504" y="300" width="257" height="6" fill="#1f9d55" rx="3"/>
+<text x="515" y="352" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1f9d55" text-anchor="start" ><tspan x="515" dy="0">6 op 10</tspan></text>
+<text x="515" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="515" dy="0">minstens, anders een voorbehoud</tspan></text>
+<rect x="30" y="480" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="512" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Minder dan 6 op 10? Dan ben je niet meteen gezakt.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De gevaarherkenningstest</tspan></text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Beginners en alcohol: nu en het plan</title>
+<desc id="d">Twee kaarten naast elkaar. Links, groen omrand: Nu. Een beginnende bestuurder heeft dezelfde grens als iedereen: 0,5 promille. Rechts, oranje omrand: Plan. De regering wil een grens van 0,2 promille voor wie minder dan 3 jaar een rijbewijs heeft. Onderaan een oranje label: nog geen wet, de datum ligt nog niet vast.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="372" height="526" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="4"/>
+<rect x="16" y="62" width="372" height="60" rx="14" fill="#1f9d55"/>
+<text x="202" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="202" dy="0">Nu</tspan></text>
+<g transform="translate(202 200) scale(1.6)"><path d="M-32 14 A34 34 0 0 1 32 14" fill="none" stroke="#1c2230" stroke-width="5"/><line x1="0" y1="14" x2="18" y2="-12" stroke="#d63a3a" stroke-width="4" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#1c2230"/></g>
+<text x="202" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="202" dy="0">0,5 ‰</tspan></text>
+<text x="202" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="202" dy="0">Beginners hebben dezelfde</tspan><tspan x="202" dy="22.42">grens als iedereen.</tspan></text>
+<rect x="412" y="62" width="372" height="526" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="4"/>
+<rect x="412" y="62" width="372" height="60" rx="14" fill="#f08a1c"/>
+<text x="598" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="598" dy="0">Plan</tspan></text>
+<g transform="translate(598 200) scale(1.6)"><path d="M-32 14 A34 34 0 0 1 32 14" fill="none" stroke="#1c2230" stroke-width="5"/><line x1="0" y1="14" x2="18" y2="-12" stroke="#d63a3a" stroke-width="4" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#1c2230"/></g>
+<text x="598" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="598" dy="0">0,2 ‰</tspan></text>
+<text x="598" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="598" dy="0">Voor wie minder dan</tspan><tspan x="598" dy="22.42">3 jaar rijbewijs heeft.</tspan></text>
+<rect x="468" y="490" width="260" height="52" rx="26" fill="#fff3e0" stroke="#f08a1c" stroke-width="3"/>
+<text x="598" y="523" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="598" dy="0">nog geen wet</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Beginners en alcohol</tspan></text>
+</svg>

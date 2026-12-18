@@ -1,0 +1,360 @@
+[
+ {
+  "naam": "schema-gedrag4-ademtest",
+  "bestand": "img/schemas/schema-gedrag4-ademtest.svg",
+  "titel": "Ademtest en ademanalyse",
+  "beschrijving": "Drie stappen met pijlen ertussen. Stap 1, de ademtest: je blaast in een klein toestel; dat is een snelle test. Stap 2, de ademanalyse: een ander toestel meet hoeveel alcohol er in je adem zit; dat resultaat telt als bewijs. Stap 3: je mag meteen een tweede analyse vragen; het laagste resultaat telt als de twee goed overeenkomen. Onderaan een rode balk: weigeren mag niet, dan krijg je ook 12 uur rijverbod en een zware straf.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-afleiding",
+  "bestand": "img/schemas/schema-gedrag4-afleiding.svg",
+  "titel": "2 seconden wegkijken",
+  "beschrijving": "Drie balken die tonen hoever je rijdt als je 2 seconden niet naar de weg kijkt. Bij 30 km/u is dat ongeveer 17 meter, bij 50 km/u ongeveer 28 meter en bij 90 km/u ongeveer 50 meter. Links bij elke balk een gsm-icoon: zolang je naar je scherm kijkt, rijd je blind.",
+  "borden": [],
+  "theorieblok": "gedrag-afleiding",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-airbag",
+  "bestand": "img/schemas/schema-gedrag4-airbag.svg",
+  "titel": "Kinderzitje vooraan",
+  "beschrijving": "Zijaanzicht van een voorste zitplaats met een kinderzitje dat naar achteren kijkt. Op het dashboard een airbag met een rood kruis: de airbag moet uit staan. Rechts twee regels: een kinderzitje mag vooraan als die plaats een gordel heeft; op een plaats zonder gordel mag geen kind jonger dan 3 jaar zitten, en vooraan op een plaats zonder gordel geen kind kleiner dan 135 cm.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes",
+  "bronnen": [
+   "GEDR-004",
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-alcohol-afbraak",
+  "bestand": "img/schemas/schema-gedrag4-alcohol-afbraak.svg",
+  "titel": "Alcohol: alleen tijd helpt",
+  "beschrijving": "Bovenaan drie glazen: een glas bier, een glas wijn en een glaasje sterke drank. Elk glas zoals je het op café krijgt, bevat ongeveer evenveel alcohol: één standaardglas, ongeveer 10 gram alcohol. Onderaan drie kaarten. Koffie drinken helpt niet (rood kruis). Frisse lucht helpt niet (rood kruis). Alleen tijd helpt (groen vinkje): je lichaam heeft gemiddeld ongeveer anderhalf uur nodig om één standaardglas af te breken.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "bronnen": [
+   "GEDR-016"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-alcohol-gevolgen",
+  "bestand": "img/schemas/schema-gedrag4-alcohol-gevolgen.svg",
+  "titel": "Positief geblazen: wat nu?",
+  "beschrijving": "Drie kolommen, van licht naar zwaar. Van 0,5 tot 0,8 promille: 12 uur rijverbod en een boete. Van 0,8 tot 1,2 promille: 12 uur rijverbod, je rijbewijs is meestal 15 dagen kwijt en de boete is hoger. Vanaf 1,2 promille: 12 uur rijverbod, rijbewijs meestal 15 dagen kwijt en je moet voor de rechter komen. De rechter kan je het recht om te rijden voor een tijd afnemen en een alcoholslot opleggen.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "bronnen": [
+   "GEDR-003",
+   "GEDR-005"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-alcohol-grens",
+  "bestand": "img/schemas/schema-gedrag4-alcohol-grens.svg",
+  "titel": "De alcoholgrens",
+  "beschrijving": "Een horizontale schaal van 0 tot meer dan 1,2 promille alcohol in het bloed, met daaronder dezelfde punten in milligram per liter uitgeademde lucht. Bij 0,2 promille (0,09 mg/l) begint de grens voor professionele bestuurders, zoals bestuurders van een vrachtwagen of bus. Bij 0,5 promille (0,22 mg/l) begint de grens voor alle andere bestuurders, ook beginners en begeleiders. Vanaf 0,8 promille (0,35 mg/l) ben je je rijbewijs meestal meteen 15 dagen kwijt.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-003"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-alcoholslot",
+  "bestand": "img/schemas/schema-gedrag4-alcoholslot.svg",
+  "titel": "Het alcoholslot",
+  "beschrijving": "Links een auto met een blaastoestel bij het stuur. Je blaast voor je vertrekt. Rechts twee uitkomsten. Groen: minder dan 0,09 milligram per liter adem, dat is minder dan 0,2 promille: de motor start. Rood: meer alcohol: de motor start niet. Onderaan: de rechter legt het slot op, voor 1 tot 3 jaar of levenslang, en jij betaalt het.",
+  "borden": [],
+  "theorieblok": "gedrag-alcoholslot",
+  "bronnen": [
+   "GEDR-005"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-beginners",
+  "bestand": "img/schemas/schema-gedrag4-beginners.svg",
+  "titel": "Beginners en alcohol: nu en het plan",
+  "beschrijving": "Twee kaarten naast elkaar. Links, groen omrand: Nu. Een beginnende bestuurder heeft dezelfde grens als iedereen: 0,5 promille. Rechts, oranje omrand: Plan. De regering wil een grens van 0,2 promille voor wie minder dan 3 jaar een rijbewijs heeft. Onderaan een oranje label: nog geen wet, de datum ligt nog niet vast.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-beginners",
+  "bronnen": [
+   "GEDR-012"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-dagrijlicht",
+  "bestand": "img/schemas/schema-gedrag4-dagrijlicht.svg",
+  "titel": "Dagrijlicht is niet genoeg",
+  "beschrijving": "Twee bovenaanzichten van een auto in de regen. Links een auto met alleen dagrijlicht: vooraan licht, maar achteraan zijn de lichten bij veel auto’s uit; rood kruis. Rechts dezelfde auto met dimlicht: vooraan licht en achteraan branden de rode lichten; groen vinkje.",
+  "borden": [],
+  "theorieblok": "gedrag-lichten-wanneer",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-dimlicht",
+  "bestand": "img/schemas/schema-gedrag4-dimlicht.svg",
+  "titel": "Grootlicht of dimlicht?",
+  "beschrijving": "Vijf kaarten. Met het grootlicht-symbool en een groen vinkje: een donkere weg zonder ander verkeer, daar mag grootlicht. Met het dimlicht-symbool: een tegenligger nadert; een bestuurder knippert met zijn grootlicht; je volgt een voertuig op minder dan 50 meter, behalve als je inhaalt; de weg is goed verlicht. In die gevallen zet je dimlicht aan.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-drugs",
+  "bestand": "img/schemas/schema-gedrag4-drugs.svg",
+  "titel": "Drugs: nultolerantie",
+  "beschrijving": "Vier kaarten. Eén: nultolerantie, er is geen toegelaten hoeveelheid drugs. Twee: is de speekseltest positief, dan krijg je 12 uur rijverbod. Drie: je rijbewijs kan meteen ingetrokken worden. Vier: drugs en alcohol samen zijn nog veel gevaarlijker.",
+  "borden": [],
+  "theorieblok": "gedrag-drugs",
+  "bronnen": [
+   "GEDR-006",
+   "GEDR-016"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-drugs-controle",
+  "bestand": "img/schemas/schema-gedrag4-drugs-controle.svg",
+  "titel": "Zo controleert de politie drugs",
+  "beschrijving": "Drie stappen met pijlen ertussen. Stap 1, uiterlijke tekenen: de politie kijkt naar je ogen, je gedrag en hoe je praat, met een vaste lijst. Stap 2, speekseltest: een snelle test op de weg. Stap 3, speekselanalyse: een staal van je speeksel gaat naar een erkend labo; dat resultaat is het bewijs.",
+  "borden": [],
+  "theorieblok": "gedrag-drugs",
+  "bronnen": [
+   "GEDR-006",
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-gordel",
+  "bestand": "img/schemas/schema-gedrag4-gordel.svg",
+  "titel": "Iedereen de gordel om",
+  "beschrijving": "Bovenaanzicht van een personenwagen met vijf zitplaatsen: vooraan twee en achteraan drie. Op elke plaats zit iemand met de gordel om, aangeduid met een rode diagonale band en een groen vinkje. Rechts drie kaarten met uitzonderingen: een bestuurder die achteruitrijdt, een taxichauffeur met een klant, en wie een officiële medische vrijstelling heeft.",
+  "borden": [],
+  "theorieblok": "gedrag-gordel",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-gsm",
+  "bestand": "img/schemas/schema-gedrag4-gsm.svg",
+  "titel": "Gsm achter het stuur",
+  "beschrijving": "Zes kaarten. Rood kruis: gsm in de hand tijdens het rijden. Rood kruis: gsm in de hand voor een rood licht of in de file, want je auto staat dan niet stil in de zin van de wegcode. Groen vinkje: gsm in een houder die aan de auto vastzit. Groen vinkje: handsfree bellen, zonder het toestel vast te nemen. Groen vinkje: geparkeerd. Oranje uitroepteken: een route ingeven doe je best voor je vertrekt.",
+  "borden": [],
+  "theorieblok": "gedrag-gsm",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-ijzel",
+  "bestand": "img/schemas/schema-gedrag4-ijzel.svg",
+  "titel": "IJzel, sneeuw en gladheid",
+  "beschrijving": "Vier kaarten. Een voorruit: maak de hele ruit vrij voor je vertrekt, een klein kijkgat is niet genoeg. Een sneeuwvlok: rij trager en houd veel meer afstand. Een brug: bruggen en open plekken vriezen het eerst. Een meter met rood kruis: gebruik geen cruisecontrol op een gladde weg.",
+  "borden": [],
+  "theorieblok": "gedrag-weer-ijs",
+  "bronnen": [
+   "GEDR-015"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-kind-135",
+  "bestand": "img/schemas/schema-gedrag4-kind-135.svg",
+  "titel": "Kinderen: de grens van 135 cm",
+  "beschrijving": "Een meetlat met een rode lijn op 135 centimeter. Links een klein kind, kleiner dan 135 cm, in een kinderzitje: groen vinkje. Rechts een groter kind, 135 cm of meer, met de gewone gordel: groen vinkje. Onderaan: een kind jonger dan 18 jaar én kleiner dan 135 cm zit in een zitje dat past bij zijn lengte en gewicht.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes",
+  "bronnen": [
+   "GEDR-004",
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-kind-uitzonderingen",
+  "bestand": "img/schemas/schema-gedrag4-kind-uitzonderingen.svg",
+  "titel": "Zonder kinderzitje: alleen achterin",
+  "beschrijving": "Vier kaarten met uitzonderingen voor kinderen kleiner dan 135 cm. Een: er passen geen drie zitjes; het derde kind zit achterin met de gordel. Twee: een korte rit en er is toevallig geen zitje; het kind zit achterin met de gordel, maar niet als een ouder rijdt. Drie: een taxi zonder zitje; het kind zit niet vooraan. Vier: een voertuig met meer dan 8 zitplaatsen naast die van de bestuurder; geen zitje nodig. Onderaan: derde kind en korte rit gelden alleen voor kinderen van 3 jaar of ouder; zonder zitje zit een kind nooit vooraan.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes-uitzonderingen",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-lading",
+  "bestand": "img/schemas/schema-gedrag4-lading.svg",
+  "titel": "Lading veilig vervoeren",
+  "beschrijving": "Zijaanzicht van een auto met een lading op het dak, vastgemaakt met rode banden. Vier vinkjes: de lading zit goed vast, ze kan niet vallen of over de weg slepen, je zicht blijft vrij, en je lichten, reflectoren en nummerplaat blijven zichtbaar.",
+  "borden": [],
+  "theorieblok": "gedrag-lading",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-licht-wanneer",
+  "bestand": "img/schemas/schema-gedrag4-licht-wanneer.svg",
+  "titel": "Wanneer moeten je lichten aan?",
+  "beschrijving": "Twee kaarten bovenaan. Links een maan: van het vallen van de avond tot het aanbreken van de dag. Rechts mist: altijd als je niet verder dan ongeveer 200 meter duidelijk ziet, bijvoorbeeld bij mist, zware regen of sneeuw. Onderaan het gevolg: vooraan dimlicht of grootlicht, achteraan rode lichten.",
+  "borden": [],
+  "theorieblok": "gedrag-lichten-wanneer",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-medicijnen",
+  "bestand": "img/schemas/schema-gedrag4-medicijnen.svg",
+  "titel": "Medicijnen en rijden",
+  "beschrijving": "Vier kaarten. Een pil: sommige medicijnen maken je trager of slaperig. Een groen kruis: vraag aan je arts of apotheker of je mag rijden (groen vinkje). Een bijsluiter: lees de bijsluiter (groen vinkje). Een glas en een pil: medicijnen en alcohol samen, niet doen (rood kruis).",
+  "borden": [],
+  "theorieblok": "gedrag-medicatie",
+  "bronnen": [
+   "GEDR-007",
+   "GEDR-016"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-mist",
+  "bestand": "img/schemas/schema-gedrag4-mist.svg",
+  "titel": "Rijden in de mist",
+  "beschrijving": "Bovenaanzicht van een weg in dichte mist; het verkeer rijdt van onder naar boven. Een blauwe auto rijdt met dimlicht vooraan en een fel rood achtermistlicht. Verderop is een andere auto bijna niet te zien. Rechts vier regels: trager rijden, meer afstand houden, dimlicht aan, en het achtermistlicht aan bij zicht minder dan 100 meter; uit zodra het zicht beter wordt.",
+  "borden": [],
+  "theorieblok": "gedrag-weer-mist",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-015"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-mistlicht",
+  "bestand": "img/schemas/schema-gedrag4-mistlicht.svg",
+  "titel": "Mistlichten",
+  "beschrijving": "Twee kaarten. Links het symbool van het voormistlicht, groen: het mag bij mist, sneeuwval of felle regen, in plaats van of samen met het dimlicht of grootlicht. Rechts het symbool van het achtermistlicht, oranje: het moet aan bij mist of sneeuw met een zicht van minder dan 100 meter en bij felle regen, als je auto er een heeft. In alle andere gevallen moet het uit, want het verblindt wie achter je rijdt.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-nieuwe-code",
+  "bestand": "img/schemas/schema-gedrag4-nieuwe-code.svg",
+  "titel": "De nieuwe wegcode en dit hoofdstuk",
+  "beschrijving": "Een tijdlijn. Nu en tot 1 januari 2028 gelden de regels van dit hoofdstuk. Vanaf 1 januari 2028 is de nieuwe Code van de openbare weg gepland. Daaronder drie wijzigingen: het gsm-verbod geldt ook voor wie een leerling begeleidt; op wegen waar je sneller dan 50 km/u mag, is minstens 2 seconden afstand een regel; in de bebouwde kom hoeven de lichten van een geparkeerde auto niet meer aan.",
+  "borden": [],
+  "theorieblok": "gedrag-volgafstand",
+  "bronnen": [
+   "GEDR-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-parkeerlicht",
+  "bestand": "img/schemas/schema-gedrag4-parkeerlicht.svg",
+  "titel": "Lichten van een geparkeerde auto",
+  "beschrijving": "Bovenaanzicht van een straat in de bebouwde kom bij nacht. Het verkeer rijdt rechts. Rechts aan de stoeprand staat een geparkeerde auto evenwijdig met de rijbaan. Alleen aan de kant van de rijbaan, de linkerkant van de auto, brandt het parkeerlicht: wit vooraan en rood achteraan. Onderaan: buiten de bebouwde kom standlichten vooraan en rode lichten achteraan; het hoeft niet als de straatverlichting je auto op ongeveer 100 meter duidelijk toont.",
+  "borden": [],
+  "theorieblok": "gedrag-parkeerlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-reactietijd",
+  "bestand": "img/schemas/schema-gedrag4-reactietijd.svg",
+  "titel": "Je reactietijd",
+  "beschrijving": "Bovenaan een weg met een auto die van links naar rechts rijdt. Bij het eerste punt ziet de bestuurder gevaar. Tijdens de reactietijd, ongeveer 1 seconde, rijdt de auto gewoon verder aan dezelfde snelheid: bij 50 km/u is dat bijna 14 meter. Pas daarna begint het remmen. Onderaan vijf dingen die je reactietijd langer maken: alcohol, drugs, sommige medicijnen, vermoeidheid en afleiding door je gsm.",
+  "borden": [],
+  "theorieblok": "gedrag-reactietijd",
+  "bronnen": [
+   "GEDR-018"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-regen",
+  "bestand": "img/schemas/schema-gedrag4-regen.svg",
+  "titel": "Rijden in de regen",
+  "beschrijving": "Vier kaarten. Trager rijden: pas je snelheid aan, want op een nat wegdek rem je over een langere afstand. Meer afstand: houd 3 seconden afstand. Dimlicht aan: als je niet verder dan ongeveer 200 meter duidelijk ziet. Felle regen: het achtermistlicht moet aan, als je auto er een heeft.",
+  "borden": [],
+  "theorieblok": "gedrag-weer-regen",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-008"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-stopafstand",
+  "bestand": "img/schemas/schema-gedrag4-stopafstand.svg",
+  "titel": "Stopafstand = reactieafstand + remafstand",
+  "beschrijving": "Twee balken, niet op schaal in meter maar wel in verhouding. Bij 50 km/u: een blauw stuk reactieafstand van bijna 14 meter en een rood stuk remafstand. Bij 100 km/u: de reactieafstand is dubbel zo lang, bijna 28 meter, en de remafstand is ongeveer vier keer zo lang. Samen vormen ze de stopafstand. Onderaan: op een nat of glad wegdek wordt de remafstand nog veel langer.",
+  "borden": [],
+  "theorieblok": "gedrag-remweg",
+  "bronnen": [
+   "GEDR-018"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-vermoeidheid",
+  "bestand": "img/schemas/schema-gedrag4-vermoeidheid.svg",
+  "titel": "Moe achter het stuur",
+  "beschrijving": "Bovenaan een lange rit als lijn van vertrek naar aankomst, met om de 2 uur een pauze met een kopje koffie. Onderaan drie kaarten: pauzeer na maximaal 2 uur rijden; ben je slaperig, doe dan op een veilige plek een dutje van maximaal 20 minuten; een koffie vlak voor het dutje helpt, omdat de cafeïne pas na ongeveer 20 minuten werkt.",
+  "borden": [],
+  "theorieblok": "gedrag-vermoeidheid",
+  "bronnen": [
+   "GEDR-009"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-gedrag4-volgafstand",
+  "bestand": "img/schemas/schema-gedrag4-volgafstand.svg",
+  "titel": "De tweesecondenregel",
+  "beschrijving": "Bovenaanzicht van een weg; het verkeer rijdt van links naar rechts. Een rode voorligger rijdt net voorbij een paal langs de weg. De blauwe auto erachter telt: eenentwintig, tweeëntwintig. Komt de blauwe auto pas na die twee tellen bij de paal, dan is de afstand goed. Onderaan drie kaarten: droog wegdek minstens 2 seconden, nat wegdek 3 seconden, glad of slecht zicht nog meer.",
+  "borden": [],
+  "theorieblok": "gedrag-volgafstand",
+  "bronnen": [
+   "GEDR-008"
+  ],
+  "type": "uitleg"
+ }
+]

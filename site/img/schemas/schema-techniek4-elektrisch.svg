@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Rijden met een elektrische auto</title>
+<desc id="d">Drie kaarten. Regeneratief remmen: als je vertraagt, werkt de elektromotor als dynamo en laadt hij de batterij op. Stil: een elektrische auto hoor je bijna niet; nieuwe elektrische en hybride auto maken bij lage snelheid, tot 20 km/u, een waarschuwingsgeluid. Lage-emissiezone: een elektrische auto mag er altijd in.</desc>
+<defs><marker id="ah1f9d55" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#1f9d55"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="142.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">Remmen laadt op</tspan></text>
+<circle cx="102.5" cy="210" r="40" fill="#2a2f38" />
+<circle cx="102.5" cy="210" r="16" fill="#c9ced6" />
+<rect x="152.5" y="270" width="70" height="40" rx="6" fill="#fff" stroke="#1c2230" stroke-width="3"/><rect x="222.5" y="282" width="7" height="16" fill="#1c2230"/><rect x="156.5" y="274" width="40" height="32" rx="3" fill="#1f9d55"/>
+<path d="M 138.5 220 Q 182.5 220 186.5 262" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 138.5 220 Q 182.5 220 186.5 262" fill="none" stroke="#1f9d55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ah1f9d55)"/>
+<text x="142.5" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">de motor werkt dan</tspan></text>
+<text x="142.5" y="406" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="142.5" dy="0">als een dynamo</tspan></text>
+<rect x="277" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="399.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">Stil</tspan></text>
+<g transform="translate(324.5 250) scale(1)"><path d="M0 -14 L0 -34 Q2 -40 12 -42 L38 -44 L58 -66 Q62 -70 70 -70 L104 -70 Q112 -70 118 -64 L136 -44 Q150 -42 150 -32 L150 -14 Z" fill="#1f9d55" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M64 -62 L74 -62 L74 -46 L48 -46 Z M82 -62 L104 -62 Q108 -62 112 -58 L124 -46 L82 -46 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><rect x="142" y="-40" width="8" height="7" rx="2" fill="#fff3a8" stroke="#1c2230" stroke-width="1.5"/><rect x="0" y="-38" width="6" height="8" rx="2" fill="#ff5a4e" stroke="#1c2230" stroke-width="1.5"/><circle cx="34" cy="-12" r="15" fill="#2a2f38"/><circle cx="34" cy="-12" r="6" fill="#c9ced6"/><circle cx="118" cy="-12" r="15" fill="#2a2f38"/><circle cx="118" cy="-12" r="6" fill="#c9ced6"/></g>
+<path d="M486.5 196 Q498.5 214 486.5 232" fill="none" stroke="#f08a1c" stroke-width="4" stroke-linecap="round"/>
+<path d="M495.5 188 Q509.5 214 495.5 240" fill="none" stroke="#f08a1c" stroke-width="4" stroke-linecap="round"/>
+<path d="M504.5 180 Q520.5 214 504.5 248" fill="none" stroke="#f08a1c" stroke-width="4" stroke-linecap="round"/>
+<text x="399.5" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="399.5" dy="0">je hoort hem bijna niet</tspan></text>
+<text x="399.5" y="370" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="399.5" dy="0">nieuwe auto's maken tot</tspan></text>
+<text x="399.5" y="394" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="399.5" dy="0">20 km/u een geluid</tspan></text>
+<text x="399.5" y="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="399.5" dy="0">let op voetgangers</tspan></text>
+<rect x="535" y="62" width="245" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="657.5" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">Lage-emissiezone</tspan></text>
+<circle cx="657.5" cy="220" r="70" fill="#e3f5ea" stroke="#1f9d55" stroke-width="4"/>
+<circle cx="657.5" cy="220" r="36" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M641.3,220 L652.1,232.96 L673.7,208.66" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="657.5" y="350" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="657.5" dy="0">mag er altijd in</tspan></text>
+<rect x="20" y="552" width="760" height="38" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="577" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Geen uitlaat: geen uitlaatgassen op straat.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Rijden met een elektrische auto</tspan></text>
+</svg>

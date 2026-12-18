@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">IJzel, sneeuw en gladheid</title>
+<desc id="d">Vier kaarten. Een voorruit: maak de hele ruit vrij voor je vertrekt, een klein kijkgat is niet genoeg. Een sneeuwvlok: rij trager en houd veel meer afstand. Een brug: bruggen en open plekken vriezen het eerst. Een meter met rood kruis: gebruik geen cruisecontrol op een gladde weg.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="377" height="256" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(204.5 132) scale(1.3)"><path d="M-36 22 L-28 -22 Q0 -30 28 -22 L36 22 Q0 16 -36 22 Z" fill="#d8eef7" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-20 14 L-14 -12 M-4 12 L2 -16 M14 12 L18 -12" stroke="#fff" stroke-width="3"/></g>
+<text x="204.5" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="204.5" dy="0">Hele ruit vrij</tspan></text>
+<text x="204.5" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="204.5" dy="0">een kijkgaatje</tspan><tspan x="204.5" dy="18.88">is niet genoeg</tspan></text>
+<rect x="407" y="62" width="377" height="256" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(595.5 132) scale(1)"><g transform="rotate(0)"><line x1="0" y1="-30" x2="0" y2="30" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/><path d="M-8 -22 L0 -14 L8 -22 M-8 22 L0 14 L8 22" fill="none" stroke="#2f6fd6" stroke-width="3.5" stroke-linecap="round"/></g><g transform="rotate(60)"><line x1="0" y1="-30" x2="0" y2="30" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/><path d="M-8 -22 L0 -14 L8 -22 M-8 22 L0 14 L8 22" fill="none" stroke="#2f6fd6" stroke-width="3.5" stroke-linecap="round"/></g><g transform="rotate(120)"><line x1="0" y1="-30" x2="0" y2="30" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/><path d="M-8 -22 L0 -14 L8 -22 M-8 22 L0 14 L8 22" fill="none" stroke="#2f6fd6" stroke-width="3.5" stroke-linecap="round"/></g></g>
+<text x="595.5" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="595.5" dy="0">Trager en meer afstand</tspan></text>
+<text x="595.5" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595.5" dy="0">je remafstand</tspan><tspan x="595.5" dy="18.88">wordt veel langer</tspan></text>
+<rect x="16" y="332" width="377" height="256" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(204.5 402) scale(1.2)"><path d="M-38 10 Q0 -22 38 10" fill="none" stroke="#1c2230" stroke-width="5"/><line x1="-38" y1="10" x2="38" y2="10" stroke="#1c2230" stroke-width="3"/><rect x="-20" y="-12" width="40" height="7" rx="3" fill="#bfe3f5" transform="rotate(-8)"/><line x1="-26" y1="10" x2="-26" y2="28" stroke="#1c2230" stroke-width="4"/><line x1="26" y1="10" x2="26" y2="28" stroke="#1c2230" stroke-width="4"/></g>
+<text x="204.5" y="490" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="204.5" dy="0">Bruggen</tspan></text>
+<text x="204.5" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="204.5" dy="0">vriezen het eerst</tspan></text>
+<rect x="407" y="332" width="377" height="256" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(595.5 402) scale(1.2)"><path d="M-32 14 A34 34 0 0 1 32 14" fill="none" stroke="#1c2230" stroke-width="5"/><line x1="0" y1="14" x2="18" y2="-12" stroke="#d63a3a" stroke-width="4" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#1c2230"/></g>
+<text x="595.5" y="490" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="595.5" dy="0">Geen cruisecontrol</tspan></text>
+<text x="595.5" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="595.5" dy="0">op een gladde weg</tspan></text>
+<circle cx="762" cy="354" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="755.25" y1="347.25" x2="768.75" y2="360.75"/><line x1="768.75" y1="347.25" x2="755.25" y2="360.75"/></g>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">IJzel, sneeuw en gladheid</tspan></text>
+</svg>

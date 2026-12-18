@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 548" width="800" height="548" role="img" aria-labelledby="t d">
+<title id="t">Stabiele zijligging</title>
+<desc id="d">Tekening van bovenaf van een slachtoffer dat op de zij op de grond ligt: het hoofd iets achterover, de bovenste hand onder de wang, het bovenste been gebogen zodat het slachtoffer niet omrolt. Daaronder drie kaarten: wanneer (het slachtoffer reageert niet maar ademt normaal), waarom (de luchtweg blijft open en het slachtoffer kan niet omrollen) en daarna (elke minuut de ademhaling controleren). Een oranje kader: vermoed je een letsel aan de rug of nek, draai het slachtoffer dan niet op de zij.</desc>
+
+<rect width="800" height="548" fill="#fffdf7"/>
+<rect x="30" y="66" width="744" height="230" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="62" width="744" height="230" rx="14" fill="#eef6ea" stroke="#c9dcc0" stroke-width="2"/>
+<path d="M420 152 H640" fill="none" stroke="#1c2230" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><path d="M420 152 H640" fill="none" stroke="#4a4f57" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="656" cy="152" rx="14" ry="11" fill="#1c2230"/>
+<path d="M420 178 L470 250 H600" fill="none" stroke="#1c2230" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><path d="M420 178 L470 250 H600" fill="none" stroke="#4a4f57" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="616" cy="250" rx="14" ry="11" fill="#1c2230"/>
+<rect x="196" y="130" width="236" height="64" rx="30" fill="#2d4a8a" stroke="#1c2230" stroke-width="3"/>
+<path d="M236 182 L244 240 L176 210" fill="none" stroke="#1c2230" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M236 182 L244 240 L176 210" fill="none" stroke="#2d4a8a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="168" cy="204" rx="16" ry="11" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/>
+<circle cx="150" cy="162" r="32" fill="#f1c9a5" stroke="#1c2230" stroke-width="3"/>
+<path d="M120 154 A32 32 0 0 1 180 150 Q150 160 120 154 Z" fill="#6b4423"/>
+<circle cx="138" cy="172" r="3.5" fill="#1c2230"/><path d="M124 184 Q130 189 137 186" fill="none" stroke="#1c2230" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="160" cy="196" rx="12" ry="8" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="52.8" y="75" width="194.4" height="27.7" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="150" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="150" dy="0">hoofd iets achterover</tspan></text>
+<rect x="245.4" y="251" width="169.2" height="27.7" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="330" y="268" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="330" dy="0">hand onder de wang</tspan></text>
+<rect x="542.8" y="195" width="194.4" height="27.7" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="640" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="640" dy="0">bovenste been gebogen</tspan></text>
+<rect x="30" y="312" width="237.33" height="164.46" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="308" width="237.33" height="164.46" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="3"/>
+<g transform="translate(123.67 318) scale(0.46)"><g fill="none" stroke="#2f6fd6" stroke-width="7" stroke-linecap="round"><path d="M14 30 Q32 18 50 30 T86 30"/><path d="M14 52 Q32 40 50 52 T86 52"/><path d="M14 74 Q32 62 50 74 T86 74"/></g></g>
+<text x="146.67" y="390.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f6fd6" text-anchor="middle"><tspan x="146.67" dy="0">Wanneer?</tspan></text>
+<text x="146.67" y="412.33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="146.67" dy="0">Het slachtoffer reageert niet,</tspan><tspan x="146.67" dy="18.91">maar ademt normaal.</tspan></text>
+<rect x="283.33" y="312" width="237.33" height="164.46" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="281.33" y="308" width="237.33" height="164.46" rx="14" fill="#fff" stroke="#2f9e5a" stroke-width="3"/>
+<g transform="translate(377 318) scale(0.46)"><path d="M50 6 L87 19 V48 C87 70 71 85 50 94 C29 85 13 70 13 48 V19 Z" fill="#2f9e5a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 50 L45 63 L70 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="400" y="390.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2f9e5a" text-anchor="middle"><tspan x="400" dy="0">Waarom?</tspan></text>
+<text x="400" y="412.33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="400" dy="0">De luchtweg blijft open en</tspan><tspan x="400" dy="18.91">het slachtoffer kan niet</tspan><tspan x="400" dy="18.91">omrollen.</tspan></text>
+<rect x="536.67" y="312" width="237.33" height="164.46" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="534.67" y="308" width="237.33" height="164.46" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="3"/>
+<g transform="translate(630.33 318) scale(0.46)"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#1c2230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 50 V24 M50 50 L68 60" fill="none" stroke="#1c2230" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="4" fill="#1c2230"/></g>
+<text x="653.33" y="390.05" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f08a1c" text-anchor="middle"><tspan x="653.33" dy="0">Daarna?</tspan></text>
+<text x="653.33" y="412.33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="middle"><tspan x="653.33" dy="0">Blijf bij het slachtoffer.</tspan><tspan x="653.33" dy="18.91">Controleer elke minuut de</tspan><tspan x="653.33" dy="18.91">ademhaling.</tspan></text>
+<rect x="28" y="486.46" width="744" height="42.74" rx="12" fill="#f08a1c"/>
+<text x="400" y="513.61" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle"><tspan x="400" dy="0">Vermoed je een letsel aan rug of nek? Draai het slachtoffer dan niet op de zij.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Stabiele zijligging</tspan></text>
+</svg>

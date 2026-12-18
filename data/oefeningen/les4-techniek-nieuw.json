@@ -1,0 +1,228 @@
+[
+ {
+  "id": "L4-TK01",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "techniek-uitrusting",
+  "type": "meerkeuze",
+  "vraag": "Welk document in je auto mag je ook digitaal tonen, bijvoorbeeld op je smartphone?",
+  "opties": [
+   "Het verzekeringsbewijs",
+   "Het rijbewijs",
+   "Het inschrijvingsbewijs",
+   "Het keuringsbewijs"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Je verzekeraar mag het verzekeringsbewijs digitaal bezorgen. Je rijbewijs, inschrijvingsbewijs en keuringsbewijs neem je mee als origineel, niet als kopie.",
+  "bronnen": [
+   "ONGE-011",
+   "TECH-005"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK02",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "techniek-banden",
+  "type": "meerkeuze",
+  "vraag": "Waar moet het profiel van je band minstens 1,6 mm diep zijn?",
+  "opties": [
+   "In de brede groeven op het middelste driekwart van het loopvlak",
+   "Alleen aan de buitenranden van de band",
+   "Op één plaats naar keuze",
+   "Nergens: 1,6 mm is alleen een advies"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "De wet vraagt minstens 1,6 mm in de brede hoofdgroeven op het middelste driekwart van het loopvlak. Ligt de slijtage-indicator gelijk met het loopvlak, dan zit je op die grens.",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-014",
+   "TECH-008"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK03",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "techniek-banden",
+  "type": "waaronwaar",
+  "vraag": "Waar of niet waar?",
+  "stelling": "In België moet je in de winter winterbanden onder je auto hebben.",
+  "juist": false,
+  "motivatie": "Winterbanden zijn in België niet verplicht. Ze zijn wel aangeraden als het koud is.",
+  "foutemotivaties": [
+   "Winterbanden zijn verplicht van november tot en met maart.",
+   "Winterbanden zijn alleen verplicht op de autosnelweg."
+  ],
+  "uitleg": "Er is in België geen winterbandenplicht voor personenwagens. Sneeuwkettingen mogen alleen bij sneeuw of ijzel, spijkerbanden zijn verboden.",
+  "bronnen": [
+   "TECH-008",
+   "GEDR-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK04",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "techniek-onderhoud",
+  "type": "meerkeuze",
+  "vraag": "Je wil weten of je remlichten werken. Wat doe je?",
+  "opties": [
+   "Je vraagt iemand om achter de auto te kijken terwijl je remt",
+   "Je kijkt of er een groen lampje op het dashboard brandt",
+   "Je zet je alarmlichten aan",
+   "Niets: dat controleert de keuring"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Je eigen remlichten zie je niet vanop de bestuurdersplaats. Laat iemand meekijken. Je lichten moeten altijd werken, niet alleen bij de keuring.",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK05",
+  "les": 4,
+  "onderwerp": "T33",
+  "theorieblok": "gedrag-remweg",
+  "type": "meerkeuze",
+  "vraag": "Je rijdt twee keer zo snel. Wat gebeurt er met je remafstand?",
+  "opties": [
+   "Ze wordt ongeveer vier keer zo lang",
+   "Ze wordt twee keer zo lang",
+   "Ze blijft even lang",
+   "Ze wordt korter"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "De remafstand groeit met het kwadraat van de snelheid: twee keer zo snel geeft ongeveer vier keer zo ver remmen. De reactieafstand wordt twee keer zo lang.",
+  "bronnen": [
+   "GEDR-008"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK06",
+  "les": 4,
+  "onderwerp": "T33",
+  "theorieblok": "gedrag-remweg",
+  "type": "meerkeuze",
+  "vraag": "Je doet een noodstop in een auto met ABS. Het rempedaal trilt. Wat doe je?",
+  "opties": [
+   "Je blijft hard duwen en stuurt rond het gevaar",
+   "Je laat het pedaal even los",
+   "Je duwt het pedaal snel na elkaar in en los",
+   "Je trekt de handrem op"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "Het trillen is normaal: dat is het ABS dat werkt. Laat het pedaal niet los. Omdat de wielen niet blokkeren, kan je blijven sturen.",
+  "bronnen": [
+   "TECH-012"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK07",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "gedrag-lading",
+  "type": "koppel",
+  "vraag": "Je hebt rijbewijs B. Koppel elke aanhangwagen aan de regel. Het gaat om de maximaal toegelaten massa.",
+  "paren": [
+   {
+    "links": "Aanhangwagen tot 750 kg",
+    "rechts": "Mag, met een kopie van de nummerplaat van je auto"
+   },
+   {
+    "links": "Zwaardere aanhangwagen",
+    "rechts": "Mag als auto en aanhangwagen samen hoogstens 3500 kg zijn"
+   },
+   {
+    "links": "Auto en aanhangwagen samen meer dan 3500 kg",
+    "rechts": "Code 96 (extra opleiding, tot 4250 kg samen) of rijbewijs BE nodig"
+   }
+  ],
+  "uitleg": "Met rijbewijs B mag een aanhangwagen tot 750 kg altijd. Een zwaardere mag als de combinatie niet meer dan 3500 kg is. Een aanhangwagen boven 750 kg heeft een eigen nummerplaat.",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ },
+ {
+  "id": "L4-TK08",
+  "les": 4,
+  "onderwerp": "T40",
+  "theorieblok": "techniek-zuinig-rijden",
+  "type": "koppel",
+  "vraag": "Koppel elke gewoonte aan het effect op je verbruik.",
+  "paren": [
+   {
+    "links": "Een lege dakkoffer laten zitten",
+    "rechts": "Tot 10 à 15 % meer verbruik"
+   },
+   {
+    "links": "100 kg onnodig gewicht in de koffer",
+    "rechts": "Ongeveer 5 % meer verbruik"
+   },
+   {
+    "links": "Rijden met te zachte banden",
+    "rechts": "Meer rolweerstand en meer verbruik"
+   }
+  ],
+  "uitleg": "Een dakkoffer, extra gewicht en zachte banden kosten brandstof. Haal wat je niet nodig hebt uit of van de auto en controleer je banden elke maand.",
+  "bronnen": [
+   "TECH-009",
+   "TECH-014"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": false,
+  "mini": true
+ }
+]

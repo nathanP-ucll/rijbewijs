@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="800" height="580" role="img" aria-labelledby="t d">
+<title id="t">Voorlopig rijbewijs: niet 's nachts in het weekend</title>
+<desc id="d">Een weekoverzicht van maandag tot zondag. Elke dag is een kolom van 0 uur bovenaan tot 24 uur onderaan. Rood gekleurd, dus verboden met een voorlopig rijbewijs: van vrijdag 22 uur tot zaterdag 6 uur, van zaterdag 22 uur tot zondag 6 uur en van zondag 22 uur tot maandag 6 uur. De rest van de week, wit, mag je rijden. Onderaan: hetzelfde geldt in de nacht voor een wettelijke feestdag en in de nacht van de feestdag zelf.</desc>
+
+<rect width="800" height="580" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="580" fill="#e9edf3" />
+<text x="80" y="106" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="80" dy="0">0 u</tspan></text>
+<text x="80" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="80" dy="0">6 u</tspan></text>
+<text x="80" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="80" dy="0">12 u</tspan></text>
+<text x="80" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="80" dy="0">22 u</tspan></text>
+<text x="80" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5b6577" text-anchor="end" ><tspan x="80" dy="0">24 u</tspan></text>
+<rect x="124" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="164" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="164" dy="0">ma</tspan></text>
+<rect x="212" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="252" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="252" dy="0">di</tspan></text>
+<rect x="300" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="340" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="340" dy="0">wo</tspan></text>
+<rect x="388" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="428" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="428" dy="0">do</tspan></text>
+<rect x="476" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="516" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="516" dy="0">vr</tspan></text>
+<rect x="564" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="604" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="604" dy="0">za</tspan></text>
+<rect x="652" y="100" width="80" height="360" fill="#fff" stroke="#c9d1de" stroke-width="2" rx="6"/>
+<text x="692" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="692" dy="0">zo</tspan></text>
+<rect x="476" y="430" width="80" height="30" fill="#d63a3a" opacity="0.85"/>
+<rect x="564" y="100" width="80" height="90" fill="#d63a3a" opacity="0.85"/>
+<rect x="564" y="430" width="80" height="30" fill="#d63a3a" opacity="0.85"/>
+<rect x="652" y="100" width="80" height="90" fill="#d63a3a" opacity="0.85"/>
+<rect x="652" y="430" width="80" height="30" fill="#d63a3a" opacity="0.85"/>
+<rect x="124" y="100" width="80" height="90" fill="#d63a3a" opacity="0.85"/>
+<line x1="120" y1="190" x2="736" y2="190" stroke="#9aa3b2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="120" y1="280" x2="736" y2="280" stroke="#9aa3b2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="120" y1="430" x2="736" y2="430" stroke="#9aa3b2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M610 123 A22 22 0 1 0 622 159 A17 17 0 1 1 610 123 Z" fill="#f2d16b" stroke="#1c2230" stroke-width="3"/>
+<path d="M698 123 A22 22 0 1 0 710 159 A17 17 0 1 1 698 123 Z" fill="#f2d16b" stroke="#1c2230" stroke-width="3"/>
+<path d="M170 123 A22 22 0 1 0 182 159 A17 17 0 1 1 170 123 Z" fill="#f2d16b" stroke="#1c2230" stroke-width="3"/>
+<text x="296" y="325" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="296" dy="0">wit: rijden mag</tspan></text>
+<text x="604" y="325" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="604" dy="0">rood: verboden</tspan></text>
+<text x="400" y="488" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Verboden: vr 22 u tot za 6 u, za 22 u tot zo 6 u, zo 22 u tot ma 6 u</tspan></text>
+<rect x="30" y="505" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="537" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Ook verboden: de nacht voor een wettelijke feestdag en de nacht van de feestdag.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Niet rijden van 22 u tot 6 u in het weekend</tspan></text>
+</svg>

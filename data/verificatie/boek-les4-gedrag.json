@@ -1,0 +1,223 @@
+{
+ "h9-1-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-1-2": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Begeleid je iemand die leert rijden? Dan geldt de grens ook voor jou.",
+    "opmerking": "Art. 34, par. 1 en 2 Wegverkeerswet 16/3/1968: de begeleider is strafbaar vanaf 0,5 g/l (0,22 mg/l). De lagere grens van 0,2 g/l (art. 34, par. 3) geldt alleen voor 'de bestuurder' van een voertuig waarvoor rijbewijs C1, C, C1+E, C+E, D1, D, D1+E of D+E nodig is, of die personen vervoert met een voertuig waarvoor dezelfde medische eisen gelden (taxi enz.), niet voor de begeleider. De zin staat direct na de alinea over 0,2 promille, dus 'de grens' kan als 0,2 promille gelezen worden. Het schema zegt het wel juist ('Ook beginners, en ook wie een leerling begeleidt' bij 0,5). De rest van de pagina klopt (0,5 g/l = 0,22 mg/l; 0,2 g/l = 0,09 mg/l; vrachtwagen, bus, taxichauffeur met klanten).",
+    "voorstel": "Begeleid je iemand die leert rijden? Dan geldt de grens van 0,5 promille ook voor jou.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
+    ]
+   }
+  ]
+ },
+ "h9-1-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-1-4": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "groot",
+    "tekst": "Vanaf 0,8 promille ben je je rijbewijs meteen 15 dagen kwijt. (ook schema schema-gedrag4-alcohol-gevolgen 'rijbewijs 15 dagen kwijt' en schema-gedrag4-alcohol-grens 'Vanaf 0,8 - rijbewijs 15 dagen kwijt' / 'Je rijbewijs wordt meteen 15 dagen ingetrokken')",
+    "opmerking": "De wet (art. 55, par. 1, 1° Wegverkeerswet, verwijzend naar art. 60, par. 3) laat de onmiddellijke intrekking al toe vanaf 0,22 mg/l (0,5 g/l) en bij weigering; de intrekking duurt 15 dagen tenzij de politierechtbank verlengt. Dat het vanaf 0,8 g/l (0,35 mg/l) systematisch gebeurt, is beleid van de parketten (richtlijn; de parketten verlaagden die drempel eind 2025 naar 0,8 promille), geen wettelijke drempel. Zoals het er nu staat, denkt een leerling dat intrekking onder 0,8 promille onmogelijk is (examenvraag 'kan je rijbewijs onmiddellijk ingetrokken worden bij 0,6 promille?').",
+    "voorstel": "Vanaf 0,8 promille neemt de politie je rijbewijs in de praktijk meteen af, voor 15 dagen. Dat is de richtlijn van het parket. Volgens de wet kan dat al vanaf 0,5 promille. De boete is vanaf 0,8 promille ook veel hoger. (Schema's: 'rijbewijs meestal 15 dagen kwijt'.)",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj",
+     "https://www.wegcode.be/nl/verkeersovertredingen/rijden-onder-invloed",
+     "https://www.vrt.be/vrtnws/nl/2025/11/27/promille-alcohol-vlaams-brabant-rijbewijs-intrekken/",
+     "https://www.vrt.be/vrtnws/nl/2025/12/11/parketten-oost-en-west-vlaanderen-alcohol-achter-het-stuur/"
+    ]
+   },
+   {
+    "ernst": "klein",
+    "tekst": "Blaas je 0,5 promille of meer, dan mag je 12 uur niet rijden. Dat rijverbod duurt altijd 12 uur. / tip: Sinds 1 juli 2026 duurt het rijverbod na een positieve alcoholtest altijd 12 uur.",
+    "opmerking": "12 uur voor elk niveau sinds 1 juli 2026 klopt (wet van 25 mei 2026, art. 60, par. 3). Maar art. 60, par. 5: voor je weer mag rijden, moet je opnieuw blazen; is dat nog 0,22 mg/l of meer, of weiger je, dan wordt het verbod met 12 uur verlengd. 'Altijd 12 uur' is daardoor te absoluut.",
+    "voorstel": "Blaas je 0,5 promille of meer, dan mag je 12 uur niet rijden, hoeveel je ook gedronken hebt. Daarna blaas je opnieuw. Is dat nog te veel, dan komen er 12 uur bij. (tip: 'Sinds 1 juli 2026 is het rijverbod na een positieve alcoholtest altijd 12 uur, ongeacht hoeveel je gedronken hebt.')",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj",
+     "https://mobilit.belgium.be/nl/news/verkeersregels-binnenkort-treden-verschillende-wijzigingen-werking"
+    ]
+   }
+  ]
+ },
+ "h9-1-5": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De rechter kan het opleggen na rijden onder invloed.",
+    "opmerking": "Art. 37/1, par. 1 Wegverkeerswet: het alcoholslot kan alleen na een veroordeling voor 0,8 g/l of meer (art. 34, par. 2), dronkenschap (art. 35) of herhaling (art. 36); niet na 0,5 tot 0,8 g/l. FOD Mobiliteit zegt hetzelfde ('meer dan 0,8 promille, dronkenschap, recidivisten'). De rest klopt: 1,8 g/l verplicht tenzij gemotiveerd; tweemaal 1,2 g/l of meer binnen 3 jaar; 1 tot 3 jaar of levenslang; zelf betalen; omkaderingsprogramma; starten onder 0,09 mg/l; alcoholverslaafden krijgen geen slot maar worden ongeschikt verklaard.",
+    "voorstel": "De rechter kan het opleggen als je 0,8 promille of meer had, dronken was of opnieuw in de fout ging.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj",
+     "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/sancties/rijden-onder-invloed-en-veroordeling-tot-een"
+    ]
+   }
+  ]
+ },
+ "h9-1-6": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-2-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "De test zoekt onder meer naar cannabis, cocaïne, amfetamine, xtc en morfine.",
+    "opmerking": "Art. 37bis, par. 1 en 61bis, par. 2 Wegverkeerswet: de lijst is gesloten, vijf stoffen: THC, amfetamine, MDMA, morfine of 6-acetylmorfine (heroïne), cocaïne of benzoylecgonine. Ketamine is bij wet van 25 mei 2026 toegevoegd, maar geldt pas vanaf een nog vast te leggen datum (speekseltest nog niet beschikbaar). 'Onder meer' doet denken dat de test nog andere drugs vindt; L4-008 vraagt net of de test alle drugs vindt.",
+    "voorstel": "De test zoekt naar vijf soorten drugs: cannabis, cocaïne, amfetamine (speed), xtc en morfine of heroïne. Andere drugs vindt de test niet, maar ze kunnen je rijden wel slechter maken.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj",
+     "https://mobilit.belgium.be/nl/news/verkeersregels-binnenkort-treden-verschillende-wijzigingen-werking"
+    ]
+   }
+  ]
+ },
+ "h9-2-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-2-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-3-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-3-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-3-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-4-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-4-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-4-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-5-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-5-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-5-3": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-gedrag4-airbag, kaart \"Geen gordel? Dan geen kind jonger dan 3 jaar.\"",
+    "opmerking": "Art. 35.1.1, derde lid: op een plaats zonder gordel geen kind jonger dan 3 jaar, en vooraan op een plaats zonder gordel geen kind jonger dan 18 jaar en kleiner dan 135 cm. In een schema met de titel 'Kinderzitje vooraan' suggereert de kaart dat een kind van 4 jaar vooraan zonder gordel mag. De tekst van de pagina is wel juist.",
+    "voorstel": "Kaarttekst: \"Geen gordel? Dan geen kind jonger dan 3 jaar. Vooraan zonder gordel: geen kind kleiner dan 135 cm.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h9-5-4": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-gedrag4-kind-uitzonderingen, onderste kader: \"Alleen voor kinderen van 3 jaar of ouder.\"",
+    "opmerking": "Art. 35.1.2: de 3-jaarsgrens geldt alleen voor de uitzonderingen 'derde kind' en 'korte rit'. De uitzondering voor taxi's en voertuigen met meer dan 8 zitplaatsen (art. 35.1.1, vierde lid) heeft geen leeftijdsgrens. De tekst zegt het juist ('De eerste twee gelden alleen...'), het schema laat het gelden voor alle vier.",
+    "voorstel": "Kadertekst: \"Derde kind en korte rit: alleen voor kinderen van 3 jaar of ouder. Zonder zitje zit een kind nooit vooraan.\"",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h9-5-5": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-6-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-6-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-6-3": {
+  "status": "twijfel",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Tussen avond en dag vervang je de toeter door kort grootlicht en dimlicht af te wisselen.",
+    "opmerking": "Art. 33.3 KB 1/12/1975: 'behalve bij dreigend gevaar'. Bij dreigend gevaar mag je ook 's nachts toeteren; dat is een bekende examenvraag. Zonder die uitzondering denkt een leerling dat toeteren 's nachts nooit mag. De rest van de pagina klopt met art. 30.1, 1° (tegenligger, knipperen, minder dan 50 m volgen behalve bij inhalen, verlichte weg tot ongeveer 100 m, trein/tram/boot).",
+    "voorstel": "Tussen avond en dag vervang je de toeter door kort grootlicht en dimlicht af te wisselen. Dreigt er gevaar, dan mag je wel toeteren.",
+    "bronnen": [
+     "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+   }
+  ]
+ },
+ "h9-6-4": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-6-5": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-7-1": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-7-2": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-7-3": {
+  "status": "ok",
+  "problemen": []
+ },
+ "h9-8-1": {
+  "status": "ok",
+  "problemen": [
+   {
+    "ernst": "klein",
+    "tekst": "Schema schema-gedrag4-nieuwe-code, kaart \"Parkeerlicht - in de bebouwde kom niet meer verplicht\".",
+    "opmerking": "De drie wijzigingen zijn bevestigd in de tekst van het KB van 3 juni 2024 (federale Code van de openbare weg): art. 8, par. 5 (gsm-verbod ook voor wie een bestuurder begeleidt in het kader van de rijopleiding), art. 10, par. 3 (minstens twee seconden waar de maximumsnelheid hoger is dan 50 km/u), art. 45, par. 5 (lichten tijdens het parkeren niet verplicht binnen de bebouwde kom). Datum 1 januari 2028 bevestigd (nieuws 9 december 2026). Alleen het kaartlabel is te smal: niet alleen het parkeerlicht, maar alle lichten bij parkeren zijn binnen de bebouwde kom niet meer verplicht (de tabel zegt het wel juist).",
+    "voorstel": "Kaarttitel: \"Lichten bij parkeren\" (tekst blijft: \"in de bebouwde kom niet meer verplicht\").",
+    "bronnen": [
+     "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry",
+     "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+    ]
+   }
+  ]
+ },
+ "_samenvatting": {
+  "paginas": 29,
+  "ok": 25,
+  "twijfel": 4,
+  "fout": 0,
+  "beelden": "Alle 29 schema's gerenderd en bekeken (verif-gedrag/png). Rechts verkeer klopt waar van toepassing (parkeerlicht aan de kant van de rijbaan, auto in de mist rechts van de as). Niets fout wordt als toegelaten getoond. Aanpassen: schema-gedrag4-alcohol-grens en schema-gedrag4-alcohol-gevolgen ('15 dagen kwijt' als praktijk/richtlijn), schema-gedrag4-airbag (kaart zonder gordel), schema-gedrag4-kind-uitzonderingen (3-jaarsgrens), schema-gedrag4-nieuwe-code (label parkeerlicht).",
+  "hoofdstukSamenvatting": "Zin 'Houd minstens 2 seconden afstand, en 3 seconden op een nat wegdek.' klinkt als een wettelijke regel, terwijl h9-4-3 terecht zegt dat het (tot 2028) een raad is (art. 10.1, 2° KB 1975: 'voldoende veiligheidsafstand'). Voorstel: 'Houd genoeg afstand: tel minstens 2 seconden, op een nat wegdek 3.' Intro en doelen: ok.",
+  "gecontroleerd": "Alcoholgrenzen en professionele bestuurders (art. 34 Wegverkeerswet), begeleider (0,5), ademtest/ademanalyse/tweede analyse (art. 59-60), weigering (art. 34, par. 2, 3°), rijverbod 12 uur sinds 1/7/2026 (wet 25/5/2026), intrekking (art. 55), alcoholslot (art. 37/1, 61quinquies), beginnersplan 0,2 promille (aangekondigd okt. 2026, in dec. 2026 nog geen wet, datum onbekend), drugs (art. 37bis, 61bis, 61ter), gsm (art. 8.4; rood licht en file zijn geen 'stilstaan' in de zin van art. 2.22), afstand (art. 10.1, 18.2), gordel en vrijstellingen (art. 35), kinderen (art. 35.1.1-35.1.2), lading (art. 45), lichten (art. 30, 30bis, 31, 33), nieuwe Code (KB 3/6/2024, art. 8, 10, 45)."
+ }
+}

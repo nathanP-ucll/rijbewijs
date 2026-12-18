@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Lading veilig vervoeren</title>
+<desc id="d">Zijaanzicht van een auto met een lading op het dak, vastgemaakt met rode banden. Vier vinkjes: de lading zit goed vast, ze kan niet vallen of over de weg slepen, je zicht blijft vrij, en je lichten, reflectoren en nummerplaat blijven zichtbaar.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="290" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(400 260) scale(3.2)"><path d="M-38 10 L-34 -4 L-20 -8 L-10 -22 L16 -22 L26 -8 L38 -4 L38 10 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-8 -18 L14 -18 L20 -8 L-14 -8 Z" fill="#cfe6f7"/><circle cx="-22" cy="12" r="8" fill="#1c2230"/><circle cx="24" cy="12" r="8" fill="#1c2230"/></g>
+<g transform="translate(410 170) scale(1.8)"><rect x="-30" y="-12" width="60" height="30" rx="3" fill="#d6a86a" stroke="#1c2230" stroke-width="3"/><line x1="-30" y1="3" x2="30" y2="3" stroke="#1c2230" stroke-width="2"/><path d="M-36 -16 L-36 22 M36 -16 L36 22" stroke="#d63a3a" stroke-width="4"/><path d="M-36 -16 Q0 -26 36 -16" fill="none" stroke="#d63a3a" stroke-width="4"/></g>
+<rect x="510" y="255" width="40" height="16" rx="2" fill="#fff" stroke="#1c2230" stroke-width="2"/>
+<text x="470" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="4" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="470" dy="0"></tspan></text>
+<rect x="16" y="366" width="184.5" height="222" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="108.25" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="108.25" dy="0">Goed vast</tspan></text>
+<text x="108.25" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="108.25" dy="0">met banden of een net</tspan></text>
+<circle cx="178.5" cy="388" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M171.75,388 L176.25,393.4 L185.25,383.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210.5" y="366" width="184.5" height="222" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="302.75" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="302.75" dy="0">Niets valt</tspan></text>
+<text x="302.75" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="302.75" dy="0">en niets sleept</tspan></text>
+<circle cx="373" cy="388" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M366.25,388 L370.75,393.4 L379.75,383.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405" y="366" width="184.5" height="222" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="497.25" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="497.25" dy="0">Zicht vrij</tspan></text>
+<text x="497.25" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="497.25" dy="0">voor de bestuurder</tspan></text>
+<circle cx="567.5" cy="388" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M560.75,388 L565.25,393.4 L574.25,383.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="599.5" y="366" width="184.5" height="222" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="691.75" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="691.75" dy="0">Alles zichtbaar</tspan></text>
+<text x="691.75" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="691.75" dy="0">lichten en nummerplaat</tspan></text>
+<circle cx="762" cy="388" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M755.25,388 L759.75,393.4 L768.75,383.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Lading veilig vervoeren</tspan></text>
+</svg>

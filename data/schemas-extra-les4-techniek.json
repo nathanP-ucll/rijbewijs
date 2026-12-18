@@ -1,0 +1,248 @@
+[
+ {
+  "naam": "schema-techniek4-aanhangwagen",
+  "bestand": "img/schemas/schema-techniek4-aanhangwagen.svg",
+  "titel": "Aanhangwagen met rijbewijs B",
+  "beschrijving": "Drie rijen met een auto en een aanhangwagen. Het gaat telkens om de maximaal toegelaten massa. Bovenaan: een aanhangwagen van hoogstens 750 kg mag met rijbewijs B. In het midden: een zwaardere aanhangwagen mag met rijbewijs B als auto en aanhangwagen samen hoogstens 3500 kg zijn. Onderaan: samen meer dan 3500 kg kan niet met gewoon rijbewijs B. Dan heb je code 96 nodig, een extra opleiding die geldt tot 4250 kg samen, of rijbewijs BE.",
+  "borden": [],
+  "theorieblok": "gedrag-lading",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-abs",
+  "bestand": "img/schemas/schema-techniek4-abs.svg",
+  "titel": "Noodstop met ABS",
+  "beschrijving": "Links een voet die het rempedaal hard indrukt, met de tekst: duw hard en blijf duwen. Het pedaal trilt: dat is normaal. In het midden een auto die tijdens het remmen nog kan uitwijken: met ABS blokkeren de wielen niet en kan je blijven sturen. Rechts het oranje ABS-lampje: brandt het, dan rem je nog gewoon, maar zonder ABS. Laat het nakijken.",
+  "borden": [],
+  "theorieblok": "gedrag-remweg",
+  "bronnen": [
+   "TECH-012"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-bandenspanning",
+  "bestand": "img/schemas/schema-techniek4-bandenspanning.svg",
+  "titel": "Bandenspanning: zie het aan de slijtage",
+  "beschrijving": "Drie loopvlakken van boven gezien. Links de juiste spanning: het profiel slijt gelijkmatig. In het midden te lage spanning: de buitenkanten zijn het meest versleten. Rechts te hoge spanning: het midden is het meest versleten. Onderaan: meet de spanning elke maand en voor een lange rit, met koude banden. De juiste waarde staat op een sticker in het portier of de tankklep, of in de handleiding.",
+  "borden": [],
+  "theorieblok": "techniek-banden",
+  "bronnen": [
+   "TECH-009"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-bandprofiel",
+  "bestand": "img/schemas/schema-techniek4-bandprofiel.svg",
+  "titel": "Profiel: minstens 1,6 mm",
+  "beschrijving": "Links een stuk loopvlak van boven gezien. Het middelste driekwart van de breedte is gemarkeerd: daar liggen de hoofdgroeven, en die moeten minstens 1,6 mm diep zijn. Rechts een doorsnede van een groef met een slijtage-indicator: een klein blokje in de groef. Ligt het blokje gelijk met het loopvlak, dan zit je op de wettelijke grens van 1,6 mm: laat de band dan vervangen. Onderaan: vervang liever vroeger, een zomerband rond 3 mm en een winterband onder 4 mm.",
+  "borden": [],
+  "theorieblok": "techniek-banden",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-014",
+   "TECH-008"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-dashboard-kleuren",
+  "bestand": "img/schemas/schema-techniek4-dashboard-kleuren.svg",
+  "titel": "De kleur van een lampje",
+  "beschrijving": "Vier dashboardlampjes met hun kleur. Rood, hier het lampje van de oliedruk: stop zodra het veilig kan. Oranje, hier het lampje van de motor: laat het snel nakijken. Groen, hier de richtingaanwijzers: een systeem staat aan. Blauw: het grootlicht staat aan.",
+  "borden": [],
+  "theorieblok": "techniek-dashboard-kleuren",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-dashboard-oranje",
+  "bestand": "img/schemas/schema-techniek4-dashboard-oranje.svg",
+  "titel": "Oranje lampjes: laten nakijken",
+  "beschrijving": "Drie oranje dashboardlampjes. Een motorblok: een storing aan de motor. Een cirkel met de letters ABS: het antiblokkeersysteem werkt niet, je remt nog wel. Een zittende persoon met een bal voor zich: een storing aan de airbag. Onderaan: je mag rustig verder rijden, maar laat het snel nakijken. Knippert het motorlampje, dan stop je veilig.",
+  "borden": [],
+  "theorieblok": "techniek-dashboard-symbolen",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-dashboard-rood",
+  "bestand": "img/schemas/schema-techniek4-dashboard-rood.svg",
+  "titel": "Rode lampjes: veilig stoppen",
+  "beschrijving": "Drie rode dashboardlampjes. Een oliekannetje: de oliedruk is te laag. Een uitroepteken in een cirkel tussen haakjes: een probleem met de remmen, of de handrem staat nog op. Een thermometer in golven: de motor is te warm. Onderaan: stop op een veilige plek, zet de motor uit en zoek de oorzaak of bel pechhulp.",
+  "borden": [],
+  "theorieblok": "techniek-dashboard-symbolen",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-documenten",
+  "bestand": "img/schemas/schema-techniek4-documenten.svg",
+  "titel": "Deze papieren horen in je auto",
+  "beschrijving": "Vijf kaartjes met de documenten die in de auto moeten zijn: je rijbewijs, deel 1 van het inschrijvingsbewijs, het verzekeringsbewijs (mag ook digitaal), het keuringsbewijs (vanaf de eerste keuring, als de auto 4 jaar oud is) en het gelijkvormigheidsattest (certificaat van overeenstemming), dat altijd bij de auto blijft. Onderaan: neem de originelen mee, geen kopieën.",
+  "borden": [],
+  "theorieblok": "techniek-uitrusting",
+  "bronnen": [
+   "TECH-005",
+   "GEDR-014",
+   "ONGE-011"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-elektrisch",
+  "bestand": "img/schemas/schema-techniek4-elektrisch.svg",
+  "titel": "Rijden met een elektrische auto",
+  "beschrijving": "Drie kaarten. Regeneratief remmen: als je vertraagt, werkt de elektromotor als dynamo en laadt hij de batterij op. Stil: een elektrische auto hoor je bijna niet; nieuwe elektrische en hybride auto maken bij lage snelheid, tot 20 km/u, een waarschuwingsgeluid. Lage-emissiezone: een elektrische auto mag er altijd in.",
+  "borden": [],
+  "theorieblok": "techniek-hybride-elektrisch",
+  "bronnen": [
+   "TECH-018",
+   "TECH-015"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-hybride",
+  "bestand": "img/schemas/schema-techniek4-hybride.svg",
+  "titel": "Van brandstof naar elektrisch",
+  "beschrijving": "Vijf rijen, van weinig naar veel elektrisch. Micro-hybride: alleen een start-stopsysteem. Mild hybrid: een kleine elektromotor helpt de brandstofmotor. Full hybrid: rijdt kort elektrisch, de batterij laadt tijdens het rijden en het remmen. Plug-inhybride: een grotere batterij die je met een kabel laadt, vaak 50 km of meer elektrisch. Elektrisch: alleen een batterij en een elektromotor, geen uitlaat. Een balk per rij toont hoeveel elektrisch.",
+  "borden": [],
+  "theorieblok": "techniek-hybride-elektrisch",
+  "bronnen": [
+   "TECH-018"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-keuring",
+  "bestand": "img/schemas/schema-techniek4-keuring.svg",
+  "titel": "Technische keuring in Vlaanderen",
+  "beschrijving": "Tijdlijn van een personenwagen in Vlaanderen. Op jaar 0 is de auto nieuw. Als hij 4 jaar oud is, gaat hij voor het eerst naar de keuring. Daarna om de 2 jaar: op 6, 8, 10 en 12 jaar enzovoort. Onderaan: een lesvoertuig, een taxi en een ziekenwagen gaan elk jaar naar de keuring. Vindt de keuring een groot gebrek, dan laat je het herstellen en kom je binnen 2 maanden terug.",
+  "borden": [],
+  "theorieblok": "techniek-keuring",
+  "bronnen": [
+   "TECH-001",
+   "TECH-002",
+   "GEDR-014"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-lez",
+  "bestand": "img/schemas/schema-techniek4-lez.svg",
+  "titel": "Lage-emissiezone Antwerpen en Gent",
+  "beschrijving": "Een tabel voor personenwagens in de lage-emissiezones van Antwerpen en Gent, zoals de regels nu gelden. Diesel: Euro 5 en Euro 6 mogen vrij binnen, oudere diesels niet zonder toelating. Benzine: Euro 2 tot en met Euro 6 mogen vrij binnen, Euro 1 en ouder niet zonder toelating. Elektrisch en waterstof: altijd. Onderaan: een buitenlandse nummerplaat registreer je eerst. De zone geldt dag en nacht.",
+  "borden": [],
+  "theorieblok": "techniek-lez",
+  "bronnen": [
+   "TECH-015",
+   "TECH-020",
+   "TECH-017"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-lichten",
+  "bestand": "img/schemas/schema-techniek4-lichten.svg",
+  "titel": "Werken al je lichten?",
+  "beschrijving": "Een auto van voren en van achteren gezien. Vooraan: dimlicht, grootlicht en richtingaanwijzers. Achteraan: achterlichten, remlichten, richtingaanwijzers en het licht boven de nummerplaat. Onderaan: kijk regelmatig of alles werkt. Voor de remlichten vraag je iemand om mee te kijken.",
+  "borden": [],
+  "theorieblok": "techniek-onderhoud",
+  "bronnen": [
+   "GEDR-001",
+   "TECH-011"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-stopafstand",
+  "bestand": "img/schemas/schema-techniek4-stopafstand.svg",
+  "titel": "Stopafstand: reactie en remmen",
+  "beschrijving": "Twee balken, niet op schaal in meter maar wel in verhouding. Bovenaan een auto aan 50 km/u: eerst een blauw stuk reactieafstand, dan een rood stuk remafstand. Onderaan dezelfde auto aan 100 km/u: de reactieafstand is twee keer zo lang en de remafstand ongeveer vier keer zo lang. De stopafstand is reactieafstand plus remafstand. Op een nat wegdek, met versleten banden of met zware lading wordt hij nog langer.",
+  "borden": [],
+  "theorieblok": "gedrag-remweg",
+  "bronnen": [
+   "GEDR-008"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-toerental",
+  "bestand": "img/schemas/schema-techniek4-toerental.svg",
+  "titel": "Schakel vroeg naar een hogere versnelling",
+  "beschrijving": "Een toerenteller van 0 tot 7 duizend toeren per minuut. Tussen 2 en 2,5 duizend toeren is een groene zone gekleurd. De naald staat in die groene zone. Tekst: met een benzinemotor schakel je op voor 2500 toeren, met een diesel voor 2000 toeren.",
+  "borden": [],
+  "theorieblok": "techniek-zuinig-rijden",
+  "bronnen": [
+   "TECH-014"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-uitrusting",
+  "bestand": "img/schemas/schema-techniek4-uitrusting.svg",
+  "titel": "Dit moet altijd in je auto",
+  "beschrijving": "Vier kaarten: een gevarendriehoek, een blustoestel dat verzegeld is, niet vervallen en dat je makkelijk kan nemen, een verbanddoos, en een fluohesje dat je binnen handbereik bewaart zodat je het aantrekt voor je uitstapt.",
+  "borden": [],
+  "theorieblok": "techniek-uitrusting",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-014",
+   "TECH-006"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-vloeistoffen",
+  "bestand": "img/schemas/schema-techniek4-vloeistoffen.svg",
+  "titel": "Olie, koeling, remmen en ruiten",
+  "beschrijving": "Vier kaarten over de vloeistoffen onder de motorkap. Motorolie: het peil op de peilstok ligt tussen minimum en maximum; je controleert het geregeld, met de auto stil op een vlakke plek. Koelvloeistof: gebruik de juiste soort en open de dop niet als de motor heet is. Remvloeistof: neemt vocht op en wordt meestal om de twee jaar vervangen. Ruitensproeiervloeistof: in de winter een soort die niet bevriest.",
+  "borden": [],
+  "theorieblok": "techniek-onderhoud",
+  "bronnen": [
+   "TECH-010",
+   "TECH-011"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-winter",
+  "bestand": "img/schemas/schema-techniek4-winter.svg",
+  "titel": "Winterbanden, kettingen en spijkers",
+  "beschrijving": "Drie kaarten. Links een thermometer onder 7 graden: winterbanden zijn in België niet verplicht, maar wel aangeraden bij koud weer. In het midden een band met sneeuwkettingen: alleen toegelaten bij sneeuw of ijzel. Rechts een band met spijkers, doorgestreept: spijkerbanden zijn verboden.",
+  "borden": [],
+  "theorieblok": "techniek-banden",
+  "bronnen": [
+   "GEDR-001",
+   "TECH-008"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-techniek4-zuinig-auto",
+  "bestand": "img/schemas/schema-techniek4-zuinig-auto.svg",
+  "titel": "Je auto zuinig houden",
+  "beschrijving": "Vier kaarten. Banden: controleer de spanning elke maand, te zachte banden verbruiken meer. Gewicht: elke 100 kg extra kost ongeveer 5 procent meer brandstof. Dakkoffer: haal hem eraf als je hem niet gebruikt, hij kan 10 tot 15 procent meer verbruik geven. Wachten: moet je langer dan 30 seconden wachten, zet dan de motor uit.",
+  "borden": [],
+  "theorieblok": "techniek-zuinig-rijden",
+  "bronnen": [
+   "TECH-014",
+   "TECH-009"
+  ],
+  "type": "uitleg"
+ }
+]

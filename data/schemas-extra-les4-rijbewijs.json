@@ -1,0 +1,189 @@
+[
+ {
+  "naam": "schema-rijbewijs4-aanhangwagen",
+  "bestand": "img/schemas/schema-rijbewijs4-aanhangwagen.svg",
+  "titel": "Een aanhangwagen trekken met rijbewijs B",
+  "beschrijving": "Vier rijen met een auto en een aanhangwagen. 1: aanhangwagen tot 750 kg MTM: rijbewijs B volstaat. 2: aanhangwagen zwaarder dan 750 kg, maar auto en aanhangwagen samen hoogstens 3.500 kg: rijbewijs B volstaat. 3: aanhangwagen meer dan 750 kg en samen meer dan 3.500 kg tot 4.250 kg: rijbewijs B met code 96. 4: aanhangwagen tot 3.500 kg en samen tot 7.000 kg: rijbewijs BE. Alle gewichten zijn de maximaal toegelaten massa (MTM).",
+  "borden": [],
+  "theorieblok": "rijbewijs-traject",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-begeleider",
+  "bestand": "img/schemas/schema-rijbewijs4-begeleider.svg",
+  "titel": "Wie mag je begeleider zijn?",
+  "beschrijving": "In het midden een auto van bovenaf: de leerling stuurt links voorin, de begeleider zit rechts naast hem. Rondom vijf voorwaarden voor de begeleider: ingeschreven in België met een Belgisch identiteitsdocument; minstens 8 jaar een rijbewijs voor dat soort voertuig; geen verval van het recht tot sturen, ook niet in de laatste 3 jaar; het voorbije jaar geen andere leerling begeleid, behalve familie; een vormingsmoment van 3 uur gevolgd. Een extra kaart: de auto heeft een tweede achteruitkijkspiegel voor de begeleider. Bovenaan: je kiest hoogstens 2 begeleiders.",
+  "borden": [],
+  "theorieblok": "rijbewijs-begeleider",
+  "bronnen": [
+   "RIJB-002",
+   "RIJB-003"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-beoordeling",
+  "bestand": "img/schemas/schema-rijbewijs4-beoordeling.svg",
+  "titel": "Praktijkexamen: geslaagd of niet?",
+  "beschrijving": "Bovenaan vier kleuren voor elk van de 13 onderdelen (12 op de weg en de gevaarherkenningstest): goed (groen), voorbehoud (geel, kleine fout), onvoldoende (oranje, fout die gevaarlijk kan worden) en slecht (rood, fout die meteen gevaarlijk is). Onderaan wanneer je zakt: 1 keer slecht, of 2 keer onvoldoende, of 1 keer onvoldoende en 2 keer voorbehoud, of 4 keer voorbehoud, of een fout die meteen gevaar geeft.",
+  "borden": [],
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-beperkingen",
+  "bestand": "img/schemas/schema-rijbewijs4-beperkingen.svg",
+  "titel": "Wat mag niet met een voorlopig rijbewijs?",
+  "beschrijving": "Vijf kaarten. L-teken: goed zichtbaar op de achterruit. Geen aanhangwagen. Niet naar het buitenland: je mag overal in België rijden, niet over de grens. Geen commercieel goederenvervoer. Niet rijden van 22 uur tot 6 uur in de nachten van het weekend en rond feestdagen.",
+  "borden": [],
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-gevaarherkenning",
+  "bestand": "img/schemas/schema-rijbewijs4-gevaarherkenning.svg",
+  "titel": "De gevaarherkenningstest",
+  "beschrijving": "Links een computerscherm met een filmpje vanuit de plaats van de bestuurder: een weg met rechts geparkeerde auto’s, een bal die tussen de auto’s rolt, een fietser voor je op de rijbaan en een auto in de binnenspiegel. Je ziet ook de snelheidsmeter en de spiegels. Rode cirkels tonen mogelijke gevaren. Rechts de afspraken: 7 filmpjes, waarvan 2 om te oefenen en 5 die meetellen; per vraag 4 antwoorden, waarvan 1 tot 3 juist; je hebt minstens 6 op 10 nodig. Haal je minder, dan krijgt dit onderdeel een voorbehoud, maar ben je niet meteen gezakt.",
+  "borden": [],
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-herkansen",
+  "bestand": "img/schemas/schema-rijbewijs4-herkansen.svg",
+  "titel": "Gezakt voor het theorie-examen? Zo herkans je",
+  "beschrijving": "Een rij met vijf pogingen voor het theorie-examen. Pogingen 1 en 2: lessen zijn niet verplicht. Na 2 keer zakken volg je eerst 12 uur theorieles bij een erkende rijschool en breng je het getuigschrift mee naar je 3de poging. Pogingen 3 en 4. Na 4 keer zakken hoef je die lessen niet opnieuw te volgen. Na 5 keer zakken mag je een vertraagd examen vragen, ook zonder attest. Onderaan: herkansen kan, maar nooit op dezelfde dag.",
+  "borden": [],
+  "theorieblok": "rijbewijs-theorie-examen-herkansing-geldigheid",
+  "bronnen": [
+   "RIJB-001"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-modellen",
+  "bestand": "img/schemas/schema-rijbewijs4-modellen.svg",
+  "titel": "Voorlopig rijbewijs: met of zonder begeleider",
+  "beschrijving": "Twee kaarten naast elkaar. Links het voorlopig rijbewijs met begeleider (M36): vanaf 17 jaar, 36 maanden geldig, je rijdt altijd met een of twee begeleiders, rijles is niet verplicht en er mogen geen andere passagiers mee. Rechts het voorlopig rijbewijs zonder begeleider (M18): vanaf 18 jaar, 18 maanden geldig, eerst minstens 20 uur rijles bij een erkende rijschool, je mag alleen rijden en hoogstens 2 passagiers meenemen die voldoen aan de voorwaarden van een begeleider. Onderaan een smalle strook: M12, één keer, na een verlopen voorlopig rijbewijs, met begeleider.",
+  "borden": [],
+  "theorieblok": "rijbewijs-voorlopig-modellen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-nachten",
+  "bestand": "img/schemas/schema-rijbewijs4-nachten.svg",
+  "titel": "Voorlopig rijbewijs: niet 's nachts in het weekend",
+  "beschrijving": "Een weekoverzicht van maandag tot zondag. Elke dag is een kolom van 0 uur bovenaan tot 24 uur onderaan. Rood gekleurd, dus verboden met een voorlopig rijbewijs: van vrijdag 22 uur tot zaterdag 6 uur, van zaterdag 22 uur tot zondag 6 uur en van zondag 22 uur tot maandag 6 uur. De rest van de week, wit, mag je rijden. Onderaan: hetzelfde geldt in de nacht voor een wettelijke feestdag en in de nacht van de feestdag zelf.",
+  "borden": [],
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-rit",
+  "bestand": "img/schemas/schema-rijbewijs4-rit.svg",
+  "titel": "De rit op de openbare weg",
+  "beschrijving": "Drie kaarten. Zelfstandig rijden: met gps of wegwijzers, samen minstens 10 tot 15 minuten; de verkeersregels gaan altijd voor op de gps. Twee manoeuvres: de computer loot ze, bijvoorbeeld parkeren of keren. Je begeleider zwijgt: wie meerijdt, mag je niet helpen, geen tips en geen tekens. Onderaan: de examinator kijkt of je zelfstandig, veilig en vlot rijdt.",
+  "borden": [],
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "bronnen": [
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-terugkommoment",
+  "bestand": "img/schemas/schema-rijbewijs4-terugkommoment.svg",
+  "titel": "Het terugkommoment",
+  "beschrijving": "Een tijdlijn die start op de dag dat je je rijbewijs krijgt, bijvoorbeeld 15 maart. De eerste 6 maanden kan je nog niet. Daarna heb je 3 maanden om het terugkommoment te volgen, groen gekleurd: van 15 september tot 14 december. Te laat betaal je een toeslag en riskeer je een boete. Onderaan het programma van 4 uur: een korte inleiding, oefeningen op een afgesloten terrein en een groepsgesprek. Er is geen examen.",
+  "borden": [],
+  "theorieblok": "rijbewijs-praktijkexamen-terugkommoment",
+  "bronnen": [
+   "RIJB-005"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-tijdlijn",
+  "bestand": "img/schemas/schema-rijbewijs4-tijdlijn.svg",
+  "titel": "De weg naar rijbewijs B",
+  "beschrijving": "Een verticale tijdlijn met zes stappen. 1 Theorie-examen, vanaf 17 jaar: 50 vragen in een Vlaams examencentrum. 2 Voorlopig rijbewijs: met begeleider vanaf 17 jaar of zonder begeleider vanaf 18 jaar. 3 Oefenen op de openbare weg met een L-teken, minstens 5 maanden. 4 Praktijkexamen, vanaf 18 jaar: gevaarherkenningstest en een rit op de weg. 5 Na het slagen vraag je je rijbewijs aan bij je gemeente of via BelDrive. 6 Terugkommoment van 4 uur, 6 tot 9 maanden later. Onderaan: een geslaagd theorie-examen blijft 3 jaar geldig, doe je praktijkexamen binnen die tijd.",
+  "borden": [],
+  "theorieblok": "rijbewijs-traject",
+  "bronnen": [
+   "RIJB-005",
+   "RIJB-001",
+   "RIJB-002",
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-verlopen",
+  "bestand": "img/schemas/schema-rijbewijs4-verlopen.svg",
+  "titel": "Voorlopig rijbewijs verlopen: wat nu?",
+  "beschrijving": "Bovenaan: je voorlopig rijbewijs is verlopen en je hebt nog geen rijbewijs. Daaronder twee wegen. Links: één keer een voorlopig rijbewijs M12 aanvragen, na 6 uur rijles, met een begeleider, 12 maanden geldig; je moet dan geen 5 maanden meer oefenen voor het examen. Rechts: 3 jaar wachten op een nieuw voorlopig rijbewijs; in die tijd kan je wel examen doen met een rijschool, na minstens 6 uur rijles. Onderaan: voor beide wegen moet je theorie-examen nog geldig zijn, anders doe je het opnieuw.",
+  "borden": [],
+  "theorieblok": "rijbewijs-voorlopig-modellen",
+  "bronnen": [
+   "RIJB-002",
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-verval-intrekking",
+  "bestand": "img/schemas/schema-rijbewijs4-verval-intrekking.svg",
+  "titel": "Verval of onmiddellijke intrekking?",
+  "beschrijving": "Twee kolommen. Links onmiddellijke intrekking: de procureur of in sommige gevallen de politie neemt je rijbewijs meteen af, langs de weg. Je krijgt het na 15 dagen terug, tenzij de politierechtbank verlengt, telkens met hoogstens 3 maanden. Het is een tijdelijke maatregel. Rechts verval van het recht tot sturen, ook rijverbod genoemd: de rechter spreekt het uit, voor minstens 8 dagen tot levenslang. Je levert je rijbewijs in bij de griffie. Soms moet je eerst opnieuw slagen voor een examen of een onderzoek.",
+  "borden": [],
+  "theorieblok": "rijbewijs-verval-intrekking",
+  "bronnen": [
+   "RIJB-007",
+   "RIJB-009"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-vlaams-centrum",
+  "bestand": "img/schemas/schema-rijbewijs4-vlaams-centrum.svg",
+  "titel": "Vanaf 1 januari 2027: theorie en praktijk in Vlaanderen",
+  "beschrijving": "Drie rijen. Theorie-examen in een Vlaams examencentrum, dan praktijkexamen in Vlaanderen: mag (groen vinkje). Theorie-examen in Brussel, dan praktijkexamen in Vlaanderen: mag niet meer (rood kruis). Theorie-examen in Wallonië, dan praktijkexamen in Vlaanderen: mag niet meer (rood kruis). Onderaan: er is geen overgangsregeling.",
+  "borden": [],
+  "theorieblok": "rijbewijs-theorie-examen-herkansing-geldigheid",
+  "bronnen": [
+   "RIJB-001",
+   "RIJB-004"
+  ],
+  "type": "uitleg"
+ },
+ {
+  "naam": "schema-rijbewijs4-wat-mag-b",
+  "bestand": "img/schemas/schema-rijbewijs4-wat-mag-b.svg",
+  "titel": "Wat mag je rijden met rijbewijs B?",
+  "beschrijving": "Links een auto en een bestelwagen: met rijbewijs B mag je een voertuig rijden met een maximaal toegelaten massa (MTM) van hoogstens 3.500 kg. Rechts een rij zitjes: hoogstens 8 passagiers plus de bestuurder. Onderaan twee voorbeelden die niet mogen: een minibus met meer dan 8 plaatsen voor passagiers en een vrachtwagen zwaarder dan 3.500 kg. Uitleg: de MTM is het hoogste gewicht dat het voertuig met lading mag hebben.",
+  "borden": [],
+  "theorieblok": "rijbewijs-traject",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "type": "uitleg"
+ }
+]

@@ -1,0 +1,96 @@
+{
+  "L4-RB01": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be: audiovertaling (sinds 1/1/2023) in het Frans, Duits of Engels, eerst Nederlands dan de gekozen taal, basisprijs + 43 euro; eigen tolk mag niet. Vertraagd examen (meer tijd) is alleen voor leer- of leesstoornis of na 5 keer zakken, niet voor taal; geen papieren examen. Enig juist antwoord, niet weggegeven.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+    ]
+  },
+  "L4-RB02": {
+    "status": "ok",
+    "opmerking": "Besluit Vlaamse Regering 30/10/2026, BS 16/11/2026: vanaf 1/1/2027 moet wie in Vlaanderen praktijkexamen doet, geslaagd zijn voor een theorie-examen in het Vlaams Gewest, alle categorieen, geen overgangsmaatregelen. Enig juist antwoord. Uitleg klopt; \"theorie en praktijk in hetzelfde gewest\" klopt ook voor B in Brussel en Wallonie.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/nieuws/vanaf-1-januari-is-vlaams-theorieattest-nodig-voor-vlaams-praktijkexamen~nsnkqnmko9",
+      "https://www.gocavlaanderen.be/news-item/wijziging-regelgeving-theorie-examens-vanaf-1-januari-2027",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+    ]
+  },
+  "L4-RB03": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be: M18 hoogstens 2 passagiers die aan de voorwaarden van een begeleider voldoen (ingeschreven in Belgie, 8 jaar rijbewijs, geen verval de laatste 3 jaar). Vriend met 1 jaar rijbewijs: fout; 4 vrienden: fout; \"niemand\": fout want 2 passagiers mogen. Enig juist antwoord.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+  },
+  "L4-RB04": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be praktijkexamen: L-teken goed zichtbaar achteraan (behalve rijschoolwagen) en tweede binnenspiegel; spiegel in de zonneklep wordt niet aanvaard; systemen die zelf parkeren mogen niet. Twee juiste antwoorden (meerdere: true), klopt.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+    ]
+  },
+  "L4-RB05": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be beoordeling: minder dan 6 op 10 geeft voorbehoud voor die rubriek en betekent niet automatisch zakken; het telt mee met de 12 rubrieken van de rit. Enig juist antwoord.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+    ]
+  },
+  "L4-RB06": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be verloop: zelfstandig rijden met gps of wegwijzers, samen minstens 10 tot 15 minuten; 2 manoeuvres, gekozen door de computer; de begeleider mag geen instructies, tekens of commentaar geven. Koppels eenduidig. Kleine nuance: \"gekozen door loting\" = door de computer gekozen, dat is in orde.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+    ]
+  },
+  "L4-RB07": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be beoordeling: zakken bij 1 slecht, 2 onvoldoende, 1 onvoldoende + 2 voorbehoud, 4 voorbehoud, of een fout die meteen gevaar oplevert. 1 slecht = niet geslaagd; 3 voorbehoud = geslaagd; 4 voorbehoud = niet geslaagd; 1 onvoldoende + 2 voorbehoud = niet geslaagd. Alles klopt.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b"
+    ]
+  },
+  "L4-RB08": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be praktijkexamen: het formulier \"Aanvraag om een rijbewijs\" is geen rijbewijs, 3 jaar geldig om je rijbewijs aan te vragen, bij de gemeente of via BelDrive; alleen rijden met het formulier mag niet. Enig juist antwoord.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen"
+    ]
+  },
+  "L4-RB09": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be: rijbewijs B = MTM hoogstens 3.500 kg en hoogstens 8 passagiers naast de bestuurder. Bestelwagen MTM 3.500 kg en auto met 5 passagiersplaatsen: juist; minibus met 12 en vrachtwagen 7.500 kg: fout. Twee juiste antwoorden, meerdere: true. Klopt.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+    ]
+  },
+  "L4-RB10": {
+    "status": "ok",
+    "opmerking": "Vlaanderen.be: aanhangwagen tot 750 kg: B; zwaarder en samen tot 3.500 kg: B; zwaarder en samen meer dan 3.500 tot 4.250 kg: B + code 96; aanhangwagen tot 3.500 kg en samen tot 7.000 kg: BE. 600 kg: B; 1.000/3.200: B; 1.200/4.000: code 96; 2.500/5.000: BE. Alles klopt. Kleine nuance in de uitleg: \"Samen meer dan 3.500 kg tot 4.250 kg: B met code 96\" geldt alleen bij een aanhangwagen van meer dan 750 kg; voorstel: \"Aanhangwagen van meer dan 750 kg en samen meer dan 3.500 kg tot 4.250 kg: B met code 96.\"",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+    ]
+  },
+  "L4-RB11": {
+    "status": "ok",
+    "opmerking": "Art. 38, par. 5 Wegverkeerswet: wie minder dan 2 jaar rijbewijs B heeft en veroordeeld wordt voor een overtreding met een motorvoertuig die tot verval kan leiden (rijden onder invloed, art. 34, staat in art. 38, par. 1), krijgt verplicht een verval; herstel hangt af van minstens het theorie- of praktijkexamen. Vlaanderen.be: verval 8 dagen tot 5 jaar. Enig juist antwoord.",
+    "bronnen": [
+      "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/strengere-straffen-voor-beginnende-chauffeurs"
+    ]
+  },
+  "L4-RB12": {
+    "status": "twijfel",
+    "opmerking": "Optie 1 is juist. Maar de vraag zegt \"in Belgie\" en optie 4 (\"Een praktijkexamen zonder gevaarherkenningstest\") is dan niet zeker fout: de gevaarherkenningstest is een Vlaams onderdeel van het praktijkexamen B; voor andere categorieen of in een ander gewest bestaat een praktijkexamen zonder zo'n test. Fix: vraag \"Wat bestaat vandaag al voor wie in Vlaanderen rijbewijs B haalt?\" en optie 4 \"Een praktijkexamen B in Vlaanderen zonder gevaarherkenningstest\". Uitleg dan: \"... en het praktijkexamen B in Vlaanderen heeft een gevaarherkenningstest.\" Optie 2 (punten) is juist fout: art. 24-25 Wegverkeerswet bestaan sinds 1990 maar zijn nooit in werking getreden.",
+    "bronnen": [
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/terugkommoment-voor-rijbewijs-b",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+      "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+      "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+  }
+}

@@ -4,89 +4,63 @@
   "titel": "Rijbewijs en examen",
   "les": 4,
   "intro": {
-    "tekst": "In dit hoofdstuk zie je hoe je in Vlaanderen aan rijbewijs B geraakt. Je leert de stappen, het theorie-examen en wat je met je rijbewijs mag doen of kunt verliezen.",
+    "tekst": "In dit hoofdstuk zie je hoe je in Vlaanderen je rijbewijs B haalt, stap voor stap. Je leert hoe de examens werken, wat je mag met een voorlopig rijbewijs en wat er na je examen nog komt.",
     "doelen": [
-      "Je kent de stappen van theorie-examen tot definitief rijbewijs.",
+      "Je kent de stappen naar rijbewijs B en de leeftijden.",
       "Je weet hoe het theorie-examen verloopt en hoe de punten tellen.",
-      "Je kent het verschil tussen M36, M18 en M12.",
-      "Je weet wie begeleider mag zijn en wat je met een voorlopig rijbewijs niet mag.",
-      "Je kent het verschil tussen verval van het recht tot sturen en onmiddellijke intrekking."
+      "Je kent de voorlopige rijbewijzen, de regels voor de begeleider en de beperkingen.",
+      "Je weet hoe het praktijkexamen verloopt en wanneer je slaagt.",
+      "Je weet wat je mag rijden met rijbewijs B en wat er in de eerste jaren geldt."
     ]
   },
   "paragrafen": [
     {
       "nr": "11.1",
-      "titel": "Het traject naar rijbewijs B",
+      "titel": "De weg naar rijbewijs B",
+      "intro": "Je haalt je rijbewijs B in vaste stappen. Sommige stappen kan je al op 17 jaar zetten, andere pas op 18 jaar.",
       "paginas": [
         {
           "id": "h11-1-1",
-          "titel": "Van theorie naar rijbewijs",
-          "intro": "Je haalt rijbewijs B in een vaste volgorde van zes stappen.",
+          "titel": "Stap voor stap",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Eerst leg je het theorie-examen af.",
-                "Daarna vraag je een voorlopig rijbewijs aan.",
-                "Je oefent minstens 5 maanden op de openbare weg.",
-                "Dan volgt het praktijkexamen.",
-                "Slaag je, dan vraag je het definitieve rijbewijs aan."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-tijdlijn",
+              "bijschrift": "Zes stappen, van theorie-examen tot terugkommoment."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Eerst slaag je voor het theorie-examen. Daarna vraag je een voorlopig rijbewijs aan. Daarmee oefen je minstens 5 maanden op de openbare weg.",
+                "Dan doe je het praktijkexamen. Ben je geslaagd, dan vraag je je rijbewijs aan bij je gemeente of via BelDrive.",
+                "Zo'n 6 tot 9 maanden later volg je nog een terugkommoment van 4 uur. Dat is verplicht."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Stap",
-                "Wat moet je weten?"
-              ],
-              "rijen": [
-                [
-                  "Theorie-examen",
-                  "Vanaf 17 jaar; het resultaat blijft 3 jaar geldig."
-                ],
-                [
-                  "Voorlopig rijbewijs",
-                  "M36 vanaf 17 jaar, M18 vanaf 18 jaar."
-                ],
-                [
-                  "Oefenperiode",
-                  "Minstens 5 maanden op de openbare weg."
-                ],
-                [
-                  "Praktijkexamen",
-                  "Vanaf 18 jaar."
-                ],
-                [
-                  "Terugkommoment",
-                  "4 uur, 6 tot 9 maanden na je definitieve rijbewijs."
-                ]
-              ]
+              "type": "tip",
+              "titel": "3 jaar geldig",
+              "tekst": "Je theorie-examen blijft 3 jaar geldig. Binnen die tijd doe je je praktijkexamen. Anders moet je het theorie-examen opnieuw afleggen."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Twee leeftijden",
-              "tekst": "Theorie-examen en M36 kunnen vanaf 17 jaar, praktijkexamen en M18 pas vanaf 18 jaar."
+              "type": "oefening",
+              "ids": [
+                "L4-M39"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-traject"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
           ]
         },
         {
           "id": "h11-1-2",
-          "titel": "Wat doe je op welke leeftijd?",
-          "intro": "Op 17 jaar kun je al beginnen, maar rijden zonder begeleider kan pas vanaf 18 jaar.",
+          "titel": "Wat kan je op 17 en op 18 jaar?",
           "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Vanaf 17 jaar: theorie-examen en voorlopig rijbewijs M36.",
-                "Vanaf 18 jaar: praktijkexamen en voorlopig rijbewijs M18.",
-                "Met M36 oefen je altijd met een begeleider.",
-                "Met M18 mag je zonder begeleider rijden."
-              ]
-            },
             {
               "type": "tabel",
               "kolommen": [
@@ -96,304 +70,320 @@
               "rijen": [
                 [
                   "17 jaar",
-                  "Theorie-examen afleggen en M36 aanvragen."
+                  "Theorie-examen en voorlopig rijbewijs met begeleider (M36)"
                 ],
                 [
                   "18 jaar",
-                  "Praktijkexamen afleggen en M18 aanvragen."
+                  "Voorlopig rijbewijs zonder begeleider (M18) en praktijkexamen"
                 ]
               ]
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je bent 17 en slaagt voor je theorie-examen. Je vraagt een M36 aan en gaat oefenen met een begeleider."
+              "type": "tekst",
+              "alineas": [
+                "Op 17 jaar kan je al beginnen. Je legt het theorie-examen af en je oefent met een begeleider.",
+                "Alleen rijden met een voorlopig rijbewijs kan pas vanaf 18 jaar. Het praktijkexamen doe je ook pas op 18 jaar.",
+                "Je moet ingeschreven zijn in een Belgische gemeente. Of je studeert minstens 6 maanden aan een Belgische school."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Begin op 17 jaar",
+              "tekst": "Begin je op 17 jaar met een begeleider? Dan heb je op je 18de al veel geoefend. Oefen je dan al minstens 5 maanden, dan kan je meteen praktijkexamen doen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-048"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+          ]
         }
       ]
     },
     {
       "nr": "11.2",
       "titel": "Het theorie-examen",
+      "intro": "Het theorie-examen leg je af op een computer in een examencentrum. Je krijgt 50 vragen over de verkeersregels.",
       "paginas": [
         {
           "id": "h11-2-1",
           "titel": "Zo verloopt het theorie-examen",
-          "intro": "Je legt het theorie-examen af in een erkend examencentrum.",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je moet minstens 17 jaar zijn.",
-                "Neem je identiteitskaart mee, een kopie volstaat niet.",
-                "Je krijgt 50 meerkeuzevragen.",
-                "Elke vraag wordt voorgelezen en getoond op het scherm.",
-                "Je hebt 15 seconden om te antwoorden."
+              "type": "schema",
+              "afb": "schema-theorie-examen",
+              "bijschrift": "50 vragen, 15 seconden per vraag, je identiteitskaart mee, 19 euro."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je bent minstens 17 jaar. Je kiest zelf een examencentrum. Kijk op de website van het centrum of je online moet boeken.",
+                "Neem je identiteitskaart mee. Een kopie mag niet.",
+                "Je krijgt 50 meerkeuzevragen over echte verkeerssituaties. Elke vraag wordt voorgelezen en op het scherm getoond. Daarna heb je 15 seconden om te antwoorden.",
+                "Meteen na het examen kan je je foute antwoorden bekijken. Later kan dat niet meer."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Hoeveel?"
-              ],
-              "rijen": [
-                [
-                  "Aantal vragen",
-                  "50 meerkeuzevragen"
-                ],
-                [
-                  "Tijd per vraag",
-                  "15 seconden, nadat de vraag volledig is voorgelezen"
-                ],
-                [
-                  "Kostprijs",
-                  "19 euro"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Lessen mogen, moeten niet",
+              "tekst": "Je mag zelf studeren, bijvoorbeeld op het platform Mijn rijbewijs B. Je mag ook theorieles volgen bij een erkende rijschool."
             },
             {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Voorbereiding",
-              "tekst": "Oefen op het officiële platform 'Mijn rijbewijs B'. Rijschoollessen zijn optioneel."
+              "type": "oefening",
+              "ids": [
+                "L4-M46"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-theorie-examen-verloop"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/hoeveel-kost-het-behalen-van-een-rijbewijs-b"
           ]
         },
         {
           "id": "h11-2-2",
-          "titel": "Andere taal of meer tijd",
-          "intro": "Het examen is in het Nederlands, maar er bestaan twee hulpmiddelen.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Audiovertaling kan in het Frans, het Duits of het Engels.",
-                "Je hoort eerst het Nederlands en dan jouw gekozen taal.",
-                "Een eigen tolk meebrengen kan niet meer.",
-                "Het vertraagd examen is voor leer- of leesstoornissen of analfabetisme.",
-                "Daar leest een examinator de vragen voor en krijg je meer tijd."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Vorm",
-                "Kostprijs"
-              ],
-              "rijen": [
-                [
-                  "Gewoon theorie-examen",
-                  "19 euro"
-                ],
-                [
-                  "Met audiovertaling",
-                  "43 euro extra"
-                ],
-                [
-                  "Vertraagd examen",
-                  "19 euro"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Attest nodig",
-              "tekst": "Voor het vertraagd examen heb je een attest nodig, of je hebt al 5 keer gefaald."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h11-2-3",
           "titel": "Zo tellen de punten",
-          "intro": "Je start met 50 punten en verliest punten bij elke fout.",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je start met 50 punten.",
-                "Een fout of onbeantwoord antwoord kost 1 punt.",
-                "Een zware fout kost 5 punten.",
-                "Je bent geslaagd met minstens 41 van de 50 punten."
+              "type": "schema",
+              "afb": "schema-examenpunten",
+              "bijschrift": "Je start met 50 punten. Je slaagt met minstens 41 punten."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je start met 50 punten. Voor elk fout antwoord verlies je 1 punt. Ook een vraag zonder antwoord kost een punt.",
+                "Een zware fout kost 5 punten. Dat is een fout op een vraag over een overtreding van de 3de of 4de graad, of over de maximumsnelheid.",
+                "Je bent geslaagd met minstens 41 op 50."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Situatie",
-                "Punten"
-              ],
-              "rijen": [
-                [
-                  "Start",
-                  "50"
-                ],
-                [
-                  "Gewone fout of onbeantwoord",
-                  "min 1"
-                ],
-                [
-                  "Zware fout",
-                  "min 5"
-                ],
-                [
-                  "Geslaagd",
-                  "minstens 41"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
+              "type": "tip",
               "titel": "Antwoord altijd",
-              "tekst": "Een onbeantwoorde vraag kost minstens 1 punt, net als een fout antwoord."
+              "tekst": "Niet antwoorden kost ook punten. Twijfel je? Kies toch een antwoord voor de 15 seconden om zijn."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-057",
+                "L4-M47"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-theorie-examen-puntentelling"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+          ]
+        },
+        {
+          "id": "h11-2-3",
+          "titel": "Zware fouten: reken mee",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-examenpunten-voorbeelden",
+              "bijschrift": "Vijf voorbeelden: twee zware fouten is altijd gezakt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je mag samen hoogstens 9 punten verliezen.",
+                "Met 9 gewone fouten heb je nog 41 punten: geslaagd. Met 10 gewone fouten heb je 40 punten: gezakt.",
+                "Met 1 zware fout heb je nog 45 punten. Dan mag je nog maar 4 gewone fouten maken."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Twee zware fouten",
+              "tekst": "Twee zware fouten kosten samen 10 punten. Dan heb je hoogstens 40 punten en ben je altijd gezakt."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-056"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
           ]
         },
         {
           "id": "h11-2-4",
-          "titel": "Zware fouten en rekenvoorbeelden",
-          "intro": "Een zware fout kost veel punten, dus reken goed.",
+          "titel": "Andere taal of meer tijd",
           "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Zwaar is een fout over de 3de of 4de graad.",
-                "Ook een fout op een vraag over de maximumsnelheid is zwaar.",
-                "Je kunt in totaal maximaal 9 punten verliezen."
-              ]
-            },
             {
               "type": "tabel",
               "kolommen": [
-                "Fouten",
-                "Resultaat"
+                "Vorm",
+                "Wat krijg je?",
+                "Prijs"
               ],
               "rijen": [
                 [
-                  "9 gewone fouten",
-                  "41 punten: geslaagd"
+                  "Gewoon examen",
+                  "Vragen in het Nederlands",
+                  "19 euro"
                 ],
                 [
-                  "10 gewone fouten",
-                  "40 punten: niet geslaagd"
+                  "Audiovertaling",
+                  "Eerst Nederlands, dan Frans, Duits of Engels",
+                  "19 euro + 43 euro"
                 ],
                 [
-                  "1 zware fout en 4 gewone fouten",
-                  "41 punten: geslaagd"
-                ],
-                [
-                  "1 zware fout en 5 gewone fouten",
-                  "40 punten: niet geslaagd"
-                ],
-                [
-                  "2 zware fouten",
-                  "40 punten: niet geslaagd"
+                  "Vertraagd examen",
+                  "Een examinator leest voor, je krijgt meer tijd",
+                  "19 euro"
                 ]
               ]
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Reken na",
-              "tekst": "Twee zware fouten betekent altijd gezakt, want 50 min 10 is 40."
+              "type": "tekst",
+              "alineas": [
+                "Het theorie-examen in Vlaanderen is in het Nederlands. Met audiovertaling hoor je elke vraag eerst in het Nederlands en daarna in het Frans, het Duits of het Engels. Je vraagt het aan de balie.",
+                "Een eigen tolk meebrengen mag niet meer.",
+                "Het vertraagd examen is voor wie een leer- of leesstoornis heeft, zoals dyslexie, of niet kan lezen. Je hebt dan een attest nodig, bijvoorbeeld van het CLB. Je maakt vooraf een afspraak."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Na 5 keer zakken",
+              "tekst": "Ben je al 5 keer gezakt? Dan mag je een vertraagd examen vragen, ook zonder attest."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB01"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/hoeveel-kost-het-behalen-van-een-rijbewijs-b"
+          ]
         },
         {
           "id": "h11-2-5",
-          "titel": "Gezakt? Herkansen en geldigheid",
-          "intro": "Je mag opnieuw proberen, maar niet op dezelfde dag.",
+          "titel": "Gezakt? Zo herkans je",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Herkansen kan, maar niet op dezelfde dag.",
-                "Een geslaagd theorie-examen blijft 3 jaar geldig.",
-                "In die periode moet je het praktijkexamen kunnen afleggen.",
-                "Daarna moet je het theorie-examen opnieuw doen."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-herkansen",
+              "bijschrift": "Na 2 keer zakken volg je eerst 12 uur theorieles."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Gezakt? Dan mag je opnieuw, maar niet op dezelfde dag.",
+                "Na 2 keer zakken volg je eerst 12 uur theorieles bij een erkende rijschool. Je getuigschrift breng je mee naar je derde poging.",
+                "Na 4 keer zakken moet je die lessen niet opnieuw volgen. Ze blijven 3 jaar geldig."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Aantal mislukkingen",
-                "Wat gebeurt er?"
-              ],
-              "rijen": [
-                [
-                  "Na 2",
-                  "12 uur theorieopleiding en een getuigschrift voor je 3de poging."
-                ],
-                [
-                  "Na 4",
-                  "Je moet die lessen niet opnieuw volgen."
-                ],
-                [
-                  "Na 5",
-                  "Je kunt ook zonder attest een vertraagd examen vragen."
-                ]
-              ]
+              "type": "tip",
+              "titel": "Geldig voor 3 jaar",
+              "tekst": "Ben je geslaagd, dan blijft je theorie-examen 3 jaar geldig. De datum staat ook op je voorlopig rijbewijs."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je zakt twee keer. Voor je derde poging volg je 12 uur theorieopleiding bij een erkende rijschool."
+              "type": "oefening",
+              "ids": [
+                "L4-058",
+                "L4-M48"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-theorie-examen-herkansing-geldigheid"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap"
           ]
         },
         {
           "id": "h11-2-6",
-          "titel": "Oogtest en je foute antwoorden",
-          "intro": "Direct na het examen volgen twee dingen.",
+          "titel": "Na het examen: oogtest",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je kunt meteen je foute antwoorden bekijken.",
-                "Later kan dat niet meer.",
-                "Na het geslaagde examen krijg je een oogtest.",
-                "Slaag je niet voor de oogtest, dan raadpleeg je een oogarts."
+              "type": "schema",
+              "afb": "schema-na-het-examen",
+              "bijschrift": "Foute antwoorden bekijken, oogtest, en bij een probleem naar de oogarts."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Ben je geslaagd, dan doe je meteen een oogtest in het examencentrum. Lukt die niet, dan ga je eerst naar een oogarts.",
+                "Je krijgt ook een aanvraagdocument voor je voorlopig rijbewijs. Daarop verklaar je zelf dat je gezond genoeg bent om veilig te rijden."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Moment",
-                "Wat gebeurt er?"
-              ],
-              "rijen": [
-                [
-                  "Direct na het examen",
-                  "Je bekijkt je foute antwoorden."
-                ],
-                [
-                  "Direct na het geslaagde examen",
-                  "Oogtest in het examencentrum."
-                ]
-              ]
+              "type": "tip",
+              "titel": "Eerlijk invullen",
+              "tekst": "Heb je een ziekte of neem je medicijnen die je rijden kunnen storen? Dan heb je misschien een rijbewijs met extra voorwaarden nodig."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Eigen verklaring",
-              "tekst": "Op het aanvraagdocument voor je voorlopig rijbewijs verklaar je zelf dat je medisch in staat bent om veilig te rijden."
+              "type": "oefening",
+              "ids": [
+                "L4-055"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-geldigheid-verlies"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen"
+          ]
+        },
+        {
+          "id": "h11-2-7",
+          "titel": "Vanaf 2027: theorie in Vlaanderen",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-vlaams-centrum",
+              "bijschrift": "Praktijkexamen in Vlaanderen? Dan ook je theorie-examen in Vlaanderen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Vanaf 1 januari 2027 geldt een nieuwe regel. Wil je praktijkexamen doen in Vlaanderen? Dan moet je theorie-examen ook in een Vlaams examencentrum gehaald zijn. Dat staat in een besluit van de Vlaamse Regering (Belgisch Staatsblad, 16 november 2026).",
+                "Een theorie-examen uit Brussel of Wallonië telt dan niet meer voor een praktijkexamen in Vlaanderen. Er is geen overgangsregeling.",
+                "Je mag nog altijd kiezen in welk gewest je je rijbewijs haalt. Maar theorie en praktijk doe je in hetzelfde gewest."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Plan het goed",
+              "tekst": "Woon je in Vlaanderen en wil je hier praktijkexamen doen? Leg dan je theorie-examen af in een Vlaams examencentrum."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB02"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.gocavlaanderen.be/news-item/wijziging-regelgeving-theorie-examens-vanaf-1-januari-2027",
+            "https://www.wegcode.be/nl/nieuws/vanaf-1-januari-is-vlaams-theorieattest-nodig-voor-vlaams-praktijkexamen~nsnkqnmko9",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
           ]
         }
       ]
@@ -401,117 +391,147 @@
     {
       "nr": "11.3",
       "titel": "Het voorlopig rijbewijs",
+      "intro": "Met een voorlopig rijbewijs oefen je op de openbare weg. Je kiest tussen oefenen met een begeleider of zonder begeleider.",
       "paginas": [
         {
           "id": "h11-3-1",
-          "titel": "Drie modellen: M36, M18 en M12",
-          "intro": "Om te oefenen op de openbare weg heb je een voorlopig rijbewijs nodig.",
+          "titel": "Met of zonder begeleider",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Er bestaan drie modellen voor categorie B.",
-                "Het getal staat voor het aantal maanden dat het rijbewijs geldig is.",
-                "Een voorlopig rijbewijs is niet verlengbaar."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-modellen",
+              "bijschrift": "Met begeleider vanaf 17 jaar, zonder begeleider vanaf 18 jaar."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Het voorlopig rijbewijs met begeleider heet M36. Je vraagt het aan vanaf 17 jaar en het is 36 maanden geldig. Je rijdt altijd met een begeleider naast je.",
+                "Het voorlopig rijbewijs zonder begeleider heet M18. Je vraagt het aan vanaf 18 jaar en het is 18 maanden geldig. Eerst volg je minstens 20 uur rijles bij een erkende rijschool.",
+                "Het getal is het aantal maanden dat het voorlopig rijbewijs geldig is."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Model",
-                "Vanaf wanneer?",
-                "Geldig",
-                "Begeleider?"
-              ],
-              "rijen": [
-                [
-                  "M36",
-                  "17 jaar",
-                  "36 maanden",
-                  "Ja, 1 of 2 begeleiders"
-                ],
-                [
-                  "M18",
-                  "18 jaar",
-                  "18 maanden",
-                  "Nee"
-                ],
-                [
-                  "M12",
-                  "Eenmalig, na een verlopen voorlopig rijbewijs",
-                  "12 maanden",
-                  "Ja"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Aanvragen",
+              "tekst": "Je vraagt je voorlopig rijbewijs aan bij je gemeente of online via BelDrive. Je hebt het aanvraagdocument van het examencentrum en je identiteitskaart nodig."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Niet verlengbaar",
-              "tekst": "Alle voorlopige rijbewijzen zijn niet verlengbaar."
+              "type": "oefening",
+              "ids": [
+                "L4-M40"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-voorlopig-modellen"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen"
           ]
         },
         {
           "id": "h11-3-2",
-          "titel": "M36: oefenen met begeleider",
-          "intro": "Met een M36 oefen je samen met een begeleider.",
+          "titel": "Wie mag je begeleider zijn?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je vraagt een M36 aan vanaf 17 jaar.",
-                "Het is 36 maanden geldig.",
-                "Je oefent met één of twee begeleiders.",
-                "Rijlessen bij een rijschool zijn niet verplicht.",
-                "Andere passagiers zijn niet toegestaan."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-begeleider",
+              "bijschrift": "Vijf voorwaarden voor de begeleider, en een extra spiegel in de auto."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je kiest hoogstens 2 begeleiders. Ze staan op je voorlopig rijbewijs.",
+                "Een begeleider is ingeschreven in België en heeft minstens 8 jaar een rijbewijs voor dat soort voertuig. Hij of zij heeft geen rijverbod, en had er de laatste 3 jaar ook geen.",
+                "Een begeleider heeft het voorbije jaar geen andere leerling begeleid. Een eigen kind, kleinkind, broer of zus begeleiden mag wel. Dat geldt ook voor die van een partner."
               ]
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Tweede spiegel",
-              "tekst": "Bij een M36 moet het voertuig een extra achteruitkijkspiegel hebben voor de begeleider."
+              "type": "tip",
+              "titel": "Extra spiegel",
+              "tekst": "De auto heeft een tweede achteruitkijkspiegel voor de begeleider. Alleen je begeleider of een erkende instructeur mag mee, geen andere passagiers."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je oefent met je vader en je tante. Dat mag, want je mag maximaal twee begeleiders kiezen."
+              "type": "oefening",
+              "ids": [
+                "L4-050"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-begeleider"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
           ]
         },
         {
           "id": "h11-3-3",
-          "titel": "M18: zonder begeleider",
-          "intro": "Met een M18 mag je alleen rijden, maar je moet eerst rijles volgen.",
+          "titel": "Het vormingsmoment voor begeleiders",
           "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Je vraagt een M18 aan vanaf 18 jaar.",
-                "Het is 18 maanden geldig.",
-                "Eerst volg je minstens 20 uur rijles bij een erkende rijschool.",
-                "Daarvoor krijg je een bekwaamheidsattest, dat 3 jaar geldig is.",
-                "Je mag maximaal 2 passagiers meenemen."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Voorwaarden voor passagiers",
-              "tekst": "Je passagiers moeten aan dezelfde voorwaarden voldoen als een begeleider."
-            },
             {
               "type": "tabel",
               "kolommen": [
-                "Kenmerk",
-                "M36",
-                "M18"
+                "Wat?",
+                "Regel"
+              ],
+              "rijen": [
+                [
+                  "Hoe lang?",
+                  "3 uur"
+                ],
+                [
+                  "Waar?",
+                  "Bij een erkende rijschool of lesgever, ter plaatse of live online"
+                ],
+                [
+                  "Wanneer?",
+                  "Minstens 5 maanden voor het praktijkexamen"
+                ],
+                [
+                  "Hoe lang geldig?",
+                  "10 jaar"
+                ]
+              ]
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je begeleider volgt een vormingsmoment van 3 uur. Daar krijgt hij of zij tips om je veilig te begeleiden. Het is geen examen.",
+                "Heb je 2 begeleiders? Dan volgen ze het allebei. Minstens een van hen deed dat 5 maanden voor je praktijkexamen.",
+                "Alleen een Vlaams vormingsmoment telt. Een attest uit Wallonië wordt niet aanvaard."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Breng het attest mee",
+              "tekst": "Heb je een M36? Dan toon je op je praktijkexamen het attest van je begeleider. Ook als je examen doet met een rijschool."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M41"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/vormingsmoment-voor-begeleiders-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+          ]
+        },
+        {
+          "id": "h11-3-4",
+          "titel": "Oefenen zonder begeleider",
+          "blokken": [
+            {
+              "type": "tabel",
+              "kolommen": [
+                "Wat?",
+                "Met begeleider (M36)",
+                "Zonder begeleider (M18)"
               ],
               "rijen": [
                 [
@@ -520,68 +540,166 @@
                   "18 jaar"
                 ],
                 [
-                  "Geldig",
-                  "36 maanden",
-                  "18 maanden"
-                ],
-                [
-                  "Begeleider",
-                  "Ja",
-                  "Nee"
-                ],
-                [
                   "Rijles",
                   "Niet verplicht",
-                  "Minstens 20 uur"
+                  "Eerst minstens 20 uur"
+                ],
+                [
+                  "Wie rijdt mee?",
+                  "Je begeleider of een instructeur",
+                  "Niemand, of hoogstens 2 passagiers"
+                ],
+                [
+                  "Passagiers",
+                  "Geen andere",
+                  "Met de voorwaarden van een begeleider"
                 ]
               ]
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h11-3-4",
-          "titel": "M12 en wisselen van model",
-          "intro": "Soms heb je nog een extra kans of wil je van model veranderen.",
-          "blokken": [
+            },
             {
-              "type": "punten",
-              "items": [
-                "Een M12 is geldig voor 12 maanden en je rijdt met begeleider.",
-                "Je kunt een M12 maar één keer aanvragen.",
-                "Je vraagt hem aan nadat een eerder voorlopig rijbewijs is verlopen.",
-                "Je volgt 6 uur rijles bij een erkende rijschool.",
-                "Je theorie-examen moet nog geldig zijn."
+              "type": "tekst",
+              "alineas": [
+                "Voor een M18 volg je eerst minstens 20 uur rijles bij een erkende rijschool. Vindt de rijschool dat je klaar bent, dan krijg je een bekwaamheidsattest. Dat blijft 3 jaar geldig.",
+                "Met een M18 mag je alleen rijden. Je mag hoogstens 2 passagiers meenemen. Zij voldoen aan dezelfde voorwaarden als een begeleider, zoals minstens 8 jaar rijbewijs."
               ]
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Omwisselen",
-              "tekst": "Je mag één keer wisselen tussen M36 en M18, zolang je voorlopig rijbewijs en je theorie-examen nog geldig zijn."
+              "type": "tip",
+              "titel": "Je vrienden mogen niet mee",
+              "tekst": "Een vriend met maar 1 jaar rijbewijs mag niet mee in de auto. Hij voldoet niet aan de voorwaarden."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je wisselt na 30 maanden van M36 naar M18. De oefenperiode die je al had, telt mee, dus je hebt in totaal 48 maanden."
+              "type": "oefening",
+              "ids": [
+                "L4-RB03"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen"
+          ]
         },
         {
           "id": "h11-3-5",
-          "titel": "De begeleider: wie mag het zijn?",
-          "intro": "Niet iedereen mag je begeleiden, want er gelden strenge voorwaarden.",
+          "titel": "Wat mag niet met een voorlopig rijbewijs?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je kiest maximaal twee begeleiders.",
-                "Zij laten zich registreren bij het gemeentebestuur.",
-                "Een begeleider is ingeschreven in België en heeft een Belgisch identiteitsdocument.",
-                "Hij of zij heeft minstens 8 jaar rijbewijs voor dat voertuig.",
-                "Hij of zij is niet vervallen verklaard van het recht tot sturen."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-beperkingen",
+              "bijschrift": "Een L-teken op de achterruit, en vier dingen die niet mogen."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Op je achterruit hangt een L-teken. Iedereen moet het goed kunnen zien.",
+                "Je trekt geen aanhangwagen. Je vervoert geen goederen voor je werk of voor geld.",
+                "Je rijdt alleen in België. Over de grens rijden mag niet.",
+                "Je mag oefenen met een auto met versnellingen of met een automaat."
               ]
             },
+            {
+              "type": "tip",
+              "titel": "Minstens 5 maanden",
+              "tekst": "Je oefent minstens 5 maanden met je voorlopig rijbewijs voor je praktijkexamen mag doen. Alleen met een M12 hoeft dat niet."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M42"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "rijbewijs-oefenperiode-beperkingen"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+          ]
+        },
+        {
+          "id": "h11-3-6",
+          "titel": "Niet 's nachts in het weekend",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-nachten",
+              "bijschrift": "Rood is verboden: de nachten van vrijdag, zaterdag en zondag, van 22 uur tot 6 uur."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Met een voorlopig rijbewijs rijd je niet van 22 uur tot 6 uur de volgende ochtend op vrijdag, zaterdag en zondag.",
+                "Dat geldt ook in de nacht voor een wettelijke feestdag en in de nacht van de feestdag zelf.",
+                "Overdag mag je in het weekend wel oefenen."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Zondag laat",
+              "tekst": "Ook de nacht van zondag op maandag is verboden. Ben je zondag om 23 uur nog onderweg, dan is dat te laat."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-051"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+          ]
+        },
+        {
+          "id": "h11-3-7",
+          "titel": "Wisselen of verlopen",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-verlopen",
+              "bijschrift": "Verlopen zonder rijbewijs? Een keer een M12, of 3 jaar wachten."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je mag een keer wisselen tussen M36 en M18, zolang je voorlopig rijbewijs en je theorie-examen geldig zijn. De tijd die je al oefende, telt mee.",
+                "Is je voorlopig rijbewijs verlopen voor je geslaagd bent? Dan kan je een keer een M12 vragen. Je volgt eerst 6 uur rijles en je rijdt met een begeleider.",
+                "Of je wacht 3 jaar op een nieuw voorlopig rijbewijs. In die tijd kan je wel examen doen met een rijschool, na minstens 6 uur rijles."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Plan op tijd",
+              "tekst": "Plan je praktijkexamen ruim voor je voorlopig rijbewijs verloopt. Zo hoef je niet te wachten of opnieuw les te volgen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-049"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.4",
+      "titel": "Het praktijkexamen",
+      "intro": "Op het praktijkexamen toon je dat je veilig en zelfstandig kan rijden. Er is een gevaarherkenningstest en een rit op de openbare weg.",
+      "paginas": [
+        {
+          "id": "h11-4-1",
+          "titel": "Klaar voor het praktijkexamen?",
+          "blokken": [
             {
               "type": "tabel",
               "kolommen": [
@@ -590,501 +708,555 @@
               ],
               "rijen": [
                 [
-                  "Ervaring",
-                  "Minstens 8 jaar rijbewijs"
-                ],
-                [
-                  "Geen verval",
-                  "Ook niet in de laatste 3 jaar"
-                ],
-                [
-                  "Andere leerlingen",
-                  "Geen andere leerling begeleid in het afgelopen jaar"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Uitzondering voor familie",
-              "tekst": "Kinderen, kleinkinderen, broers, zussen en pleegkinderen, van jezelf of van je partner, tellen niet als andere leerling."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h11-3-6",
-          "titel": "Het vormingsmoment voor begeleiders",
-          "intro": "Een begeleider moet eerst een korte vorming volgen.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Het vormingsmoment duurt 3 uur.",
-                "Een erkende rijschool of lesgever geeft het, ter plaatse of live online.",
-                "Het is geen verkeersexamen.",
-                "Het attest is 10 jaar geldig.",
-                "Je volgt het minstens 5 maanden voor het praktijkexamen."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Attest uit Wallonië",
-              "tekst": "Een attest uit Wallonië wordt niet aanvaard."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je wisselt van M18 naar M36 of je hebt een M12. Dan moet het vormingsmoment niet 5 maanden voor het examen gevolgd zijn."
-            }
-          ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h11-3-7",
-          "titel": "De oefenperiode",
-          "intro": "Voor je praktijkexamen moet je eerst genoeg geoefend hebben.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Je oefent minstens 5 maanden op de openbare weg.",
-                "Houders van een M12 zijn hiervan vrijgesteld.",
-                "Je theorie-examen moet bij het praktijkexamen nog geldig zijn.",
-                "Je mag oefenen met een manuele of automatische versnellingsbak."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
-                [
-                  "Minimale oefenperiode",
-                  "5 maanden op de openbare weg"
-                ],
-                [
-                  "Bij een M12",
-                  "Niet verplicht"
+                  "Leeftijd",
+                  "Minstens 18 jaar"
                 ],
                 [
                   "Theorie-examen",
-                  "Moet nog geldig zijn"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Met wie oefen je?",
-              "tekst": "Oefenen mag alleen met je begeleider of begeleiders, of met een erkende rij-instructeur."
-            }
-          ],
-          "theorieblokken": [
-            "rijbewijs-oefenperiode-beperkingen"
-          ]
-        },
-        {
-          "id": "h11-3-8",
-          "titel": "Wat mag je niet met een voorlopig rijbewijs?",
-          "intro": "Een voorlopig rijbewijs heeft vijf beperkingen.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Een L-teken staat goed zichtbaar op de achterruit.",
-                "Je rijdt niet van 22 u tot 6 u in het weekend.",
-                "Je voert geen commercieel goederenvervoer uit.",
-                "Je trekt geen aanhangwagen.",
-                "Je rijdt enkel in België."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Beperking",
-                "Wanneer?"
-              ],
-              "rijen": [
-                [
-                  "Niet rijden van 22 u tot 6 u",
-                  "Vrijdag, zaterdag, zondag, vooravond van een feestdag en op feestdagen"
+                  "Geslaagd, en niet ouder dan 3 jaar"
                 ],
                 [
-                  "Enkel in België",
-                  "Het hele Belgische grondgebied mag, maar niet naar het buitenland"
-                ]
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "tip",
-              "titel": "Onthoud",
-              "tekst": "Het voorlopig rijbewijs geldt alleen in België en niet 's nachts in het weekend of rond feestdagen."
-            }
-          ],
-          "theorieblokken": []
-        }
-      ]
-    },
-    {
-      "nr": "11.4",
-      "titel": "Praktijkexamen en definitief rijbewijs",
-      "paginas": [
-        {
-          "id": "h11-4-1",
-          "titel": "Het praktijkexamen",
-          "intro": "Het praktijkexamen bestaat uit twee delen.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Je kunt starten vanaf 18 jaar.",
-                "Je hebt een geldig theorie-examen en voorlopig rijbewijs nodig.",
-                "Eerst doe je een gevaarherkenningstest op de computer.",
-                "Daarna rijd je op de openbare weg."
-              ]
-            },
-            {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
+                  "Oefenen",
+                  "Minstens 5 maanden, met een geldig voorlopig rijbewijs"
+                ],
                 [
-                  "Kostprijs",
+                  "Prijs",
                   "51 euro"
-                ],
-                [
-                  "Onderdeel 1",
-                  "Gevaarherkenningstest op de computer"
-                ],
-                [
-                  "Onderdeel 2",
-                  "Proef op de weg"
                 ]
               ]
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Twee keer gezakt",
-              "tekst": "Zakte je twee keer na elkaar, dan volg je minstens 6 uur rijles bij een erkende rijschool voor je opnieuw mag."
+              "type": "tekst",
+              "alineas": [
+                "Oefen je met een begeleider? Dan maak je zelf een afspraak in een examencentrum, best 6 weken vooraf. Je rijdt met je eigen auto en je begeleider. Met een rijschool regelt de rijschool de afspraak.",
+                "Neem je identiteitskaart en je voorlopig rijbewijs mee. Een paspoort volstaat niet. Ook de papieren van de auto moeten mee.",
+                "De auto heeft een L-teken achteraan en een tweede achteruitkijkspiegel. Een spiegel in de zonneklep telt niet."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Geen hulp van de auto",
+              "tekst": "Parkeersensoren en een camera die in de auto ingebouwd zijn, mogen. Een systeem dat zelf parkeert of een deel van het rijden overneemt, mag niet."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB04"
+              ]
             }
           ],
           "theorieblokken": [
             "rijbewijs-praktijkexamen-terugkommoment"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
           ]
         },
         {
           "id": "h11-4-2",
-          "titel": "Slagen: definitief rijbewijs en terugkommoment",
-          "intro": "Na je praktijkexamen ben je nog niet helemaal klaar.",
+          "titel": "De gevaarherkenningstest",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Je krijgt het formulier Aanvraag om een rijbewijs.",
-                "Het formulier is 3 jaar geldig, maar het is geen rijbewijs.",
-                "Je vraagt het rijbewijs aan bij je gemeente of via BelDrive.",
-                "Daarna volgt een verplicht terugkommoment van 4 uur."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-gevaarherkenning",
+              "bijschrift": "Je ziet filmpjes zoals de bestuurder en duidt de gevaren aan."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Je kijkt op een computer naar korte filmpjes. Je ziet de weg zoals de bestuurder, met de snelheidsmeter en de spiegels.",
+                "Na elk filmpje duid je de gevaren aan, voor, naast en achter je. Er zijn 7 filmpjes: 2 om te oefenen en 5 die meetellen.",
+                "Je hebt minstens 6 op 10 nodig. Haal je minder, dan krijgt dit onderdeel een voorbehoud. Je bent dan niet meteen gezakt."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Stap",
-                "Wanneer?"
-              ],
-              "rijen": [
-                [
-                  "Formulier krijgen",
-                  "Na het geslaagde praktijkexamen"
-                ],
-                [
-                  "Rijbewijs aanvragen",
-                  "Bij je gemeente of via BelDrive"
-                ],
-                [
-                  "Terugkommoment",
-                  "4 uur, 6 tot 9 maanden na je definitieve rijbewijs"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Voor of na de rit",
+              "tekst": "Het examencentrum kiest of je de test voor of na de rit op de weg doet."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Formulier is geen rijbewijs",
-              "tekst": "Het formulier na je examen is nog geen rijbewijs, je moet het rijbewijs nog aanvragen."
+              "type": "oefening",
+              "ids": [
+                "L4-RB05"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b"
+          ]
+        },
+        {
+          "id": "h11-4-3",
+          "titel": "De rit op de weg",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-rit",
+              "bijschrift": "Zelfstandig rijden, 2 manoeuvres, en je begeleider helpt niet."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Voor je vertrekt, stel je je zetel, je hoofdsteun, je gordel en je spiegels in. Je toont ook enkele knoppen, zoals de lichten en de ruitenwissers. Je doet ook 1 controle aan de auto, bijvoorbeeld van de banden of onder de motorkap.",
+                "De examinator zegt waar je moet rijden. Een tijdje rijd je zelfstandig met een gps of de wegwijzers, samen minstens 10 tot 15 minuten. De verkeersregels gaan altijd voor op de gps.",
+                "Je doet ook 2 manoeuvres die de computer loot, bijvoorbeeld parkeren of keren."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Je begeleider zwijgt",
+              "tekst": "Wie meerijdt, mag je niet helpen. Geen tips, geen tekens en geen knoppen bedienen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB06"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap"
+          ]
+        },
+        {
+          "id": "h11-4-4",
+          "titel": "Geslaagd of niet?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-beoordeling",
+              "bijschrift": "Elk onderdeel krijgt een kleur. Te veel fouten betekent: gezakt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De examinator beoordeelt 13 onderdelen: 12 op de weg en de gevaarherkenningstest. Elk onderdeel krijgt goed, voorbehoud, onvoldoende of slecht.",
+                "Je zakt bij 1 keer slecht, 2 keer onvoldoende, 1 keer onvoldoende en 2 keer voorbehoud, of 4 keer voorbehoud. Breng je iemand meteen in gevaar, dan zak je ook.",
+                "Gezakt? Dan mag je opnieuw, maar niet op dezelfde dag. Na 2 keer zakken na elkaar volg je eerst minstens 6 uur rijles bij een erkende rijschool."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Niet te traag",
+              "tekst": "Rijd je zonder reden heel traag, dan kan de examinator je rijden niet goed beoordelen. Rijd veilig, maar doe gewoon mee met het verkeer."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M43",
+                "L4-RB07"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b"
+          ]
         }
       ]
     },
     {
       "nr": "11.5",
-      "titel": "Je rijbewijs houden of verliezen",
+      "titel": "Je rijbewijs B",
+      "intro": "Na het praktijkexamen vraag je je rijbewijs aan. Je leert ook wat je ermee mag rijden en hoe lang het geldig is.",
       "paginas": [
         {
           "id": "h11-5-1",
-          "titel": "Geldigheid, vernieuwen en verlies",
-          "intro": "Een rijbewijs is niet voor altijd geldig.",
+          "titel": "Je rijbewijs aanvragen",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Een rijbewijs in kaartmodel is 10 jaar geldig.",
-                "Vernieuw het minstens 3 maanden voor de einddatum.",
-                "Je vernieuwt online via BelDrive of bij je gemeente.",
-                "Kwijt, gestolen of beschadigd? Dan vraag je een nieuw aan."
+              "type": "schema",
+              "afb": "schema-na-praktijkexamen",
+              "bijschrift": "Formulier, rijbewijs aanvragen, en later het terugkommoment."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Ben je geslaagd, dan krijg je het formulier Aanvraag om een rijbewijs. Het is 3 jaar geldig, maar het is geen rijbewijs.",
+                "Met dat formulier vraag je je rijbewijs aan bij je gemeente. Het kan ook online via BelDrive.",
+                "Je rijbewijs is na enkele werkdagen klaar. Je haalt het af bij je gemeente."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Situatie",
-                "Wat doe je?"
-              ],
-              "rijen": [
-                [
-                  "Rijbewijs bijna verlopen",
-                  "Vernieuwen, minstens 3 maanden voor het einde"
-                ],
-                [
-                  "Rijbewijs gestolen",
-                  "Eerst naar de politie, dan naar je gemeente"
-                ],
-                [
-                  "Rijgeschiktheidsattest nodig of verval",
-                  "Geen BelDrive: ga naar het gemeentebestuur"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Nog geen rijbewijs",
+              "tekst": "Het formulier is geen rijbewijs. Wacht tot je je rijbewijs hebt voor je alleen rijdt."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Online vervangen",
-              "tekst": "Online via BelDrive kan een vervanging alleen als je geen rijgeschiktheidsattest nodig hebt en geen verval van het recht tot sturen hebt."
+              "type": "oefening",
+              "ids": [
+                "L4-RB08"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap"
+          ]
         },
         {
           "id": "h11-5-2",
-          "titel": "Verval van het recht tot sturen",
-          "intro": "Een rechter kan je het recht om te rijden afnemen.",
+          "titel": "Wat mag je rijden met rijbewijs B?",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Een rechter spreekt het verval uit, ook wel rijverbod genoemd.",
-                "Het duurt minstens 8 dagen tot levenslang.",
-                "Het is een straf, of je bent lichamelijk of geestelijk niet geschikt.",
-                "Je levert je rijbewijs in bij de griffier."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-wat-mag-b",
+              "bijschrift": "Hoogstens 3.500 kg en hoogstens 8 passagiers naast de bestuurder."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Met rijbewijs B rijd je een auto, een bestelwagen of een mobilhome. De maximaal toegelaten massa (MTM) van het voertuig is hoogstens 3.500 kg. De MTM is het hoogste gewicht dat het voertuig met lading mag hebben. Het staat op het inschrijvingsbewijs.",
+                "Er zijn hoogstens 8 zitplaatsen voor passagiers, de bestuurder niet meegeteld.",
+                "Deed je je praktijkexamen met een automaat? Dan mag je alleen met een automaat rijden. Dat staat als code 78 op je rijbewijs."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Mogelijke voorwaarde voor herstel",
-                "Betekenis"
-              ],
-              "rijen": [
-                [
-                  "Theorie-examen",
-                  "Opnieuw slagen voor de theorie."
-                ],
-                [
-                  "Praktijkexamen",
-                  "Opnieuw slagen voor de praktijk."
-                ],
-                [
-                  "Medisch of psychologisch onderzoek",
-                  "Een onderzoek afleggen."
-                ]
-              ]
+              "type": "tip",
+              "titel": "Ook een bromfiets",
+              "tekst": "Met rijbewijs B mag je ook een bromfiets of een speed pedelec besturen."
             },
             {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Herstel",
-              "tekst": "De rechter kan het herstel van je rijbewijs laten afhangen van examens of een onderzoek."
+              "type": "oefening",
+              "ids": [
+                "L4-RB09"
+              ]
             }
           ],
-          "theorieblokken": [
-            "rijbewijs-verval-intrekking"
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
           ]
         },
         {
           "id": "h11-5-3",
-          "titel": "Onmiddellijke intrekking",
-          "intro": "Een intrekking is een tijdelijke maatregel.",
+          "titel": "Een aanhangwagen trekken",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "In de regel beveelt de procureur de intrekking.",
-                "Soms doet een officier van gerechtelijke politie dat.",
-                "De politie kan vragen dat je je rijbewijs meteen afgeeft.",
-                "Zonder verlenging krijg je het rijbewijs na 15 dagen terug.",
-                "De politierechtbank kan de intrekking met maximaal 3 maanden verlengen."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-aanhangwagen",
+              "bijschrift": "Hoe zwaarder de aanhangwagen, hoe meer rijbewijs je nodig hebt."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Met rijbewijs B mag je een aanhangwagen tot 750 kg trekken. Een zwaardere aanhangwagen mag ook, als auto en aanhangwagen samen hoogstens 3.500 kg wegen.",
+                "Weegt een aanhangwagen van meer dan 750 kg samen met de auto meer dan 3.500 kg, tot 4.250 kg? Dan heb je code 96 nodig op je rijbewijs.",
+                "Nog zwaarder? Dan heb je rijbewijs BE nodig: een aanhangwagen tot 3.500 kg, samen tot 7.000 kg."
               ]
             },
             {
-              "type": "tabel",
-              "kolommen": [
-                "Onderdeel",
-                "Regel"
-              ],
-              "rijen": [
-                [
-                  "Wie beveelt het?",
-                  "In de regel de procureur"
-                ],
-                [
-                  "Hoe lang?",
-                  "15 dagen, tenzij verlengd"
-                ],
-                [
-                  "Maximale verlenging",
-                  "3 maanden, door de politierechtbank"
-                ]
-              ]
+              "type": "tip",
+              "titel": "Reken met de MTM",
+              "tekst": "Je rekent met de maximaal toegelaten massa, niet met wat er vandaag in de aanhangwagen zit."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "De politie vraagt je rijbewijs af. Wordt de intrekking niet verlengd, dan krijg je het na 15 dagen terug."
+              "type": "oefening",
+              "ids": [
+                "L4-RB10"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+          ]
         },
         {
           "id": "h11-5-4",
-          "titel": "Verval of intrekking: het verschil",
-          "intro": "Verval en intrekking klinken op elkaar, maar ze zijn niet hetzelfde.",
+          "titel": "Geldig, vernieuwen en verlies",
           "blokken": [
             {
-              "type": "tabel",
-              "kolommen": [
-                "Kenmerk",
-                "Verval",
-                "Intrekking"
-              ],
-              "rijen": [
-                [
-                  "Wie beslist?",
-                  "De rechter",
-                  "De procureur, soms de gerechtelijke politie"
-                ],
-                [
-                  "Hoe lang?",
-                  "Minstens 8 dagen tot levenslang",
-                  "15 dagen, tenzij verlengd tot maximaal 3 maanden"
-                ],
-                [
-                  "Soort maatregel",
-                  "Straf of maatregel",
-                  "Tijdelijke maatregel"
-                ],
-                [
-                  "Herstel",
-                  "Soms na een examen of onderzoek",
-                  "Je krijgt het rijbewijs terug"
-                ]
+              "type": "schema",
+              "afb": "schema-rijbewijs-geldigheid",
+              "bijschrift": "Een rijbewijs in kaartmodel is 10 jaar geldig."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een rijbewijs in kaartmodel is 10 jaar geldig. Je let zelf op de einddatum en vernieuwt het minstens 3 maanden voor die datum, via BelDrive of bij je gemeente. Een nieuw examen is niet nodig.",
+                "Rijbewijs kwijt of gestolen? Meld het zo snel mogelijk bij de politie. Daarna vraag je een nieuw aan bij je gemeente.",
+                "Rijden mag pas weer als je het nieuwe rijbewijs hebt."
               ]
             },
             {
-              "type": "punten",
-              "items": [
-                "Verval is een uitspraak van de rechter.",
-                "Intrekking is een tijdelijke voorzorgsmaatregel."
-              ]
+              "type": "tip",
+              "titel": "In heel Europa",
+              "tekst": "Je rijbewijs is geldig in de hele Europese Unie."
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Verval is geen intrekking",
-              "tekst": "Intrekking is een tijdelijke voorzorgsmaatregel, verval is een uitspraak van de rechter."
+              "type": "oefening",
+              "ids": [
+                "L4-054",
+                "L4-M45"
+              ]
             }
           ],
-          "theorieblokken": []
-        },
-        {
-          "id": "h11-5-5",
-          "titel": "Beginnende bestuurders",
-          "intro": "Voor beginners geldt een strengere regel.",
-          "blokken": [
-            {
-              "type": "punten",
-              "items": [
-                "Je bent minder dan 2 jaar houder van rijbewijs B.",
-                "Je wordt veroordeeld voor een overtreding die tot verval kan leiden.",
-                "Dan spreekt de rechter het verval uit.",
-                "Herstel kan pas na opnieuw slagen voor een theorie- of praktijkexamen.",
-                "Sinds 1 juli 2026 geldt dit ook voor een voorlopig rijbewijs."
-              ]
-            },
-            {
-              "type": "kader",
-              "soort": "regel",
-              "titel": "Beginnend bestuurder",
-              "tekst": "Minder dan 2 jaar rijbewijs B en veroordeeld voor een overtreding die tot verval kan leiden: herstel pas na opnieuw slagen."
-            },
-            {
-              "type": "voorbeeld",
-              "tekst": "Je hebt 1 jaar rijbewijs B en wordt veroordeeld voor zo'n overtreding. Je moet opnieuw examen doen om je rijbewijs terug te krijgen."
-            }
-          ],
-          "theorieblokken": []
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+            "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/rijbewijs-hernieuwen/rijbewijs-hernieuwen",
+            "https://mobilit.belgium.be/nl/faq/ik-heb-mijn-rijbewijs-categorie-b-bankkaartmodel-verloren-kan-ik-beldrive-een-nieuw-aanvragen"
+          ]
         }
       ]
     },
     {
       "nr": "11.6",
-      "titel": "Wat verandert er in 2027?",
+      "titel": "De eerste jaren",
+      "intro": "Ook met je rijbewijs op zak ben je nog een beginner. Je volgt een terugkommoment en bij zware overtredingen zijn de straffen strenger.",
       "paginas": [
         {
           "id": "h11-6-1",
-          "titel": "Wat verandert er in 2027?",
-          "intro": "Er is één wijziging aangekondigd voor het theorie-examen.",
+          "titel": "Het terugkommoment",
           "blokken": [
             {
-              "type": "punten",
-              "items": [
-                "Vanaf 1 januari 2027 moet je theorie-examen in een Vlaams centrum gebeuren.",
-                "Dat geldt als je in Vlaanderen praktijkexamen wilt doen.",
-                "Er zijn geen overgangsmaatregelen.",
-                "De wijziging is principieel goedgekeurd, maar nog niet als definitief bevestigd."
+              "type": "schema",
+              "afb": "schema-rijbewijs4-terugkommoment",
+              "bijschrift": "Na 6 maanden heb je 3 maanden tijd voor het terugkommoment."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Woon je in Vlaanderen en kreeg je hier je rijbewijs B? Dan volg je een terugkommoment van 4 uur. Het is verplicht.",
+                "Je volgt het tussen 6 en 9 maanden na de datum op je rijbewijs. Je krijgt een brief, maar je bent zelf verantwoordelijk.",
+                "Je doet oefeningen op een afgesloten terrein, over afleiding, remafstand en alcohol en drugs. Daarna praat je in groep over je rijgedrag. Er is geen examen."
               ]
             },
             {
-              "type": "kader",
-              "soort": "letop",
-              "titel": "Nog niet definitief",
-              "tekst": "Controleer de actuele regels op vlaanderen.be voor je je examen plant."
+              "type": "tip",
+              "titel": "Te laat?",
+              "tekst": "Ben je te laat, dan betaal je een toeslag. Volg je het helemaal niet, dan riskeer je een boete."
             },
             {
-              "type": "voorbeeld",
-              "tekst": "Je legt je theorie-examen af in een Vlaams examencentrum. Zo voldoe je aan de aangekondigde regel."
+              "type": "oefening",
+              "ids": [
+                "L4-052"
+              ]
             }
           ],
-          "theorieblokken": []
+          "theorieblokken": [
+            "rijbewijs-praktijkexamen-terugkommoment"
+          ],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/terugkommoment-voor-rijbewijs-b",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-behalen-stap-voor-stap"
+          ]
+        },
+        {
+          "id": "h11-6-2",
+          "titel": "Strenger voor beginners",
+          "blokken": [
+            {
+              "type": "tekst",
+              "alineas": [
+                "Heb je minder dan 2 jaar je rijbewijs B? Dan ben je een beginnende bestuurder.",
+                "Word je veroordeeld voor een zware overtreding die tot een rijverbod kan leiden? Dan moet de rechter je een rijverbod geven. Rijden onder invloed van alcohol of drugs is daar een voorbeeld van.",
+                "Je mag pas weer rijden als je opnieuw slaagt voor een theorie- of praktijkexamen. Dit geldt nu ook voor wie met een voorlopig rijbewijs rijdt."
+              ]
+            },
+            {
+              "type": "tabel",
+              "kolommen": [
+                "Wie?",
+                "Wat gebeurt er?"
+              ],
+              "rijen": [
+                [
+                  "Voorlopig rijbewijs",
+                  "Rijverbod en opnieuw examen"
+                ],
+                [
+                  "Minder dan 2 jaar rijbewijs B",
+                  "Rijverbod en opnieuw examen"
+                ]
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Niet voor kleine overtredingen",
+              "tekst": "Deze regel geldt niet voor overtredingen van de 2de graad. Hij geldt wel voor zware overtredingen."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB11"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/strengere-straffen-voor-beginnende-chauffeurs",
+            "https://www.gocavlaanderen.be/news-item/wijziging-van-de-wet-betreffende-de-politie-over-het-wegverkeer",
+            "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel"
+          ]
+        },
+        {
+          "id": "h11-6-3",
+          "titel": "Verval van het recht tot sturen",
+          "blokken": [
+            {
+              "type": "tekst",
+              "alineas": [
+                "Verval van het recht tot sturen noem je ook een rijverbod. Alleen een rechter spreekt het uit. Het is iets anders dan het tijdelijk rijverbod van enkele uren dat de politie je kan geven, bijvoorbeeld na een positieve ademtest.",
+                "Het duurt minstens 8 dagen. Het kan tot levenslang gaan. Het is een straf, of een maatregel als je lichamelijk of geestelijk niet geschikt bent om te rijden.",
+                "Je levert je rijbewijs of je voorlopig rijbewijs in bij de griffie van de rechtbank.",
+                "Soms mag je pas weer rijden na een theorie-examen, een praktijkexamen, of een medisch of psychologisch onderzoek."
+              ]
+            },
+            {
+              "type": "tabel",
+              "kolommen": [
+                "Mogelijke voorwaarde",
+                "Wat doe je?"
+              ],
+              "rijen": [
+                [
+                  "Theorie-examen",
+                  "Opnieuw slagen"
+                ],
+                [
+                  "Praktijkexamen",
+                  "Opnieuw slagen"
+                ],
+                [
+                  "Onderzoek",
+                  "Een medisch of psychologisch onderzoek doen"
+                ]
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Rijden met een rijverbod",
+              "tekst": "Met een rijverbod mag je geen motorvoertuig besturen. Ook niet even, en ook niet met een voorlopig rijbewijs."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-053"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "rijbewijs-verval-intrekking"
+          ],
+          "bronnen": [
+            "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/rijbewijs-hernieuwen/verval-het-recht-tot-sturen",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen",
+            "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel"
+          ]
+        },
+        {
+          "id": "h11-6-4",
+          "titel": "Onmiddellijke intrekking",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-rijbewijs4-verval-intrekking",
+              "bijschrift": "Intrekking is tijdelijk. Verval is een uitspraak van de rechter."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Bij een zware overtreding kan je je rijbewijs meteen kwijt zijn. Dat heet een onmiddellijke intrekking. Meestal beslist de procureur, soms de politie.",
+                "Je krijgt je rijbewijs na 15 dagen terug. De politierechtbank kan die tijd verlengen, telkens met hoogstens 3 maanden.",
+                "Een intrekking is tijdelijk. Een verval is een uitspraak van de rechter."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Twee woorden, twee dingen",
+              "tekst": "Intrekking: meteen en tijdelijk. Verval: later, door de rechter."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-M44"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel"
+          ]
+        },
+        {
+          "id": "h11-6-5",
+          "titel": "Wat bestaat en wat is een plan?",
+          "blokken": [
+            {
+              "type": "tabel",
+              "kolommen": [
+                "Regel",
+                "Stand in december 2026"
+              ],
+              "rijen": [
+                [
+                  "Terugkommoment",
+                  "Bestaat, verplicht in Vlaanderen"
+                ],
+                [
+                  "Strenger voor beginners",
+                  "Bestaat, ook met een voorlopig rijbewijs"
+                ],
+                [
+                  "0,2 promille voor beginners",
+                  "Aangekondigd plan, nog geen wet"
+                ],
+                [
+                  "Rijbewijs met punten",
+                  "Bestaat niet in België"
+                ]
+              ]
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "De federale regering kondigde in oktober 2026 een lagere alcohollimiet aan: 0,2 promille voor wie minder dan 3 jaar rijbewijs heeft. Dat is een plan. Het is nog geen wet.",
+                "Een rijbewijs met punten bestaat in België niet. Het staat al lang in de wet, maar het werd nooit ingevoerd.",
+                "Op het examen leer je de regels die nu gelden."
+              ]
+            },
+            {
+              "type": "tip",
+              "titel": "Volg het nieuws",
+              "tekst": "Regels voor het rijbewijs veranderen vaak. Kijk op vlaanderen.be voor je examen plant."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L4-RB12"
+              ]
+            }
+          ],
+          "theorieblokken": [],
+          "bronnen": [
+            "https://www.vrt.be/vrtnws/nl/2026/10/06/federale-regering-voert-in-2027-nultolerantie-in-voor-beginnende/",
+            "https://www.vrt.be/vrtnws/nl/2025/02/03/alcohol-en-rijbewijsslot-na-teveel-overtredingen-kleine-treins/",
+            "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/terugkommoment-voor-rijbewijs-b",
+            "https://www.gocavlaanderen.be/news-item/wijziging-van-de-wet-betreffende-de-politie-over-het-wegverkeer"
+          ]
         }
       ]
     }
   ],
   "samenvatting": [
-    "Volgorde: theorie-examen, voorlopig rijbewijs, 5 maanden oefenen, praktijkexamen, definitief rijbewijs.",
-    "Theorie-examen en M36 vanaf 17 jaar, praktijkexamen en M18 vanaf 18 jaar.",
-    "Het theorie-examen heeft 50 vragen, 15 seconden per vraag, en je start met 50 punten.",
-    "Een fout kost 1 punt, een zware fout 5 punten, en je slaagt vanaf 41 punten.",
-    "M36 is met begeleider, M18 zonder begeleider en M12 is eenmalig.",
-    "Een begeleider heeft minstens 8 jaar rijbewijs en een vormingsmoment gevolgd.",
-    "Met een voorlopig rijbewijs rijd je enkel in België en niet 's nachts in het weekend.",
-    "Verval is een uitspraak van de rechter, intrekking is tijdelijk."
+    "Theorie-examen en M36 kan vanaf 17 jaar, M18 en praktijkexamen vanaf 18 jaar.",
+    "Het theorie-examen: 50 vragen, 15 seconden per vraag, geslaagd vanaf 41 punten.",
+    "Een fout kost 1 punt, een zware fout 5: twee zware fouten is altijd gezakt.",
+    "Vanaf 1 januari 2027: praktijkexamen in Vlaanderen? Dan moet je theorie-examen ook in Vlaanderen gehaald zijn.",
+    "Met een voorlopig rijbewijs: L-teken, alleen in België, geen aanhangwagen, weekendnachten niet.",
+    "Je oefent minstens 5 maanden voor je praktijkexamen, behalve met een M12.",
+    "Met rijbewijs B: hoogstens 3.500 kg en 8 passagiers naast de bestuurder.",
+    "Daarna: terugkommoment na 6 tot 9 maanden, en strengere straffen de eerste 2 jaar."
   ]
 }

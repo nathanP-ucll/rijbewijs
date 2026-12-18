@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Alcohol: alleen tijd helpt</title>
+<desc id="d">Bovenaan drie glazen: een glas bier, een glas wijn en een glaasje sterke drank. Elk glas zoals je het op café krijgt, bevat ongeveer evenveel alcohol: één standaardglas, ongeveer 10 gram alcohol. Onderaan drie kaarten. Koffie drinken helpt niet (rood kruis). Frisse lucht helpt niet (rood kruis). Alleen tijd helpt (groen vinkje): je lichaam heeft gemiddeld ongeveer anderhalf uur nodig om één standaardglas af te breken.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="16" y="62" width="768" height="232" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="400" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Elk glas = ongeveer 1 standaardglas</tspan></text>
+<g transform="translate(170 170) scale(1.25)"><path d="M-16 -26 L16 -26 L13 30 L-13 30 Z" fill="#f6c343" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M-18 -26 Q-12 -38 -2 -31 Q8 -40 18 -26 Z" fill="#fff" stroke="#1c2230" stroke-width="2.5"/><path d="M16 -14 Q28 -14 28 2 Q28 16 15 16" fill="none" stroke="#1c2230" stroke-width="3"/></g>
+<text x="170" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="170" dy="0">Bier</tspan></text>
+<g transform="translate(400 170) scale(1.25)"><path d="M-15 -30 L15 -30 Q16 -4 0 4 Q-16 -4 -15 -30 Z" fill="#fff" stroke="#1c2230" stroke-width="3"/><path d="M-14 -18 L14 -18 Q12 0 0 3 Q-12 0 -14 -18 Z" fill="#9b1d3a"/><line x1="0" y1="4" x2="0" y2="26" stroke="#1c2230" stroke-width="3"/><line x1="-12" y1="28" x2="12" y2="28" stroke="#1c2230" stroke-width="3.5" stroke-linecap="round"/></g>
+<text x="400" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Wijn</tspan></text>
+<g transform="translate(630 170) scale(1.25)"><path d="M-14 -14 L14 -14 L12 22 L-12 22 Z" fill="#fff" stroke="#1c2230" stroke-width="3"/><path d="M-13 0 L13 0 L12 20 L-12 20 Z" fill="#d68a2e"/><rect x="-6" y="-6" width="10" height="10" fill="#d8eef7" stroke="#1c2230" stroke-width="1.5" transform="rotate(15)"/></g>
+<text x="630" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="630" dy="0">Sterke drank</tspan></text>
+<text x="285" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#5b6577" text-anchor="middle" ><tspan x="285" dy="0">=</tspan></text>
+<text x="515" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#5b6577" text-anchor="middle" ><tspan x="515" dy="0">=</tspan></text>
+<text x="400" y="282" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">ongeveer 10 gram alcohol per glas</tspan></text>
+<rect x="16" y="308" width="246.67" height="280" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(139.33 386) scale(1)"><path d="M-22 -10 L18 -10 L14 24 L-18 24 Z" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/><path d="M18 -4 Q30 -4 29 6 Q28 16 15 16" fill="none" stroke="#1c2230" stroke-width="3"/><rect x="-20" y="-8" width="36" height="8" fill="#6b4226"/><path d="M-10 -16 Q-14 -22 -10 -28 M0 -16 Q-4 -22 0 -28 M10 -16 Q6 -22 10 -28" fill="none" stroke="#5b6577" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="139.33" y="476" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="139.33" dy="0">Koffie</tspan></text>
+<text x="139.33" y="502" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="139.33" dy="0">helpt niet</tspan></text>
+<circle cx="240.67" cy="330" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="233.92" y1="323.25" x2="247.42" y2="336.75"/><line x1="247.42" y1="323.25" x2="233.92" y2="336.75"/></g>
+<rect x="276.67" y="308" width="246.67" height="280" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="3"/>
+<g transform="translate(400 386) scale(1)"><path d="M-30 -12 L14 -12 Q26 -12 26 -22 Q26 -30 18 -30" fill="none" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/><path d="M-30 2 L24 2" fill="none" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/><path d="M-30 16 L8 16 Q20 16 20 26 Q20 33 12 33" fill="none" stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"/></g>
+<text x="400" y="476" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#d63a3a" text-anchor="middle" ><tspan x="400" dy="0">Frisse lucht</tspan></text>
+<text x="400" y="502" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">helpt niet</tspan></text>
+<circle cx="501.33" cy="330" r="15" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="3.75" stroke-linecap="round"><line x1="494.58" y1="323.25" x2="508.08" y2="336.75"/><line x1="508.08" y1="323.25" x2="494.58" y2="336.75"/></g>
+<rect x="537.33" y="308" width="246.67" height="280" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<g transform="translate(660.67 386) scale(1)"><circle r="30" fill="#fff" stroke="#1c2230" stroke-width="3.5"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(0)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(90)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(180)"/><line x1="0" y1="-24" x2="0" y2="-20" stroke="#1c2230" stroke-width="3" transform="rotate(270)"/><line x1="0" y1="0" x2="0" y2="-18" stroke="#1c2230" stroke-width="3.5" stroke-linecap="round"/><line x1="0" y1="0" x2="13" y2="6" stroke="#1c2230" stroke-width="3.5" stroke-linecap="round"/><circle r="3" fill="#1c2230"/></g>
+<text x="660.67" y="476" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="660.67" dy="0">Alleen tijd</tspan></text>
+<text x="660.67" y="502" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="660.67" dy="0">ongeveer 1,5 uur</tspan><tspan x="660.67" dy="18.88">per glas</tspan></text>
+<circle cx="762" cy="330" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M755.25,330 L759.75,335.4 L768.75,325.27" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Alcohol: alleen tijd helpt</tspan></text>
+</svg>

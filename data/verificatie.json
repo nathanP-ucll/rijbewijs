@@ -2422,13 +2422,12 @@
   "bestand": "les4-a.json"
  },
  "L4-004": {
-  "status": "fout",
-  "opmerking": "Stelling (BOB heeft geen eigen grenzen) klopt: BOB is een Vias-sensibiliseringscampagne zonder wettelijk statuut. MAAR motivatie en uitleg zeggen \"voor iedereen gelden dezelfde grenzen\" en dat is onjuist: professionele bestuurders hebben 0,2 g/l (zie L4-001). Fix: herformuleer naar \"voor een BOB gelden dezelfde grenzen als voor andere bestuurders van zijn categorie (gewoon: 0,5 g/l)\" of \"een BOB heeft geen eigen, hogere grens\".",
+  "status": "ok",
+  "opmerking": "BOB is een campagne zonder wettelijk statuut; art. 34 Wegverkeerswet kent geen aparte grens voor een BOB. Stelling 'onjuist', motivatie en uitleg (0,5 g/l gewone bestuurders, 0,2 g/l professionele bestuurders) kloppen. Geen fix nodig.",
   "bronnen": [
-   "https://www.vias.be/nl/bedrijven-en-overheden/campagnes/bob-campagne/",
-   "https://www.wegcode.be/nl/verkeersovertredingen/rijden-onder-invloed"
+   "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-005": {
   "status": "ok",
@@ -2500,12 +2499,12 @@
   "bestand": "les4-a.json"
  },
  "L4-013": {
-  "status": "twijfel",
-  "opmerking": "Achteruit rijden en taxichauffeur met klant zijn vrijgesteld (art. 35.2.1 KB). De vrijstelling om medische redenen geldt echter enkel met een officieel vrijstellingsbewijs van de minister (niet zomaar een \"medisch attest\" van een arts). Optie \"Een persoon met een medisch attest\" is daardoor vatbaar voor discussie. Fix: \"Een persoon met een officiele medische vrijstelling\".",
+  "status": "ok",
+  "opmerking": "Art. 35.2.1 KB 1/12/1975: vrijgesteld zijn onder meer bestuurders die achteruitrijden (1°), taxichauffeurs die een klant vervoeren (2°) en personen met een vrijstelling wegens gewichtige medische tegenindicaties (4°). Korte rit en weinig verkeer zijn geen vrijstelling. Correct = [0,1,2] klopt en past bij h9-5-1.",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-014": {
   "status": "ok",
@@ -2640,14 +2639,13 @@
   "bestand": "les4-a.json"
  },
  "L4-029": {
-  "status": "twijfel",
-  "opmerking": "Snelheid aanpassen en 3 s afstand bij nat wegdek juist (veiligverkeer.be, VRT). Maar de optie \"Je gebruikt cruise control\" als fout bestempelen is discutabel: Vias adviseert cruise control niet te gebruiken \"bij gladde wegen\", niet algemeen bij regen. Fix: optie vervangen door een duidelijk foute (bv. \"Je rijdt even snel als op een droge weg\") of vraag herformuleren naar \"gladde weg\".",
+  "status": "ok",
+  "opmerking": "Art. 10.1, 1° en 2° KB 1975 (snelheid aanpassen aan weer en staat van de weg, voldoende veiligheidsafstand); 3 seconden bij nat wegdek is de raad die h9-4-3 en h9-7-1 geven. Correct = [0,1] is eenduidig; 'even snel als op droge weg' en '2 seconden volstaat op nat wegdek' zijn fout. Geen fix nodig.",
   "bronnen": [
-   "https://www.veiligverkeer.be/veilig-rijden/snelheid/hoeveel-afstand-houden-tussen-autos",
-   "https://www.vrt.be/vrtnws/nl/2025/12/08/hoe-hou-je-afstand-op-de-weg/",
-   "https://www.vias.be/nl/newsroom/10-goede-reflexen-voor-bestuurders-in-de-winter/"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.veiligverkeer.be/veilig-rijden/snelheid/hoeveel-afstand-houden-tussen-autos"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-030": {
   "status": "ok",
@@ -2677,31 +2675,29 @@
   "bestand": "les4-a.json"
  },
  "L4-033": {
-  "status": "twijfel",
-  "opmerking": "Feit juist: gevarendriehoek minstens 100 m op autosnelwegen, 30 m op gewone wegen (art. 51.2 KB). Afbeelding (SVG gerenderd en bekeken) toont schaalvast beide afstanden, MAAR bevat de labels \"Autosnelweg: minstens 100 m\" en \"100 m\" en verklapt dus het antwoord op de vraag. Fix: afbeelding niet bij de vraag tonen (enkel in uitleg/feedback) of neutrale versie zonder cijfers. Opmerking: de nieuwe Code (1/6/2027) maakt de driehoek minder vaak verplicht; tot dan geldt het KB.",
+  "status": "ok",
+  "opmerking": "Art. 51.2: minstens 100 m op de autosnelweg, 30 m op gewone wegen. Eén juist antwoord.",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-034": {
   "status": "ok",
-  "opmerking": "Art. 51.4 KB: op autosnelwegen/autowegen moet de bestuurder van een pechvoertuig een retroreflecterend veiligheidsvest dragen zodra hij zijn voertuig verlaat; Europ Assistance/Redion: \"Trek uw fluohesje aan vooraleer u uw voertuig verlaat\". Antwoord \"voor je uitstapt\" correct.",
+  "opmerking": "Art. 51.4 KB 1/12/1975: op autosnelwegen en autowegen moet de bestuurder van een pechvoertuig op een plek waar hij niet mag stoppen of parkeren het hesje dragen \"zodra hij zijn voertuig verlaat\". Je moet het dus al aanhebben op het moment dat je uitstapt: \"Voor je uitstapt\" is het enige juiste antwoord. Kleine fix in de uitleg, met de nuance: \"Op autosnelwegen en autowegen moet je het hesje dragen zodra je je auto verlaat. Trek het dus al in de auto aan. Leg het binnen handbereik, niet in de koffer.\"",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
-   "https://www.redion.be/nl/blog/pechstrook-is-geen-inhaalstrook"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-035": {
-  "status": "twijfel",
-  "opmerking": "112 (ambulance/brandweer, Europees) en 101 (politie) juist (vlaanderen.be, securitecivile.be); 100 komt bij dezelfde centrale als 112. Maar 100 is historisch zelf het nummer voor ambulance/brandweer, waardoor paren 1 en 3 verwisselbaar zijn (\"ambulance en brandweer\" past ook bij 100). Verzameling dus niet strikt ondubbelzinnig. Fix: derde paar vervangen door bv. 070 245 245 = Antigifcentrum (staat in de Rode Kruis-cursus), of 100 laten vallen.",
+  "status": "ok",
+  "opmerking": "112 (ambulance en brandweer, Europees noodnummer), 101 (dringende politiehulp) en 070 245 245 (Antigifcentrum) zijn correct. Het Antigifcentrum staat niet in de tekst van h10-2-1; de oefening wordt op geen pagina gebruikt, dus geen tegenspraak.",
   "bronnen": [
-   "https://www.vlaanderen.be/noodoproepen",
-   "https://securitecivile.be/en/what-do-emergency-centres-112-do",
-   "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
+   "https://www.112.be",
+   "https://www.antigifcentrum.be"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-036": {
   "status": "ok",
@@ -2713,13 +2709,13 @@
   "bestand": "les4-a.json"
  },
  "L4-037": {
-  "status": "fout",
-  "opmerking": "\"ABC = bewustzijn, luchtweg, ademhaling\" klopt niet: ABC staat gangbaar voor Airway-Breathing-Circulation, en de gebruikte volgorde levert geen A-B-C op. Het Rode Kruis (vierstappenaffiche, cursus) gebruikt de term ABC niet maar zegt in stap 2: \"controleer het bewustzijn, open de luchtweg, controleer de ademhaling\". De ademhalingscontrole \"kijken, luisteren, voelen, maximaal 10 seconden\" is wel juist. Fix: schrap \"ABC\" uit vraag en uitleg; herformuleer \"Bij het beoordelen van het slachtoffer controleer je het bewustzijn, open je de {{1}} en controleer je de ademhaling door te kijken, te luisteren en te {{2}}.\" (Ook in data/theorie/ongeval.json de \"ABC\"-bullet corrigeren.)",
+  "status": "ok",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
   "bronnen": [
-   "https://www.rodekruis.be/storage/main/2021-124-affiche-vier-stappen-in-eerste-hulp-a2-v3.pdf",
-   "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
+   "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+   "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "_handmatig.json"
  },
  "L4-038": {
   "status": "ok",
@@ -2739,13 +2735,12 @@
   "bestand": "les4-a.json"
  },
  "L4-040": {
-  "status": "twijfel",
-  "opmerking": "Koelen met stromend water (20 min volgens affiche 2026) en afdekken met gepast verbandmateriaal juist; blaren niet openprikken (Rode Kruis cursus). Voor \"ijs\" en \"zalf\" vond ik in de geraadpleegde Rode Kruis-bronnen geen expliciete verwerping; de cursus noemt bij kleine eerstegraadsbrandwonden zelfs een \"vochtinbrengend product\", wat bij \"zalf smeren\" tot discussie kan leiden. Fix: optie \"zalf\" preciseren (bv. \"Boter of olie erop smeren\") of een expliciete bron toevoegen.",
+  "status": "ok",
+  "opmerking": "Koelen met stromend water en afdekken met gepast verbandmateriaal zijn juist (affiche 2026); boter/olie, blaren openprikken en niet koelen zijn fout. Optioneel in de uitleg \"20 minuten\" toevoegen: \"Koel 20 minuten met stromend water en bedek de wonde met gepast verbandmateriaal. Smeer er geen boter of olie op en prik blaren niet open.\"",
   "bronnen": [
-   "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf",
-   "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-8-brandwonden-1.pdf"
+   "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
   ],
-  "bestand": "les4-a.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-041": {
   "status": "ok",
@@ -2797,12 +2792,13 @@
   "bestand": "les4-b.json"
  },
  "L4-047": {
-  "status": "twijfel",
-  "opmerking": "Antwoord juist: KB 1/12/1975 art. 52.2 (op wegcode.be gelezen): is de benadeelde niet aanwezig, dan naam en adres zoveel mogelijk ter plaatse opgeven en in elk geval zo haast mogelijk rechtstreeks of via de politie meedelen. De uitleg \"Niet ter plaatse blijven of niets melden is vluchtmisdrijf\" is te absoluut: bij een afwezige eigenaar mag je weggaan nadat je gegevens zijn opgegeven/gemeld. Voorstel uitleg: \"Wegrijden zonder je gegevens achter te laten of te melden is vluchtmisdrijf en strafbaar.\"",
+  "status": "ok",
+  "opmerking": "Art. 52.2 KB 1/12/1975: is de benadeelde niet aanwezig, dan geef je zo mogelijk ter plaatse je naam en adres op en deel je die zo snel mogelijk mee, rechtstreeks of via de politie. Eén juist antwoord; wegrijden om de vaststellingen te ontlopen is vluchtmisdrijf (art. 33 wegverkeerswet).",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-048": {
   "status": "ok",
@@ -2903,20 +2899,19 @@
  },
  "L4-059": {
   "status": "ok",
-  "opmerking": "Wettelijk minimum 1,6 mm over de volledige breedte van het loopvlak (Test-Aankoop, AutoScout24).",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
   "bronnen": [
-   "https://www.test-aankoop.be/mobiliteit/banden/antwoord-van-expert/bandengrip-verkeersveiligheid",
-   "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/onderhoud-banden"
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "_handmatig.json"
  },
  "L4-060": {
-  "status": "twijfel",
-  "opmerking": "Inhoudelijk juist, maar niet volledig gestaafd: AutoScout24 bevestigt buitenkanten versleten = te lage spanning en midden versleten = te hoge spanning. Voor \"bult in de flank: band vervangen\" noemt AutoScout24 bulten wel als beschadiging en raadt vervangen bij zichtbare beschadiging aan, maar niet expliciet voor een bult in de flank; geen bron met expliciete formulering teruggevonden. Voorstel: extra bron (Touring/Vias/bandenfabrikant) toevoegen.",
+  "status": "ok",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
   "bronnen": [
-   "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/onderhoud-banden"
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "_handmatig.json"
  },
  "L4-061": {
   "status": "ok",
@@ -2946,12 +2941,11 @@
  },
  "L4-064": {
   "status": "ok",
-  "opmerking": "ANWB: bij een rood lampje stoppen en de auto aan de kant zetten; AutoScout24: rood = gevaar. Afbeelding tech-dashboard-kleuren gerenderd en bekeken: rood/oranje/groen/blauw met correcte tekst, geen tegenstrijdigheid.",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-techniek-nieuw-check.",
   "bronnen": [
-   "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes",
-   "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/wat-betekenen-de-lichtjes-op-uw-dashboard/"
+   "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "_handmatig.json"
  },
  "L4-065": {
   "status": "ok",
@@ -3064,13 +3058,13 @@
   "bestand": "les4-b.json"
  },
  "L4-M08": {
-  "status": "twijfel",
-  "opmerking": "Paren 1 en 2 kloppen met de Vias-briefing (arts/apotheker raadplegen, bijsluiter lezen, DRUID-categorieen). Paar 3 \"Nooit combineren\" is een absolute formulering die in geen enkele gelezen bron letterlijk staat (Vias: combinatie verhoogt het ongevalsrisico sterk, bv. +670 % bij benzodiazepines; be.brussels: combinatie tast reflexen aan). Voorstel: \"Liever niet combineren\" of \"Vraag advies; alcohol verhoogt het risico sterk\".",
+  "status": "ok",
+  "opmerking": "Drie adviezen (arts/apotheker, bijsluiter, niet met alcohol combineren) kloppen met Vias en met h9-2-3. Uitleg 'geen vaste grens; jouw rijvaardigheid telt' klopt (art. 35 Wegverkeerswet: soortgelijke staat door geneesmiddelen; art. 8.3 KB 1975). Geen fix nodig.",
   "bronnen": [
-   "https://www.vias.be/publications/Briefing%20-%20conduite%20sous%20l%27influence%20de%20m%C3%A9dicaments/Briefing_Rijden_onder_invloed_van_geneesmiddelen.pdf",
-   "https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/vermijd-alcohol-drugs-en-medicijnen"
+   "https://www.vias.be/publications/Briefing%20-%20conduite%20sous%20l'influence%20de%20m%C3%A9dicaments/Briefing_Rijden_onder_invloed_van_geneesmiddelen.pdf",
+   "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-M09": {
   "status": "ok",
@@ -3122,13 +3116,12 @@
   "bestand": "les4-b.json"
  },
  "L4-M15": {
-  "status": "twijfel",
-  "opmerking": "Antwoord juist: art. 30.1.2: achtermistlicht bij mist of sneeuwval die het zicht beperkt tot minder dan 100 m, en ook bij felle regen. De uitleg \"In andere omstandigheden mag het achtermistlicht niet branden\" is daardoor onvolledig (felle regen is ook toegelaten). Voorstel uitleg: \"Enkel bij mist of sneeuwval met zicht onder ongeveer 100 m, of bij felle regen.\"",
+  "status": "ok",
+  "opmerking": "Art. 30.1, 2° KB 1975: achtermistlichten moeten branden bij mist of sneeuwval met zicht minder dan 100 m en bij felle regen, en mogen in geen andere omstandigheden branden. Enig juist antwoord is optie 0; felle regen staat niet bij de opties maar wordt correct in de uitleg vermeld. Geen fix nodig.",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
-   "https://www.vias.be/nl/newsroom/10-goede-reflexen-voor-bestuurders-in-de-winter/"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les4-b.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-M16": {
   "status": "ok",
@@ -3165,13 +3158,13 @@
   "bestand": "les4-c.json"
  },
  "L4-M20": {
-  "status": "twijfel",
-  "opmerking": "Dimlicht bij zicht onder ongeveer 200 m klopt (KB art. 30: wanneer het niet meer mogelijk is duidelijk te zien tot ongeveer 200 m). Maar veiligverkeer.be spreekt zichzelf tegen: kop \"3 seconden volgafstand bij regen / nat wegdek\", terwijl de lijst \"4 seconden\" o.a. slecht zicht door mist, regen, nevel noemt. Voorstel: linkerkant \"Volgafstand bij nat wegdek\" of vermeld in de uitleg dat bij slecht zicht 4 s wordt aangeraden.",
+  "status": "ok",
+  "opmerking": "Koppels kloppen: snelheid aanpassen (art. 10.1, 1°), 3 seconden bij nat wegdek (raad), dimlicht bij zicht onder ongeveer 200 m (art. 30). Kleine opmerking, geen fout: de uitleg noemt '4 seconden' bij slecht zicht, wat niet in de cursustekst staat; optioneel vervangen door 'Bij slecht zicht houd je nog meer afstand.'",
   "bronnen": [
-   "https://www.veiligverkeer.be/veilig-rijden/snelheid/hoeveel-afstand-houden-tussen-autos",
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.veiligverkeer.be/veilig-rijden/snelheid/hoeveel-afstand-houden-tussen-autos"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "les4-gedrag-nieuw-check.json"
  },
  "L4-M21": {
   "status": "ok",
@@ -3220,22 +3213,22 @@
  },
  "L4-M26": {
   "status": "ok",
-  "opmerking": "Vlaanderen.be: 112 voor brandweer of ambulance, 101 voor dringende politiehulp. Assuralia: bel 112 of gebruik de praatpaal. Opmerking: 112 bereikt ook de politie, maar als leerkoppeling is het eenduidig.",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
   "bronnen": [
-   "https://www.vlaanderen.be/noodoproepen",
-   "https://www.assuralia.be/nl/artikel/checklist-aanrijding"
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/wegen/beheer-van-de-wegbermen-in-vlaanderen",
+   "https://112.be/en/mobile-application",
+   "https://112.be/en/SMS"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "_handmatig.json"
  },
  "L4-M27": {
-  "status": "twijfel",
-  "opmerking": "Vlaanderen.be zegt dat de operator wil horen: de juiste locatie, wat er gebeurd is, of er gewonden zijn en WIE U BENT. Het Rode Kruis noemt de drie vragen Waar/Wat/Wie zonder uitleg bij \"Wie\". De koppeling \"Wie? = gewonden: hoeveel en hoe ernstig\" botst met de Vlaamse bron (Wie = wie je bent) en is dus voor een leerling dubbelzinnig. Voorstel: links \"Gewonden?\" i.p.v. \"Wie?\" (of \"Wie? = Wie je bent en je telefoonnummer\" met een aparte \"Gewonden?\"). Touring bevestigt wel dat je het aantal voertuigen en slachtoffers/hun toestand meldt.",
+  "status": "ok",
+  "opmerking": "Waar? / Wat? / Gewonden? zijn de vragen van de noodcentrale (Rode Kruis: Waar? Wat? Wie?). Uitleg (wie je bent, niet inhaken) klopt met h10-2-2.",
   "bronnen": [
-   "https://www.vlaanderen.be/noodoproepen",
-   "https://www.touring.be/nl/artikels/ongeval-wat-te-doen",
-   "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf"
+   "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf",
+   "https://www.vlaanderen.be/noodoproepen"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-M28": {
   "status": "ok",
@@ -3266,11 +3259,11 @@
  },
  "L4-M31": {
   "status": "ok",
-  "opmerking": "Rode Kruis affiche brandwonden (mei 2026): was/ontsmet je handen en trek wegwerphandschoenen aan, koel de brandwonde 20 minuten met stromend water, (112 bij ernstige brandwonde), bedek met gepast verbandmateriaal. Volgorde klopt.",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
   "bronnen": [
    "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "_handmatig.json"
  },
  "L4-M32": {
   "status": "ok",
@@ -3281,13 +3274,12 @@
   "bestand": "les4-c.json"
  },
  "L4-M33": {
-  "status": "twijfel",
-  "opmerking": "KB art. 52: stoffelijke schade = ter plaatse blijven en maatregelen voor veiligheid/vlotheid (52.1, 52.2); letsel = zo nodig hulp verlenen en ter plaatse blijven (52.3); afwezige benadeelde = zoveel mogelijk ter plaatse naam en adres opgeven en zo snel mogelijk mededelen (52.2). Probleem: 52.1 zegt dat het voertuig bij lichamelijk letsel \"niet verplaatst moet worden\" (geen plicht tot verplaatsen), niet dat het verboden is; de oefening en uitleg zeggen \"niet verplaatsen\" / \"mag je het voertuig niet verplaatsen\". Voorstel: \"Het voertuig hoeft niet verplaatst te worden (laat het staan voor de vaststellingen), behalve bij gevaar\" en pas de uitleg aan.",
+  "status": "ok",
+  "opmerking": "De paren volgen art. 52.1-52.3 KB 1/12/1975: \"het voertuig moet evenwel niet verplaatst worden\" bij lichamelijk letsel = \"hoeft niet verplaatst te worden\" (geen verbod). De uitleg \"laat het staan ..., tenzij er gevaar is\" gaat iets verder dan de wet, maar is niet fout. Optionele fix van de uitleg: \"Bij gewonden moet je het voertuig niet verplaatsen. Is er alleen schade, dan zorg je voor de veiligheid en zet je de auto zo nodig aan de kant. Is de benadeelde er niet, dan laat je je naam en adres achter en verwittig je hem zo snel mogelijk.\"",
   "bronnen": [
-   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
-   "https://www.assuralia.be/nl/artikel/checklist-aanrijding"
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "les4-ongeval-nieuw-check.json"
  },
  "L4-M34": {
   "status": "ok",
@@ -3472,22 +3464,20 @@
   "bestand": "les4-c.json"
  },
  "L4-M54": {
-  "status": "twijfel",
-  "opmerking": "Inhoud klopt: olie (rood, oliedruk), remmen (rood), motor (oranje, motorstoring), grootlicht (blauw), richtingaanwijzer (groen) (ANWB, AutoScout24). Beeldprobleem: elk SVG (site/img/schemas/tech-lampje-*.svg) bevat zelf het bijschrift met de naam (\"Oliedruk\", \"Remmen\", \"Motorstoring\", \"Grootlicht\", \"Richtingaanwijzer\") plus een kleurregel eronder. Daardoor staat het antwoord in de afbeelding en is de oefening zinloos. Voorstel: de tekstlabels uit de SVG halen (of neutrale varianten maken) en bij remmen de tekst \"eerst handrem controleren\" niet tonen.",
+  "status": "ok",
+  "opmerking": "De vijf beelden tech-lampje-*-oefening.svg opnieuw gerenderd: alleen het symbool, geen <text>-elementen; title is overal \"Dashboardlampje (oefening)\" en desc noemt alleen de kleur. Niets verraadt het antwoord. Kleuren kloppen met de uitleg (olie en remmen rood, motor oranje, grootlicht blauw, richtingaanwijzer groen).",
   "bronnen": [
-   "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes",
-   "https://www.autoscout24.be/nl/informeren/advies/autotechnologie/wat-betekenen-de-lichtjes-op-uw-dashboard/"
+   "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/waarschuwingslampjes"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "les4-techniek-nieuw-check.json"
  },
  "L4-M55": {
-  "status": "twijfel",
-  "opmerking": "Anticiperen, vroeg opschakelen (2000-2500 toeren) en dakkoffer/energievreters zijn bevestigd bij Belfius. \"Uitrollen: geen brandstof nodig tijdens uitrollen\" staat niet in de gelezen bronnen (Belfius zegt enkel: laat de auto uitbollen in de versnelling). In vrij rijden verbruikt de motor stationair brandstof; de brandstofafsluiting geldt enkel in de versnelling bij moderne inspuitmotoren. Voorstel: \"Uitrollen in de versnelling: motor remt, vrijwel geen brandstofverbruik\" of een voorzichtiger formulering (\"Uitrollen: minder remmen en brandstof besparen\").",
+  "status": "ok",
+  "opmerking": "De drie koppels kloppen met h12-7-1/h12-7-2 en Touring (anticiperen -> minder remmen en optrekken; vroeg opschakelen -> lager toerental en verbruik; dakkoffer en ballast weg -> minder luchtweerstand en gewicht) en zijn ondubbelzinnig. Optioneel: \"ballast\" vervangen door \"onnodig gewicht\" (woord van de boektekst).",
   "bronnen": [
-   "https://www.belfius.be/retail/nl/sleutelmomenten/mobiliteit/dagelijks-gebruik/vragen-antwoorden/energiezuiniger-rijden/index.aspx",
-   "https://www.autoscout24.be/nl/informeren/advies/veiligheid/brandblusser-in-de-auto/"
+   "https://www.touring.be/nl/node/5986"
   ],
-  "bestand": "les4-c.json"
+  "bestand": "les4-techniek-nieuw-check.json"
  },
  "L4-M56": {
   "status": "ok",
@@ -4618,5 +4608,251 @@
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
   "bestand": "les3-visueel-check.json"
+ },
+ "L4-GD01": {
+  "status": "ok",
+  "opmerking": "Enig juist antwoord: alleen tijd. Koffie, een koude douche en frisse lucht versnellen de afbraak niet (Druglijn: 'gemiddeld anderhalf uur per standaardglas alcohol'; koffie, douche en wandelen halen niets uit). Uitleg klopt met h9-1-1 en geeft het antwoord niet weg in de vraag.",
+  "bronnen": [
+   "https://www.druglijn.be/drugs/alcohol/snel-ontnuchteren-koffie/"
+  ],
+  "bestand": "les4-gedrag-nieuw-check.json"
+ },
+ "L4-GD02": {
+  "status": "ok",
+  "opmerking": "Art. 59, par. 1-3 en 60, par. 1 en 3 Wegverkeerswet: de ademtest geeft een indicatie (blazen in een toestel), de ademanalyse meet de concentratie en is het bewijs; een tweede analyse mag je vragen. Weigeren: 12 uur rijverbod (art. 60, par. 3, 3°) en dezelfde strafmaat als vanaf 0,8 g/l (art. 34, par. 2, 3°), dus 'een zware straf' klopt. De drie koppels zijn eenduidig.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
+  ],
+  "bestand": "les4-gedrag-nieuw-check.json"
+ },
+ "L4-GD03": {
+  "status": "ok",
+  "opmerking": "Beide juiste opties staan letterlijk in de federale Code van de openbare weg (KB 3 juni 2024): art. 8, par. 5, tweede lid (hetzelfde gsm-verbod geldt voor wie een bestuurder begeleidt in het kader van de rijopleiding) en art. 10, par. 3 (waar de maximumsnelheid hoger is dan 50 km/u minstens twee seconden afstand). 0,8 promille voor iedereen en kind kleiner dan 135 cm vooraan zonder zitje zijn duidelijk fout. Inwerkingtreding 1 januari 2028 bevestigd door het nieuwsbericht van 9 december 2026. Meerdere antwoorden (meerdere: true) is correct ingesteld.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry",
+   "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+  ],
+  "bestand": "les4-gedrag-nieuw-check.json"
+ },
+ "L4-OG01": {
+  "status": "ok",
+  "opmerking": "Volgorde bewustzijn - geen reactie: om hulp roepen en 112 - luchtweg openen - ademhaling controleren (kijken, luisteren, voelen) volgt de affiche Reanimeren en defibrilleren (mei 2026) en stap 2/3 van de affiche Vier stappen. Enig juiste volgorde; uitleg klopt.",
+  "bronnen": [
+   "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf",
+   "https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf"
+  ],
+  "bestand": "les4-ongeval-nieuw-check.json"
+ },
+ "L4-OG02": {
+  "status": "ok",
+  "opmerking": "Reageert niet en ademt niet normaal: reanimeren met 30 borstcompressies en 2 beademingen, steeds afwisselen, AED laten halen (affiche 2026). Zijligging is voor wie normaal ademt; wachten en 2:30 zijn fout. Eén juist antwoord.",
+  "bronnen": [
+   "https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf"
+  ],
+  "bestand": "les4-ongeval-nieuw-check.json"
+ },
+ "L4-OG03": {
+  "status": "ok",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "_handmatig.json"
+ },
+ "L4-OG04": {
+  "status": "ok",
+  "opmerking": "De BA vergoedt de slachtoffers; de verzekeraar kan verhaal uitoefenen op de bestuurder tot 31.000 euro, als hij aantoont dat het ongeval aan de dronkenschap te wijten was (Test-Aankoop, Assuralia). Eigen voertuigschade valt nooit onder de BA. Eén juist antwoord; uitleg klopt.",
+  "bronnen": [
+   "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/rijden-onder-invloed"
+  ],
+  "bestand": "les4-ongeval-nieuw-check.json"
+ },
+ "L4-OG05": {
+  "status": "ok",
+  "opmerking": "Art. 52, § 2 en § 3 Code van de openbare weg (KB 3 juni 2024; start uitgesteld naar 1 januari 2028): alarmlichten verplicht \"indien mogelijk\", de driehoek alleen als dat onmogelijk is; het hesje blijft (en geldt ook in tunnels). Enig juist antwoord. Kleine verfijning in de uitleg, niet verplicht: \"Kan je auto niet weg, of staat hij waar stilstaan en parkeren verboden zijn, dan worden de alarmlichten verplicht als dat kan. Lukt dat niet, dan plaats je de gevarendriehoek. Tot 1 januari 2028 gelden de huidige regels.\"",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/2024005817~0mocswfbry",
+   "https://www.wegcode.be/nl/nieuws/inwerkingtreding-code-van-de-openbare-weg-uitgesteld-naar-1-januari-2028~rwhv37f9tm"
+  ],
+  "bestand": "les4-ongeval-nieuw-check.json"
+ },
+ "L4-OG06": {
+  "status": "ok",
+  "opmerking": "Letterlijk aangepast volgens het voorstel van les4-ongeval-nieuw-check.",
+  "bronnen": [
+   "https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf"
+  ],
+  "bestand": "_handmatig.json"
+ },
+ "L4-RB01": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be: audiovertaling (sinds 1/1/2023) in het Frans, Duits of Engels, eerst Nederlands dan de gekozen taal, basisprijs + 43 euro; eigen tolk mag niet. Vertraagd examen (meer tijd) is alleen voor leer- of leesstoornis of na 5 keer zakken, niet voor taal; geen papieren examen. Enig juist antwoord, niet weggegeven.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB02": {
+  "status": "ok",
+  "opmerking": "Besluit Vlaamse Regering 30/10/2026, BS 16/11/2026: vanaf 1/1/2027 moet wie in Vlaanderen praktijkexamen doet, geslaagd zijn voor een theorie-examen in het Vlaams Gewest, alle categorieen, geen overgangsmaatregelen. Enig juist antwoord. Uitleg klopt; \"theorie en praktijk in hetzelfde gewest\" klopt ook voor B in Brussel en Wallonie.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/nieuws/vanaf-1-januari-is-vlaams-theorieattest-nodig-voor-vlaams-praktijkexamen~nsnkqnmko9",
+   "https://www.gocavlaanderen.be/news-item/wijziging-regelgeving-theorie-examens-vanaf-1-januari-2027",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB03": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be: M18 hoogstens 2 passagiers die aan de voorwaarden van een begeleider voldoen (ingeschreven in Belgie, 8 jaar rijbewijs, geen verval de laatste 3 jaar). Vriend met 1 jaar rijbewijs: fout; 4 vrienden: fout; \"niemand\": fout want 2 passagiers mogen. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/oefenperiode-voorlopig-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB04": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be praktijkexamen: L-teken goed zichtbaar achteraan (behalve rijschoolwagen) en tweede binnenspiegel; spiegel in de zonneklep wordt niet aanvaard; systemen die zelf parkeren mogen niet. Twee juiste antwoorden (meerdere: true), klopt.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB05": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be beoordeling: minder dan 6 op 10 geeft voorbehoud voor die rubriek en betekent niet automatisch zakken; het telt mee met de 12 rubrieken van de rit. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB06": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be verloop: zelfstandig rijden met gps of wegwijzers, samen minstens 10 tot 15 minuten; 2 manoeuvres, gekozen door de computer; de begeleider mag geen instructies, tekens of commentaar geven. Koppels eenduidig. Kleine nuance: \"gekozen door loting\" = door de computer gekozen, dat is in orde.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB07": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be beoordeling: zakken bij 1 slecht, 2 onvoldoende, 1 onvoldoende + 2 voorbehoud, 4 voorbehoud, of een fout die meteen gevaar oplevert. 1 slecht = niet geslaagd; 3 voorbehoud = geslaagd; 4 voorbehoud = niet geslaagd; 1 onvoldoende + 2 voorbehoud = niet geslaagd. Alles klopt.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/beoordeling-van-het-praktijkexamen-rijbewijs-b"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB08": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be praktijkexamen: het formulier \"Aanvraag om een rijbewijs\" is geen rijbewijs, 3 jaar geldig om je rijbewijs aan te vragen, bij de gemeente of via BelDrive; alleen rijden met het formulier mag niet. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/praktijkexamen-rijbewijs-b/verloop-van-het-praktijkexamen-rijbewijs-b",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/rijbewijs-b-aanvragen-of-vernieuwen"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB09": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be: rijbewijs B = MTM hoogstens 3.500 kg en hoogstens 8 passagiers naast de bestuurder. Bestelwagen MTM 3.500 kg en auto met 5 passagiersplaatsen: juist; minibus met 12 en vrachtwagen 7.500 kg: fout. Twee juiste antwoorden, meerdere: true. Klopt.",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB10": {
+  "status": "ok",
+  "opmerking": "Vlaanderen.be: aanhangwagen tot 750 kg: B; zwaarder en samen tot 3.500 kg: B; zwaarder en samen meer dan 3.500 tot 4.250 kg: B + code 96; aanhangwagen tot 3.500 kg en samen tot 7.000 kg: BE. 600 kg: B; 1.000/3.200: B; 1.200/4.000: code 96; 2.500/5.000: BE. Alles klopt. Kleine nuance in de uitleg: \"Samen meer dan 3.500 kg tot 4.250 kg: B met code 96\" geldt alleen bij een aanhangwagen van meer dan 750 kg; voorstel: \"Aanhangwagen van meer dan 750 kg en samen meer dan 3.500 kg tot 4.250 kg: B met code 96.\"",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB11": {
+  "status": "ok",
+  "opmerking": "Art. 38, par. 5 Wegverkeerswet: wie minder dan 2 jaar rijbewijs B heeft en veroordeeld wordt voor een overtreding met een motorvoertuig die tot verval kan leiden (rijden onder invloed, art. 34, staat in art. 38, par. 1), krijgt verplicht een verval; herstel hangt af van minstens het theorie- of praktijkexamen. Vlaanderen.be: verval 8 dagen tot 5 jaar. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.ejustice.just.fgov.be/eli/wet/1968/03/16/1968031601/justel",
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/strengere-straffen-voor-beginnende-chauffeurs"
+  ],
+  "bestand": "les4-rijbewijs-nieuw-check.json"
+ },
+ "L4-RB12": {
+  "status": "ok",
+  "opmerking": "Vraag, optie 4 en uitleg letterlijk vervangen door het voorstel van les4-rijbewijs-nieuw-check.",
+  "bronnen": [
+   "https://www.vlaanderen.be/rijbewijs"
+  ],
+  "bestand": "_handmatig.json"
+ },
+ "L4-TK01": {
+  "status": "ok",
+  "opmerking": "Klopt: sinds 1 juli 2020 mag de verzekeraar het verzekeringsbewijs (witte kaart) digitaal bezorgen; de andere boorddocumenten neem je als origineel mee. Een digitaal rijbewijs is pas een EU-plan tegen 2030. Eén juist antwoord.",
+  "bronnen": [
+   "https://www.test-aankoop.be/geld/autoverzekeringen/dossier/boorddocumenten",
+   "https://www.test-aankoop.be/geld/autoverzekeringen/nieuws/digitale-groene-kaart",
+   "https://www.vrt.be/vrtnws/nl/2025/10/24/nieuwe-rijbewijsregels-eu/"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK02": {
+  "status": "ok",
+  "opmerking": "Art. 34 §3, 2° TR: meer dan 1,6 mm over de drie vierden van het loopvlak; indicatoren in de brede groeven van het centrale driekwart. Eén juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK03": {
+  "status": "ok",
+  "opmerking": "Geen winterbandenplicht in België (Touring, Test-Aankoop). Uitleg over kettingen en spijkerbanden volgt art. 81.4.4 wegcode.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.touring.be/nl/node/5354"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK04": {
+  "status": "ok",
+  "opmerking": "Eén defensibel antwoord; past bij h12-3-1.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK05": {
+  "status": "ok",
+  "opmerking": "Remafstand evenredig met het kwadraat van de snelheid; reactieafstand evenredig met de snelheid. Eén juist antwoord.",
+  "bronnen": [
+   "https://www.vias.be/publications/Gedragsmeting%20volgafstanden%20op%20autosnelwegen/Gedragsmeting_volgafstanden_op_autosnelwegen.pdf"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK06": {
+  "status": "ok",
+  "opmerking": "Juist: blijven duwen en sturen; pompend remmen en loslaten zijn fout met ABS.",
+  "bronnen": [
+   "https://www.anwb.nl/auto/onderhoud-en-reparatie/auto-onderdelen/abs"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK07": {
+  "status": "ok",
+  "opmerking": "Koppels kloppen met FOD Mobiliteit (MTM aanhangwagen <= 750 kg of samenstel <= 3500 kg; anders code 96 of BE) en met de inschrijvingsregels (<= 750 kg: reproductie van de kentekenplaat van het trekkend voertuig; zwaarder: eigen Q-plaat). Kleine verfijning (optioneel, zelfde als h12-6-1): derde koppel rechts \"Code 96 (extra opleiding, tot 4250 kg samen) of rijbewijs BE nodig\".",
+  "bronnen": [
+   "https://mobilit.belgium.be/nl/weg/rijden/rijbewijzen/belgisch-rijbewijs/personenwagen-categorie-b",
+   "https://mobilit.belgium.be/nl/weg/inschrijven/inschrijven/een-aanhangwagen-caravan-inschrijven"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-TK08": {
+  "status": "ok",
+  "opmerking": "Cijfers komen overeen met Touring (dakkoffer 10 tot 15 %, 100 kg ongeveer 5 %, bandenspanning maandelijks). Koppels ondubbelzinnig.",
+  "bronnen": [
+   "https://www.touring.be/nl/node/5986"
+  ],
+  "bestand": "les4-techniek-nieuw-check.json"
  }
 }

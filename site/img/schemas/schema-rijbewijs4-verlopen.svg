@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-labelledby="t d">
+<title id="t">Voorlopig rijbewijs verlopen: wat nu?</title>
+<desc id="d">Bovenaan: je voorlopig rijbewijs is verlopen en je hebt nog geen rijbewijs. Daaronder twee wegen. Links: één keer een voorlopig rijbewijs M12 aanvragen, na 6 uur rijles, met een begeleider, 12 maanden geldig; je moet dan geen 5 maanden meer oefenen voor het examen. Rechts: 3 jaar wachten op een nieuw voorlopig rijbewijs; in die tijd kan je wel examen doen met een rijschool, na minstens 6 uur rijles. Onderaan: voor beide wegen moet je theorie-examen nog geldig zijn, anders doe je het opnieuw.</desc>
+<defs><marker id="ah1c2230" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#1c2230"/></marker></defs>
+<rect width="800" height="540" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="540" fill="#e9edf3" />
+<rect x="200" y="66" width="400" height="70" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(250 101)"><rect x="-30" y="-20" width="60" height="40" rx="6" fill="#f3d2d2" stroke="#1c2230" stroke-width="4"/><rect x="-22" y="-11" width="16" height="20" rx="3" fill="#f2c9a6" stroke="#1c2230" stroke-width="2"/><g stroke="#1c2230" stroke-width="3" stroke-linecap="round"><line x1="0" y1="-8" x2="22" y2="-8"/><line x1="0" y1="0" x2="22" y2="0"/><line x1="0" y1="8" x2="14" y2="8"/></g></g>
+<text x="290" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">Verlopen, en nog</tspan></text>
+<text x="290" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">geen rijbewijs</tspan></text>
+<line x1="330" y1="140" x2="210" y2="180" stroke="#1c2230" stroke-width="5" stroke-linecap="round" marker-end="url(#ah1c2230)"/>
+<line x1="470" y1="140" x2="590" y2="180" stroke="#1c2230" stroke-width="5" stroke-linecap="round" marker-end="url(#ah1c2230)"/>
+<rect x="25" y="190" width="360" height="250" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="39" y="190" width="332" height="6" fill="#f08a1c" rx="3"/>
+<text x="205" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#f08a1c" text-anchor="middle" ><tspan x="205" dy="0">Weg 1: M12, één keer</tspan></text>
+<circle cx="55" cy="270" r="6" fill="#f08a1c" />
+<text x="71" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">eerst 6 uur rijles</tspan></text>
+<circle cx="55" cy="310" r="6" fill="#f08a1c" />
+<text x="71" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">met een begeleider</tspan></text>
+<circle cx="55" cy="350" r="6" fill="#f08a1c" />
+<text x="71" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">12 maanden geldig</tspan></text>
+<circle cx="55" cy="390" r="6" fill="#f08a1c" />
+<text x="71" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="71" dy="0">geen 5 maanden oefenen nodig</tspan></text>
+<rect x="415" y="190" width="360" height="250" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="429" y="190" width="332" height="6" fill="#2f6fd6" rx="3"/>
+<text x="595" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#2f6fd6" text-anchor="middle" ><tspan x="595" dy="0">Weg 2: 3 jaar wachten</tspan></text>
+<circle cx="445" cy="270" r="6" fill="#2f6fd6" />
+<text x="461" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">geen nieuw voorlopig rijbewijs</tspan></text>
+<circle cx="445" cy="310" r="6" fill="#2f6fd6" />
+<text x="461" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">wel examen met een rijschool</tspan></text>
+<circle cx="445" cy="350" r="6" fill="#2f6fd6" />
+<text x="461" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">na minstens 6 uur rijles</tspan></text>
+<circle cx="445" cy="390" r="6" fill="#2f6fd6" />
+<text x="461" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2230" text-anchor="start" ><tspan x="461" dy="0">daarna kan M36 of M18 opnieuw</tspan></text>
+<rect x="30" y="462" width="740" height="50" rx="12" fill="#1c2230"/>
+<text x="400" y="494" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Je theorie-examen moet nog geldig zijn, anders doe je het opnieuw.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Voorlopig rijbewijs verlopen?</tspan></text>
+</svg>

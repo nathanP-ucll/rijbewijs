@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Lage-emissiezone Antwerpen en Gent</title>
+<desc id="d">Een tabel voor personenwagens in de lage-emissiezones van Antwerpen en Gent, zoals de regels nu gelden. Diesel: Euro 5 en Euro 6 mogen vrij binnen, oudere diesels niet zonder toelating. Benzine: Euro 2 tot en met Euro 6 mogen vrij binnen, Euro 1 en ouder niet zonder toelating. Elektrisch en waterstof: altijd. Onderaan: een buitenlandse nummerplaat registreer je eerst. De zone geldt dag en nacht.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="80" width="760" height="340" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<text x="275" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="275" dy="0">Euro 1</tspan></text>
+<text x="365" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="365" dy="0">Euro 2</tspan></text>
+<text x="455" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="455" dy="0">Euro 3</tspan></text>
+<text x="545" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="545" dy="0">Euro 4</tspan></text>
+<text x="635" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="635" dy="0">Euro 5</tspan></text>
+<text x="725" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="725" dy="0">Euro 6</tspan></text>
+<text x="40" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Diesel</tspan></text>
+<rect x="234" y="160" width="82" height="68" fill="#fbe3e3" rx="10"/>
+<circle cx="275" cy="194" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="266.9" y1="185.9" x2="283.1" y2="202.1"/><line x1="283.1" y1="185.9" x2="266.9" y2="202.1"/></g>
+<rect x="324" y="160" width="82" height="68" fill="#fbe3e3" rx="10"/>
+<circle cx="365" cy="194" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="356.9" y1="185.9" x2="373.1" y2="202.1"/><line x1="373.1" y1="185.9" x2="356.9" y2="202.1"/></g>
+<rect x="414" y="160" width="82" height="68" fill="#fbe3e3" rx="10"/>
+<circle cx="455" cy="194" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="446.9" y1="185.9" x2="463.1" y2="202.1"/><line x1="463.1" y1="185.9" x2="446.9" y2="202.1"/></g>
+<rect x="504" y="160" width="82" height="68" fill="#fbe3e3" rx="10"/>
+<circle cx="545" cy="194" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="536.9" y1="185.9" x2="553.1" y2="202.1"/><line x1="553.1" y1="185.9" x2="536.9" y2="202.1"/></g>
+<rect x="594" y="160" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="635" cy="194" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M626.9,194 L632.3,200.48 L643.1,188.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="684" y="160" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="725" cy="194" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M716.9,194 L722.3,200.48 L733.1,188.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="296" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Benzine</tspan></text>
+<rect x="234" y="256" width="82" height="68" fill="#fbe3e3" rx="10"/>
+<circle cx="275" cy="290" r="18" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<g stroke="#fff" stroke-width="4.5" stroke-linecap="round"><line x1="266.9" y1="281.9" x2="283.1" y2="298.1"/><line x1="283.1" y1="281.9" x2="266.9" y2="298.1"/></g>
+<rect x="324" y="256" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="365" cy="290" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M356.9,290 L362.3,296.48 L373.1,284.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="414" y="256" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="455" cy="290" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M446.9,290 L452.3,296.48 L463.1,284.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="504" y="256" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="545" cy="290" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M536.9,290 L542.3,296.48 L553.1,284.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="594" y="256" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="635" cy="290" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M626.9,290 L632.3,296.48 L643.1,284.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="684" y="256" width="82" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="725" cy="290" r="18" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M716.9,290 L722.3,296.48 L733.1,284.33" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="382" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="40" dy="0">Elektrisch</tspan><tspan x="40" dy="22.42">of waterstof</tspan></text>
+<rect x="234" y="352" width="532" height="68" fill="#e3f5ea" rx="10"/>
+<circle cx="500" cy="386" r="20" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M491,386 L497,393.2 L509,379.7" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="392" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f9d55" text-anchor="start" ><tspan x="530" dy="0">altijd</tspan></text>
+<rect x="20" y="436" width="760" height="152" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="2.5"/>
+<rect x="44" y="460" width="24" height="24" fill="#e3f5ea" rx="4" stroke="#1f9d55" stroke-width="2"/>
+<text x="80" y="479" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="80" dy="0">vrij binnen</tspan></text>
+<rect x="260" y="460" width="24" height="24" fill="#fbe3e3" rx="4" stroke="#d63a3a" stroke-width="2"/>
+<text x="296" y="479" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="start" ><tspan x="296" dy="0">niet zonder toelating (vaak betalend)</tspan></text>
+<text x="400" y="526" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Buitenlandse nummerplaat: eerst registreren.</tspan></text>
+<text x="400" y="560" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">De zone geldt dag en nacht, 7 dagen op 7.</tspan></text>
+<rect x="0" y="0" width="800" height="66" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Lage-emissiezone Antwerpen en Gent</tspan></text>
+<text x="400" y="57" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#d6dbe6" text-anchor="middle" ><tspan x="400" dy="0">personenwagen</tspan></text>
+</svg>

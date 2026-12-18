@@ -1,0 +1,133 @@
+[
+  {
+    "id": "L4-OG01",
+    "les": 4,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-ehbo-stappen",
+    "type": "volgorde",
+    "vraag": "Je vindt iemand die op de grond ligt. Zet de stappen in de juiste volgorde.",
+    "items": [
+      "Controleer het bewustzijn: schud zacht aan de schouders en vraag of het gaat",
+      "Geen reactie? Roep om hulp en bel 112",
+      "Open de luchtweg",
+      "Controleer de ademhaling: kijken, luisteren en voelen"
+    ],
+    "uitleg": "Eerst kijk je of het slachtoffer reageert. Reageert het niet, dan roep je om hulp en bel je 112. Daarna open je de luchtweg en kijk je of het slachtoffer normaal ademt.",
+    "bronnen": ["ONGE-004", "ONGE-008"],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L4-OG02",
+    "les": 4,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-reanimatie-aed",
+    "type": "meerkeuze",
+    "vraag": "Iemand reageert niet en ademt niet normaal. Je hebt 112 gebeld. Wat doe je nu?",
+    "opties": [
+      "30 borstcompressies, dan 2 beademingen, en zo blijf je afwisselen",
+      "2 borstcompressies, dan 30 beademingen",
+      "Je legt het slachtoffer in stabiele zijligging",
+      "Je wacht tot de ambulance er is"
+    ],
+    "correct": [0],
+    "meerdere": false,
+    "uitleg": "Ademt het slachtoffer niet normaal, dan start je met reanimeren: 30 borstcompressies en 2 beademingen, steeds opnieuw. Laat ook een AED halen.",
+    "bronnen": ["ONGE-004"],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L4-OG03",
+    "les": 4,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-hulpverlening-blijven",
+    "type": "koppel",
+    "vraag": "Na een ongeval is er geen politie te bereiken. Koppel de situatie aan wat je doet.",
+    "paren": [
+      { "links": "Alleen schade, jullie zijn het niet eens", "rechts": "Je mag aangifte doen zodra het kan" },
+      { "links": "Er is iemand gewond", "rechts": "Je moet aangifte doen, uiterlijk binnen 24 uur" },
+      { "links": "De eigenaar van de geraakte auto is er niet", "rechts": "Laat je naam en adres achter en verwittig hem zo snel mogelijk" }
+    ],
+    "uitleg": "Is er alleen schade en raken jullie het niet eens, dan mag je zodra het kan aangifte doen. Is er iemand gewond, dan moet je uiterlijk binnen 24 uur aangifte doen, op het dichtstbijzijnde politiekantoor of dat van je woonplaats. Is de benadeelde er niet, dan laat je je naam en adres achter en verwittig je hem zo snel mogelijk, zelf of via de politie.",
+    "bronnen": ["ONGE-001"],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L4-OG04",
+    "les": 4,
+    "onderwerp": "T35",
+    "theorieblok": "ongeval-verzekering",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt dronken en veroorzaakt een ongeval. Wat doet je BA-verzekering?",
+    "opties": [
+      "Ze betaalt de schade van de slachtoffers, maar kan dat geld nadien bij jou terugvragen",
+      "Ze betaalt niets, omdat je dronken was",
+      "Ze betaalt ook de schade aan je eigen auto",
+      "Ze betaalt alles en vraagt nooit iets terug"
+    ],
+    "correct": [0],
+    "meerdere": false,
+    "uitleg": "De slachtoffers krijgen altijd hun geld. Kwam het ongeval door je dronkenschap, dan kan de verzekeraar het bedrag bij jou terugvragen, meestal tot hoogstens 31.000 euro.",
+    "bronnen": ["ONGE-013"],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L4-OG05",
+    "les": 4,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-gevarendriehoek",
+    "type": "meerkeuze",
+    "vraag": "Wat verandert er bij pech of een ongeval met de nieuwe wegcode, gepland op 1 januari 2028?",
+    "opties": [
+      "Je moet je alarmlichten aanzetten als dat kan",
+      "Je mag nooit meer een gevarendriehoek gebruiken",
+      "Een fluohesje is niet meer nodig",
+      "Er verandert niets"
+    ],
+    "correct": [0],
+    "meerdere": false,
+    "uitleg": "Met de nieuwe wegcode worden de alarmlichten verplicht als dat kan. Lukt dat niet, dan plaats je de gevarendriehoek. Tot de nieuwe wegcode start, gelden de huidige regels.",
+    "bronnen": ["BORD-2028", "SNWG-006"],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L4-OG06",
+    "les": 4,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-brandwonden",
+    "type": "volgorde",
+    "vraag": "Zet de stappen van het Rode Kruis bij een ernstige brandwonde in de juiste volgorde.",
+    "items": [
+      "Was of ontsmet je handen en trek handschoenen aan",
+      "Koel de brandwonde 20 minuten met stromend water",
+      "Alarmeer 112",
+      "Bedek de brandwonde met een nat verband of plastic folie"
+    ],
+    "uitleg": "Zo staat het op de affiche van het Rode Kruis: eerst je handen, dan 20 minuten koelen met stromend water. Bij een ernstige brandwonde alarmeer je 112; laat liefst iemand anders bellen terwijl jij koelt. Daarna bedek je de wonde met een nat verband of plastic folie.",
+    "bronnen": ["ONGE-006"],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  }
+]

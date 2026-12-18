@@ -352,14 +352,14 @@ function labelkaart(s, x, y, w, nr, tekst, kleur = INK) {
 // 10.1.4 aangifte
 (function () {
   const s = make('schema-ongeval-aangifte', 'Aangifte bij de politie',
-    'Boven: drie stappen. Niemand van de politie te bereiken, ga naar het dichtstbijzijnde politiebureau of dat van je woonplaats, meld het zo snel mogelijk. Onder: twee termijnen. Enkel stoffelijke schade: zodra mogelijk. Met gewonden: binnen 24 uur.', 400);
+    'Boven: drie stappen. Niemand van de politie te bereiken: met gewonden moet je aangifte doen, op het dichtstbijzijnde politiebureau of dat van je woonplaats; is de benadeelde er niet, geef dan naam en adres op. Onder: twee termijnen. Enkel stoffelijke schade: aangifte mag, zodra mogelijk. Met gewonden: aangifte verplicht, binnen 24 uur.', 400);
   const r = cards(s, s.top + 16, [
-    { n: 1, pic: 'politie', kop: 'Niemand van de politie te bereiken?', tekst: 'Dan doe je aangifte.' },
+    { n: 1, pic: 'politie', kop: 'Niemand van de politie te bereiken?', tekst: 'Met gewonden moet je aangifte doen.' },
     { n: 2, pic: 'gebouw', kop: 'Ga naar het politiebureau', tekst: 'Het dichtstbijzijnde of dat van je woonplaats.' },
     { n: 3, pic: 'persoon', kop: 'Benadeelde niet aanwezig?', tekst: 'Geef naam en adres op.' }], { gap: 24, arrows: true, pic: 64, bodySize: 16 });
   const r2 = cards(s, r.bottom + 26, [
-    { pic: 'klok', kop: 'Enkel stoffelijke schade', tekst: 'Aangifte zodra mogelijk.', kleur: BLU },
-    { pic: 'klok', kop: 'Met gewonden', tekst: 'Aangifte binnen 24 uur.', kleur: RED }], { gap: 24, pic: 56, headSize: 20, bodySize: 18 });
+    { pic: 'klok', kop: 'Enkel stoffelijke schade', tekst: 'Aangifte mag, zodra mogelijk.', kleur: BLU },
+    { pic: 'klok', kop: 'Met gewonden', tekst: 'Aangifte verplicht, binnen 24 uur.', kleur: RED }], { gap: 24, pic: 56, headSize: 20, bodySize: 18 });
   end(s, r2.bottom, { blok: 'ongeval-hulpverlening-blijven' });
 })();
 
@@ -434,7 +434,7 @@ function labelkaart(s, x, y, w, nr, tekst, kleur = INK) {
   const y = r.bottom + 20;
   card(s, 28, y, 744, 112, { fill: SOFT });
   tx(s, 400, y + 28, 'Zo kan je bellen', { size: 18, weight: 700 });
-  const it = [['telefoon', 'Vast toestel of gsm'], ['tel112', 'De 112-app'], ['praatpaal', 'Praatpaal langs de weg']];
+  const it = [['telefoon', 'Vast toestel of gsm'], ['tel112', 'De 112-app'], ['tel112', 'Chatten via de app als je doof bent']];
   it.forEach(([p, t], i) => { const cx = 28 + 124 + i * 248; pic(s, p, cx - 70, y + 72, 52); tx(s, cx - 38, y + 77, t, { size: 16, weight: 600, anchor: 'start', maxW: 110 }); });
   const b = banner(s, y + 124, '1722 is geen noodnummer: het is voor niet-dringende brandweerinterventies bij extreem weer.', MUTE, { size: 16 });
   end(s, b, { blok: 'ongeval-alarmnummers' });
@@ -817,11 +817,11 @@ const RB = ['RIJB-001'];
 // 11.2.6 oogtest en foute antwoorden
 (function () {
   const s = make('schema-na-het-examen', 'Oogtest en je foute antwoorden',
-    'Drie stappen na het theorie-examen: direct na het examen kun je je foute antwoorden bekijken (later niet meer), na het geslaagde examen volgt een oogtest in het examencentrum, en slaag je daar niet voor dan raadpleeg je een oogarts. Onderaan: op het aanvraagdocument verklaar je zelf dat je medisch in staat bent om veilig te rijden.', 400);
+    'Drie stappen na het theorie-examen: direct na het examen kun je je foute antwoorden bekijken (later niet meer), na het geslaagde examen volgt een oogtest in het examencentrum, en lukt de oogtest niet, dan ga je eerst naar een oogarts. Onderaan: op het aanvraagdocument verklaar je zelf dat je medisch in staat bent om veilig te rijden.', 400);
   const r = cards(s, s.top + 16, [
     { n: 1, pic: 'document', kop: 'Foute antwoorden', tekst: 'Je bekijkt ze meteen na het examen. Later kan dat niet meer.' },
     { n: 2, pic: 'oog', kop: 'Oogtest', tekst: 'Direct na het geslaagde examen, in het examencentrum.' },
-    { n: 3, pic: 'persoon', kop: 'Niet geslaagd?', tekst: 'Dan raadpleeg je een oogarts.' }], { gap: 30, arrows: true, pic: 64, headSize: 19, bodySize: 16 });
+    { n: 3, pic: 'persoon', kop: 'Oogtest niet geslaagd?', tekst: 'Dan ga je eerst naar een oogarts.' }], { gap: 30, arrows: true, pic: 64, headSize: 19, bodySize: 16 });
   const b = banner(s, r.bottom + 16, 'Op het aanvraagdocument verklaar je zelf dat je medisch in staat bent om veilig te rijden.', INK, { size: 17 });
   end(s, b, { blok: 'rijbewijs-geldigheid-verlies', bron: RB });
 })();
@@ -951,8 +951,8 @@ const RB = ['RIJB-001'];
     'Drie kaarten: voorwaarden (vanaf 18 jaar, geldig theorie-examen en voorlopig rijbewijs; kostprijs 51 euro), onderdeel 1 een gevaarherkenningstest op de computer en onderdeel 2 de proef op de openbare weg. Onderaan: twee keer na elkaar gezakt betekent minstens 6 uur rijles bij een erkende rijschool voor je opnieuw mag.', 400);
   const r = cards(s, s.top + 16, [
     { pic: 'kaart', kop: 'Voorwaarden', tekst: 'Vanaf 18 jaar, met een geldig theorie-examen en voorlopig rijbewijs. Kostprijs: 51 euro.' },
-    { n: 1, pic: 'monitor', kop: 'Gevaarherkenningstest', tekst: 'Eerst op de computer.' },
-    { n: 2, pic: 'auto', kop: 'Proef op de weg', tekst: 'Daarna rijd je op de openbare weg.' }], { gap: 30, arrows: true, pic: 64, headSize: 18, bodySize: 15.5 });
+    { n: 1, pic: 'monitor', kop: 'Gevaarherkenningstest', tekst: 'Op de computer, voor of na de rit.' },
+    { n: 2, pic: 'auto', kop: 'Proef op de weg', tekst: 'Je rijdt op de openbare weg.' }], { gap: 30, arrows: true, pic: 64, headSize: 18, bodySize: 15.5 });
   const b = banner(s, r.bottom + 16, 'Twee keer na elkaar gezakt? Dan volg je minstens 6 uur rijles bij een erkende rijschool voor je opnieuw mag.', RED, { size: 16.5 });
   end(s, b, { blok: 'rijbewijs-praktijkexamen-terugkommoment', bron: RB });
 })();
@@ -972,7 +972,7 @@ const RB = ['RIJB-001'];
 // 11.5.1 geldigheid
 (function () {
   const s = make('schema-rijbewijs-geldigheid', 'Geldigheid, vernieuwen en verlies',
-    'Een tijdlijn van 10 jaar (kaartmodel) met de laatste 3 maanden gemarkeerd als moment om te vernieuwen. Daaronder drie kaarten: vernieuwen online via BelDrive of bij je gemeente, gestolen rijbewijs (eerst naar de politie, dan naar je gemeente) en een rijgeschiktheidsattest of verval (geen BelDrive, ga naar het gemeentebestuur).', 400);
+    'Een tijdlijn van 10 jaar (kaartmodel) met de laatste 3 maanden gemarkeerd als moment om te vernieuwen. Daaronder drie kaarten: vernieuwen online via BelDrive of bij je gemeente, gestolen rijbewijs (eerst naar de politie, dan naar je gemeente) en na een rijverbod (ga naar je gemeente, niet via BelDrive).', 400);
   const top = s.top + 20, x0 = 40, mu = 6;
   tx(s, 400, top + 8, 'Een rijbewijs in kaartmodel is 10 jaar geldig', { size: 20, weight: 700 });
   s.add(`<rect x="${x0}" y="${top + 28}" width="${120 * mu}" height="40" rx="8" fill="${BLU}"/><rect x="${x0 + 117 * mu}" y="${top + 28}" width="${3 * mu}" height="40" fill="${RED}"/><rect x="${x0 + 117 * mu - 10}" y="${top + 28}" width="10" height="40" fill="${BLU}"/>`);
@@ -982,7 +982,7 @@ const RB = ['RIJB-001'];
   const r = cards(s, top + 128, [
     { pic: 'kaart', kop: 'Vernieuwen', tekst: 'Online via BelDrive of bij je gemeente.' },
     { pic: 'politie', kop: 'Gestolen', tekst: 'Eerst naar de politie, dan naar je gemeente.' },
-    { pic: 'gebouw', kop: 'Attest of verval', tekst: 'Geen BelDrive: ga naar het gemeentebestuur.' }], { gap: 14, pic: 56, headSize: 19, bodySize: 16 });
+    { pic: 'gebouw', kop: 'Na een rijverbod', tekst: 'Ga naar je gemeente, niet via BelDrive.' }], { gap: 14, pic: 56, headSize: 19, bodySize: 16 });
   end(s, r.bottom, { blok: 'rijbewijs-geldigheid-verlies', bron: RB });
 })();
 

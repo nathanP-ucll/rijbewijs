@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Wie mag je begeleider zijn?</title>
+<desc id="d">In het midden een auto van bovenaf: de leerling stuurt links voorin, de begeleider zit rechts naast hem. Rondom vijf voorwaarden voor de begeleider: ingeschreven in België met een Belgisch identiteitsdocument; minstens 8 jaar een rijbewijs voor dat soort voertuig; geen verval van het recht tot sturen, ook niet in de laatste 3 jaar; het voorbije jaar geen andere leerling begeleid, behalve familie; een vormingsmoment van 3 uur gevolgd. Een extra kaart: de auto heeft een tweede achteruitkijkspiegel voor de begeleider. Bovenaan: je kiest hoogstens 2 begeleiders.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="235" y="67" width="330" height="30" rx="15" fill="#1c2230"/>
+<text x="400" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Je kiest hoogstens 2 begeleiders</tspan></text>
+<rect x="30" y="120" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="120" width="202" height="6" fill="#2f6fd6" rx="3"/>
+<circle cx="60" cy="166" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M53.25,166 L57.75,171.4 L66.75,161.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">Ingeschreven</tspan></text>
+<text x="48" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">in België, met een Belgisch</tspan></text>
+<text x="48" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">identiteitsdocument</tspan></text>
+<rect x="30" y="260" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="260" width="202" height="6" fill="#1f9d55" rx="3"/>
+<circle cx="60" cy="306" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M53.25,306 L57.75,311.4 L66.75,301.27" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="312" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">8 jaar rijbewijs</tspan></text>
+<text x="48" y="344" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">minstens, voor dat soort</tspan></text>
+<text x="48" y="364" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">voertuig</tspan></text>
+<rect x="30" y="400" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="44" y="400" width="202" height="6" fill="#d63a3a" rx="3"/>
+<circle cx="60" cy="446" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M53.25,446 L57.75,451.4 L66.75,441.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="452" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="84" dy="0">Geen rijverbod</tspan></text>
+<text x="48" y="484" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">nu niet, en de laatste</tspan></text>
+<text x="48" y="504" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="48" dy="0">3 jaar ook niet</tspan></text>
+<rect x="540" y="120" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="554" y="120" width="202" height="6" fill="#f08a1c" rx="3"/>
+<circle cx="570" cy="166" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M563.25,166 L567.75,171.4 L576.75,161.28" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="594" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="594" dy="0">Geen andere leerling</tspan></text>
+<text x="558" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="558" dy="0">het voorbije jaar</tspan></text>
+<text x="558" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="558" dy="0">(familie mag wel)</tspan></text>
+<rect x="540" y="260" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="554" y="260" width="202" height="6" fill="#8e5bd1" rx="3"/>
+<circle cx="570" cy="306" r="15" fill="#1f9d55" stroke="#fff" stroke-width="2.5"/>
+<path d="M563.25,306 L567.75,311.4 L576.75,301.27" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="594" y="312" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="594" dy="0">Vormingsmoment</tspan></text>
+<text x="558" y="344" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="558" dy="0">3 uur, bij een erkende</tspan></text>
+<text x="558" y="364" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="558" dy="0">rijschool of lesgever</tspan></text>
+<rect x="290" y="120" width="220" height="400" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(400 320)"><rect x="-70" y="-150" width="140" height="300" rx="40" fill="#2f6fd6" stroke="#1c2230" stroke-width="4"/><rect x="-55" y="-105" width="110" height="40" rx="8" fill="#cfe6f7" stroke="#1c2230" stroke-width="2.5"/><rect x="-55" y="95" width="110" height="28" rx="8" fill="#b9d3e6" stroke="#1c2230" stroke-width="2.5"/></g>
+<circle cx="370" cy="270" r="20" fill="#f2c9a6" stroke="#1c2230" stroke-width="3"/>
+<circle cx="430" cy="270" r="20" fill="#f2c9a6" stroke="#1c2230" stroke-width="3"/>
+<rect x="327.64" y="319" width="80.72" height="26.52" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="368" y="335" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="368" dy="0">leerling</tspan></text>
+<rect x="385.8" y="349" width="96.4" height="26.52" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="434" y="365" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="434" dy="0">begeleider</tspan></text>
+<text x="400" y="505" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">de leerling stuurt, links voorin</tspan></text>
+<rect x="540" y="400" width="230" height="120" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<rect x="554" y="400" width="202" height="6" fill="#1c2230" rx="3"/>
+<g transform="translate(590 455)"><rect x="-34" y="-12" width="30" height="20" rx="8" fill="#cfe6f7" stroke="#1c2230" stroke-width="3"/><rect x="4" y="-12" width="30" height="20" rx="8" fill="#cfe6f7" stroke="#1c2230" stroke-width="3"/><line x1="-19" y1="-12" x2="-19" y2="-22" stroke="#1c2230" stroke-width="3"/><line x1="19" y1="-12" x2="19" y2="-22" stroke="#1c2230" stroke-width="3"/></g>
+<text x="635" y="446" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="635" dy="0">Extra spiegel</tspan></text>
+<text x="635" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="635" dy="0">een tweede</tspan></text>
+<text x="635" y="490" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="635" dy="0">achteruitkijkspiegel</tspan></text>
+<text x="635" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6577" text-anchor="start" ><tspan x="635" dy="0">voor de begeleider</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Wie mag je begeleider zijn?</tspan></text>
+</svg>

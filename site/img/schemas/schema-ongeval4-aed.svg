@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 474" width="800" height="474" role="img" aria-labelledby="t d">
+<title id="t">De AED gebruiken</title>
+<desc id="d">Links een bovenlichaam met de 2 elektroden van de AED op de ontblote borstkas: een rechts boven op de borst, onder het sleutelbeen, en een links opzij, onder de oksel. Rechts vier stappen: 1 activeer de AED en volg wat hij zegt, 2 kleef de 2 elektroden op de ontblote borstkas, 3 analyseert de AED of geeft hij een schok, dan raakt niemand het slachtoffer aan, 4 hervat daarna de reanimatie: 30 borstcompressies en 2 beademingen.</desc>
+
+<rect width="800" height="474" fill="#fffdf7"/>
+<rect x="30" y="68" width="300" height="380" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="28" y="64" width="300" height="380" rx="14" fill="#f3f6fa" stroke="#d9d4c4" stroke-width="2"/>
+<circle cx="178" cy="134" r="34" fill="#f1c9a5" stroke="#1c2230" stroke-width="3"/>
+<path d="M160 164 V180 H196 V164" fill="#f1c9a5" stroke="#1c2230" stroke-width="3"/>
+<path d="M78 204 Q78 180 108 180 H248 Q278 180 278 204 V424 H78 Z" fill="#f1c9a5" stroke="#1c2230" stroke-width="3"/>
+<path d="M118 204 Q148 196 170 208 M238 204 Q208 196 186 208" fill="none" stroke="#c89c7a" stroke-width="3" stroke-linecap="round"/>
+<rect x="92" y="220" width="58" height="76" rx="8" fill="#fff" stroke="#1c2230" stroke-width="3"/><path d="M112 238 L128 258 H116 L132 280" fill="none" stroke="#f2c230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="212" y="294" width="58" height="76" rx="8" fill="#fff" stroke="#1c2230" stroke-width="3" transform="rotate(-12 241 332)"/><path d="M234 312 L250 332 H238 L254 354" fill="none" stroke="#f2c230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M121 296 Q138 414 168 434 M241 370 Q218 414 178 434" fill="none" stroke="#1c2230" stroke-width="3"/>
+<rect x="138" y="424" width="80" height="16" rx="5" fill="#2f9e5a" stroke="#1c2230" stroke-width="2.5"/>
+<text x="178" y="94" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#4d5668" text-anchor="middle"><tspan x="178" dy="0">ontblote borstkas</tspan></text>
+<rect x="348" y="68" width="426" height="86" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="346" y="64" width="426" height="86" rx="14" fill="#fff" stroke="#2f9e5a" stroke-width="2.5"/>
+<circle cx="372" cy="88" r="14" fill="#2f9e5a" stroke="#fff" stroke-width="2.5"/>
+<text x="372" y="93.18" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16.099999999999998" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="372" dy="0">1</tspan></text>
+<g transform="translate(707 84) scale(0.46)"><rect x="10" y="22" width="80" height="62" rx="10" fill="#2f9e5a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 22 V14 H64 V22" fill="none" stroke="#1c2230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 70 C28 54 30 38 40 38 C46 38 50 43 50 45 C50 43 54 38 60 38 C70 38 72 54 50 70 Z" fill="#fff"/><path d="M54 44 L46 54 H54 L46 64" fill="none" stroke="#f2c230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="396" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#2f9e5a" text-anchor="start"><tspan x="396" dy="0">Activeer de AED</tspan></text>
+<text x="396" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="start"><tspan x="396" dy="0">Volg wat de AED zegt.</tspan></text>
+<rect x="348" y="166" width="426" height="86" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="346" y="162" width="426" height="86" rx="14" fill="#fff" stroke="#2f6fd6" stroke-width="2.5"/>
+<circle cx="372" cy="186" r="14" fill="#2f6fd6" stroke="#fff" stroke-width="2.5"/>
+<text x="372" y="191.18" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16.099999999999998" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="372" dy="0">2</tspan></text>
+<g transform="translate(707 182) scale(0.46)"><ellipse cx="50" cy="60" rx="34" ry="22" fill="#fff" stroke="#1c2230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="52" rx="34" ry="22" fill="#fff" stroke="#1c2230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="52" rx="14" ry="8" fill="#e6e8ec" stroke="#1c2230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 52 L96 80 L72 78" fill="#fff" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="396" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#2f6fd6" text-anchor="start"><tspan x="396" dy="0">Kleef de 2 elektroden</tspan></text>
+<text x="396" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="start"><tspan x="396" dy="0">Op de ontblote borstkas, zoals de AED</tspan><tspan x="396" dy="18.91">het toont.</tspan></text>
+<rect x="348" y="264" width="426" height="86" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="346" y="260" width="426" height="86" rx="14" fill="#fff" stroke="#d63a3a" stroke-width="2.5"/>
+<circle cx="372" cy="284" r="14" fill="#d63a3a" stroke="#fff" stroke-width="2.5"/>
+<text x="372" y="289.18" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16.099999999999998" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="372" dy="0">3</tspan></text>
+<g transform="translate(707 280) scale(0.46)"><rect x="22" y="44" width="56" height="42" rx="14" fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><g fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="22" y="14" width="12" height="42" rx="6"/><rect x="36" y="8" width="12" height="46" rx="6"/><rect x="50" y="10" width="12" height="44" rx="6"/><rect x="64" y="18" width="12" height="38" rx="6"/></g><path d="M22 62 L8 50 Q4 44 12 44 L26 54" fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="396" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#d63a3a" text-anchor="start"><tspan x="396" dy="0">Niemand raakt het slachtoffer aan</tspan></text>
+<text x="396" y="318" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="start"><tspan x="396" dy="0">Als de AED het hartritme analyseert of</tspan><tspan x="396" dy="18.91">een schok geeft.</tspan></text>
+<rect x="348" y="362" width="426" height="86" rx="14" fill="#1c2230" opacity=".10"/>
+<rect x="346" y="358" width="426" height="86" rx="14" fill="#fff" stroke="#f08a1c" stroke-width="2.5"/>
+<circle cx="372" cy="382" r="14" fill="#f08a1c" stroke="#fff" stroke-width="2.5"/>
+<text x="372" y="387.18" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16.099999999999998" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="372" dy="0">4</tspan></text>
+<g transform="translate(707 378) scale(0.46)"><circle cx="16" cy="70" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="26" y="62" width="40" height="16" rx="8" fill="#2d4a8a" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="64" y="64" width="30" height="12" rx="6" fill="#4a4f57" stroke="#1c2230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 8 V54" stroke="#d63a3a" stroke-width="9" stroke-linecap="round"/><path d="M30 40 L44 56 L58 40" fill="none" stroke="#d63a3a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="396" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f08a1c" text-anchor="start"><tspan x="396" dy="0">Hervat de reanimatie</tspan></text>
+<text x="396" y="416" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#4d5668" text-anchor="start"><tspan x="396" dy="0">30 borstcompressies, dan 2</tspan><tspan x="396" dy="18.91">beademingen.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">De AED gebruiken</tspan></text>
+</svg>

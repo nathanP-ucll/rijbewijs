@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Schakel vroeg naar een hogere versnelling</title>
+<desc id="d">Een toerenteller van 0 tot 7 duizend toeren per minuut. Tussen 2 en 2,5 duizend toeren is een groene zone gekleurd. De naald staat in die groene zone. Tekst: met een benzinemotor schakel je op voor 2500 toeren, met een diesel voor 2000 toeren.</desc>
+
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="600" fill="#e9edf3" />
+<rect x="20" y="62" width="480" height="480" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<circle cx="260" cy="320" r="195" fill="#171b22" />
+<path d="M141.91 438.09 A167 167 0 1 1 378.09 438.09" fill="none" stroke="#3a3f47" stroke-width="22"/>
+<path d="M118.6 231.15 A167 167 0 0 1 155.88 189.43" fill="none" stroke="#2fd36b" stroke-width="22"/>
+<path d="M422.81 282.84 A167 167 0 0 1 378.09 438.09" fill="none" stroke="#ff3b30" stroke-width="22"/>
+<line x1="153.23" y1="426.77" x2="167.37" y2="412.63" stroke="#e8ecf3" stroke-width="4" />
+<text x="185.75" y="402.25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="185.75" dy="0">0</tspan></text>
+<line x1="109.95" y1="336.91" x2="129.82" y2="334.67" stroke="#e8ecf3" stroke-width="4" />
+<text x="155.66" y="339.76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="155.66" dy="0">1</tspan></text>
+<line x1="132.14" y1="239.66" x2="149.08" y2="250.3" stroke="#e8ecf3" stroke-width="4" />
+<text x="171.09" y="272.14" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="171.09" dy="0">2</tspan></text>
+<line x1="210.13" y1="177.47" x2="216.73" y2="196.35" stroke="#e8ecf3" stroke-width="4" />
+<text x="225.32" y="228.89" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="225.32" dy="0">3</tspan></text>
+<line x1="309.87" y1="177.47" x2="303.27" y2="196.35" stroke="#e8ecf3" stroke-width="4" />
+<text x="294.68" y="228.89" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="294.68" dy="0">4</tspan></text>
+<line x1="387.86" y1="239.66" x2="370.92" y2="250.3" stroke="#e8ecf3" stroke-width="4" />
+<text x="348.91" y="272.14" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="348.91" dy="0">5</tspan></text>
+<line x1="410.05" y1="336.91" x2="390.18" y2="334.67" stroke="#e8ecf3" stroke-width="4" />
+<text x="364.34" y="339.76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="364.34" dy="0">6</tspan></text>
+<line x1="366.77" y1="426.77" x2="352.63" y2="412.63" stroke="#e8ecf3" stroke-width="4" />
+<text x="334.25" y="402.25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e8ecf3" text-anchor="middle" ><tspan x="334.25" dy="0">7</tspan></text>
+<line x1="260" y1="320" x2="151.88" y2="223.38" stroke="#ff9d00" stroke-width="7" stroke-linecap="round"/>
+<circle cx="260" cy="320" r="14" fill="#ff9d00" />
+<text x="260" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#c9ced6" text-anchor="middle" ><tspan x="260" dy="0">x 1000 toeren</tspan></text>
+<rect x="520" y="62" width="260" height="230" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="650" y="110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="650" dy="0">Benzine</tspan></text>
+<text x="650" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="650" dy="0">opschakelen</tspan></text>
+<text x="650" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="650" dy="0">voor 2500</tspan></text>
+<text x="650" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="650" dy="0">toeren</tspan></text>
+<rect x="520" y="312" width="260" height="230" rx="14" fill="#fff" stroke="#1f9d55" stroke-width="3"/>
+<text x="650" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="650" dy="0">Diesel</tspan></text>
+<text x="650" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="650" dy="0">opschakelen</tspan></text>
+<text x="650" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f9d55" text-anchor="middle" ><tspan x="650" dy="0">voor 2000</tspan></text>
+<text x="650" y="466" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b6577" text-anchor="middle" ><tspan x="650" dy="0">toeren</tspan></text>
+<rect x="20" y="552" width="760" height="38" rx="12" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="577" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Lager toerental = minder verbruik.</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Schakel vroeg naar een hogere versnelling</tspan></text>
+</svg>

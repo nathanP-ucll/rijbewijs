@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Een aanhangwagen trekken met rijbewijs B</title>
+<desc id="d">Vier rijen met een auto en een aanhangwagen. 1: aanhangwagen tot 750 kg MTM: rijbewijs B volstaat. 2: aanhangwagen zwaarder dan 750 kg, maar auto en aanhangwagen samen hoogstens 3.500 kg: rijbewijs B volstaat. 3: aanhangwagen meer dan 750 kg en samen meer dan 3.500 kg tot 4.250 kg: rijbewijs B met code 96. 4: aanhangwagen tot 3.500 kg en samen tot 7.000 kg: rijbewijs BE. Alle gewichten zijn de maximaal toegelaten massa (MTM).</desc>
+
+<rect width="800" height="560" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="560" fill="#e9edf3" />
+<text x="400" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="middle" ><tspan x="400" dy="0">Alle gewichten: maximaal toegelaten massa (MTM)</tspan></text>
+<rect x="25" y="104" width="750" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(200 184) scale(0.62)"><path d="M-66 0 L-66 -24 L-42 -28 L-24 -48 L26 -48 L44 -28 L66 -22 L66 0 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><path d="M-20 -43 L-2 -43 L-2 -29 L-34 -29 Z M3 -43 L22 -43 L36 -29 L3 -29 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/><rect x="-78" y="-8" width="12" height="4" fill="#1c2230"/></g>
+<g transform="translate(95 184)"><rect x="-25" y="-32" width="50" height="26" rx="4" fill="#c9d1de" stroke="#1c2230" stroke-width="3"/><line x1="25" y1="-12" x2="51" y2="-8" stroke="#1c2230" stroke-width="4"/><circle cx="0" cy="0" r="11" fill="#1c2230"/><circle cx="0" cy="0" r="4" fill="#ccc"/></g>
+<text x="290" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">aanhangwagen tot 750 kg</tspan></text>
+<rect x="605" y="139" width="150" height="30" rx="15" fill="#1f9d55"/>
+<text x="680" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="680" dy="0">B</tspan></text>
+<rect x="25" y="216" width="750" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(200 296) scale(0.62)"><path d="M-66 0 L-66 -24 L-42 -28 L-24 -48 L26 -48 L44 -28 L66 -22 L66 0 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><path d="M-20 -43 L-2 -43 L-2 -29 L-34 -29 Z M3 -43 L22 -43 L36 -29 L3 -29 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/><rect x="-78" y="-8" width="12" height="4" fill="#1c2230"/></g>
+<g transform="translate(85 296)"><rect x="-35" y="-40" width="70" height="34" rx="4" fill="#c9d1de" stroke="#1c2230" stroke-width="3"/><line x1="35" y1="-12" x2="61" y2="-8" stroke="#1c2230" stroke-width="4"/><circle cx="0" cy="0" r="11" fill="#1c2230"/><circle cx="0" cy="0" r="4" fill="#ccc"/></g>
+<text x="290" y="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">aanhangwagen meer dan 750 kg</tspan></text>
+<text x="290" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="290" dy="0">samen tot 3.500 kg</tspan></text>
+<rect x="605" y="251" width="150" height="30" rx="15" fill="#1f9d55"/>
+<text x="680" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="680" dy="0">B</tspan></text>
+<rect x="25" y="328" width="750" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(200 408) scale(0.62)"><path d="M-66 0 L-66 -24 L-42 -28 L-24 -48 L26 -48 L44 -28 L66 -22 L66 0 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><path d="M-20 -43 L-2 -43 L-2 -29 L-34 -29 Z M3 -43 L22 -43 L36 -29 L3 -29 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/><rect x="-78" y="-8" width="12" height="4" fill="#1c2230"/></g>
+<g transform="translate(77 408)"><rect x="-43" y="-46" width="86" height="40" rx="4" fill="#c9d1de" stroke="#1c2230" stroke-width="3"/><line x1="43" y1="-12" x2="69" y2="-8" stroke="#1c2230" stroke-width="4"/><circle cx="0" cy="0" r="11" fill="#1c2230"/><circle cx="0" cy="0" r="4" fill="#ccc"/></g>
+<text x="290" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">aanhangwagen meer dan 750 kg</tspan></text>
+<text x="290" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="290" dy="0">samen meer dan 3.500 tot 4.250 kg</tspan></text>
+<rect x="605" y="363" width="150" height="30" rx="15" fill="#f08a1c"/>
+<text x="680" y="384" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="680" dy="0">B + code 96</tspan></text>
+<rect x="25" y="440" width="750" height="100" rx="14" fill="#fff" stroke="#c9d1de" stroke-width="2"/>
+<g transform="translate(200 520) scale(0.62)"><path d="M-66 0 L-66 -24 L-42 -28 L-24 -48 L26 -48 L44 -28 L66 -22 L66 0 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><path d="M-20 -43 L-2 -43 L-2 -29 L-34 -29 Z M3 -43 L22 -43 L36 -29 L3 -29 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><circle cx="-40" cy="0" r="13" fill="#1c2230"/><circle cx="-40" cy="0" r="5" fill="#ccc"/><circle cx="40" cy="0" r="13" fill="#1c2230"/><circle cx="40" cy="0" r="5" fill="#ccc"/><rect x="-78" y="-8" width="12" height="4" fill="#1c2230"/></g>
+<g transform="translate(65 520)"><rect x="-55" y="-54" width="110" height="48" rx="4" fill="#c9d1de" stroke="#1c2230" stroke-width="3"/><line x1="55" y1="-12" x2="81" y2="-8" stroke="#1c2230" stroke-width="4"/><circle cx="0" cy="0" r="11" fill="#1c2230"/><circle cx="0" cy="0" r="4" fill="#ccc"/></g>
+<text x="290" y="484" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#1c2230" text-anchor="start" ><tspan x="290" dy="0">aanhangwagen tot 3.500 kg</tspan></text>
+<text x="290" y="512" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5b6577" text-anchor="start" ><tspan x="290" dy="0">samen tot 7.000 kg</tspan></text>
+<rect x="605" y="475" width="150" height="30" rx="15" fill="#d63a3a"/>
+<text x="680" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" text-anchor="middle" ><tspan x="680" dy="0">BE</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Aanhangwagen: welk rijbewijs?</tspan></text>
+</svg>

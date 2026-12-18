@@ -995,7 +995,7 @@
    1
   ],
   "meerdere": false,
-  "uitleg": "Op autosnelwegen en autowegen draag je het hesje zodra je het voertuig verlaat. Houd het binnen handbereik.",
+  "uitleg": "Op autosnelwegen en autowegen moet je het hesje dragen zodra je je auto verlaat. Trek het dus al in de auto aan. Leg het binnen handbereik, niet in de koffer.",
   "bronnen": [
    "ONGE-001",
    "ONGE-009",
@@ -1004,7 +1004,8 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": false
+  "eindtest": false,
+  "gewijzigd": true
  },
  {
   "id": "L4-035",
@@ -1075,7 +1076,7 @@
   "theorieblok": "ongeval-ehbo-stappen",
   "type": "cloze",
   "vraag": "Vul aan.",
-  "tekst": "Bij het beoordelen van het slachtoffer controleer je het bewustzijn, open je de {{1}} en controleer je de ademhaling door te kijken, te luisteren en te {{2}}.",
+  "tekst": "Reageert het slachtoffer niet? Dan bel je 112, open je de {{1}} en controleer je de ademhaling door te kijken, te luisteren en te {{2}}.",
   "gaten": [
    {
     "opties": [
@@ -1094,7 +1095,7 @@
     "correct": 0
    }
   ],
-  "uitleg": "Je controleert het bewustzijn, opent de luchtweg en controleert de ademhaling (kijken, luisteren, voelen) in maximaal 10 seconden.",
+  "uitleg": "Reageert het slachtoffer niet, dan roep je om hulp en bel je 112. Daarna open je de luchtweg en controleer je de ademhaling: kijken, luisteren en voelen, hoogstens 10 seconden.",
   "bronnen": [
    "ONGE-005",
    "ONGE-008",
@@ -1858,7 +1859,7 @@
    1
   ],
   "meerdere": false,
-  "uitleg": "Het wettelijk minimum is 1,6 mm over de volledige breedte van het loopvlak.",
+  "uitleg": "Het wettelijk minimum is 1,6 mm, gemeten in de brede hoofdgroeven op het middelste driekwart van het loopvlak.",
   "bronnen": [
    "TECH-008",
    "TECH-009"
@@ -1866,7 +1867,8 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": true,
+  "gewijzigd": true
  },
  {
   "id": "L4-060",
@@ -1885,11 +1887,11 @@
     "rechts": "Spanning te hoog"
    },
    {
-    "links": "Zichtbare beschadiging, zoals een bult in de flank",
-    "rechts": "Band laten nakijken of vervangen"
+    "links": "Scheur of barst in de band",
+    "rechts": "Band vervangen"
    }
   ],
-  "uitleg": "Slijtage vertelt je veel over de bandenspanning. Bij zichtbare beschadiging, zoals een bult in de flank, laat je de band nakijken of vervang je ze.",
+  "uitleg": "Slijtage vertelt je veel over de bandenspanning. Een band met scheuren of barsten moet je vervangen.",
   "bronnen": [
    "TECH-008",
    "TECH-009"
@@ -2003,8 +2005,7 @@
    1
   ],
   "meerdere": false,
-  "afbeelding": "tech-dashboard-kleuren",
-  "uitleg": "Rood betekent gevaar of veiligheid: veilig stoppen en nagaan.",
+  "uitleg": "Een rood lampje wijst op een ernstig probleem. Stop zodra het veilig kan en zoek de oorzaak.",
   "bronnen": [
    "TECH-012",
    "TECH-013"
@@ -2012,7 +2013,8 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": true,
+  "gewijzigd": true
  },
  {
   "id": "L4-065",
@@ -2823,7 +2825,7 @@
     "rechts": "Dimlicht bij zicht onder ongeveer 200 m"
    }
   ],
-  "uitleg": "Bij regen is de remafstand langer en je zicht slechter. Bij slecht zicht wordt soms zelfs 4 seconden afstand aangeraden.",
+  "uitleg": "Bij regen is de remafstand langer en je zicht slechter. Bij slecht zicht houd je nog meer afstand.",
   "bronnen": [
    "GEDR-001",
    "GEDR-008",
@@ -3006,11 +3008,11 @@
     "rechts": "101"
    },
    {
-    "links": "Hulp roepen langs de weg",
-    "rechts": "Praatpaal"
+    "links": "Bellen of chatten als je doof bent",
+    "rechts": "App 112 BE"
    }
   ],
-  "uitleg": "Bij een ongeval met gewonden bel je 112; voor een zuivere politievraag 101.",
+  "uitleg": "Bij een ongeval met gewonden bel je 112, voor dringende politiehulp 101. Ben je doof of slechthorend, dan kan je via de app 112 BE chatten.",
   "bronnen": [
    "ONGE-002",
    "ONGE-003",
@@ -3020,7 +3022,8 @@
   "gewicht": "gewoon",
   "examen": false,
   "eindtest": false,
-  "mini": true
+  "mini": true,
+  "gewijzigd": true
  },
  {
   "id": "L4-M27",
@@ -3153,10 +3156,10 @@
   "vraag": "Zet de eerste hulp bij een brandwonde in de juiste volgorde.",
   "items": [
    "Was of ontsmet je handen en trek handschoenen aan",
-   "Koel de brandwonde met stromend water",
+   "Koel de brandwonde 20 minuten met stromend water",
    "Bedek de wonde met gepast verbandmateriaal"
   ],
-  "uitleg": "Geen ijs of zalf en prik blaren niet open.",
+  "uitleg": "Koel 20 minuten met stromend water; bel 112 bij een ernstige brandwonde. Daarna bedek je de wonde met gepast verbandmateriaal.",
   "bronnen": [
    "ONGE-006"
   ],
@@ -3164,7 +3167,8 @@
   "gewicht": "gewoon",
   "examen": false,
   "eindtest": false,
-  "mini": true
+  "mini": true,
+  "gewijzigd": true
  },
  {
   "id": "L4-M32",
@@ -3210,7 +3214,7 @@
     "rechts": "Naam en adres opgeven en snel melden"
    }
   ],
-  "uitleg": "Bij gewonden hoef je het voertuig niet te verplaatsen: laat het staan voor de vaststellingen, tenzij er gevaar is.",
+  "uitleg": "Bij gewonden moet je het voertuig niet verplaatsen. Is er alleen schade, dan zorg je voor de veiligheid en zet je de auto zo nodig aan de kant. Is de benadeelde er niet, dan laat je je naam en adres achter en verwittig je hem zo snel mogelijk.",
   "bronnen": [
    "ONGE-001",
    "ONGE-009"
@@ -3918,7 +3922,7 @@
     "rechts": "Lager toerental, lager verbruik"
    },
    {
-    "links": "Dakkoffer en ballast weg",
+    "links": "Dakkoffer en onnodig gewicht weg",
     "rechts": "Minder luchtweerstand en gewicht"
    }
   ],
