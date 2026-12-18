@@ -1,0 +1,328 @@
+[
+ {
+  "naam": "schema-ex-snelweg-aanhangwagen-licht",
+  "bestand": "img/schemas/schema-ex-snelweg-aanhangwagen-licht.svg",
+  "titel": "Een auto met een kleine aanhangwagen op de autosnelweg",
+  "beschrijving": "Zijaanzicht van een personenauto met een kleine open aanhangwagen op een autosnelweg. Op de achtergrond een vangrail en bomen. Boven de auto staat: MTM 1.600 kg. Boven de aanhangwagen staat: MTM 750 kg. Er staat geen snelheidsbord.",
+  "borden": [],
+  "theorieblok": "snelheden-voertuigtype",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-afrit-links",
+  "bestand": "img/schemas/schema-ex-snelweg-afrit-links.svg",
+  "titel": "Je rijdt links, de afrit wordt aangekondigd",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met drie rijstroken in jouw richting. Je rijdt op de linkse rijstrook. Op de middelste en de rechtse rijstrook rijden een paar auto’s en een vrachtwagen. Rechts staat een groot blauw bord met een schuine pijl naar rechts en 500 m: daar is jouw afrit.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-afrit-uitvoegstrook",
+  "bestand": "img/schemas/schema-ex-snelweg-afrit-uitvoegstrook.svg",
+  "titel": "Een afrit met een uitvoegstrook",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Rechts van je begint een extra rijstrook die naar een afrit leidt; ze is van jouw rijstrook gescheiden door een brede onderbroken streep. Verderop buigt die rijstrook naar rechts af. Rechts staat een blauw bord met een schuine pijl naar rechts. Op de linkse rijstrook rijdt een auto, verder voor je op jouw rijstrook ook. Achter je rijdt een auto.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-autoweg-berm",
+  "bestand": "img/schemas/schema-ex-snelweg-autoweg-berm.svg",
+  "titel": "Een autoweg met een mooi uitzicht",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting, gescheiden door een doorlopende witte middenstreep. Rechts naast de rijbaan ligt een smalle verharde strook en daarachter gras. Rechts langs de weg staat een blauw bord met een witte auto: het bord van een autoweg. Achter de berm ligt een weids landschap met een meer bij zonsondergang.",
+  "borden": [
+   "Autoweg"
+  ],
+  "theorieblok": "snelweg-verboden-manoeuvres",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-bromfiets-autoweg",
+  "bestand": "img/schemas/schema-ex-snelweg-bromfiets-autoweg.svg",
+  "titel": "Je stuur van een bromfiets, verderop een blauw bord",
+  "beschrijving": "Zicht vanop een bromfiets: onderaan zie je het stuur met de snelheidsmeter. Voor je loopt een weg met één rijstrook per richting en een doorlopende witte middenstreep. Rechts aan het begin van die weg staat een blauw bord met een witte auto: het bord van een autoweg. Er staat geen ander bord.",
+  "borden": [
+   "Autoweg"
+  ],
+  "theorieblok": "snelweg-toegelaten-voertuigen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-brug-seconden",
+  "bestand": "img/schemas/schema-ex-snelweg-brug-seconden.svg",
+  "titel": "Een auto voor je rijdt onder een brug door",
+  "beschrijving": "Zicht door de voorruit op een droge autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Verderop gaat een betonnen brug over de autosnelweg. Een grijze auto voor je rijdt net onder de brug door. Op het schermpje in het dashboard staat 120 km/u.",
+  "borden": [],
+  "theorieblok": "gedrag-volgafstand",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-008"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-caravan-drie-stroken",
+  "bestand": "img/schemas/schema-ex-snelweg-caravan-drie-stroken.svg",
+  "titel": "Een auto met caravan achter een vrachtwagen",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met drie rijstroken in dezelfde richting, naar boven. Rechts ligt de pechstrook, links de middenberm met vangrail. Jouw blauwe auto met een witte caravan erachter rijdt op de middelste rijstrook, achter een trage vrachtwagen; erbij staat het woord jij. Op de rechtse rijstrook rijden ook vrachtwagens. De linkse rijstrook is vrij.",
+  "borden": [],
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-caravan-mtm",
+  "bestand": "img/schemas/schema-ex-snelweg-caravan-mtm.svg",
+  "titel": "Een auto met een caravan op de autosnelweg",
+  "beschrijving": "Zijaanzicht van een personenauto die een caravan trekt op een autosnelweg. Op de achtergrond een vangrail en bomen. Boven de auto staat: MTM 2.200 kg. Boven de caravan staat: MTM 1.600 kg. Er staat geen snelheidsbord.",
+  "borden": [],
+  "theorieblok": "snelheden-voertuigtype",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-driehoek-autosnelweg",
+  "bestand": "img/schemas/schema-ex-snelweg-driehoek-autosnelweg.svg",
+  "titel": "Pech op de pechstrook van de autosnelweg",
+  "beschrijving": "Zicht vanop de pechstrook van een autosnelweg met twee rijstroken in dezelfde richting. Verderop op de pechstrook staat een blauwe auto met alle richtingaanwijzers aan. Een man in een fluohesje loopt met een gevarendriehoek in de hand over de pechstrook naar je toe, weg van de auto. Rechts staat een vangrail. Links rijdt een vrachtwagen voorbij.",
+  "borden": [],
+  "theorieblok": "ongeval-gevarendriehoek",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-driehoek-autoweg",
+  "bestand": "img/schemas/schema-ex-snelweg-driehoek-autoweg.svg",
+  "titel": "Pech op een autoweg met één rijstrook per richting",
+  "beschrijving": "Zicht vanop de smalle verharde strook rechts van een weg met één rijstrook per richting, gescheiden door een doorlopende witte middenstreep. Rechts langs de weg staat een blauw bord met een witte auto: het bord van een autoweg. Verderop op de strook rechts staat een rode auto met alle richtingaanwijzers aan. Een vrouw in een fluohesje loopt met een gevarendriehoek in de hand naar je toe, weg van de auto. Een tegenligger komt aan.",
+  "borden": [
+   "Autoweg"
+  ],
+  "theorieblok": "ongeval-gevarendriehoek",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-file-rijen",
+  "bestand": "img/schemas/schema-ex-snelweg-file-rijen.svg",
+  "titel": "Druk verkeer op een autosnelweg met twee rijstroken",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting en een pechstrook rechts. Je rijdt op de rechtse rijstrook. Het verkeer is heel druk: op beide rijstroken rijdt een rij auto’s dicht achter elkaar. Je zit midden in de rechtse rij: er rijdt een auto kort voor je en in je binnenspiegel zie je een auto kort achter je. Op de linkse rijstrook staan de auto’s met brandende remlichten; de rechtse rij rijdt traag verder.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-invoeger-rechts",
+  "bestand": "img/schemas/schema-ex-snelweg-invoeger-rechts.svg",
+  "titel": "Een auto op de invoegstrook rechts van je",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Rechts van je loopt een invoegstrook, gescheiden door een brede onderbroken streep. Schuin rechts voor je rijdt een rode auto op die invoegstrook; hij heeft zijn linker richtingaanwijzer aan. Verderop houdt de invoegstrook op.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-matrix-70-nacht",
+  "bestand": "img/schemas/schema-ex-snelweg-matrix-70-nacht.svg",
+  "titel": "Lichtborden boven de autosnelweg bij nacht",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting, ’s nachts en in de regen. Je rijdt op de rechtse rijstrook. Het wegdek is nat en glanst. Op een portaal boven de weg hangt boven elke rijstrook een zwart lichtbord met een rode cirkel en het getal 70. Langs de weg staan geen andere borden. Verderop zie je de rode achterlichten van een paar auto’s.",
+  "borden": [],
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-matrix-per-strook",
+  "bestand": "img/schemas/schema-ex-snelweg-matrix-per-strook.svg",
+  "titel": "Lichtborden met verschillende snelheden boven de rijstroken",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met drie rijstroken in jouw richting, bij droog weer. Je rijdt op de middelste rijstrook. Vlak voor je hangt een portaal over de weg met boven elke rijstrook een zwart lichtbord met een rode cirkel en een getal: boven de linkse rijstrook 90, boven de middelste rijstrook 90 en boven de rechtse rijstrook 100. Er staan geen andere borden. Op de rijstroken rijden enkele auto’s en een vrachtwagen.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "SNWG-001",
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-oprit-verkeerd",
+  "bestand": "img/schemas/schema-ex-snelweg-oprit-verkeerd.svg",
+  "titel": "Op een oprit van de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een oprit met één rijstrook die in een bocht naar de autosnelweg loopt. Rechts aan het begin van de oprit staat een blauw bord met een witte autosnelweg: twee rijbanen onder een brug. Verderop zie je de autosnelweg met verkeer. Achter je komt nog niemand de oprit op.",
+  "borden": [
+   "Begin van een autosnelweg"
+  ],
+  "theorieblok": "snelweg-verboden-manoeuvres",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-pech-nacht-hesje",
+  "bestand": "img/schemas/schema-ex-snelweg-pech-nacht-hesje.svg",
+  "titel": "Je staat ’s nachts stil op de pechstrook",
+  "beschrijving": "Zicht door de voorruit vanop de pechstrook van een autosnelweg, ’s nachts. Je auto staat stil met pech. Links van je rijden auto’s met hun lichten voorbij op de rijstroken. Rechts staat de vangrail. Op het dashboard brandt het rode knopje met de driehoek van de alarmlichten. Op de passagiersstoel ligt een fluohesje.",
+  "borden": [],
+  "theorieblok": "ongeval-alarmlichten-hesje",
+  "bronnen": [
+   "ONGE-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-pech-wachten",
+  "bestand": "img/schemas/schema-ex-snelweg-pech-wachten.svg",
+  "titel": "Je auto staat met pech op de pechstrook",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken in dezelfde richting, naar boven, en rechts een pechstrook. Op de pechstrook staat jouw blauwe auto met alle richtingaanwijzers aan; erbij staat het woord jij. Rechts van de pechstrook staat een vangrail, daarachter een grasberm. Op de rijstroken rijden auto’s en een vrachtwagen voorbij.",
+  "borden": [],
+  "theorieblok": "snelweg-pech",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-pechstrook-gsm",
+  "bestand": "img/schemas/schema-ex-snelweg-pechstrook-gsm.svg",
+  "titel": "Je gsm gaat over op de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Rechts ligt een lege pechstrook met een vangrail. In een houder op het dashboard licht je gsm op met een inkomende oproep. Rechts langs de weg staat een blauw bord met een witte P en 2 km.",
+  "borden": [],
+  "theorieblok": "snelweg-verboden-manoeuvres",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-reddingsstrook-sirene",
+  "bestand": "img/schemas/schema-ex-snelweg-reddingsstrook-sirene.svg",
+  "titel": "File, en achter je zwaailichten",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting en rechts een pechstrook. Je staat in de file op de rechtse rijstrook. De auto’s op de linkse rijstrook staan al tegen de linkerkant van hun rijstrook, de auto’s voor je op jouw rijstrook staan tegen de rechterkant. In je binnenspiegel zie je blauwe zwaailichten van een ziekenwagen achter je.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-spitsstrook-groen",
+  "bestand": "img/schemas/schema-ex-snelweg-spitsstrook-groen.svg",
+  "titel": "Groene pijlen boven alle rijstroken",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee gewone rijstroken in jouw richting. Rechts daarvan ligt een extra rijstrook, afgebakend met een onderbroken streep met lange strepen dicht bij elkaar. Je rijdt op de rechtse gewone rijstrook. Er is druk verkeer. Op een portaal boven de weg hangt boven elke rijstrook een lichtpaneel. Boven elke rijstrook, ook boven de extra rijstrook rechts, brandt een groene pijl naar beneden. Op de extra rijstrook rijden verderop ook auto’s.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "LICH-001",
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-takelwagen-pechstrook",
+  "bestand": "img/schemas/schema-ex-snelweg-takelwagen-pechstrook.svg",
+  "titel": "Een takelwagen op de pechstrook",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Er is file: op beide rijstroken staan de auto’s stil met brandende remlichten. Je staat op de rechtse rijstrook. Rechts op de pechstrook rijdt een gele takelwagen met oranje zwaailichten op het dak voorbij, weg van jou.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-traag-60",
+  "bestand": "img/schemas/schema-ex-snelweg-traag-60.svg",
+  "titel": "Een rustige autosnelweg bij mooi weer",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting en een pechstrook rechts, bij droog en zonnig weer. Je rijdt op de rechtse rijstrook. Er is bijna geen verkeer; ver voor je rijdt één auto. Er staan geen borden. Op het schermpje in het dashboard staat 60 km/u.",
+  "borden": [],
+  "theorieblok": "snelweg-toegelaten-voertuigen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-tunnel-streep",
+  "bestand": "img/schemas/schema-ex-snelweg-tunnel-streep.svg",
+  "titel": "In een tunnel achter een vrachtwagen",
+  "beschrijving": "Zicht door de voorruit in een tunnel met twee rijstroken in jouw richting. Tussen de twee rijstroken ligt een doorlopende witte streep. Je rijdt op de rechtse rijstrook achter een trage vrachtwagen. De linkse rijstrook is vrij. Aan de wand hangen groene noodverlichting en een bord met een vluchtende persoon.",
+  "borden": [],
+  "theorieblok": "markeringen-strepen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-vrachtwagen-twee-stroken",
+  "bestand": "img/schemas/schema-ex-snelweg-vrachtwagen-twee-stroken.svg",
+  "titel": "Een vrachtwagen haalt een vrachtwagen in",
+  "beschrijving": "Zicht door de voorruit op een droge autosnelweg met twee rijstroken in jouw richting. Je rijdt op de linkse rijstrook. Voor je rijdt een vrachtwagen op de linkse rijstrook, die een tragere vrachtwagen op de rechtse rijstrook inhaalt. Er staan geen borden.",
+  "borden": [],
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-snelweg-werken-50",
+  "bestand": "img/schemas/schema-ex-snelweg-werken-50.svg",
+  "titel": "Wegenwerken op de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met wegenwerken. Rechts en links van de weg staan een driehoekig bord met een werkman en een rond bord met rode rand en het getal 50. Gele strepen op het wegdek leiden de twee rijstroken een beetje naar links; rechts staan oranje-witte bakens. Je rijdt op de rechtse rijstrook achter een witte bestelwagen.",
+  "borden": [
+   "Werken",
+   "Maximumsnelheid 50 km/u"
+  ],
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "id": "EX-KW-01",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-voorrang-bestuurder",
+    "type": "meerkeuze",
+    "vraag": "Je licht is net groen geworden. Deze vrouw is nog aan het oversteken. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-zebrapad-licht",
+    "opties": [
+      "Je rijdt door: jij hebt groen",
+      "Je laat haar rustig verder oversteken",
+      "Je claxonneert zodat ze opschiet"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Ook als jouw licht groen is, laat je een voetganger die al aan het oversteken is rustig uitlopen. Pas als ze voorbij is, rijd je verder.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom met een zebrapad en verkeerslichten, die groen zijn. Een oudere vrouw met een boodschappentas is halfweg het zebrapad en loopt naar rechts, je rijstrook in.",
+    "opmerking": "Wegcode 40.4.1 (voetgangers die regelmatig op de rijbaan zijn, laten uitlopen, ook bij groen): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-KW-02",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-voorrang-bestuurder",
+    "type": "meerkeuze",
+    "vraag": "Het verkeer na het zebrapad staat stil. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-zebrapad-file",
+    "opties": [
+      "Je rijdt tot op het zebrapad en wacht daar",
+      "Je wacht vóór het zebrapad tot er plaats is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag niet op een zebrapad rijden als je er waarschijnlijk moet blijven staan. Je blokkeert dan de voetgangers. Wacht dus ervoor tot er na het zebrapad plaats is.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een zebrapad in de bebouwde kom, met het blauwe zebrapadbord rechts. Meteen na het zebrapad staat een rij auto’s stil, zonder ruimte voor jouw auto. Er is niemand op het zebrapad.",
+    "opmerking": "Wegcode 40.5 (niet op het zebrapad oprijden als het verkeer belemmerd is): niet in de lijst van het KB 30 september 2005, dus 1ste graad, gewoon."
+  },
+  {
+    "id": "EX-KW-03",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-afstand-hindernis",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt buiten de bebouwde kom. Hoeveel zijdelingse afstand laat je minstens tot deze wandelaar?",
+    "afbeelding": "schema-ex-kwetsbaar-wandelaar-buiten",
+    "opties": [
+      "1 meter",
+      "50 centimeter",
+      "1,5 meter"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom laat je minstens 1,5 meter tussen je auto en een voetganger op de rijbaan. In de bebouwde kom is dat minstens 1 meter.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een smalle landweg bij schemer, zonder huizen, met aan beide kanten een sloot en geen berm. Links op de rijbaan komt een wandelaar met een fluohesje je tegemoet.",
+    "opmerking": "Wegcode 40.7 (zijdelingse afstand tot voetgangers op de rijbaan: 1 meter, buiten de bebouwde kom 1,5 meter): niet in de lijst van het KB 30 september 2005, dus 1ste graad, gewoon.",
+    "groep": "kw-afstand-tweewieler"
+  },
+  {
+    "id": "EX-KW-04",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-afstand-hindernis",
+    "type": "meerkeuze",
+    "vraag": "Er komt een auto aan. Je kan deze man niet voorbijrijden met 1 meter afstand. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-voetganger-smal",
+    "opties": [
+      "Je rijdt stapvoets voorbij en stopt zo nodig",
+      "Je rijdt gewoon voorbij: hij moet opzij gaan",
+      "Je claxonneert zodat hij tegen de gevel gaat staan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Lukt de zijdelingse afstand niet, dan rijd je stapvoets voorbij en stop je zo nodig. De voetganger heeft hier geen trottoir en mag op de rijbaan lopen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een smalle dorpsstraat zonder trottoir of berm. Rechts loopt een man op de rijbaan, aan de rechterrand, naar je toe, en er komt een auto tegemoet; de straat is te smal om te kruisen én 1 meter afstand te houden.",
+    "opmerking": "Wegcode 40.7 (afstand tot voetgangers; lukt dat niet, stapvoets rijden en zo nodig stoppen): niet in de lijst van het KB 30 september 2005, dus 1ste graad, gewoon. Doordenker."
+  },
+  {
+    "id": "EX-KW-05",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-kinderen-handicap",
+    "type": "meerkeuze",
+    "vraag": "Deze man met een witte stok staat aan de rand van het trottoir. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-blinde-stok",
+    "opties": [
+      "Je rijdt door: er is hier geen zebrapad",
+      "Je claxonneert om hem te waarschuwen",
+      "Je vertraagt en stopt zo nodig"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een witte stok betekent dat de man blind of slechtziend is. Tegenover hem moet je dubbel voorzichtig zijn: je vertraagt en stopt zo nodig, ook zonder zebrapad.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom, bij regen. Er is geen zebrapad. Rechts staat een man aan de rand van het trottoir, met zijn gezicht naar de rijbaan en een witte stok die op de rand tikt.",
+    "opmerking": "Wegcode 40.2 (dubbel voorzichtig tegenover blinden met een witte of gele stok, vertragen en zo nodig stoppen): niet in de lijst van het KB 30 september 2005, dus 1ste graad, gewoon."
+  },
+  {
+    "id": "EX-KW-06",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-kinderen-handicap",
+    "type": "meerkeuze",
+    "vraag": "Midden in deze groep kinderen is een opening. Mag je daar doorrijden?",
+    "afbeelding": "schema-ex-kwetsbaar-groep-kinderen",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een groep kinderen die in rijen met een begeleider oversteekt, mag je nooit doorbreken. Je wacht tot de hele groep over is.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom. Een schoolklas steekt in rijen van twee over, met een begeleider in fluohesje vooraan en achteraan. In het midden van de groep is een opening van een paar meter, net voor jou.",
+    "opmerking": "Wegcode 40bis.1 (verboden te breken door een groep kinderen in rijen met een leider): KB 30 september 2005, 3de graad, dus zwaar. Doordenker."
+  },
+  {
+    "id": "EX-KW-07",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetganger-plaats-op-de-weg",
+    "type": "meerkeuze",
+    "vraag": "Deze groep van zeven wandelaars met een leider loopt achter elkaar links op de rijbaan. Mag dat?",
+    "afbeelding": "schema-ex-kwetsbaar-wandelgroep",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een groep van minstens vijf voetgangers met een leider mag links van de rijbaan lopen, maar dan wel achter elkaar. Je rijdt er voorzichtig en met genoeg afstand voorbij.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom, zonder voetpad of trottoir. Op de linkerkant van de rijbaan komt een groep van zeven wandelaars je achter elkaar tegemoet; de voorste draagt een fluohesje.",
+    "opmerking": "Wegcode 42.3 (groepen van minstens vijf voetgangers met een leider mogen links van de rijbaan, achter elkaar). Regel voor voetgangers, geen bestuurdersovertreding: gewoon. Doordenker: normaal houdt een groep zich rechts."
+  },
+  {
+    "id": "EX-KW-08",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-kinderen-handicap",
+    "type": "meerkeuze",
+    "vraag": "Aan de overkant staat een bus aan de halte. Een kind loopt vóór de bus de straat op. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-bus-overkant",
+    "opties": [
+      "Je vertraagt en bent klaar om te stoppen",
+      "Je rijdt gewoon door: de bus staat aan de overkant",
+      "Je claxonneert en rijdt verder"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Langs een stilstaande bus waar reizigers in- of uitstappen, rijd je trager. Kinderen kunnen plots vanachter de bus de rijbaan op lopen; je moet dan kunnen stoppen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom. Links aan de overkant staat een bus stil aan een halte, met kinderen met boekentassen op het trottoir. Een kind loopt vlak voor de bus de rijbaan op.",
+    "opmerking": "Wegcode 40.3.1 (snelheid matigen langs een stilstaande autobus waar reizigers in- of uitstappen) en 40.2 (kinderen): 40.3.1 staat in KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-matigen"
+  },
+  {
+    "id": "EX-KW-09",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Je woont in deze straat. Het is 16 uur. Hoe snel mag je hier maximaal rijden?",
+    "afbeelding": "schema-ex-kwetsbaar-speelstraat",
+    "opties": [
+      "20 km/u",
+      "Stapvoets",
+      "30 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Tijdens de uren op het bord is dit een speelstraat. Alleen bewoners en enkele anderen mogen er dan in, en alleen stapvoets. Je laat de spelende kinderen voorgaan en stopt zo nodig.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit bij de ingang van een woonstraat. Op de rechterhelft staat een hek met een rond wit bord met rode rand en een wit onderbord met het woord Speelstraat en de uren 14 - 20 u. Verderop spelen kinderen op de rijbaan.",
+    "opmerking": "Wegcode 22septies (speelstraat: toegang voor bewoners, stapvoets, voorrang aan spelende voetgangers): KB 30 september 2005, 3de graad; ook een snelheidsvraag, dus zwaar."
+  },
+  {
+    "id": "EX-KW-10",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Je hebt een vergunning om in deze schoolstraat te rijden. Wie gaat er voor?",
+    "afbeelding": "schema-ex-kwetsbaar-schoolstraat-vergunning",
+    "opties": [
+      "Jij, want je hebt een vergunning",
+      "Alleen de fietsers",
+      "De voetgangers en de fietsers"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Met een vergunning mag je de schoolstraat in, maar je rijdt er stapvoets. Je verleent voorrang aan voetgangers en fietsers en stopt zo nodig.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat bij een school, net voorbij een opengezet hek met een rond wit bord met rode rand en een blauw onderbord Schoolstraat. Voor je fietsen twee kinderen op de rijbaan en lopen kinderen met boekentassen.",
+    "opmerking": "Wegcode 22undecies (schoolstraat: alleen met vergunning of prioritair, stapvoets, voorrang aan voetgangers en fietsers): niet in de lijst van het KB 30 september 2005, dus 1ste graad, gewoon. Doordenker."
+  },
+  {
+    "id": "EX-KW-11",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietszone-fietsstraat",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met de auto deze straat in. Hoe snel mag je hier maximaal rijden?",
+    "afbeelding": "ex-kwetsbaar-fietsstraat-genk",
+    "opties": [
+      "30 km/u",
+      "50 km/u",
+      "20 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord duidt een fietsstraat aan; de wegcode noemt dat nu een fietszone. Daar mag je maximaal 30 km/u en mag je fietsers niet inhalen.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-006"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto van de Reinpadstraat in Genk: een smalle weg met een rood geverfd wegdek, een onderbroken witte middenstreep en een blauw cirkelvormig symbool met een fietser voor een auto. Rechts staat een rechthoekig blauw bord met het woord Fietsstraat en een fietser voor een rode auto. Dat is het oudere opschrift van het bord voor een fietszone.",
+    "opmerking": "Wegcode 22novies (fietszone, vroeger fietsstraat: max 30 km/u, fietsers niet inhalen). Snelheidsvraag, dus zwaar. Het bord op de foto draagt nog het oude woord Fietsstraat; de cursus vermeldt dat oudere borden zo blijven staan."
+  },
+  {
+    "id": "EX-KW-12",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+    "type": "meerkeuze",
+    "vraag": "Deze fietser steekt over op de oversteekplaats voor fietsers. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-fietsoversteek",
+    "opties": [
+      "Je rijdt door: jij rijdt op de grote weg",
+      "Je rijdt achter hem langs zonder te vertragen",
+      "Je vertraagt en laat hem rustig oversteken"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een oversteekplaats voor fietsers nader je met matige snelheid. Wie er al op rijdt, laat je rustig oversteken; zo nodig stop je.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg tussen weilanden waar een vrijliggend fietspad de weg kruist, met twee rijen witte blokjes en rechts het blauwe bord voor een fietsoversteek. Een fietser is al halfweg de oversteekplaats, van links naar rechts. Er zijn geen verkeerslichten.",
+    "opmerking": "Wegcode 40ter (oversteekplaats voor fietsers met matige snelheid naderen, ze laten oversteken, zo nodig stoppen): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-KW-13",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "afslaan-voorrang-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Je slaat rechts af. Wie mag eerst?",
+    "afbeelding": "schema-ex-kwetsbaar-rechtsaf-voetganger",
+    "opties": [
+      "Ik, want er is geen zebrapad",
+      "De voetganger",
+      "Ik, want ik rijd op de grootste weg"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie afslaat, moet voorrang geven aan voetgangers die de straat oversteken waar hij in rijdt. Dat geldt ook als er geen zebrapad is.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom met rechts een zijstraat; je rechter richtingaanwijzer brandt op het dashboard. Vlak na de hoek steekt een vrouw de rijbaan van de zijstraat over. Er is geen zebrapad.",
+    "opmerking": "Wegcode 19.5 (wie van richting verandert, verleent voorrang aan voetgangers die de rijbaan oversteken die hij oprijdt): KB 30 september 2005, 3de graad, dus zwaar. Doordenker.",
+    "groep": "gd-afslaan-zwakke"
+  },
+  {
+    "id": "EX-KW-14",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "dode-hoek",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechts afslaan. In je spiegel zie je niemand op het fietspad. Wat doe je nog?",
+    "afbeelding": "schema-ex-kwetsbaar-dode-hoek",
+    "opties": [
+      "Je kijkt over je rechterschouder",
+      "Niets: de spiegel toont alles",
+      "Je claxonneert kort voor je afslaat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Naast je auto is er een dode hoek die je spiegel niet toont. Daar kan net een fietser rijden. Kijk dus over je schouder voor je afslaat.",
+    "bronnen": [
+      "KWET-007",
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat met rechts een fietspad en verderop een zijstraat; je rechter richtingaanwijzer brandt. Groot in beeld zie je de rechter buitenspiegel: het fietspad achter je lijkt leeg.",
+    "opmerking": "Dode hoek: veiligheidsgedrag (bron Vias/VSV). Het afslaan zelf valt onder Wegcode 19.4 (voorrang aan fietsers op het fietspad), maar de vraag toetst de schoudercontrole: gewoon."
+  },
+  {
+    "id": "EX-KW-15",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt met de blauwe auto uit je garage naar de straat. Wie laat je eerst voorbijgaan?",
+    "afbeelding": "schema-ex-kwetsbaar-uitrit",
+    "opties": [
+      "Niemand: je rijdt gewoon de straat op",
+      "Alleen de fietser",
+      "De voetganger en de fietser"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Wie een trottoir of fietspad oversteekt om uit een uitrit te rijden, moet voorrang geven aan wie daar loopt of fietst. Daarna geef je ook het verkeer op de rijbaan voorrang.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een huis met een oprit. De blauwe auto staat op de oprit, vlak voor het trottoir; daarna volgen een rood fietspad en de rijbaan. Op het trottoir loopt een voetganger vlak naast de oprit en op het fietspad rijdt een fietser vlak bij de oprit.",
+    "opmerking": "Wegcode 12.4bis (wie een trottoir of fietspad oversteekt, verleent voorrang aan wie het gebruikt) en 12.4 (manoeuvre): KB 30 september 2005, 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-KW-16",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-zonder-fietspad",
+    "type": "meerkeuze",
+    "vraag": "Je komt van achteren aan bij deze twee fietsers. Wat moeten zij doen?",
+    "afbeelding": "schema-ex-kwetsbaar-fietsers-naast-buiten",
+    "opties": [
+      "Niets: fietsers mogen altijd naast elkaar rijden",
+      "Achter elkaar gaan rijden",
+      "Op de berm gaan rijden"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom moeten fietsers achter elkaar gaan rijden als er een voertuig van achteren nadert. In de bebouwde kom mogen ze naast elkaar blijven als tegenliggers kunnen kruisen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom tussen akkers, met witte paaltjes en zonder fietspad. Twee fietsers met helm rijden naast elkaar op de rechterhelft. Er komt geen tegenligger.",
+    "opmerking": "Wegcode 43.2 (fietsers met twee naast elkaar; buiten de bebouwde kom achter elkaar bij een achteropkomend voertuig): niet in de lijst van het KB 30 september 2005, dus gewoon.",
+    "groep": "kw-naast-elkaar"
+  },
+  {
+    "id": "EX-KW-17",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-zonder-fietspad",
+    "type": "meerkeuze",
+    "vraag": "Dit kind is 8 jaar. Mag het hier op het trottoir fietsen?",
+    "afbeelding": "schema-ex-kwetsbaar-kind-trottoir",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Fietsers jonger dan 10 jaar mogen altijd op het trottoir rijden. Als bestuurder hou je extra rekening met hen: kinderen zijn onvoorspelbaar.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een woonstraat zonder fietspad. Op het trottoir rechts fietst een jong kind met een helm van je weg; verderop wandelt een volwassene op hetzelfde trottoir.",
+    "opmerking": "Wegcode 9.1.2, 5° (fietsers jonger dan 10 jaar mogen in alle omstandigheden het trottoir volgen). Geen overtreding van de bestuurder: gewoon. Doordenker."
+  },
+  {
+    "id": "EX-KW-18",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+    "type": "meerkeuze",
+    "vraag": "Het fietspad houdt op. Deze fietser rijdt rechtdoor verder op de rijbaan. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-einde-fietspad",
+    "opties": [
+      "Je rijdt door: hij moet jou voorrang geven",
+      "Je laat hem voor je verder rijden",
+      "Je haalt hem snel in voor het fietspad ophoudt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een fietser die op het einde van een fietspad gewoon rechtdoor rijdt, maakt geen manoeuvre en hoeft je geen voorrang te geven. Je laat hem verder rijden en haalt pas in als het veilig kan.",
+    "bronnen": [
+      "KWET-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg in de bebouwde kom met rechts een rood fietspad, afgebakend met onderbroken witte lijnen. Net voor je houdt het fietspad op; een fietser rijdt er rechtdoor verder op de rijbaan.",
+    "opmerking": "Wegcode 12.4 (geen manoeuvre aan het einde van een fietspad); wie de fietser dan afsnijdt, brengt hem in gevaar: 40ter, 3de graad, dus zwaar. Doordenker."
+  },
+  {
+    "id": "EX-KW-19",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "bromfiets-fietspad-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Deze bromfiets klasse A rijdt op de rijbaan naast het fietspad. Waar hoort hij te rijden?",
+    "afbeelding": "schema-ex-kwetsbaar-bromfiets-a",
+    "opties": [
+      "Op het fietspad",
+      "Op de rijbaan, waar hij nu rijdt",
+      "Waar hij wil: hij mag kiezen"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een bromfiets klasse A moet net als een fietser het fietspad volgen als dat rechts ligt. Alleen een bromfiets klasse B en een speed pedelec mogen soms kiezen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg in de bebouwde kom met rechts een vrij rood fietspad, afgebakend met onderbroken witte lijnen en met een fietssymbool. Voor je rijdt een bromfietser met helm op de rijbaan, links van het fietspad.",
+    "opmerking": "Wegcode 9.1.2, 1° (fietsers en bromfietsen klasse A volgen het fietspad dat rechts ligt). Overtreding van de bromfietser, niet van jou: gewoon."
+  },
+  {
+    "id": "EX-KW-20",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "bromfiets-fietspad-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Mag deze bromfiets klasse B hier op het fietspad rijden?",
+    "afbeelding": "schema-ex-kwetsbaar-bromfiets-b",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Waar je maximaal 50 km/u mag, mag een bromfiets klasse B normaal kiezen tussen het fietspad en de rijbaan. Het onderbord met de bromfiets en de letter B verbiedt hem hier het fietspad.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg in de bebouwde kom met rechts een rood fietspad achter een boordsteen. Bij het fietspad staat het ronde blauwe fietspadbord met daaronder een wit onderbord met een bromfiets, de letter B en het woord VERBODEN. Een bromfietser rijdt voor je op de rijbaan.",
+    "opmerking": "Wegcode 9.1.2, 2° (waar max. 50 km/u mag een bromfiets klasse B kiezen tussen fietspad en rijbaan) en 69.4, 3° (onderbord bij het bord verplicht fietspad: fietspad niet voor bromfietsen klasse B; model in 65.2). Geen overtreding van jou: gewoon. Doordenker."
+  },
+  {
+    "id": "EX-KW-21",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "bromfiets-klassen-speed-pedelec",
+    "type": "meerkeuze",
+    "vraag": "Deze twee speed pedelecs rijden naast elkaar in de bebouwde kom. Mag dat?",
+    "afbeelding": "schema-ex-kwetsbaar-speed-pedelecs",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Speed pedelecs mogen, net als fietsers, met twee naast elkaar rijden, zolang tegenliggers kunnen kruisen. Je haalt ze in met minstens 1 meter afstand.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-003"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom zonder fietspad. Twee fietsers met helm en een kleine gele nummerplaat achteraan rijden naast elkaar op de rechterhelft. Verderop komt een auto tegemoet; er is genoeg plaats om te kruisen.",
+    "opmerking": "Wegcode 43.2 (fietsers en speed pedelecs mogen met twee naast elkaar, behalve als kruisen niet mogelijk is). Niet in de lijst van het KB 30 september 2005: gewoon. Doordenker.",
+    "groep": "kw-naast-elkaar"
+  },
+  {
+    "id": "EX-KW-22",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "kwetsbaar-algemeen",
+    "type": "meerkeuze",
+    "vraag": "Deze volwassene rijdt met een elektrische step op het trottoir. Er is een fietspad. Mag dat?",
+    "afbeelding": "schema-ex-kwetsbaar-step-trottoir",
+    "opties": [
+      "Ja, als hij stapvoets rijdt",
+      "Nee, hij hoort op het fietspad",
+      "Ja, een step is een speeltuig"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie met een elektrische step rijdt, wordt gelijkgesteld met een fietser, ook als hij traag rijdt. Ligt er rechts in zijn rijrichting een fietspad, dan moet hij dat volgen.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-006"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom. Rechts van de rijbaan ligt een rood fietspad met aan beide kanten een onderbroken witte lijn, met daarnaast het trottoir. Op het trottoir rechts rijdt een volwassene met een elektrische step voor je uit, in jouw richting.",
+    "opmerking": "Wegcode 7bis (gebruikers van gemotoriseerde voortbewegingstoestellen worden gelijkgesteld met fietsers) en 9.1.2, 1°. Overtreding van de stepper, niet van jou: gewoon. Doordenker."
+  },
+  {
+    "id": "EX-KW-23",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "ruiters-en-dieren",
+    "type": "meerkeuze",
+    "vraag": "Mogen deze twee ruiters zo naast elkaar op de rijbaan rijden?",
+    "afbeelding": "schema-ex-kwetsbaar-ruiters",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Ruiters op de rijbaan mogen met twee naast elkaar rijden. Je haalt ze rustig en met veel afstand in: paarden kunnen schrikken.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een smalle weg tussen weilanden, buiten de bebouwde kom. Twee ruiters te paard rijden naast elkaar op de rechterhelft van de rijbaan, in jouw richting; één draagt een fluohesje. Er komt geen tegenligger.",
+    "opmerking": "Wegcode 55.4 (ruiters op de rijbaan mogen met twee naast elkaar rijden). Geen overtreding: gewoon.",
+    "groep": "ruiters-rijbaan"
+  },
+  {
+    "id": "EX-KW-24",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "ruiters-en-dieren",
+    "type": "meerkeuze",
+    "vraag": "Een kudde schapen steekt de weg over. Wat doe je?",
+    "afbeelding": "schema-ex-kwetsbaar-schapen",
+    "opties": [
+      "Je rijdt stapvoets tussen de schapen door",
+      "Je claxonneert zodat ze opzij gaan",
+      "Je vertraagt en stopt zo nodig"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Nader je dieren op de weg, dan vertraag je. Je stopt als ze de weg versperren of schrikken. Claxonneren kan ze net laten schrikken.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg tussen weilanden, buiten de bebouwde kom. Een kudde schapen steekt de weg over, van links naar rechts, en staat ook op jouw rijhelft. Links staat een herder met een stok en een zwarte hond.",
+    "opmerking": "Wegcode 10.3 (vertragen bij dieren op de weg, stoppen als ze tekenen van angst vertonen): KB 30 september 2005, 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-KW-25",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-door-rood-b22-b23",
+    "type": "meerkeuze",
+    "vraag": "Dit onderste bord hangt aan een kruispunt met verkeerslichten. Wat betekent het voor een fietser die bij rood rechts wil afslaan?",
+    "afbeelding": "ex-kwetsbaar-fietser-rood-brussel",
+    "opties": [
+      "Hij mag door, als hij voorrang verleent",
+      "Hij moet wachten tot het groen wordt",
+      "Hij mag door en heeft dan voorrang"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Met dit bord mogen fietsers en speed pedelecs bij rood of oranje rechts afslaan. Ze moeten dan wel voorrang geven aan de andere weggebruikers. Voor jou als autobestuurder geldt het niet.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto van een kruispunt in Brussel. Op een paal hangt bovenaan een gewoon voorrangsbord (driehoek met de punt naar beneden) en daaronder een kleiner bord in dezelfde vorm met een gele fiets en een gele pijl naar rechts. Op de achtergrond zie je de rijbaan, een rood fietspad, een verkeerslicht en voetgangers.",
+    "opmerking": "Wegcode 67.3 en 61.5 (bord dat fietsers en speed pedelecs toelaat bij rood of oranjegeel rechts af te slaan, mits voorrang). Regel voor fietsers: gewoon. In de groep met de vragen over de fietsuitzondering bij rood.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-KW-26",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "inhalen-fietser-afstand",
+    "type": "meerkeuze",
+    "vraag": "Je wil deze bromfiets in de bebouwde kom inhalen. Hoeveel zijdelingse afstand laat je minstens?",
+    "afbeelding": "schema-ex-kwetsbaar-bromfiets-inhalen",
+    "opties": [
+      "50 centimeter",
+      "1 meter",
+      "1,5 meter"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Tussen je auto en een fietser of een bromfiets op twee wielen laat je minstens 1 meter. Buiten de bebouwde kom is dat minstens 1,5 meter.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom, met huizen en trottoirs en zonder fietspad. Voor je rijdt rechts op de rijbaan een bromfietser met helm; de andere rijstrook is vrij.",
+    "opmerking": "Wegcode 40ter (zijdelingse afstand van minstens 1 meter tot een fietser of tweewielige bromfiets, buiten de bebouwde kom 1,5 meter): KB 30 september 2005, 3de graad, dus zwaar. Doordenker: de regel geldt ook voor bromfietsen.",
+    "groep": "kw-afstand-tweewieler"
+  }
+]

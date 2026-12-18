@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Van bovenaf: drie auto’s langs een trottoir</title>
+<desc id="d">Bovenaanzicht van een straat in de bebouwde kom. Onderaan ligt het trottoir, erboven de rijbaan waarop het verkeer van links naar rechts rijdt. Langs het trottoir staan drie auto’s achter elkaar geparkeerd: rechts een rode auto, in het midden een blauwe auto en links een grijze auto. De blauwe auto staat heel dicht achter de rode auto, met een veel kleinere tussenruimte dan die tussen de blauwe en de grijze auto.</desc>
+<defs><marker id="ahffffff" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#ffffff"/></marker></defs>
+<rect width="800" height="560" fill="#8bb86d"/>
+<rect x="0" y="120" width="800" height="300" fill="#555b63" />
+<rect x="0" y="420" width="800" height="110" fill="#c9c6be" />
+<rect x="0" y="418" width="800" height="4" fill="#9aa0a8" />
+<rect x="0" y="80" width="800" height="40" fill="#c9c6be" />
+<rect x="0" y="118" width="800" height="4" fill="#9aa0a8" />
+<line x1="0" y1="420" x2="0" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="50" y1="420" x2="50" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="100" y1="420" x2="100" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="150" y1="420" x2="150" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="200" y1="420" x2="200" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="250" y1="420" x2="250" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="300" y1="420" x2="300" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="350" y1="420" x2="350" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="400" y1="420" x2="400" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="450" y1="420" x2="450" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="500" y1="420" x2="500" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="550" y1="420" x2="550" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="600" y1="420" x2="600" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="650" y1="420" x2="650" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="700" y1="420" x2="700" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<line x1="750" y1="420" x2="750" y2="530" stroke="#b3b0a8" stroke-width="1" />
+<g transform="translate(640 370)"><rect x="-84" y="-36" width="168" height="72" rx="14" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="26" y="-28" width="24" height="56" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-66" y="-26" width="18" height="52" rx="5" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="78" y="-32" width="5" height="12" fill="#fff3a8"/><rect x="78" y="20" width="5" height="12" fill="#fff3a8"/><rect x="-83" y="-32" width="5" height="12" fill="#b3262a"/><rect x="-83" y="20" width="5" height="12" fill="#b3262a"/></g>
+<g transform="translate(452 370)"><rect x="-84" y="-36" width="168" height="72" rx="14" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="26" y="-28" width="24" height="56" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-66" y="-26" width="18" height="52" rx="5" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="78" y="-32" width="5" height="12" fill="#fff3a8"/><rect x="78" y="20" width="5" height="12" fill="#fff3a8"/><rect x="-83" y="-32" width="5" height="12" fill="#b3262a"/><rect x="-83" y="20" width="5" height="12" fill="#b3262a"/></g>
+<g transform="translate(220 370)"><rect x="-84" y="-36" width="168" height="72" rx="14" fill="#9aa3ad" stroke="#1c2230" stroke-width="2.5"/><rect x="26" y="-28" width="24" height="56" rx="5" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-66" y="-26" width="18" height="52" rx="5" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="78" y="-32" width="5" height="12" fill="#fff3a8"/><rect x="78" y="20" width="5" height="12" fill="#fff3a8"/><rect x="-83" y="-32" width="5" height="12" fill="#b3262a"/><rect x="-83" y="20" width="5" height="12" fill="#b3262a"/></g>
+<line x1="60" y1="200" x2="200" y2="200" stroke="#ffffff" stroke-width="5" stroke-linecap="round" marker-end="url(#ahffffff)"/>
+</svg>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Een auto met een caravan op de autosnelweg</title>
+<desc id="d">Zijaanzicht van een personenauto die een caravan trekt op een autosnelweg. Op de achtergrond een vangrail en bomen. Boven de auto staat: MTM 2.200 kg. Boven de caravan staat: MTM 1.600 kg. Er staat geen snelheidsbord.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc3e6"/><stop offset="1" stop-color="#dbe8f3"/></linearGradient></defs>
+<rect width="800" height="560" fill="#b9d3e9"/>
+<rect x="0" y="0" width="800" height="330" fill="url(#sky)" />
+<rect x="0" y="300" width="800" height="60" fill="#7fae67" />
+<circle cx="10" cy="290" r="34" fill="#4f8f45" />
+<circle cx="40" cy="300" r="26" fill="#3d7337" />
+<circle cx="80" cy="290" r="34" fill="#4f8f45" />
+<circle cx="110" cy="300" r="26" fill="#3d7337" />
+<circle cx="150" cy="290" r="34" fill="#4f8f45" />
+<circle cx="180" cy="300" r="26" fill="#3d7337" />
+<circle cx="220" cy="290" r="34" fill="#4f8f45" />
+<circle cx="250" cy="300" r="26" fill="#3d7337" />
+<circle cx="290" cy="290" r="34" fill="#4f8f45" />
+<circle cx="320" cy="300" r="26" fill="#3d7337" />
+<circle cx="360" cy="290" r="34" fill="#4f8f45" />
+<circle cx="390" cy="300" r="26" fill="#3d7337" />
+<circle cx="430" cy="290" r="34" fill="#4f8f45" />
+<circle cx="460" cy="300" r="26" fill="#3d7337" />
+<circle cx="500" cy="290" r="34" fill="#4f8f45" />
+<circle cx="530" cy="300" r="26" fill="#3d7337" />
+<circle cx="570" cy="290" r="34" fill="#4f8f45" />
+<circle cx="600" cy="300" r="26" fill="#3d7337" />
+<circle cx="640" cy="290" r="34" fill="#4f8f45" />
+<circle cx="670" cy="300" r="26" fill="#3d7337" />
+<circle cx="710" cy="290" r="34" fill="#4f8f45" />
+<circle cx="740" cy="300" r="26" fill="#3d7337" />
+<circle cx="780" cy="290" r="34" fill="#4f8f45" />
+<circle cx="810" cy="300" r="26" fill="#3d7337" />
+<rect x="0" y="340" width="800" height="220" fill="#555b63" />
+<rect x="0" y="346" width="800" height="5" fill="#fff" />
+<rect x="0" y="470" width="45" height="5" fill="#fff" />
+<rect x="90" y="470" width="45" height="5" fill="#fff" />
+<rect x="180" y="470" width="45" height="5" fill="#fff" />
+<rect x="270" y="470" width="45" height="5" fill="#fff" />
+<rect x="360" y="470" width="45" height="5" fill="#fff" />
+<rect x="450" y="470" width="45" height="5" fill="#fff" />
+<rect x="540" y="470" width="45" height="5" fill="#fff" />
+<rect x="630" y="470" width="45" height="5" fill="#fff" />
+<rect x="720" y="470" width="45" height="5" fill="#fff" />
+<rect x="18" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="58" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="98" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="138" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="178" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="218" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="258" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="298" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="338" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="378" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="418" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="458" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="498" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="538" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="578" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="618" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="658" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="698" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="738" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="778" y="318" width="5" height="30" fill="#8d949e" />
+<rect x="0" y="318" width="800" height="12" fill="#a9b0b8" />
+<rect x="70" y="270" width="300" height="150" fill="#f4f2ec" rx="18" stroke="#1c2230" stroke-width="3"/>
+<rect x="70" y="320" width="300" height="14" fill="#c8553d" />
+<rect x="110" y="290" width="90" height="48" fill="#cfe3f2" rx="6" stroke="#1c2230" stroke-width="2"/>
+<rect x="240" y="290" width="70" height="48" fill="#cfe3f2" rx="6" stroke="#1c2230" stroke-width="2"/>
+<rect x="320" y="300" width="34" height="110" fill="#e5e2d8" rx="4" stroke="#1c2230" stroke-width="2"/>
+<line x1="370" y1="400" x2="448" y2="400" stroke="#1c2230" stroke-width="6" />
+<circle cx="220" cy="426" r="30" fill="#1d2026" />
+<circle cx="220" cy="426" r="13" fill="#9aa1aa" />
+<path d="M 440 418 L 440 360 Q 450 348 490 344 L 540 300 Q 560 288 620 288 L 680 290 Q 705 294 718 330 L 740 344 Q 758 348 758 370 L 758 418 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/>
+<path d="M 552 308 Q 568 298 615 298 L 615 340 L 520 340 Z" fill="#cfe3f2" stroke="#1c2230" stroke-width="2"/>
+<path d="M 625 298 L 676 300 Q 692 304 704 336 L 625 340 Z" fill="#cfe3f2" stroke="#1c2230" stroke-width="2"/>
+<circle cx="500" cy="426" r="30" fill="#1d2026" />
+<circle cx="500" cy="426" r="13" fill="#9aa1aa" />
+<circle cx="700" cy="426" r="30" fill="#1d2026" />
+<circle cx="700" cy="426" r="13" fill="#9aa1aa" />
+<rect x="510.36" y="174" width="179.28" height="38.32" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="600" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">MTM 2.200 kg</tspan></text>
+<rect x="130.36" y="210" width="179.28" height="38.32" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="220" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="220" dy="0">MTM 1.600 kg</tspan></text>
+</svg>

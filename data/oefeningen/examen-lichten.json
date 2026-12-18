@@ -1,0 +1,761 @@
+[
+  {
+    "id": "EX-LI-01",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-oranje-doorrijden",
+    "type": "meerkeuze",
+    "vraag": "Je bent al vlak bij de stopstreep als het licht oranje wordt. Veilig stoppen lukt niet meer. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-oranje-te-dicht",
+    "opties": [
+      "Krachtig remmen, ook al sta je dan op het zebrapad",
+      "Voorzichtig doorrijden over het kruispunt",
+      "Stoppen en achteruitrijden tot voor de streep"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Vast oranje betekent stoppen, behalve als je er al zo dicht bij bent dat je niet meer veilig kan stoppen. Dan rijd je door, maar voorzichtig: je mag niemand in gevaar brengen.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Je rijdt in de stad vlak voor een zebrapad en een stopstreep. Het verkeerslicht rechts toont oranje. Het kruispunt erachter is leeg.",
+    "opmerking": "Wegcode 61.1, 2° (vast oranje licht, uitzondering als je niet meer veilig kan stoppen). KB 30 september 2005: vast oranje negeren is een overtreding van de 2de graad, dus gewoon.",
+    "groep": "li-oranje"
+  },
+  {
+    "id": "EX-LI-02",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Het ronde licht is rood en de groene pijl naar rechts brandt. Rechts steken voetgangers over. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-pijl-voetgangers",
+    "opties": [
+      "Afslaan, want zij moeten wachten op hun rood",
+      "Wachten tot het ronde licht groen wordt",
+      "De voetgangers eerst laten oversteken"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Met een groene pijl bij rood mag je in die richting verder, maar je moet voorrang geven aan voetgangers en aan verkeer dat regelmatig uit andere richtingen komt. Op het ronde groene licht hoef je niet te wachten.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een kruispunt met een verkeerslicht rechts: het ronde licht is rood en ernaast brandt een groene pijl naar rechts. In de straat rechts steken twee voetgangers over op een zebrapad. Je richtingaanwijzer rechts knippert.",
+    "opmerking": "Wegcode 61.1, 5° (groene pijl tegelijk met rood: voorrang aan voetgangers en aan verkeer uit andere richtingen). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-LI-03",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je staat in de strook om links af te slaan. Boven je strook brandt de rode pijl, boven de strook ernaast de groene pijl rechtdoor. Mag je vertrekken?",
+    "afbeelding": "schema-ex-lichten-pijl-linksaf-rood",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Elke pijl geldt alleen voor de richting die hij aanwijst. De rode pijl naar links geldt voor jou; de groene pijl rechtdoor is voor de andere rijstrook.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Twee rijstroken met pijlen op de weg: links een pijl naar links, rechts een pijl rechtdoor. Aan een galg hangt boven elke strook een verkeerslicht met pijlen: boven de linkse strook brandt de rode pijl naar links, boven de rechtse de groene pijl rechtdoor. Je richtingaanwijzer links knippert.",
+    "opmerking": "Wegcode 61.1, 1° en 4° (pijlen hebben dezelfde betekenis als het licht, beperkt tot hun richting). KB 30 september 2005: rood licht negeren is een overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-LI-04",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-b22-b23",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechts afslaan. Het licht is rood, maar ernaast knippert een oranje lichtje met een fiets en een pijl naar rechts. Mag jij rechts afslaan?",
+    "afbeelding": "schema-ex-lichten-fiets-oranje-pijl",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dat knipperende oranje lichtje met fiets en pijl geldt alleen voor fietsers en bromfietsers op twee wielen. Voor jou blijft het rode licht gelden.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een verkeerslicht rechts toont rood. Naast het groene licht zit een klein extra licht met een oranje fiets en een pijl naar rechts. Rechts loopt een rood fietspad; je richtingaanwijzer rechts knippert.",
+    "opmerking": "Wegcode 61.1, 9° (knipperend oranje licht met fietssilhouet en pijl: alleen voor fietsers en tweewielige bromfietsen). KB 30 september 2005: rood licht negeren is een overtreding van de 3de graad, dus zwaar.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-LI-05",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Boven jouw rijstrook knippert deze oranje schuine pijl. Wat betekent dat?",
+    "afbeelding": "schema-ex-lichten-oranje-schuine-pijl",
+    "opties": [
+      "Je mag op je strook blijven, maar trager",
+      "Je moet stoppen onder het portaal",
+      "Je moet je strook verlaten naar links"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een oranje schuine pijl boven je rijstrook betekent dat je die strook niet verder mag volgen. Je verlaat ze in de richting van de pijl, hier naar links. Verderop is je strook meestal versperd.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Autosnelweg met twee rijstroken; je rijdt rechts. Aan een portaal brandt boven de linkse strook een groene pijl naar onder en boven jouw strook een oranje pijl schuin naar links onder.",
+    "opmerking": "Wegcode 62bis, 3° (oranje schuine pijl boven een rijstrook: verboden de strook te volgen behalve om ze te verlaten in de richting van de pijl). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-06",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Je wil de trage bestelwagen voor je inhalen. Mag je daarvoor even de linkse rijstrook gebruiken?",
+    "afbeelding": "schema-ex-lichten-rood-kruis-inhalen",
+    "opties": [
+      "Ja, als de linkse strook leeg is",
+      "Ja, maar alleen heel kort",
+      "Nee, die strook is verboden"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een rood kruis boven een rijstrook betekent dat je die strook niet mag gebruiken, ook niet even om in te halen. Verderop kan een ongeval of een werf zijn. Je blijft achter de bestelwagen.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Autosnelweg met twee rijstroken. Aan een portaal brandt boven de linkse strook een rood kruis en boven jouw strook een groene pijl naar onder. Voor je rijdt een witte bestelwagen; de linkse strook lijkt leeg.",
+    "opmerking": "Wegcode 62bis, 1° (rood kruis boven een rijstrook: verboden richting). KB 30 september 2005: overtreding van de 3de graad, dus zwaar. Andere situatie dan het rood kruis boven je eigen strook in de tunnel bij de bestaande vragen.",
+    "groep": "li-rood-kruis"
+  },
+  {
+    "id": "EX-LI-07",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-kruispunt-vrijmaken",
+    "type": "meerkeuze",
+    "vraag": "Je licht is groen, maar net na het kruispunt staat de file stil. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-groen-file",
+    "opties": [
+      "Doorrijden tot net achter de laatste auto",
+      "Op het kruispunt wachten tot de file beweegt",
+      "Voor de stopstreep wachten tot er plaats is"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Ook bij groen mag je een kruispunt niet oprijden als je er waarschijnlijk zou moeten blijven staan. Dan hinder je het verkeer uit de dwarsstraten. Je wacht tot er na het kruispunt plaats is.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een kruispunt met een groen verkeerslicht rechts. Net na het kruispunt staat een rij auto's met brandende remlichten, ook een bus. In de dwarsstraat links wacht een blauwe auto.",
+    "opmerking": "Wegcode 14.2 (ook bij groen een kruispunt niet oprijden als je er zou moeten stoppen en het dwarsverkeer hindert). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-08",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-driekleurig",
+    "type": "meerkeuze",
+    "vraag": "Het licht is rood en er is geen stopstreep. Waar moet je stoppen?",
+    "afbeelding": "schema-ex-lichten-rood-geen-stopstreep",
+    "opties": [
+      "Voor het verkeerslicht",
+      "Net voor het kruispunt, voorbij het licht",
+      "Waar je wil, zolang je niet op het kruispunt rijdt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij rood mag je de stopstreep niet voorbijrijden. Is er geen stopstreep, dan mag je het verkeerslicht zelf niet voorbij. Je stopt dus voor het licht, ook al begint het kruispunt pas verderop.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een stadsstraat zonder stopstreep. Rechts staat een rood verkeerslicht; het kruispunt begint pas een eind daarna. In de dwarsstraat rijdt een grijze auto.",
+    "opmerking": "Wegcode 61.1, 1° (rood: verboden de stopstreep of, zonder stopstreep, het verkeerslicht zelf voorbij te rijden). KB 30 september 2005: rood licht negeren is een overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-LI-09",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je wil links afslaan. Links aan de uitrit van het kruispunt licht deze aparte groene pijl op. Wat betekent hij?",
+    "afbeelding": "schema-ex-lichten-ontruimingspijl",
+    "opties": [
+      "De tegenliggers worden tegengehouden door een rood licht",
+      "Je moet de tegenliggers nog voorrang geven",
+      "Alleen fietsers mogen nu links afslaan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Zo'n aparte groene pijl aan de uitrit van het kruispunt zegt dat de tegenliggers rood hebben. Zo kan je het kruispunt vlot verlaten. Let wel nog op voetgangers en fietsers.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een kruispunt in de stad. Links, aan het begin van de straat waar je naartoe wil, staat een apart licht met een groene pijl naar links. Aan de overkant wachten twee tegenliggers; je richtingaanwijzer links knippert.",
+    "opmerking": "Wegcode 62 (ontruimingspijl: het tegenliggend verkeer wordt door een rood licht tegengehouden). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-10",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Het is nacht en de weg is niet verlicht. Er is geen ander verkeer. Mag je met grootlicht rijden?",
+    "afbeelding": "schema-ex-lichten-nacht-landweg-leeg",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een donkere weg zonder ander verkeer mag je grootlicht gebruiken; zo zie je veel verder. Je schakelt over op dimlicht zodra er iemand tegemoetkomt of als je iemand van dichtbij volgt.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte weg buiten de bebouwde kom, met bomen langs beide kanten. Je dimlichten verlichten alleen het stuk vlak voor je. Er is geen ander verkeer.",
+    "opmerking": "Wegcode 30.1, 1° (dimlichten of grootlichten; grootlicht vervangen door dimlicht bij tegenliggers, volgen of verlichte weg). Geen overtreding, dus gewoon.",
+    "groep": "li-grootlicht"
+  },
+  {
+    "id": "EX-LI-11",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Je grootlicht brandt en je rijdt ongeveer 20 meter achter deze auto. Wat doe je met je lichten?",
+    "afbeelding": "schema-ex-lichten-nacht-volgen",
+    "opties": [
+      "Overschakelen op dimlicht",
+      "Grootlicht aanhouden, er komt geen tegenligger",
+      "Je voormistlichten erbij aanzetten"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Volg je een voertuig op minder dan 50 meter, dan schakel je over op dimlicht. Anders verblind je de bestuurder voor je via zijn spiegels. Alleen tijdens het inhalen mag je grootlicht laten branden.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte weg buiten de bebouwde kom. Het blauwe grootlichtlampje op het dashboard brandt. Vlak voor je rijdt een donkere auto met brandende achterlichten; er is geen tegenligger.",
+    "opmerking": "Wegcode 30.1, 1°, c) (dimlicht als je een voertuig op minder dan 50 m volgt, behalve bij inhalen). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-LI-12",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-lichten-wanneer",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt bij valavond door deze straat in Brussel. De straatlampen branden al. Welke lichten zet je vooraan aan?",
+    "afbeelding": "ex-lichten-brussel-avond",
+    "opties": [
+      "Dimlichten",
+      "Dagrijlichten volstaan in een verlichte straat",
+      "Parkeerlichten volstaan in een verlichte straat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Vanaf het vallen van de avond moet je vooraan dimlicht of grootlicht voeren, ook in een verlichte straat. In een goed verlichte straat is dat dimlicht. Dagrijlichten zijn niet genoeg: dan branden achteraan geen lichten.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto van een straat in het centrum van Brussel bij valavond. De lucht is nog blauw, maar de straatlantaarns en de lichten van de cafés branden al. Een auto verderop rijdt met zijn lichten aan. Er zijn geen leesbare nummerplaten.",
+    "opmerking": "Wegcode 30 (tussen het vallen van de avond en het aanbreken van de dag dimlichten of grootlichten vooraan en rode lichten achteraan) en 30.1, 1°, d) (verlichte weg: dimlicht). KB 30 september 2005: die lichten niet gebruiken is een overtreding van de 3de graad, dus zwaar. Brussel, maar de regel geldt in heel België."
+  },
+  {
+    "id": "EX-LI-13",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-lichten-wanneer",
+    "type": "meerkeuze",
+    "vraag": "Overdag regent het zo hard dat je niet verder dan 150 meter ziet. Je auto voert alleen dagrijlichten. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-regen-dagrijlicht",
+    "opties": [
+      "Niets, overdag volstaan dagrijlichten",
+      "Je alarmlichten aanzetten",
+      "Je dimlichten aanzetten"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Zie je niet meer duidelijk tot ongeveer 200 meter, dan moet je dimlicht voeren, ook overdag. Dagrijlichten zijn niet genoeg: achteraan branden dan geen lichten.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Overdag op een weg buiten de bebouwde kom in hevige regen. De lucht is donkergrijs en verderop vervaagt alles. Een tegenligger rijdt met zijn lichten aan.",
+    "opmerking": "Wegcode 30 (lichten verplicht als je niet meer duidelijk tot ongeveer 200 m ziet). KB 30 september 2005: dimlichten of grootlichten en achterlichten niet gebruiken is een overtreding van de 3de graad, dus zwaar. Andere vraag dan het achtermistlicht bij felle regen bij de bestaande vragen."
+  },
+  {
+    "id": "EX-LI-14",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Je grootlicht brandt. Er komt je een fietser tegemoet. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-nacht-fietser-tegen",
+    "opties": [
+      "Op tijd overschakelen op dimlicht",
+      "Grootlicht aanhouden: dimmen is alleen voor auto's",
+      "Kort claxonneren zodat hij opzij gaat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Je dimt voor elke tegemoetkomende weggebruiker, dus ook voor een fietser of voetganger. Doe het op tijd, zodat hij veilig verder kan zonder verblind te worden.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte weg buiten de bebouwde kom; het blauwe grootlichtlampje brandt. Op de andere rijhelft komt een fietser met een brandend voorlicht naar je toe.",
+    "opmerking": "Wegcode 30.1, 1°, a) (dimlicht bij het naderen van een tegemoetkomende weggebruiker). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "li-dimmen-tegen"
+  },
+  {
+    "id": "EX-LI-15",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Je grootlicht brandt. Op het spoor naast de weg komt een trein naar je toe. Wat doe je?",
+    "afbeelding": "schema-ex-lichten-nacht-trein",
+    "opties": [
+      "Grootlicht aanhouden, de trein rijdt niet op de weg",
+      "Kort knipperen met je grootlicht",
+      "Overschakelen op dimlicht"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Ook de bestuurder van een trein, tram of boot kan door je grootlicht verblind worden. Daarom schakel je over op dimlicht als je er een nadert.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte weg buiten de bebouwde kom; het blauwe grootlichtlampje brandt. Links naast de weg loopt een spoorlijn met een trein die met brandende lampen naar je toe rijdt.",
+    "opmerking": "Wegcode 30.1, 1°, b) (dimlicht bij het naderen van een spoorvoertuig of boot waarvan de bestuurder verblind kan worden). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-LI-16",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-mistlichten",
+    "type": "meerkeuze",
+    "vraag": "Er ligt sneeuw langs de weg, maar het sneeuwt niet en je ziet ver genoeg. Mag je je achtermistlicht aanzetten?",
+    "afbeelding": "ex-lichten-sneeuw-berm",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je achtermistlicht gebruik je alleen bij mist of sneeuwval met minder dan 100 meter zicht, en bij felle regen. Sneeuw in de berm is geen reden: het felle licht verblindt de bestuurders achter je.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto vanaf de bestuurdersplaats op een bosweg. Langs de weg ligt sneeuw, op de weg liggen sneeuwsporen. Het sneeuwt niet en je ziet de weg tot in de bocht.",
+    "opmerking": "Wegcode 30.1, 2° (achtermistlichten alleen bij mist of sneeuwval met minder dan 100 m zicht en bij felle regen, in geen andere omstandigheden). Onterecht gebruik staat niet in KB 30 september 2005, dus gewoon.",
+    "groep": "li-achtermist"
+  },
+  {
+    "id": "EX-LI-17",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-mistlichten",
+    "type": "meerkeuze",
+    "vraag": "Het sneeuwt hevig en je ziet nog ongeveer 60 meter ver. Wat doe je met je achtermistlicht?",
+    "afbeelding": "schema-ex-lichten-sneeuw-zicht",
+    "opties": [
+      "Aanzetten, dat moet nu",
+      "Uit laten, het is alleen voor mist",
+      "Alleen aanzetten op de autosnelweg"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij mist of sneeuwval met minder dan 100 meter zicht moet je je achtermistlicht aanzetten. Zo zien de bestuurders achter je je auto op tijd. Wordt het zicht weer beter, dan zet je het uit.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Overdag op een weg buiten de bebouwde kom in hevige sneeuwval. De berm is wit en verderop verdwijnt alles in een witte waas. Een auto voor je is nog net te zien aan zijn achterlichten.",
+    "opmerking": "Wegcode 30.1, 2° (achtermistlichten verplicht bij mist of sneeuwval met minder dan 100 m zicht). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "li-achtermist"
+  },
+  {
+    "id": "EX-LI-18",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "gedrag-parkeerlicht",
+    "type": "meerkeuze",
+    "vraag": "Je parkeert 's nachts rechts in deze donkere straat in de bebouwde kom. Welk licht volstaat?",
+    "afbeelding": "schema-ex-lichten-parkeren-donker",
+    "opties": [
+      "Het parkeerlicht aan de kant van de stoep",
+      "De alarmlichten",
+      "Het parkeerlicht aan de kant van de rijbaan"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "In de bebouwde kom mag je de standlichten en achterlichten vervangen door één parkeerlicht. Dat is het licht aan de kant van de rijbaan, want daar moet het verkeer je auto zien.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht in een woonstraat in de bebouwde kom zonder brandende straatverlichting. Je staat rechts tegen de stoeprand geparkeerd, achter een andere geparkeerde auto; verderop staat rechts nog een bestelwagen en ook links staan auto's geparkeerd. Alleen enkele ramen zijn verlicht.",
+    "opmerking": "Wegcode 31.1, 3° (binnen de bebouwde kom één parkeerlicht aan de kant van de aslijn van de rijbaan, voertuig evenwijdig, zonder aanhangwagen). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-19",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "gedrag-parkeerlicht",
+    "type": "meerkeuze",
+    "vraag": "Je parkeert 's nachts in deze goed verlichte straat. Je auto is van ver goed te zien. Moet je een licht laten branden?",
+    "afbeelding": "schema-ex-lichten-parkeren-verlicht",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Parkeer- of standlichten zijn alleen verplicht als de straatverlichting je auto niet duidelijk zichtbaar maakt van op ongeveer 100 meter. Hier is de straat goed verlicht, dus dat hoeft niet.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht in een stadsstraat; je staat rechts tegen de stoeprand geparkeerd, achter een andere geparkeerde auto. Langs beide kanten branden lantaarnpalen dicht bij elkaar en de geparkeerde auto's links en rechts zijn goed te zien.",
+    "opmerking": "Wegcode 31.2 (lichten van stilstaande of geparkeerde voertuigen alleen verplicht als de openbare verlichting het voertuig niet van op ongeveer 100 m duidelijk zichtbaar maakt). Geen overtreding, dus gewoon."
+  },
+  {
+    "id": "EX-LI-20",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "richtingaanwijzers-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Een eind voor je staat het verkeer op de autosnelweg plots stil. Achter je nadert een auto snel. Mag je je alarmlichten aanzetten?",
+    "afbeelding": "schema-ex-lichten-file-staart",
+    "opties": [
+      "Ja, om de bestuurders achter je te waarschuwen",
+      "Nee, alarmlichten zijn alleen voor pech",
+      "Nee, alleen als je op de pechstrook staat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Alarmlichten mag je gebruiken om anderen te waarschuwen voor een dreigend gevaar. Een plotse file op de autosnelweg is zo'n gevaar: zo zien de bestuurders achter je dat ze moeten remmen.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Autosnelweg met twee rijstroken, overdag. Een eind voor je staan auto's op beide rijstroken stil met brandende remlichten. In de binnenspiegel zie je een blauwe auto naderen.",
+    "opmerking": "Wegcode 32bis (alarmlichten bij een dreigend gevaar voor ongeval, bij pech en bij de schoolbus). Niet opgenomen in KB 30 september 2005, dus gewoon.",
+    "groep": "li-alarm"
+  },
+  {
+    "id": "EX-LI-21",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Het is nacht en je bent buiten de bebouwde kom. Hoe verwittig je de bestuurder die je wil inhalen?",
+    "afbeelding": "schema-ex-lichten-nacht-inhalen",
+    "opties": [
+      "Met een kort claxonsignaal",
+      "Met een kort lichtsignaal",
+      "Met je alarmlichten"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom mag je een bestuurder verwittigen dat je hem inhaalt. Tussen valavond en dageraad doe je dat met een kort lichtsignaal: even afwisselend groot- en dimlicht. De claxon is 's nachts alleen voor dreigend gevaar.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte, rechte weg buiten de bebouwde kom. Voor je rijdt een witte bestelwagen met brandende achterlichten; er is geen tegenligger. Je richtingaanwijzer links knippert.",
+    "opmerking": "Wegcode 33.2 (geluidssignaal buiten de bebouwde kom om een bestuurder te waarschuwen die je wil inhalen) en 33.3 (tussen het vallen van de avond en het aanbreken van de dag vervangen door afwisselend groot- en dimlicht, behalve bij dreigend gevaar). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-22",
+    "les": 0,
+    "onderwerp": "T25",
+    "theorieblok": "richtingaanwijzers-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Je richtingaanwijzer staat aan om van je parkeerplaats weg te rijden. Achter je nadert een auto. Wie mag eerst?",
+    "afbeelding": "schema-ex-lichten-vertrekken-parkeerplaats",
+    "opties": [
+      "Jij, want je richtingaanwijzer staat aan",
+      "Jij, als je vlot optrekt",
+      "De auto die nadert"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Wegrijden van een parkeerplaats is een manoeuvre. Daarbij geef je voorrang aan het andere verkeer. Je richtingaanwijzer kondigt aan wat je wil doen, maar geeft je geen voorrang.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Je staat rechts tegen de stoeprand geparkeerd in een woonstraat, met een rode auto vlak voor je; verderop staan aan beide kanten nog geparkeerde wagens. Je richtingaanwijzer links knippert. In de binnenspiegel zie je een blauwe auto van achteren naderen.",
+    "opmerking": "Wegcode 12.4 (wie een manoeuvre uitvoert, zoals een parkeerplaats verlaten, moet voorrang verlenen) en 13 (richtingaanwijzer). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "manoeuvre-parkeerplaats"
+  },
+  {
+    "id": "EX-LI-23",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-driekleurig",
+    "type": "meerkeuze",
+    "vraag": "Het is midden in de nacht. Het licht is rood, maar er is nergens ander verkeer. Mag je doorrijden?",
+    "afbeelding": "schema-ex-lichten-rood-nacht-leeg",
+    "opties": [
+      "Ja, voorzichtig",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een rood licht geldt altijd, ook 's nachts en ook als er geen ander verkeer is. Je wacht voor de stopstreep tot het licht groen wordt.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht in de bebouwde kom. Je staat voor de stopstreep van een kruispunt; het verkeerslicht rechts is rood. De lantaarns branden en er is geen ander verkeer.",
+    "opmerking": "Wegcode 61.1, 1° (rood licht: verboden de stopstreep voorbij te rijden). KB 30 september 2005: rood licht negeren is een overtreding van de 3de graad, dus zwaar.",
+    "groep": "rood-niemand"
+  },
+  {
+    "id": "EX-LI-24",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt 's nachts op deze weg, die over de hele lengte goed verlicht is. Er is geen ander verkeer. Welk licht gebruik je vooraan?",
+    "afbeelding": "schema-ex-lichten-nacht-verlichte-weg",
+    "opties": [
+      "Grootlicht, er is toch niemand",
+      "Dimlicht",
+      "Alleen standlichten"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Is de weg onafgebroken en voldoende verlicht, zodat je ongeveer 100 meter ver duidelijk ziet, dan gebruik je dimlicht. Grootlicht is daar niet nodig en standlichten alleen zijn niet genoeg.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een brede gewestweg buiten de bebouwde kom. Langs beide kanten staan lantaarnpalen dicht bij elkaar en de weg is ver vooruit goed verlicht. Er is geen ander verkeer.",
+    "opmerking": "Wegcode 30.1, 1°, d). Grootlicht op een verlichte weg staat niet in KB 30 september 2005, dus gewoon; alleen standlichten voeren zou 3de graad zijn, maar dat wordt al getest in EX-LI-12.",
+    "groep": "li-grootlicht"
+  },
+  {
+    "id": "EX-LI-25",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-mistlichten",
+    "type": "meerkeuze",
+    "vraag": "Het is een heldere nacht zonder mist. Mag je je voormistlichten aanzetten om beter te zien?",
+    "afbeelding": "schema-ex-lichten-nacht-helder",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Voormistlichten mag je alleen gebruiken bij mist, sneeuwval of felle regen. Bij helder weer verblinden ze tegenliggers en helpen ze je niet om verder te zien.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Nacht op een onverlichte weg buiten de bebouwde kom met bomen langs de weg. Het is droog en helder. Je dimlichten branden en verderop komt een tegenligger.",
+    "opmerking": "Wegcode 30.1, 1° (voormistlichten alleen bij mist, sneeuwval of felle regen). Niet opgenomen in KB 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-LI-26",
+    "les": 0,
+    "onderwerp": "T25",
+    "theorieblok": "richtingaanwijzers-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt traag door deze straat omdat je een huisnummer zoekt. Achter je rijdt een auto. Mag je je alarmlichten aanzetten?",
+    "afbeelding": "schema-ex-lichten-huisnummer-zoeken",
+    "opties": [
+      "Nee, daar zijn ze niet voor",
+      "Ja, dan weet de bestuurder achter je dat",
+      "Ja, maar alleen in de bebouwde kom"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Alarmlichten zijn alleen voor pech, voor een schoolbus die kinderen laat in- of uitstappen, en om te waarschuwen voor dreigend gevaar. Traag rijden om iets te zoeken hoort daar niet bij.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een rustige woonstraat in de bebouwde kom, overdag. Er is geen ander verkeer voor je. In de binnenspiegel zie je een auto achter je.",
+    "opmerking": "Wegcode 32bis (alarmlichten alleen bij pech, bij de schoolbus en bij dreigend gevaar voor ongeval). Niet opgenomen in KB 30 september 2005, dus gewoon.",
+    "groep": "li-alarm"
+  }
+]

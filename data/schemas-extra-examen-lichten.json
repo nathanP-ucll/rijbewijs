@@ -1,0 +1,290 @@
+[
+ {
+  "naam": "schema-ex-lichten-oranje-te-dicht",
+  "bestand": "img/schemas/schema-ex-lichten-oranje-te-dicht.svg",
+  "titel": "Vlak voor een verkeerslicht",
+  "beschrijving": "Zicht door de voorruit in de bebouwde kom. Je rijdt op een stadsweg en bent al heel dicht bij de witte stopstreep van een kruispunt met verkeerslichten. Het verkeerslicht rechts, vlak voor je, toont oranje. Op het kruispunt is niemand; verderop staan huizen.",
+  "borden": [],
+  "theorieblok": "lichten-oranje-doorrijden",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-pijl-voetgangers",
+  "bestand": "img/schemas/schema-ex-lichten-pijl-voetgangers.svg",
+  "titel": "Rood licht met een groene pijl naar rechts",
+  "beschrijving": "Zicht door de voorruit. Je nadert een kruispunt met verkeerslichten. Het ronde licht is rood en naast het groene licht brandt een extra groene pijl naar rechts. In de straat rechts ligt een zebrapad vlak na de hoek; twee voetgangers steken daar over.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-pijl-linksaf-rood",
+  "bestand": "img/schemas/schema-ex-lichten-pijl-linksaf-rood.svg",
+  "titel": "Twee rijstroken met eigen pijllichten",
+  "beschrijving": "Zicht door de voorruit. Je staat in de linkse van twee rijstroken voor een kruispunt; op de weg staan pijlen: in jouw strook naar links, in de strook rechts rechtdoor. Boven elke rijstrook hangt een verkeerslicht met pijlen. Boven jouw strook brandt de rode pijl naar links, boven de rechtse strook de groene pijl rechtdoor. De blauwe auto in de rechtse strook rijdt verder.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-fiets-oranje-pijl",
+  "bestand": "img/schemas/schema-ex-lichten-fiets-oranje-pijl.svg",
+  "titel": "Rood licht met een extra oranje lichtje",
+  "beschrijving": "Zicht door de voorruit. Je wil aan een kruispunt rechts afslaan. Het verkeerslicht rechts is rood. Naast het licht knippert een extra oranje lichtje met een fiets en een pijl naar rechts. Rechts naast de rijbaan loopt een fietspad; de straat rechts is vrij.",
+  "borden": [],
+  "theorieblok": "lichten-b22-b23",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-oranje-schuine-pijl",
+  "bestand": "img/schemas/schema-ex-lichten-oranje-schuine-pijl.svg",
+  "titel": "Lichten boven de rijstroken van de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken. Je rijdt op de rechtse rijstrook. Aan een portaal boven de weg brandt boven jouw rijstrook een knipperende oranje pijl die schuin naar links onder wijst. Boven de linkse rijstrook brandt een groene pijl naar onder.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-rood-kruis-inhalen",
+  "bestand": "img/schemas/schema-ex-lichten-rood-kruis-inhalen.svg",
+  "titel": "Een rood kruis boven de linkse rijstrook",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken. Je rijdt op de rechtse rijstrook achter een trage bestelwagen. Aan het portaal boven de weg brandt boven de linkse rijstrook een rood kruis en boven jouw rijstrook een groene pijl naar onder. De linkse rijstrook lijkt leeg.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-groen-file",
+  "bestand": "img/schemas/schema-ex-lichten-groen-file.svg",
+  "titel": "Groen licht en een file na het kruispunt",
+  "beschrijving": "Zicht door de voorruit in de stad. Je nadert een kruispunt met verkeerslichten; jouw licht is groen. Net na het kruispunt staat een rij auto's stil, tot vlak tegen het kruispunt. In de dwarsstraat links wacht een auto.",
+  "borden": [],
+  "theorieblok": "lichten-kruispunt-vrijmaken",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-rood-geen-stopstreep",
+  "bestand": "img/schemas/schema-ex-lichten-rood-geen-stopstreep.svg",
+  "titel": "Een rood licht zonder stopstreep",
+  "beschrijving": "Zicht door de voorruit in de stad. Rechts van de weg staat een verkeerslicht dat rood is. Er is geen stopstreep op de weg. Het kruispunt begint pas een eind na het verkeerslicht. Er is geen ander verkeer in jouw richting.",
+  "borden": [],
+  "theorieblok": "lichten-driekleurig",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-ontruimingspijl",
+  "bestand": "img/schemas/schema-ex-lichten-ontruimingspijl.svg",
+  "titel": "Een groene pijl aan de overkant van het kruispunt",
+  "beschrijving": "Zicht door de voorruit. Je rijdt een kruispunt op en wil links afslaan; je richtingaanwijzer links knippert. Links, aan de uitrit van het kruispunt, bij het begin van de straat waar je naartoe wil, staat een apart licht met een groene pijl naar links. Aan de overkant wachten tegenliggers.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-landweg-leeg",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-landweg-leeg.svg",
+  "titel": "Een donkere weg buiten de bebouwde kom",
+  "beschrijving": "Zicht door de voorruit, 's nachts, buiten de bebouwde kom. De weg heeft geen straatverlichting; links en rechts staan bomen. Je dimlichten verlichten alleen het stuk weg vlak voor je. Er is nergens ander verkeer te zien.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-volgen",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-volgen.svg",
+  "titel": "Een auto vlak voor je in het donker",
+  "beschrijving": "Zicht door de voorruit, 's nachts op een onverlichte weg buiten de bebouwde kom. Je grootlicht brandt: het blauwe lampje op het dashboard is aan. Je rijdt achter een andere auto, op ongeveer 20 meter. Er is geen tegenligger.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-regen-dagrijlicht",
+  "bestand": "img/schemas/schema-ex-lichten-regen-dagrijlicht.svg",
+  "titel": "Hevige regen overdag",
+  "beschrijving": "Zicht door de voorruit, overdag, op een gewestweg buiten de bebouwde kom. Het regent heel hard; de lucht is donkergrijs en verderop vervaagt alles. Je ziet niet verder dan ongeveer 150 meter. Een tegenligger rijdt met zijn lichten aan.",
+  "borden": [],
+  "theorieblok": "gedrag-lichten-wanneer",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-fietser-tegen",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-fietser-tegen.svg",
+  "titel": "Een fietser in het donker",
+  "beschrijving": "Zicht door de voorruit, 's nachts op een onverlichte weg buiten de bebouwde kom. Je grootlicht brandt: het blauwe lampje op het dashboard is aan. Op de andere rijhelft komt een fietser met een brandend voorlicht naar je toe.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-trein",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-trein.svg",
+  "titel": "Een trein naast de weg in het donker",
+  "beschrijving": "Zicht door de voorruit, 's nachts op een onverlichte weg buiten de bebouwde kom. Je grootlicht brandt: het blauwe lampje op het dashboard is aan. Links, vlak naast de weg, loopt een spoorlijn. Daarop komt een trein met brandende lampen naar je toe. Op de weg zelf is geen ander verkeer.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-sneeuw-zicht",
+  "bestand": "img/schemas/schema-ex-lichten-sneeuw-zicht.svg",
+  "titel": "Hevige sneeuwval",
+  "beschrijving": "Zicht door de voorruit, overdag op een weg buiten de bebouwde kom. Het sneeuwt hevig. De berm is wit en verderop verdwijnt alles in een witte waas: je ziet nog ongeveer 60 meter ver. Vlak voor de waas rijdt een auto met brandende achterlichten.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-parkeren-donker",
+  "bestand": "img/schemas/schema-ex-lichten-parkeren-donker.svg",
+  "titel": "Geparkeerd in een donkere straat",
+  "beschrijving": "Zicht door de voorruit, 's nachts in een woonstraat in de bebouwde kom. Je auto staat geparkeerd rechts, evenwijdig met en tegen de stoeprand, achter een andere geparkeerde auto; verderop staat rechts nog een geparkeerde bestelwagen. Ook links staan auto's geparkeerd. Er is geen straatverlichting die brandt; alleen enkele ramen zijn verlicht.",
+  "borden": [],
+  "theorieblok": "gedrag-parkeerlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-parkeren-verlicht",
+  "bestand": "img/schemas/schema-ex-lichten-parkeren-verlicht.svg",
+  "titel": "Geparkeerd in een verlichte straat",
+  "beschrijving": "Zicht door de voorruit, 's nachts in een stadsstraat in de bebouwde kom. Je auto staat geparkeerd rechts, evenwijdig met en tegen de stoeprand, achter een andere geparkeerde auto; verderop staat rechts nog een geparkeerde bestelwagen en ook links staan auto's geparkeerd. Langs de hele straat branden lantaarnpalen dicht bij elkaar; de straat en de geparkeerde auto's zijn van ver goed te zien.",
+  "borden": [],
+  "theorieblok": "gedrag-parkeerlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-file-staart",
+  "bestand": "img/schemas/schema-ex-lichten-file-staart.svg",
+  "titel": "Plots een file op de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken, overdag. Een eind voor je staat het verkeer plots stil: op beide rijstroken branden de remlichten. In de binnenspiegel zie je een auto die snel van achteren nadert.",
+  "borden": [],
+  "theorieblok": "richtingaanwijzers-gebruik",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-inhalen",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-inhalen.svg",
+  "titel": "Inhalen in het donker",
+  "beschrijving": "Zicht door de voorruit, 's nachts op een onverlichte weg buiten de bebouwde kom. Voor je rijdt een trage bestelwagen. De weg is recht en er komt geen tegenligger. Je richtingaanwijzer links knippert: je wil inhalen en de bestuurder van de bestelwagen verwittigen.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-vertrekken-parkeerplaats",
+  "bestand": "img/schemas/schema-ex-lichten-vertrekken-parkeerplaats.svg",
+  "titel": "Vertrekken van een parkeerplaats",
+  "beschrijving": "Zicht door de voorruit in een woonstraat. Je auto staat geparkeerd rechts tegen de stoeprand, met een andere geparkeerde auto vlak voor je; verderop staat rechts nog een geparkeerde bestelwagen en ook links staan auto's geparkeerd. Je richtingaanwijzer links knippert. In de binnenspiegel zie je een auto die op de rijbaan van achteren nadert.",
+  "borden": [],
+  "theorieblok": "richtingaanwijzers-gebruik",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-rood-nacht-leeg",
+  "bestand": "img/schemas/schema-ex-lichten-rood-nacht-leeg.svg",
+  "titel": "Een rood licht in de nacht",
+  "beschrijving": "Zicht door de voorruit, 's nachts in de bebouwde kom. Je staat voor de stopstreep van een kruispunt; het verkeerslicht rechts is rood. De straatlantaarns branden. Op het kruispunt en in de dwarsstraten is geen enkel ander verkeer te zien.",
+  "borden": [],
+  "theorieblok": "lichten-driekleurig",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-verlichte-weg",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-verlichte-weg.svg",
+  "titel": "Een verlichte weg in de nacht",
+  "beschrijving": "'s Nachts op een brede gewestweg buiten de bebouwde kom. Langs beide kanten staan dicht bij elkaar lantaarnpalen die de hele weg goed verlichten; je ziet ver vooruit. Er is geen ander verkeer.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-nacht-helder",
+  "bestand": "img/schemas/schema-ex-lichten-nacht-helder.svg",
+  "titel": "Een heldere nacht op een donkere weg",
+  "beschrijving": "Zicht door de voorruit, 's nachts op een onverlichte weg buiten de bebouwde kom. Het is droog en helder, er hangt geen mist. Je dimlichten branden. Verderop komt een tegenligger.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-lichten-huisnummer-zoeken",
+  "bestand": "img/schemas/schema-ex-lichten-huisnummer-zoeken.svg",
+  "titel": "Traag rijden in een woonstraat",
+  "beschrijving": "Zicht door de voorruit in een rustige woonstraat in de bebouwde kom, overdag. Je rijdt traag en kijkt naar de huizen rechts omdat je een huisnummer zoekt. Achter je rijdt een andere auto.",
+  "borden": [],
+  "theorieblok": "richtingaanwijzers-gebruik",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ }
+]

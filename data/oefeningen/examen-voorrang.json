@@ -363,7 +363,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Scène: stadskruispunt; de dwarsstraat heeft tramsporen in de rijbaan en een bovenleiding; van links nadert een tram op het spoor het dichtst bij jou. Geen borden of lichten.",
-    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "ov-tram-voorrang"
   },
   {
     "id": "EX-VR-13",
@@ -515,7 +516,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Scène: kruispunt met verkeerslichten; jouw licht is groen; van rechts nadert een gele ziekenwagen met blauwe zwaailichten. De sirene staat in de vraagtekst.",
-    "opmerking": "Wegcode 38 (doorgang vrijmaken bij sirene). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+    "opmerking": "Wegcode 38 (doorgang vrijmaken bij sirene). KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "prio-sirene"
   },
   {
     "id": "EX-VR-18",
@@ -605,7 +607,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Scène: stadslaan met bomen; ongeveer 35 m verderop rechts een groot, vrij zichtbaar verkeerslicht met het oranje licht aan en een stopstreep.",
-    "opmerking": "Wegcode 61.1, 2° (vast oranje licht). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+    "opmerking": "Wegcode 61.1, 2° (vast oranje licht). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "li-oranje"
   },
   {
     "id": "EX-VR-21",

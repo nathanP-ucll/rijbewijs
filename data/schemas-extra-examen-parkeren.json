@@ -1,0 +1,314 @@
+[
+ {
+  "naam": "schema-ex-parkeren-berm-alleen-links",
+  "bestand": "img/schemas/schema-ex-parkeren-berm-alleen-links.svg",
+  "titel": "Een sloot rechts, een grasstrook links",
+  "beschrijving": "Zicht door de voorruit op een rechte weg voor verkeer in twee richtingen buiten de bebouwde kom, zonder strepen op de rijbaan. De rijbaan is ruim 6 meter breed. Rechts begint vlak naast de rand van de rijbaan een sloot: er is geen strook tussen de rijbaan en de sloot. Links van de rijbaan ligt een brede grasstrook op dezelfde hoogte als de rijbaan. Er staan geen verkeersborden. Ver voor je komt een tegenligger aan op de linkerhelft van de rijbaan.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-berm-sloot-weide",
+  "bestand": "img/schemas/schema-ex-parkeren-berm-sloot-weide.svg",
+  "titel": "Een grasstrook, een sloot en een weide",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg buiten de bebouwde kom met één rijstrook per richting en een onderbroken middenstreep. Rechts naast de rijbaan ligt een grasstrook van ongeveer 2,5 meter breed, op dezelfde hoogte als de rijbaan. Daarachter loopt een sloot met water. Achter de sloot ligt een weide met een afsluiting van palen en draad.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-berm-smal-sloot",
+  "bestand": "img/schemas/schema-ex-parkeren-berm-smal-sloot.svg",
+  "titel": "Een smalle grasstrook en een sloot naast de weg",
+  "beschrijving": "Zicht door de voorruit in een straat aan de rand van een dorp, in de bebouwde kom, met één rijbaan zonder strepen. Rechts naast de rijbaan ligt een smalle grasstrook van ongeveer 1 meter breed, op dezelfde hoogte als de rijbaan. Daarachter loopt een sloot met water en daarachter een weide. Links staan huizen achter een trottoir. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-berm-voetganger",
+  "bestand": "img/schemas/schema-ex-parkeren-berm-voetganger.svg",
+  "titel": "Een voetganger op de grasstrook naast de weg",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom. Er is geen trottoir en geen fietspad. Rechts naast de rijbaan ligt een grasstrook van ongeveer 3,5 meter breed, op dezelfde hoogte als de rijbaan. Een voetganger wandelt over die grasstrook naar je toe, aan de buitenkant ervan. Achter de grasstrook staat een afsluiting van een weide.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-bocht-haag",
+  "bestand": "img/schemas/schema-ex-parkeren-bocht-haag.svg",
+  "titel": "Een bocht naar rechts achter een hoge haag",
+  "beschrijving": "Zicht door de voorruit op een smalle landelijke weg buiten de bebouwde kom met één rijbaan zonder middenstreep. De weg maakt verderop een bocht naar rechts. Aan de binnenkant van de bocht staat vlak naast de rijbaan een hoge haag, zodat je niet kan zien wat er na de bocht aankomt. Er is geen berm om naast de weg te gaan staan. Je passagier wil uitstappen.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-fietspad-uitstappen",
+  "bestand": "img/schemas/schema-ex-parkeren-fietspad-uitstappen.svg",
+  "titel": "Een straat met een rood fietspad rechts",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom met één rijstrook per richting en een onderbroken middenstreep. Rechts van je rijstrook ligt een rood fietspad, afgebakend met twee evenwijdige witte onderbroken strepen. Daarnaast ligt het trottoir met huizen erachter. Ver voor je rijdt een fietser op het fietspad. Er zijn geen parkeerplaatsen langs de rijbaan.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-garagepoort-buren",
+  "bestand": "img/schemas/schema-ex-parkeren-garagepoort-buren.svg",
+  "titel": "Een garagepoort in een woonstraat",
+  "beschrijving": "Zicht door de voorruit in een woonstraat in de bebouwde kom met tweerichtingsverkeer. Rechts staat een wit huis met een dubbele grijze garagepoort. Voor de poort is de stoeprand verlaagd. Langs de stoeprand voor en na de poort staan auto’s geparkeerd. Er staan geen verkeersborden en er zijn geen markeringen.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeren-definities",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-gras-gelijk-dorp",
+  "bestand": "img/schemas/schema-ex-parkeren-gras-gelijk-dorp.svg",
+  "titel": "Een dorpsstraat met een grasstrook naast de weg",
+  "beschrijving": "Zicht door de voorruit in een dorpsstraat in de bebouwde kom, met één rijbaan zonder middenstreep. Er is geen trottoir. Rechts naast de rijbaan ligt een brede grasstrook van ongeveer 4 meter, op dezelfde hoogte als het asfalt en zonder boordsteen. Daarachter staat een lage haag voor de voortuinen van de huizen. Links ligt een smallere grasstrook met huizen erachter. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-gras-verhoogd-buiten",
+  "bestand": "img/schemas/schema-ex-parkeren-gras-verhoogd-buiten.svg",
+  "titel": "Een landelijke weg met een hogere grasstrook",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg met één rijstrook per richting en een onderbroken middenstreep, tussen akkers. Rechts naast de rijbaan ligt een brede grasstrook die hoger ligt dan de rijbaan, met een boordsteen langs de rand. Daarachter ligt een akker. Er staan geen verkeersborden in de buurt.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-gras-verhoogd-dorp",
+  "bestand": "img/schemas/schema-ex-parkeren-gras-verhoogd-dorp.svg",
+  "titel": "Een woonstraat met een hogere grasstrook naast de weg",
+  "beschrijving": "Zicht door de voorruit in een woonstraat in de bebouwde kom, met één rijbaan zonder middenstreep. Er is geen trottoir. Rechts naast de rijbaan ligt een brede grasstrook die hoger ligt dan de rijbaan: ze begint met een boordsteen. Daarachter staan huizen met voortuinen. Links ligt ook een grasstrook met huizen. Er staan geen verkeersborden en er zijn geen parkeermarkeringen.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-half-trottoir",
+  "bestand": "img/schemas/schema-ex-parkeren-half-trottoir.svg",
+  "titel": "Een smalle straat waar auto’s half op het trottoir staan",
+  "beschrijving": "Zicht door de voorruit in een smalle straat met tweerichtingsverkeer in de bebouwde kom. Aan beide kanten ligt een trottoir. Rechts verderop staan drie auto’s geparkeerd met hun rechterwielen op het trottoir en hun linkerwielen op de rijbaan. Er staan geen verkeersborden en er zijn geen witte lijnen of vakken op het trottoir of op de rijbaan. Een stukje voor de geparkeerde auto’s is er nog plaats.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-hoog-bord",
+  "bestand": "img/schemas/schema-ex-parkeren-hoog-bord.svg",
+  "titel": "Een woonstraat met een hoog geplaatst bord",
+  "beschrijving": "Zicht door de voorruit in een rechte woonstraat in de bebouwde kom, zonder kruispunt in de buurt. Rechts op het trottoir staat een driehoekig waarschuwingsbord met kinderen op een hoge paal; de onderkant van het bord zit duidelijk hoger dan een personenauto. Langs de rechterkant staan geparkeerde auto’s, en een stuk voor het bord is er nog een vrije plaats.",
+  "borden": [
+   "Plaats waar speciaal veel kinderen komen"
+  ],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-links-eenrichting",
+  "bestand": "img/schemas/schema-ex-parkeren-links-eenrichting.svg",
+  "titel": "Een eenrichtingsstraat met links een vrije plaats",
+  "beschrijving": "Zicht door de voorruit in een straat met eenrichtingsverkeer in de bebouwde kom. Rechts staat het blauwe bord met een witte pijl naar boven. Rechts langs het trottoir staan over de hele lengte auto’s geparkeerd. Links langs het trottoir staan ook auto’s, maar daar is een vrije plaats. De straat is breed genoeg.",
+  "borden": [
+   "Openbare weg met eenrichtingsverkeer"
+  ],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-middenberm-gras",
+  "bestand": "img/schemas/schema-ex-parkeren-middenberm-gras.svg",
+  "titel": "Een weg met twee rijbanen en een grasstrook ertussen",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom met twee gescheiden rijbanen. Jouw rijbaan heeft twee rijstroken. Links ervan ligt een brede strook gras die jouw rijbaan scheidt van de rijbaan van de tegenliggers. Er staat geen blauw bord van autosnelweg of autoweg. Rechts ligt een grasstrook naast de rijbaan.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-motor-trottoir",
+  "bestand": "img/schemas/schema-ex-parkeren-motor-trottoir.svg",
+  "titel": "Met de motorfiets in een winkelstraat",
+  "beschrijving": "Zicht over het stuur van een motorfiets in een straat in de bebouwde kom. Rechts ligt een heel breed trottoir van ongeveer 5 meter met daarachter winkels. Op het trottoir lopen een paar voetgangers, dicht bij de winkels. Langs de rand van de rijbaan staan auto’s geparkeerd. Er staan geen verkeersborden en er zijn geen markeringen op het trottoir.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-overweg-uitstappen",
+  "bestand": "img/schemas/schema-ex-parkeren-overweg-uitstappen.svg",
+  "titel": "Een overweg vlak voor een huis",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg buiten de bebouwde kom met één rijbaan. Verderop kruist een spoorlijn met één spoor de weg. Rechts voor de overweg staat het Andreaskruis voor één spoor. Er zijn geen slagbomen. Net voorbij de overweg staat rechts een huis met een oprit. Er komt geen trein.",
+  "borden": [
+   "Overweg voor enkel spoor"
+  ],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-plateau-woonstraat",
+  "bestand": "img/schemas/schema-ex-parkeren-plateau-woonstraat.svg",
+  "titel": "Een verhoogd plateau in een woonstraat",
+  "beschrijving": "Zicht door de voorruit in een rechte woonstraat in de bebouwde kom. Verderop ligt over de hele breedte van de rijbaan een verhoogd plateau in rode klinkers, met een schuine oprit ervoor en erna. Rechts staat het driehoekige waarschuwingsbord voor een verhoogde inrichting. Op het plateau is er geen kruispunt en geen zebrapad. Rechts op het plateau staat een huis met een voordeur aan het trottoir.",
+  "borden": [
+   "Verhoogde inrichting"
+  ],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-rijstroken-stad",
+  "bestand": "img/schemas/schema-ex-parkeren-rijstroken-stad.svg",
+  "titel": "Een brede stadsweg met twee rijstroken in jouw richting",
+  "beschrijving": "Zicht door de voorruit op een brede weg in de bebouwde kom. In jouw richting zijn er twee rijstroken, gescheiden door een onderbroken streep; je rijdt op de rechtse. Links daarvan liggen twee rijstroken voor de tegenliggers, achter een doorlopende streep. Rechts van jouw rijstrook ligt meteen het trottoir. Er zijn geen parkeerstroken, geen parkeervakken en geen parkeerborden.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-smal-eenrichting",
+  "bestand": "img/schemas/schema-ex-parkeren-smal-eenrichting.svg",
+  "titel": "Een smalle eenrichtingsstraat met auto’s aan de linkerkant",
+  "beschrijving": "Zicht door de voorruit in een smalle straat met eenrichtingsverkeer in de bebouwde kom. Aan het begin staat rechts het blauwe bord met een witte pijl naar boven. Links staan over de hele lengte auto’s geparkeerd. Rechts langs het trottoir is er een vrije plaats. De rijbaan is ongeveer 6 meter breed.",
+  "borden": [
+   "Openbare weg met eenrichtingsverkeer"
+  ],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-te-dicht-achter",
+  "bestand": "img/schemas/schema-ex-parkeren-te-dicht-achter.svg",
+  "titel": "Van bovenaf: drie auto’s langs een trottoir",
+  "beschrijving": "Bovenaanzicht van een straat in de bebouwde kom. Onderaan ligt het trottoir, erboven de rijbaan waarop het verkeer van links naar rechts rijdt. Langs het trottoir staan drie auto’s achter elkaar geparkeerd: rechts een rode auto, in het midden een blauwe auto en links een grijze auto. De blauwe auto staat heel dicht achter de rode auto, met een veel kleinere tussenruimte dan die tussen de blauwe en de grijze auto.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-tegenover-bestelwagen",
+  "bestand": "img/schemas/schema-ex-parkeren-tegenover-bestelwagen.svg",
+  "titel": "Een vrije plaats tegenover een bestelwagen",
+  "beschrijving": "Zicht door de voorruit in een straat met tweerichtingsverkeer in de bebouwde kom, zonder middenstreep, ongeveer 7 meter breed. Links aan de overkant staat een witte bestelwagen geparkeerd langs het trottoir, met zijn voorkant naar je toe. Rechts, recht tegenover de bestelwagen, is er een vrije plaats langs het trottoir. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-tweede-rij",
+  "bestand": "img/schemas/schema-ex-parkeren-tweede-rij.svg",
+  "titel": "Een straat waar alle parkeerplaatsen bezet zijn",
+  "beschrijving": "Zicht door de voorruit in een winkelstraat in de bebouwde kom met tweerichtingsverkeer. Langs de rechterkant van de rijbaan staan over de hele lengte auto’s geparkeerd, bumper aan bumper; er is nergens een vrije plaats. Op het trottoir lopen mensen. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-vlak-voor-zijstraat",
+  "bestand": "img/schemas/schema-ex-parkeren-vlak-voor-zijstraat.svg",
+  "titel": "Een vrije plaats vlak voor een zijstraat",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, met één rijbaan zonder middenstreep. Vlak voor je rechts staat een rode auto geparkeerd langs de stoeprand. Verderop rechts komt een zijstraat uit: je ziet de rijbaan van de zijstraat naar rechts weglopen, met aan beide kanten een trottoir; in de zijstraat rijdt een gele auto. Op de hoek ligt een grasperk. Tussen de rode auto en de hoek van de zijstraat is er een vrije plaats langs de stoeprand. Er staan geen verkeersborden en er zijn geen markeringen langs de stoeprand.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-voor-verkeerslicht",
+  "bestand": "img/schemas/schema-ex-parkeren-voor-verkeerslicht.svg",
+  "titel": "Een vrije plaats kort voor een verkeerslicht",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, met één rijbaan zonder middenstreep, die verderop een kruispunt bereikt: links en rechts komt een zijstraat uit. Rechts zie je de rijbaan van de zijstraat naar rechts weglopen, met een grasperk op de hoek. Op de hoek rechts, net voor het kruispunt, staat een verkeerslicht op een paal; op de rijbaan ligt daar een witte stopstreep. Langs de rechterkant van de rijbaan staat een geparkeerde auto; tussen die auto en het verkeerslicht is er een vrije plaats. Er zijn geen parkeervakken of borden.",
+  "borden": [],
+  "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-parkeren-voorrangsweg-berm",
+  "bestand": "img/schemas/schema-ex-parkeren-voorrangsweg-berm.svg",
+  "titel": "Een voorrangsweg met een brede grasstrook",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom met één rijstrook per richting en een onderbroken middenstreep. Rechts staat het bord van een voorrangsweg: een oranje-gele ruit met witte rand. Rechts naast de rijbaan ligt een brede grasstrook van ongeveer 4 meter, op dezelfde hoogte als de rijbaan. Daarachter liggen akkers.",
+  "borden": [
+   "Voorrangsweg"
+  ],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ }
+]

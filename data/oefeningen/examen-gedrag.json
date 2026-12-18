@@ -26,7 +26,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Een bestuurder zit achter het stuur; zijn linkerhand ligt op het stuur en met zijn rechterhand houdt hij een smartphone vast ter hoogte van de middenconsole. Door de voorruit zie je wazig een straat met huizen. Er zijn geen borden of leesbare nummerplaten te zien. Of de auto rijdt of stilstaat, kun je niet zien; dat staat in de vraag.",
-    "opmerking": "Wegcode 8.4: gsm vasthouden en gebruiken als bestuurder, ook als je in het verkeer stilstaat. KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+    "opmerking": "Wegcode 8.4: gsm vasthouden en gebruiken als bestuurder, ook als je in het verkeer stilstaat. KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "gd-gsm"
   },
   {
     "id": "EX-GD-02",
@@ -55,7 +56,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Een rode gevarendriehoek met oranje vlak staat aan de rand van een natte landelijke weg, op de witte kantstreep naast de berm met hoog gras. Verderop zie je huizen en bomen; er rijdt geen verkeer. De auto met pech is niet in beeld. Niets op de foto toont een afstand, die moet je zelf kennen.",
-    "opmerking": "Wegcode 51 (gevarendriehoek). Staat niet in het KB van 30 september 2005 bij de 2de tot 4de graad, dus gewoon."
+    "opmerking": "Wegcode 51 (gevarendriehoek). Staat niet in het KB van 30 september 2005 bij de 2de tot 4de graad, dus gewoon.",
+    "groep": "as-driehoek"
   },
   {
     "id": "EX-GD-03",
@@ -113,7 +115,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Schuin rechts voor je staat een bus stil aan de rand van een weg buiten een dorp. Achteraan hangt een oranjegeel vierkant bord met twee kinderen en de oranje lichten links en rechts knipperen samen. Naast de bus staan twee kinderen met een boekentas op de berm.",
-    "opmerking": "Wegcode 39bis.2 (schoolvervoer met knipperende richtingaanwijzers): KB 30 september 2005, 3de graad, dus zwaar."
+    "opmerking": "Wegcode 39bis.2 (schoolvervoer met knipperende richtingaanwijzers): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-schoolbus-knipper"
   },
   {
     "id": "EX-GD-05",
@@ -142,7 +145,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Zicht door de voorruit in een straat met huizen. Rechts voor je staat een lijnbus met een gele band aan een haltepaal; zijn linker richtingaanwijzer knippert. Op het trottoir staat iemand naast de haltepaal.",
-    "opmerking": "Wegcode 39 (lijnbus verlaat halte in de bebouwde kom). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon."
+    "opmerking": "Wegcode 39 (lijnbus verlaat halte in de bebouwde kom). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon.",
+    "groep": "ov-bus-vertrek"
   },
   {
     "id": "EX-GD-06",
@@ -171,7 +175,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Zicht door de voorruit: links op de rijbaan staat een tram stil, met de sporen in de rijbaan. Er is geen vluchtheuvel. Drie reizigers lopen over de rijbaan voor je naar het trottoir rechts, waar een tramhalte met wachthuisje staat.",
-    "opmerking": "Wegcode 40.3.2 (stoppen bij een tramhalte zonder vluchtheuvel als reizigers in- of uitstappen): KB 30 september 2005, 3de graad, dus zwaar."
+    "opmerking": "Wegcode 40.3.2 (stoppen bij een tramhalte zonder vluchtheuvel als reizigers in- of uitstappen): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-tram-halte"
   },
   {
     "id": "EX-GD-07",
@@ -289,7 +294,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Zicht door de voorruit op een weg met twee rijrichtingen tussen akkers, zonder huizen of straatverlichting, met witte paaltjes langs de kant. Vlak voor je rechts rijdt een fietser (gele jas, rode helm) aan de rand van de rijbaan; de fiets met twee wielen en kader is duidelijk te zien. Er is geen ander verkeer.",
-    "opmerking": "Wegcode 40ter (zijdelingse afstand van minstens 1 meter, buiten de bebouwde kom 1,5 meter): KB 30 september 2005, 3de graad, dus zwaar."
+    "opmerking": "Wegcode 40ter (zijdelingse afstand van minstens 1 meter, buiten de bebouwde kom 1,5 meter): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "kw-afstand-tweewieler"
   },
   {
     "id": "EX-GD-11",
@@ -318,7 +324,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Zicht door de voorruit in een straat met huizen. Rechts staat een blauw rechthoekig bord met het woord Fietsstraat, een fietser en een rode auto erachter. Twee fietsers rijden naast elkaar op de rechterhelft van de rijbaan voor je.",
-    "opmerking": "Fietszone (wegcode 22novies). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon. De snelheid (30) is niet de kern van de vraag."
+    "opmerking": "Fietszone (wegcode 22novies). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon. De snelheid (30) is niet de kern van de vraag.",
+    "groep": "fietszone-inhalen"
   },
   {
     "id": "EX-GD-12",
@@ -585,7 +592,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Een kind staat naast een meetlat met streepjes van 1,00 tot 1,40 meter; de bovenkant van het hoofd komt tot aan 1,30 meter. Rechts staat de achterbank van een auto met een gordel.",
-    "opmerking": "Wegcode 35.1.1, tweede lid (kinderen kleiner dan 1,35 m in een aangepast beveiligingssysteem): KB 30 september 2005, 3de graad, dus zwaar."
+    "opmerking": "Wegcode 35.1.1, tweede lid (kinderen kleiner dan 1,35 m in een aangepast beveiligingssysteem): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "gd-kind-135"
   },
   {
     "id": "EX-GD-21",

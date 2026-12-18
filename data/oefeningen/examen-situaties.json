@@ -1,0 +1,771 @@
+[
+  {
+    "id": "EX-SI-01",
+    "les": 0,
+    "onderwerp": "T22",
+    "theorieblok": "voorrang-reageren-op-hulpdiensten",
+    "type": "meerkeuze",
+    "vraag": "Je hoort een sirene en ziet dit in je spiegel. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-ziekenwagen-spiegel",
+    "opties": [
+      "Je rijdt sneller om voor hem te blijven",
+      "Je remt meteen hard op je rijstrook",
+      "Je gaat zo ver mogelijk rechts en stopt zo nodig"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een voertuig met blauw licht en sirene moet zo snel mogelijk door. Maak meteen plaats: ga zo ver mogelijk naar rechts en stop als dat nodig is. Hard remmen midden op je rijstrook houdt hem net tegen.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit bij nacht op een weg met twee rijrichtingen buiten de bebouwde kom, met rechts een grasberm met paaltjes. In de grote binnenspiegel nadert een ziekenwagen met twee blauwe lichten op het dak. Voor je is de weg vrij.",
+    "opmerking": "Wegcode 38: bij het geluidssein meteen de doorgang vrijmaken, voorrang verlenen en zo nodig stoppen. Overtreding van de 3de graad (KB 30 september 2005), dus zwaar.",
+    "groep": "prio-sirene"
+  },
+  {
+    "id": "EX-SI-02",
+    "les": 0,
+    "onderwerp": "T22",
+    "theorieblok": "voorrang-reageren-op-hulpdiensten",
+    "type": "meerkeuze",
+    "vraag": "Je staat voor rood. Achter je staat een ziekenwagen met sirene. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-sirene-rood",
+    "opties": [
+      "Je blijft voor het rood staan, zo nodig wat opzij",
+      "Je rijdt voorzichtig door het rode licht",
+      "Je rijdt tot midden op het kruispunt en wacht daar"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Ook voor een ziekenwagen mag je niet door het rode licht rijden: dat geeft geen uitzondering voor jou. Maak plaats waar het veilig kan, bijvoorbeeld wat opzij. De ziekenwagen zelf mag wel door het rood.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een stadsstraat: je staat stil voor de stopstreep van een kruispunt en het verkeerslicht rechts is rood. Over het kruispunt rijdt een blauwe auto van links naar rechts. In de grote binnenspiegel staat vlak achter je een ziekenwagen met blauwe lichten.",
+    "opmerking": "Wegcode 38 vraagt de doorgang vrij te maken, maar geeft geen recht om een rood licht te negeren (wegcode 61.1, 3de graad, KB 30 september 2005). Alleen het prioritaire voertuig zelf mag met sirene voorzichtig door het rood (wegcode 37.4). Doordenker. Zwaar."
+  },
+  {
+    "id": "EX-SI-03",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-stappenplan",
+    "type": "meerkeuze",
+    "vraag": "De zwaargewonde bestuurder zit nog in de auto. Er komen vlammen uit. Mag je hem uit de auto halen?",
+    "afbeelding": "schema-ex-situaties-auto-brand",
+    "opties": [
+      "Nee, een zwaargewonde verplaats je nooit",
+      "Ja, bij brandgevaar mag dat"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Normaal verplaats je een zwaargewonde niet. Bij brand- of ontploffingsgevaar is blijven zitten gevaarlijker, dus dan breng je hem weg uit de gevarenzone.",
+    "bronnen": [
+      "ONGE-001",
+      "ONGE-015"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg. Rechts in de berm staat een rode auto met zijn neus tegen een boom; vooraan komen vlammen en rook uit. Door de achterruit zie je het hoofd van de bestuurder. Je eigen auto staat stil.",
+    "opmerking": "Eerste hulp bij een ongeval: zwaargewonden niet verplaatsen, behalve bij brand- of ontploffingsgevaar (cursus, ongeval-stappenplan). Geen overtreding uit het KB van 30 september 2005, dus gewoon. Doordenker."
+  },
+  {
+    "id": "EX-SI-04",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-stappenplan",
+    "type": "meerkeuze",
+    "vraag": "Deze gewonde vraagt om water. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-gewonde-drinken",
+    "opties": [
+      "Je geeft hem een paar slokjes water",
+      "Je geeft hem water met wat suiker",
+      "Je geeft hem niets te drinken"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Geef een slachtoffer niets te eten of te drinken. Misschien moet hij nog verzorgd of geopereerd worden. Stel hem gerust en blijf bij hem tot de hulpdiensten er zijn.",
+    "bronnen": [
+      "ONGE-005",
+      "ONGE-015"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een man met een bloedende wonde aan zijn hoofd zit naast de weg in het gras. Een vrouw in een fluohesje houdt een fles water naar hem toe. Op de achtergrond staat een auto met knipperende alarmlichten en op de weg een gevarendriehoek.",
+    "opmerking": "Eerste hulp: slachtoffers niets te eten of te drinken geven (cursus, ongeval-stappenplan). Geen overtreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-SI-05",
+    "les": 0,
+    "onderwerp": "T35",
+    "theorieblok": "ongeval-hulpverlening-blijven",
+    "type": "meerkeuze",
+    "vraag": "Niemand is gewond. De twee auto’s blokkeren het kruispunt. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-blikschade-kruispunt",
+    "opties": [
+      "Je laat de auto’s staan tot de politie er is",
+      "Je rijdt weg en belt later je verzekeraar",
+      "Je zet ze aan de kant en vult samen het formulier in"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Bij enkel blikschade haal je de auto’s uit het verkeer, zodat het weer vlot kan rijden. Daarna blijf je ter plaatse en vul je samen het aanrijdingsformulier in.",
+    "bronnen": [
+      "ONGE-001",
+      "ONGE-009"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een kruispunt in een woonwijk. Midden op het kruispunt staan een blauwe en een gele auto tegen elkaar, met een deuk in de gele. De twee bestuurders staan op het trottoir; achter de auto’s wachten andere auto’s.",
+    "opmerking": "Wegcode 52.1 en 52.2: maatregelen voor de vlotheid van het verkeer, ter plaatse blijven en samen vaststellen. Niet opgenomen in het KB van 30 september 2005, dus gewoon.",
+    "groep": "si-ongeval-verplaatsen"
+  },
+  {
+    "id": "EX-SI-06",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-hulpverlening-blijven",
+    "type": "meerkeuze",
+    "vraag": "Je hebt deze fietser aangereden. Hij is gewond. Moet je je auto nu uit de weg zetten?",
+    "afbeelding": "schema-ex-situaties-fietser-gewond",
+    "opties": [
+      "Nee, bij gewonden laat je je auto staan",
+      "Ja, het verkeer moet zo snel mogelijk door"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Is er iemand gewond, dan verplaats je je auto niet. Zo kan de politie vaststellen wat er gebeurd is. Zet je alarmlichten aan, bel 112 en help de fietser.",
+    "bronnen": [
+      "ONGE-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een straat. Een witte auto staat schuin over de rijbaan. Vlak voor de auto ligt een fiets op de grond en zit een fietser op de rijbaan. Achter de witte auto wachten twee auto’s.",
+    "opmerking": "Wegcode 52.1, derde lid: het voertuig moet niet verplaatst worden bij een ongeval met lichamelijk letsel; de cursus zegt: niet verplaatsen. Niet opgenomen in het KB van 30 september 2005, dus gewoon. Doordenker tegenover blikschade.",
+    "groep": "si-ongeval-verplaatsen"
+  },
+  {
+    "id": "EX-SI-07",
+    "les": 0,
+    "onderwerp": "T35",
+    "theorieblok": "ongeval-hulpverlening-blijven",
+    "type": "meerkeuze",
+    "vraag": "Deze bestuurder wil wegrijden zonder iets in te vullen. Er is niemand gewond. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-tegenpartij-weg",
+    "opties": [
+      "Je noteert zijn nummerplaat en belt de politie",
+      "Je laat hem gaan, er is toch niemand gewond",
+      "Je rijdt hem achterna tot hij stopt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Ook bij enkel blikschade moet elke partij ter plaatse blijven. Wil de andere bestuurder niet meewerken, dan haal je de politie erbij via 101. Noteer zijn nummerplaat of neem een foto.",
+    "bronnen": [
+      "ONGE-001",
+      "ONGE-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat. Vlak voor je staat een grijze auto met een deuk in de achterbumper; de bestuurder loopt naar zijn portier. Op het dashboard staat het symbool van de alarmlichten.",
+    "opmerking": "Wegcode 52.2: ter plaatse blijven om samen vast te stellen, of bij geen akkoord een bevoegd persoon laten vaststellen. 101 voor dringende politiehulp (cursus, ongeval-alarmnummers). Gewoon."
+  },
+  {
+    "id": "EX-SI-08",
+    "les": 0,
+    "onderwerp": "T21",
+    "theorieblok": "openbaar-overweg-signalisatie",
+    "type": "meerkeuze",
+    "vraag": "De slagbomen zijn nog open en je ziet geen trein. Mag je nog oversteken?",
+    "afbeelding": "schema-ex-situaties-overweg-rood-open",
+    "opties": [
+      "Ja, de slagbomen zijn nog open",
+      "Ja, als je eerst goed links en rechts kijkt",
+      "Nee, je stopt voor de stopstreep"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "De rode lichten knipperen: dan mag je de overweg niet meer op, ook niet als de slagbomen nog open zijn. De slagbomen gaan pas even later dicht.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg die een spoorweg kruist. Aan beide kanten staat een paal met een wit kruis met rode rand en twee rode lichten; aan elke paal brandt één rood licht. De rood-witte slagbomen staan nog rechtop en er is geen trein te zien.",
+    "opmerking": "Wegcode 20.3: verboden zich op een overweg te begeven wanneer de rode knipperlichten branden, ook met open slagbomen. Overtreding van de 4de graad (KB 30 september 2005), dus zwaar."
+  },
+  {
+    "id": "EX-SI-09",
+    "les": 0,
+    "onderwerp": "T21",
+    "theorieblok": "openbaar-overweg-gedrag",
+    "type": "meerkeuze",
+    "vraag": "Na de overweg staat het verkeer stil. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-overweg-file",
+    "opties": [
+      "Je wacht voor de overweg tot er plaats is",
+      "Je rijdt tot op de sporen en wacht daar",
+      "Je rijdt al tot net voor de laatste auto"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Rij een overweg pas op als je er zeker weer af kan. Anders sta je vast op de sporen als er een trein komt. Wacht dus voor de overweg tot er na de sporen genoeg plaats is.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in de schemering op een weg die een spoorweg kruist. Vlak voor je liggen de sporen; de lichten van de overweg branden niet en de slagbomen staan open. Meteen na de sporen staat een rij auto’s stil met brandende remlichten.",
+    "opmerking": "Wegcode 20.4: de overweg niet oprijden als het verkeer zo belemmerd is dat je er waarschijnlijk zou moeten stoppen. Overtreding van de 2de graad (KB 30 september 2005), dus gewoon."
+  },
+  {
+    "id": "EX-SI-10",
+    "les": 0,
+    "onderwerp": "T21",
+    "theorieblok": "openbaar-overweg-signalisatie",
+    "type": "meerkeuze",
+    "vraag": "Aan de overweg knippert dit witte licht. Mag je oversteken?",
+    "afbeelding": "schema-ex-situaties-overweg-wit",
+    "opties": [
+      "Nee, een trein nadert",
+      "Ja, maar je blijft goed opletten",
+      "Nee, je moet eerst helemaal stoppen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het witte knipperlicht betekent dat je de overweg mag oversteken. Blijf toch opletten en kijk of er niets nadert. De rode lichten zijn hier uit.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg die een spoorweg kruist. Aan beide kanten staat een paal met een wit kruis met rode rand. De twee rode lichten zijn uit; het witte licht eronder knippert. De slagbomen staan open.",
+    "opmerking": "Wegcode 64.3: het maanwitte knipperlicht aan een overweg betekent dat je mag doorrijden. Geen overtreding uit het KB van 30 september 2005, dus gewoon. Doordenker."
+  },
+  {
+    "id": "EX-SI-11",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Er komt geen tegenligger. Mag je de tractor nu inhalen?",
+    "afbeelding": "schema-ex-situaties-overweg-tractor",
+    "opties": [
+      "Ja, er komt toch geen tegenligger",
+      "Nee, niet vlak voor deze overweg",
+      "Ja, een traag voertuig mag je altijd inhalen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag een voertuig met meer dan twee wielen niet links inhalen bij een overweg zonder slagbomen en zonder lichten. Wacht tot je over de sporen bent.",
+    "bronnen": [
+      "PLAA-001",
+      "PLAA-003"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg met een onderbroken middenstreep. Voor je rijdt een groene tractor met een oranje zwaailicht naar een spoorweg. Rechts vlak voor de sporen staat een wit kruis met rode rand; er zijn geen slagbomen en geen lichten.",
+    "opmerking": "Wegcode 17.2.1°: niet links inhalen bij een overweg met het kruis, tenzij er slagbomen of verkeerslichten zijn. Overtreding van de 3de graad (KB 30 september 2005), dus zwaar."
+  },
+  {
+    "id": "EX-SI-12",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "De tram rijdt traag. Langs welke kant haal je hem in?",
+    "afbeelding": "schema-ex-situaties-tram-inhalen",
+    "opties": [
+      "Langs links",
+      "Langs rechts",
+      "Een tram mag je niet inhalen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een tram op de rijbaan haal je rechts in, ook als hij stilstaat. Links rijd je de tegenliggers tegemoet.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een brede stadsstraat met tramsporen in het midden en een bovenleiding. Op de sporen rijdt een tram voor je uit. Rechts van de tram is je rijstrook vrij tot het trottoir.",
+    "opmerking": "Wegcode 16.9: spoorvoertuigen op de rijbaan rechts inhalen. Overtreding van de 2de graad (KB 30 september 2005), dus gewoon.",
+    "groep": "ov-tram-links"
+  },
+  {
+    "id": "EX-SI-13",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Er komt nog geen tegenligger. Mag je de vrachtwagen hier inhalen?",
+    "afbeelding": "schema-ex-situaties-heuveltop",
+    "opties": [
+      "Nee, je ziet niet wat achter de top komt",
+      "Ja, de middenstreep is onderbroken",
+      "Ja, als je flink optrekt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Vlak voor een heuveltop kan je niet zien of er een tegenligger aankomt. Dan is inhalen verboden, ook al is de streep onderbroken.",
+    "bronnen": [
+      "PLAA-001",
+      "PLAA-003"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg die omhoog loopt naar een heuveltop; achter de top zie je de weg niet meer. In het midden ligt een onderbroken streep. Voor je rijdt een vrachtwagen de helling op.",
+    "opmerking": "Wegcode 17.1 en 17.2.3°: niet inhalen zonder voldoende zicht, onder meer bij het naderen van een heuveltop. Overtreding van de 4de graad (KB 30 september 2005), dus zwaar. Doordenker: onderbroken streep."
+  },
+  {
+    "id": "EX-SI-14",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op een voorrangsweg. Mag je de tractor inhalen ter hoogte van de zijweg?",
+    "afbeelding": "schema-ex-situaties-voorrangsweg-inhalen",
+    "opties": [
+      "Nee, op een kruispunt mag je nooit inhalen",
+      "Ja, als het verder veilig kan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op een kruispunt mag je niet inhalen als je er voorrang moet verlenen. Op een voorrangsweg moet je dat niet. Dan mag het, als de weg vrij is en je ver genoeg ziet.",
+    "bronnen": [
+      "PLAA-001",
+      "PLAA-003"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom met een onderbroken middenstreep. Rechts staat het ruitvormige bord van een voorrangsweg. Verderop komt van rechts een zijweg uit. Voor je rijdt een tractor; er komt geen tegenligger.",
+    "opmerking": "Wegcode 17.2.2°: inhalen verboden op kruispunten met voorrang van rechts of waar je voorrang moet verlenen; op een voorrangsweg dus toegelaten. Juist antwoord is het toegelaten gedrag, dus gewoon. Doordenker."
+  },
+  {
+    "id": "EX-SI-15",
+    "les": 0,
+    "onderwerp": "T28",
+    "theorieblok": "keren-achteruitrijden",
+    "type": "meerkeuze",
+    "vraag": "Je wil hier keren. Er komt geen verkeer. Mag dat?",
+    "afbeelding": "schema-ex-situaties-keren-streep",
+    "opties": [
+      "Ja, als je je richtingaanwijzer gebruikt",
+      "Nee, niet over deze doorlopende streep",
+      "Ja, er komt toch niemand aan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een doorlopende witte streep mag je niet overschrijden. Daarom mag je er ook niet over keren. Keer pas waar de streep onderbroken is, of op een kruispunt.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom, met een doorlopende witte middenstreep. Er komt geen verkeer. Op het scherm in het dashboard staat een pijl die omkeert.",
+    "opmerking": "Wegcode 72.2: een doorlopende witte streep die de rijrichtingen scheidt niet overschrijden. Overtreding van de 3de graad (KB 30 september 2005), dus zwaar.",
+    "groep": "wg-doorlopend"
+  },
+  {
+    "id": "EX-SI-16",
+    "les": 0,
+    "onderwerp": "T31",
+    "theorieblok": "gedrag-gordel",
+    "type": "meerkeuze",
+    "vraag": "Je passagier achteraan zegt: het is maar een kort ritje. Moet hij zijn gordel dragen?",
+    "afbeelding": "schema-ex-situaties-gordel-achter",
+    "opties": [
+      "Nee, achteraan is dat niet verplicht",
+      "Nee, niet voor een korte rit in de stad",
+      "Ja, ook achteraan en voor een korte rit"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Iedereen in de auto draagt de gordel, ook achteraan en ook voor een kort ritje. Bij een ongeval vliegt een passagier zonder gordel naar voren, ook tegen jou.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een woonstraat. In de grote binnenspiegel zit een volwassen passagier op de achterbank; de gordel hangt nog naast hem.",
+    "opmerking": "Wegcode 35.1.1: gordel verplicht op alle plaatsen die ermee uitgerust zijn. Overtreding van de 2de graad (KB 30 september 2005), dus gewoon."
+  },
+  {
+    "id": "EX-SI-17",
+    "les": 0,
+    "onderwerp": "T31",
+    "theorieblok": "gedrag-kinderzitjes-uitzonderingen",
+    "type": "meerkeuze",
+    "vraag": "Een derde zitje past niet meer. Mag het middelste kind van 6 jaar zo mee met de gordel?",
+    "afbeelding": "schema-ex-situaties-derde-kind",
+    "opties": [
+      "Ja, in deze situatie mag dat",
+      "Nee, elk kind onder 1,35 m moet in een zitje",
+      "Nee, dan moet het vooraan in een zitje"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Passen er na twee kinderzitjes geen drie meer, dan mag een derde kind van minstens 3 jaar achteraan met de gewone gordel mee. Dat is een uitzondering.",
+    "bronnen": [
+      "GEDR-001",
+      "GEDR-004"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van de achterbank: links en rechts een kinderzitje met een kind erin, samen bijna de hele bank. In het midden zit een derde kind zonder zitje met de gewone driepuntsgordel om. Onder de kinderen staan lengtes van 1,05 m, 1,20 m en 1,15 m.",
+    "opmerking": "Wegcode 35.1.2: uitzondering voor een derde kind van minstens 3 jaar achteraan als twee kinderzitjes geen plaats laten voor een derde. Juist antwoord is het toegelaten gedrag, dus gewoon. Doordenker.",
+    "groep": "gd-kind-135"
+  },
+  {
+    "id": "EX-SI-18",
+    "les": 0,
+    "onderwerp": "T30",
+    "theorieblok": "gedrag-gsm",
+    "type": "meerkeuze",
+    "vraag": "Je staat in een parkeervak en je motor is uit. Mag je je gsm in de hand nemen om te bellen?",
+    "afbeelding": "schema-ex-situaties-gsm-parking",
+    "opties": [
+      "Ja, als je geparkeerd staat mag dat",
+      "Nee, enkel handsfree",
+      "Nee, enkel als je eerst uitstapt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het verbod op je gsm in de hand geldt tijdens het rijden, ook in de file of voor een rood licht. Sta je echt geparkeerd, dan mag je hem wel gebruiken.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een parking met witte vakken en geparkeerde auto’s. De snelheidsmeter staat op 0 en op het scherm staat P en motor uit. Een hand houdt een gsm vast.",
+    "opmerking": "Wegcode 8.4: een draagbare telefoon in de hand is verboden, behalve als het voertuig stilstaat of geparkeerd is in de zin van de wegcode (cursus: geparkeerd mag). Juist antwoord is het toegelaten gedrag, dus gewoon. Doordenker.",
+    "groep": "gd-gsm"
+  },
+  {
+    "id": "EX-SI-19",
+    "les": 0,
+    "onderwerp": "T31",
+    "theorieblok": "gedrag-lading",
+    "type": "meerkeuze",
+    "vraag": "Je wil zo naar het containerpark rijden. Wat moet je eerst doen?",
+    "afbeelding": "schema-ex-situaties-lading-takken",
+    "opties": [
+      "Niets, losse takken mogen zo blijven",
+      "Je maakt de lading vast of dekt ze af met een net",
+      "Alleen wat trager rijden dan normaal"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je lading mag niet van je aanhangwagen kunnen vallen of waaien. Leg er een net of zeil over en maak het goed vast met spanbanden.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zijaanzicht van een personenauto met een kleine open aanhangwagen. De aanhangwagen is hoog opgeladen met losse takken en bladeren die boven de rand uitsteken. Er ligt geen net of zeil over en er zit geen spanband rond.",
+    "opmerking": "Wegcode 45: de lading moet zo geschikt en vastgemaakt zijn dat ze niet kan vallen; middelen (banden, netten, zeilen) correct gebruiken (cursus, gedrag-lading). Overtreding van de 2de graad (KB 30 september 2005), dus gewoon."
+  },
+  {
+    "id": "EX-SI-20",
+    "les": 0,
+    "onderwerp": "T36",
+    "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een voorlopig rijbewijs. Mag je deze kleine aanhangwagen trekken?",
+    "afbeelding": "schema-ex-situaties-voorlopig-aanhangwagen",
+    "opties": [
+      "Ja, hij weegt minder dan 750 kg",
+      "Nee, dat mag niet met een voorlopig rijbewijs"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Met een voorlopig rijbewijs mag je geen aanhangwagen trekken, hoe klein of licht ook. Dat mag pas met je echte rijbewijs B.",
+    "bronnen": [
+      "RIJB-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Achteraanzicht van een witte personenauto met een blauw L-teken op de achterruit. Achter de auto hangt een kleine lege aanhangwagen met het opschrift MTM 500 kg.",
+    "opmerking": "Beperking van de oefenperiode: geen aanhangwagen met een voorlopig rijbewijs (Vlaanderen.be, cursus). Geen overtreding uit het KB van 30 september 2005, dus gewoon. Doordenker: met rijbewijs B mag een aanhangwagen tot 750 kg wel."
+  },
+  {
+    "id": "EX-SI-21",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-toegelaten-voertuigen",
+    "type": "meerkeuze",
+    "vraag": "Je sleept een defecte auto met een sleepkabel. Mag je via de autosnelweg naar de garage?",
+    "afbeelding": "schema-ex-situaties-sleepkabel",
+    "opties": [
+      "Ja, als je op de rechterrijstrook blijft",
+      "Ja, met je alarmlichten aan",
+      "Nee, dat is daar niet toegelaten"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Slepen met een kabel of stang is op de autosnelweg en de autoweg verboden. Neem een andere weg of laat een takeldienst komen.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zijaanzicht van een blauwe auto die met een korte sleepkabel met een rood vlaggetje een rode auto trekt. Ze rijden naar een blauw bord van de autosnelweg met eronder een pijl naar de oprit.",
+    "opmerking": "Wegcode 21.1 en 21.4.5°: verboden op de autosnelweg te slepen met een nood- of hulpkoppeling. Niet opgenomen in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-SI-22",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "ruiters-en-dieren",
+    "type": "meerkeuze",
+    "vraag": "Mag deze ruiter hier op de rijbaan rijden?",
+    "afbeelding": "ex-situaties-ruiter",
+    "opties": [
+      "Nee, enkel op een apart ruiterpad",
+      "Nee, ruiters moeten in de berm blijven",
+      "Ja, ruiters mogen de rijbaan volgen"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Ruiters zijn ook weggebruikers en volgen de rijbaan. Buiten de bebouwde kom mogen ze ook de berm rechts gebruiken, maar dat moet niet. Hou dus rekening met hen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto van een smalle betonweg tussen velden in de winter. Rechts op de rijbaan rijdt een ruiter op een wit paard van je weg. Links ligt een maïsstoppelveld, rechts een grasberm; op de achtergrond staan kale bomen en enkele borden met hun achterkant naar je toe.",
+    "opmerking": "Wegcode 9.1 en 9.1.3: ruiters volgen de rijbaan en mogen buiten de bebouwde kom de gelijkgrondse berm rechts volgen (cursus, ruiters-en-dieren). Juist antwoord is het toegelaten gedrag, dus gewoon.",
+    "groep": "ruiters-rijbaan"
+  },
+  {
+    "id": "EX-SI-23",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "gedrag-weer-ijs",
+    "type": "meerkeuze",
+    "vraag": "Het is 1 °C. Waar is de kans op een glad wegdek het grootst?",
+    "afbeelding": "schema-ex-situaties-brug-ijzel",
+    "opties": [
+      "Op de brug",
+      "Op de weg vlak voor je",
+      "Nergens, het vriest nog niet"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een brug koelt langs boven en onder af. Daar vriest het wegdek het eerst, ook als het elders nog net boven nul is. Rij er rustig over, zonder bruusk te remmen of te sturen.",
+    "bronnen": [
+      "GEDR-015"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg in de winter met wit berijpte velden. Een eindje verder gaat de weg over een brug over een rivier, met leuningen aan beide kanten. Op het dashboard staat 1 °C met een sneeuwvlokje.",
+    "opmerking": "Gedrag bij winterweer: op bruggen ontstaan ijsplekken het eerst (cursus, gedrag-weer-ijs). Geen overtreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-SI-24",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "gedrag-weer-ijs",
+    "type": "meerkeuze",
+    "vraag": "Je wil vertrekken. Is dit kijkgaatje genoeg?",
+    "afbeelding": "schema-ex-situaties-voorruit-ijs",
+    "opties": [
+      "Ja, als je traag rijdt",
+      "Ja, de ruit ontdooit onderweg wel",
+      "Nee, je maakt eerst de hele voorruit vrij"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Door een klein gaatje zie je fietsers en voetgangers opzij niet. Krab en ontdooi de hele voorruit, en ook je zijruiten en spiegels, voor je vertrekt.",
+    "bronnen": [
+      "GEDR-015"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht van op de bestuurdersplaats op een voorruit die bijna helemaal met ijs bedekt is. Alleen vlak voor het stuur is een klein rond stukje vrijgekrabd; daardoor zie je een stukje van de straat.",
+    "opmerking": "Gedrag bij winterweer: hele voorruit ontdooien, een kijkgaatje volstaat niet (cursus, gedrag-weer-ijs). Gewoon."
+  },
+  {
+    "id": "EX-SI-25",
+    "les": 0,
+    "onderwerp": "T30",
+    "theorieblok": "gedrag-vermoeidheid",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt al ruim 2 uur zonder stoppen. Je voelt je nog fit. Wat doe je?",
+    "afbeelding": "schema-ex-situaties-pauze",
+    "opties": [
+      "Je rijdt door, want je voelt je fit",
+      "Je zet de radio luider en rijdt door",
+      "Je neemt een pauze op de parking"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Vermoeidheid sluipt erin zonder dat je het merkt. De wet legt voor een auto geen vaste pauze op, maar het advies is: neem na hoogstens 2 uur rijden een pauze, ook als je je nog fit voelt.",
+    "bronnen": [
+      "GEDR-009"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een autosnelweg met drie rijstroken. Rechts staat een blauw bord met een witte P en het opschrift 1 km. Op het scherm in het dashboard staat rijtijd 2:05.",
+    "opmerking": "Vermoeidheid: pauzeer na maximaal 2 uur rijden (cursus, gedrag-vermoeidheid). Geen overtreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-SI-26",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-driekleurig",
+    "type": "meerkeuze",
+    "vraag": "Er komt niemand door de versmalling. Mag je doorrijden?",
+    "afbeelding": "schema-ex-situaties-werken-licht",
+    "opties": [
+      "Ja, het is maar een tijdelijk licht",
+      "Nee, je wacht tot het licht groen is",
+      "Ja, als je stapvoets rijdt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een tijdelijk verkeerslicht bij werken geldt net zoals een gewoon verkeerslicht. Bij rood wacht je, ook als je niemand ziet komen. De tegenliggers kunnen elk moment groen krijgen.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een landelijke weg. Op je rijhelft liggen wegenwerken achter een rood-wit hek, met oranje kegels en een graafmachine. Rechts voor de werken staat een verkeerslicht op een geel statief; het brandt rood. Op de andere rijhelft komt niemand aan.",
+    "opmerking": "Wegcode 61.1: bij rood licht verboden de stopstreep of het licht voorbij te rijden; geldt ook voor tijdelijke lichten. Overtreding van de 3de graad (KB 30 september 2005), dus zwaar. Doordenker.",
+    "groep": "rood-niemand"
+  }
+]

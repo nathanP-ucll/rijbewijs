@@ -1,0 +1,787 @@
+[
+  {
+    "id": "EX-OV-01",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "voorrang-tram-spoorvoertuigen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in de rode auto op de rotonde. De tram wil de rotonde oversteken. Wie mag eerst?",
+    "afbeelding": "schema-ex-ov-rotonde-tram",
+    "opties": [
+      "Jij, je rijdt al op de rotonde",
+      "De tram"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een tram heeft voorrang, ook als jij al op de rotonde rijdt. Alleen een agent, verkeerslichten of een voorrangsbord voor de tram kunnen dat anders regelen; hier is er geen.",
+    "bronnen": [
+      "VOOR-001",
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: schuin bovenaanzicht van een rotonde met voorrangsborden op de toegangswegen. Een grasbedding met tramsporen loopt dwars over de rotonde en het middeneiland. De rode auto rijdt op de ring naar de sporen toe; achteraan nadert een tram die de rotonde wil oversteken. Er zijn geen verkeerslichten.",
+    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen; de voorrang op de rotonde uit 12.3.1 geldt niet tegenover een tram): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-tram-voorrang"
+  },
+  {
+    "id": "EX-OV-02",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Je licht is groen en je wil links afslaan. Wat doe je?",
+    "afbeelding": "schema-ex-ov-linksaf-tram",
+    "opties": [
+      "Je laat de tram eerst voorbij",
+      "Je draait meteen af, jouw licht is groen",
+      "Je rijdt tot op de sporen en wacht daar"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Groen licht geeft je geen voorrang bij het afslaan. Wie links afslaat, laat tegenliggers voorgaan, en een tram heeft sowieso voorrang.",
+    "bronnen": [
+      "OPEN-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij regen op een brede stadsweg met twee tramsporen in het midden. Op het linkse spoor komt een tram tegemoet. Het verkeerslicht voor het kruispunt is groen en de linker richtingaanwijzer knippert op het dashboard.",
+    "opmerking": "Wegcode 19.3.3 (linksaf: voorrang aan tegenliggers): KB 30 september 2005, 3de graad, dus zwaar; daarnaast 12.1 (voorrang aan spoorvoertuigen, 2de graad).",
+    "groep": "ov-linksaf-tram"
+  },
+  {
+    "id": "EX-OV-03",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in de rode auto op het tramspoor. Achter je nadert een tram. Wat doe je?",
+    "afbeelding": "schema-ex-ov-sporen-vrijmaken",
+    "opties": [
+      "Je blijft op het spoor, de tram moet wachten",
+      "Je stopt meteen zodat de tram kan remmen",
+      "Je verlaat de sporen zodra het veilig kan"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag op sporen in de rijbaan rijden, maar de tram heeft voorrang. Daarom maak je de sporen zo snel mogelijk vrij, zonder gevaarlijke manoeuvres.",
+    "bronnen": [
+      "OPEN-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: schuin bovenaanzicht van een rechte stadsstraat met een tramspoor in elke rijrichting, in de rijbaan. De rode auto rijdt op het rechtse spoor en achter hem nadert een tram. Rechts van het spoor is de rijbaan vrij.",
+    "opmerking": "Wegcode 12.1 (voorrang verlenen aan spoorvoertuigen en zich zo snel mogelijk van de sporen verwijderen): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-sporen-rijbaan"
+  },
+  {
+    "id": "EX-OV-04",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "De sporen liggen tegen het trottoir. Mag je deze rijdende tram links inhalen?",
+    "afbeelding": "schema-ex-ov-tram-sporen-kant",
+    "opties": [
+      "Nee, een tram haal je altijd rechts in",
+      "Ja, als je tegenliggers niet hindert",
+      "Nee, een tram mag je nooit inhalen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een tram haal je normaal rechts in. Is daar geen plaats, zoals hier, dan mag je links inhalen, zolang je het tegemoetkomende verkeer niet hindert.",
+    "bronnen": [
+      "OPEN-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een stadsstraat met tweerichtingsverkeer. De tram voor je rijdt op sporen vlak tegen het trottoir rechts; rechts van de tram is geen ruimte. De rijhelft van de tegenliggers is vrij.",
+    "opmerking": "Wegcode 16.9 (tram rechts inhalen; links als rechts niet kan, zonder tegenliggers te hinderen): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-tram-links"
+  },
+  {
+    "id": "EX-OV-05",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in een straat met eenrichtingsverkeer. Mag je deze tram links inhalen?",
+    "afbeelding": "schema-ex-ov-tram-eenrichting",
+    "opties": [
+      "Nee, een tram haal je altijd rechts in",
+      "Nee, in een eenrichtingsstraat mag je niet inhalen",
+      "Ja, op een eenrichtingsweg mag dat"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een rijbaan met eenrichtingsverkeer mag je een tram ook links inhalen als het verkeer dat vraagt. Er komt hier geen tegenligger, dus links inhalen brengt niemand in gevaar.",
+    "bronnen": [
+      "OPEN-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij valavond in een brede straat met een blauw bord met een witte pijl naar boven (eenrichtingsverkeer). In het midden ligt één tramspoor met een rijdende tram. Er is ruimte links en rechts van de tram.",
+    "opmerking": "Wegcode 16.9, 2° (op rijbanen met eenrichtingsverkeer mag links inhalen als de behoeften van het verkeer het rechtvaardigen): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-tram-links"
+  },
+  {
+    "id": "EX-OV-06",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramhalte",
+    "type": "meerkeuze",
+    "vraag": "De tram staat aan de halte. Wat doe je?",
+    "afbeelding": "schema-ex-ov-halte-vluchtheuvel",
+    "opties": [
+      "Je rijdt voorbij met matige snelheid",
+      "Je stopt tot de tram vertrekt",
+      "Je rijdt voorbij zonder te vertragen"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Langs een stilstaande tram waar reizigers in- en uitstappen, rij je altijd met matige snelheid. Er is een vluchtheuvel, dus stoppen hoeft niet zolang niemand oversteekt.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een stadsstraat. Links staat een tram stil aan een halte; tussen de tram en jouw rijstrook ligt een vluchtheuvel met reizigers. Niemand loopt op jouw rijstrook en op het zebrapad verderop staat niemand.",
+    "opmerking": "Wegcode 40.3.1 (snelheid matigen langs een stilstaand spoorvoertuig met in- of uitstappende reizigers): KB 30 september 2005, 3de graad, dus zwaar. Met vluchtheuvel geldt de stopplicht van 40.3.2 niet.",
+    "groep": "ov-matigen"
+  },
+  {
+    "id": "EX-OV-07",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Je staat in de file. Mag je over de grasbedding links rijden?",
+    "afbeelding": "schema-ex-ov-trambedding",
+    "opties": [
+      "Ja, als er geen tram komt",
+      "Nee, daar mag je niet rijden",
+      "Ja, maar alleen stapvoets"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Deze sporen liggen in een eigen bedding, buiten de rijbaan. Daar is ander verkeer verboden, ook als er geen tram komt.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een file in de stad. Links van jouw rijstrook ligt achter een lage boordsteen een grasbedding met tramsporen en palen voor de bovenleiding. Er rijdt geen tram.",
+    "opmerking": "Wegcode 20.1 (verkeer op sporen buiten de rijbaan verboden): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon."
+  },
+  {
+    "id": "EX-OV-08",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Mag je op deze tramsporen rijden?",
+    "afbeelding": "schema-ex-ov-sporen-rijbaan",
+    "opties": [
+      "Ja, maar maak ze vrij als er een tram komt",
+      "Nee, sporen zijn alleen voor de tram"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Sporen die in het asfalt van de rijbaan liggen, horen bij de rijbaan; daar mag je rijden. Komt er een tram, dan maak je de sporen zo snel mogelijk vrij.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij valavond in een stadsstraat met brandende lantaarns. In het asfalt van jouw rijstrook liggen tramsporen zonder boordsteen of afscheiding. Er is geen tram te zien.",
+    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen, sporen vrijmaken): KB 30 september 2005, 2de graad, dus gewoon. Sporen in de rijbaan zijn geen eigen bedding (20.1 geldt niet).",
+    "groep": "ov-sporen-rijbaan"
+  },
+  {
+    "id": "EX-OV-09",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-bob",
+    "type": "meerkeuze",
+    "vraag": "Je wil verderop links afslaan. Mag je nu al op de bedding gaan rijden?",
+    "afbeelding": "schema-ex-ov-bedding-afslaan",
+    "opties": [
+      "Ja, om je al voor te sorteren",
+      "Ja, als er geen bus of tram komt",
+      "Nee, je kruist ze pas op het kruispunt"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Deze bedding is alleen voor bussen en trams. Je mag ze dwarsen op het kruispunt of om een oprit te bereiken, en er even op rijden om een hindernis te omzeilen. Ervoor rijden om je voor te sorteren mag niet.",
+    "bronnen": [
+      "OPEN-001",
+      "OPEN-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een brede stadsweg. In het midden ligt een strook met tramsporen en het woord BUS, aan beide kanten afgebakend met een brede doorlopende streep; rechts staat een blauw bord met BUS en TRAM tussen twee pijlen. Verderop is een zijstraat naar links en de linker richtingaanwijzer knippert.",
+    "opmerking": "Wegcode 72.6 (bijzondere overrijdbare bedding: enkel dwarsen op kruispunten of naar een eigendom, of omheen een hindernis): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon."
+  },
+  {
+    "id": "EX-OV-10",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramhalte",
+    "type": "meerkeuze",
+    "vraag": "Uit deze autocar stappen reizigers uit. Wat doe je?",
+    "afbeelding": "schema-ex-ov-autocar-uitstappen",
+    "opties": [
+      "Je matigt je snelheid",
+      "Je rijdt door, het is geen lijnbus",
+      "Je stopt tot de autocar vertrekt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Langs een stilstaande autocar, bus of tram waar reizigers in- of uitstappen, matig je altijd je snelheid. Dat geldt ook voor een touringbus zonder halte en buiten de bebouwde kom.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een zonnige landelijke weg buiten de bebouwde kom. Rechts staat een touringbus stil op een verharde strook naast de weg; reizigers stappen uit en staan in de berm. Er is geen haltepaal en er komt niemand tegemoet.",
+    "opmerking": "Wegcode 40.3.1 (snelheid matigen langs een stilstaande autocar met in- of uitstappende reizigers): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-matigen"
+  },
+  {
+    "id": "EX-OV-11",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-busstrook-afslaan",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in de rode auto en wil rechts afslaan. Wie mag eerst?",
+    "afbeelding": "schema-ex-ov-rechtsaf-busstrook",
+    "opties": [
+      "Jij, je rijdt voor de bus",
+      "De bus"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie van richting verandert, laat het verkeer voor dat rechtdoor rijdt op een ander deel van de weg. De bus op de busstrook mag dus eerst.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: schuin bovenaanzicht van een stadsweg met een zijstraat naar rechts. Rechts van de rijstrook ligt een busstrook met een blauw busstrookbord. De rode auto wil rechts afslaan; op de busstrook rijdt een bus rechtdoor, vlak naast en iets achter de auto.",
+    "opmerking": "Wegcode 19.4 (wie van richting verandert verleent voorrang aan bestuurders op andere delen van dezelfde openbare weg): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-OV-12",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-bushalte-vertrek",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt buiten de bebouwde kom. Moet je deze bus laten vertrekken?",
+    "afbeelding": "schema-ex-ov-bus-buiten-kom",
+    "opties": [
+      "Nee, die regel geldt hier niet",
+      "Ja, een bus mag altijd eerst vertrekken"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Je moet een lijnbus alleen laten vertrekken binnen de bebouwde kom. Hier moet de bus zelf wachten tot hij veilig kan vertrekken.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een landelijke weg tussen weilanden. Rechts voor je staat een lijnbus aan een bushalte in een haltehaven; zijn linker richtingaanwijzer knippert. Er komt geen verkeer tegemoet.",
+    "opmerking": "Wegcode 39 (bus laten vertrekken, enkel binnen de bebouwde kom; niet vermeld in KB 30 september 2005, 1ste graad) en 12.4 (manoeuvre: voorrang verlenen, 2de graad). Gewoon.",
+    "groep": "ov-bus-vertrek"
+  },
+  {
+    "id": "EX-OV-13",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-bushalte-vertrek",
+    "type": "meerkeuze",
+    "vraag": "Deze autocar (touringbus) wil vertrekken. Moet je hem laten voorgaan?",
+    "afbeelding": "schema-ex-ov-autocar",
+    "opties": [
+      "Ja, net als een lijnbus",
+      "Nee, hij moet wachten tot jij voorbij bent"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je moet alleen een lijnbus (autobus) laten vertrekken van zijn halte. Een autocar die langs de kant staat, moet zelf het verkeer laten voorgaan.",
+    "bronnen": [
+      "OPEN-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een straat in de bebouwde kom. Rechts staat een hoge touringbus met getinte ruiten langs het trottoir; er is geen haltepaal. De linker richtingaanwijzer van de touringbus knippert.",
+    "opmerking": "Wegcode 39 (enkel autobussen en trolleybussen die hun halteplaats verlaten) en 12.4 (wie een manoeuvre uitvoert, verleent voorrang): KB 30 september 2005, 2de graad, dus gewoon. Autocar = uitsluitend zittende reizigers (2.66), autobus = ook staande (2.65).",
+    "groep": "ov-bus-vertrek"
+  },
+  {
+    "id": "EX-OV-14",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-schoolvervoer",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt achter deze minibus. Wat doe je?",
+    "afbeelding": "schema-ex-ov-schoolbus-bord",
+    "opties": [
+      "Je moet meteen stoppen",
+      "Niets bijzonders, het is gewone reclame",
+      "Je bent extra voorzichtig: er kunnen kinderen zijn"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het oranjegele bord met de kinderen toont dat het voertuig voor schoolvervoer dient. Dan moet je dubbel voorzichtig zijn. Knipperen al zijn richtingaanwijzers, dan moet je sterk vertragen en zo nodig stoppen.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een weg aan de rand van een dorp bij ochtendlicht. Voor je rijdt een witte minibus met achteraan een oranjegeel vierkant bord met twee kinderfiguren. Zijn richtingaanwijzers knipperen niet.",
+    "opmerking": "Wegcode 39bis.2 (dubbel voorzichtig bij het naderen van een voertuig voor schoolvervoer): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-OV-15",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-schoolvervoer",
+    "type": "meerkeuze",
+    "vraag": "Deze minibus staat aan de overkant. Alle richtingaanwijzers knipperen. Wat doe je?",
+    "afbeelding": "schema-ex-ov-schoolbus-overkant",
+    "opties": [
+      "Je vertraagt sterk en stopt zo nodig",
+      "Je rijdt door, hij staat aan de overkant",
+      "Je toetert om de kinderen te waarschuwen"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "De kinderen kunnen ook naar jouw kant oversteken. Daarom matig je je snelheid sterk en stop je als het nodig is, ook als de bus aan de overkant staat.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij nacht in een straat met huizen. Aan de overkant staat een minibus met de voorkant naar jou, met een oranjegeel bord met kinderfiguren; alle richtingaanwijzers knipperen. Op het trottoir ernaast staan twee kinderen met schooltassen.",
+    "opmerking": "Wegcode 39bis.2 (snelheid aanzienlijk matigen en zo nodig stoppen als alle richtingaanwijzers van het schoolvervoer werken; geldt voor alle bestuurders, niet alleen achterliggers): KB 30 september 2005, 3de graad, dus zwaar. Andere invalshoek dan EX-GD-04 (bus voor je).",
+    "groep": "ov-schoolbus-knipper"
+  },
+  {
+    "id": "EX-OV-16",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramlichten",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechtdoor. Mag je doorrijden?",
+    "afbeelding": "schema-ex-ov-tramlicht-groen",
+    "opties": [
+      "Nee, het licht met de witte balk zegt stop",
+      "Ja, jouw licht is groen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Lichten met witte tekens op een zwarte achtergrond zijn alleen voor de tram. Voor jou geldt het gewone verkeerslicht, en dat is groen.",
+    "bronnen": [
+      "OPEN-001",
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij valavond aan een kruispunt. Rechts staat een verkeerslicht op groen. Links naast je staat een tram stil; tussen de tram en jouw rijstrook staat een zwart licht met een witte horizontale balk. Het kruispunt is vrij.",
+    "opmerking": "Wegcode 62ter (lichten met witte tekens gelden enkel voor spoorvoertuigen en voertuigen van geregeld gemeenschappelijk vervoer) en 61 (driekleurige lichten). Het foute antwoord is geen overtreding, dus gewoon.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-OV-17",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Mag je hier langs het trottoir parkeren?",
+    "afbeelding": "schema-ex-ov-parkeren-sporen",
+    "opties": [
+      "Ja, er staat geen verbodsbord",
+      "Ja, als je dicht tegen de stoeprand staat",
+      "Nee, je zou de tram hinderen"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "De tramsporen liggen vlak naast de stoeprand. Een geparkeerde auto zou de tram tegenhouden, en daar mag je nooit parkeren, ook zonder bord.",
+    "bronnen": [
+      "OPEN-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een stadsstraat. Langs het trottoir rechts is een lege plaats zonder borden; ongeveer een meter van de stoeprand liggen tramsporen. Ver voor je rijdt een tram op die sporen. De rechter richtingaanwijzer knippert.",
+    "opmerking": "Wegcode 25.1.6° (parkeren verboden waar de doorgang van spoorvoertuigen belemmerd wordt): KB 30 september 2005, 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-OV-18",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-borden-overzicht",
+    "type": "meerkeuze",
+    "vraag": "Wat kondigt dit bord aan?",
+    "afbeelding": "schema-ex-ov-a49",
+    "opties": [
+      "Tramsporen die de rijbaan kruisen",
+      "Een overweg met slagbomen",
+      "Een tramhalte"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit gevaarbord waarschuwt voor sporen die in de rijbaan liggen en de weg kruisen. Een overweg met slagbomen heeft een ander bord.",
+    "bronnen": [
+      "OPEN-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een landelijke weg met verderop een bocht naar links. Rechts staat een driehoekig gevaarbord met een rode rand en een zwarte tram. Er zijn nog geen sporen te zien.",
+    "opmerking": "Wegcode, gevaarborden: kruising met sporen die in de rijbaan liggen (zie blok openbaar-borden-overzicht). Kennisvraag, het foute antwoord is geen overtreding, dus gewoon."
+  },
+  {
+    "id": "EX-OV-19",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Je wil links afslaan. Wat doe je?",
+    "afbeelding": "schema-ex-ov-linksaf-tram-achter",
+    "opties": [
+      "Je draait af, de tram is nog achter je",
+      "Je laat eerst de tram voorbij",
+      "Je stopt op het spoor en wacht"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "In je buitenspiegel zie je een tram naderen op het spoor dat je moet kruisen. Een tram heeft voorrang, dus je laat hem eerst voorbij.",
+    "bronnen": [
+      "OPEN-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit in een stadsstraat met twee tramsporen in het midden. Verderop is een zijstraat naar links en de linker richtingaanwijzer knippert. In de linker buitenspiegel nadert een tram van achteren op het spoor naast je.",
+    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-linksaf-tram"
+  },
+  {
+    "id": "EX-OV-20",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramhalte",
+    "type": "meerkeuze",
+    "vraag": "Reizigers stappen uit de bus. Wat doe je?",
+    "afbeelding": "schema-ex-ov-bushalte-matig",
+    "opties": [
+      "Je toetert even en rijdt door",
+      "Je rijdt door aan dezelfde snelheid",
+      "Je matigt je snelheid"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Langs een stilstaande bus waar reizigers in- of uitstappen, matig je altijd je snelheid. Iemand kan plots voor de bus de weg op lopen.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij regen in een stadsstraat. Rechts staat een lijnbus stil in een haltehaven; reizigers stappen uit en lopen het trottoir op. Jouw rijstrook naast de bus is vrij.",
+    "opmerking": "Wegcode 40.3.1 (snelheid matigen langs een stilstaande autobus met in- of uitstappende reizigers): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-matigen"
+  },
+  {
+    "id": "EX-OV-21",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-busstrook",
+    "type": "meerkeuze",
+    "vraag": "Je wil gewoon rechtdoor. Mag je met je personenauto op deze strook rijden?",
+    "afbeelding": "schema-ex-ov-busstrook-fiets-taxi",
+    "opties": [
+      "Nee, alleen bussen, taxi’s en fietsers",
+      "Ja, als er geen bus komt",
+      "Ja, buiten de spitsuren"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op deze busstrook mogen alleen bussen en de voertuigen op het onderbord rijden: hier fietsers en taxi’s. Met je auto mag je er enkel op om een hindernis te omzeilen, vlak voor een kruispunt af te slaan of een oprit te bereiken.",
+    "bronnen": [
+      "OPEN-001",
+      "OPEN-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een stadsweg. Rechts ligt een strook met een brede onderbroken streep en het woord BUS. Het blauwe busstrookbord heeft een wit onderbord met een fiets en het woord TAXI. Op de strook rijdt een fietser.",
+    "opmerking": "Wegcode 72.5 (busstrook: enkel voor autobussen en de op het bord vermelde gebruikers; andere voertuigen mogen er enkel op om een hindernis te omzeilen, vlak voor een kruispunt van richting te veranderen of de strook te dwarsen naar een eigendom of parkeerplaats): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon."
+  },
+  {
+    "id": "EX-OV-22",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "De bus staat aan de halte. Mag je hem voorbijrijden?",
+    "afbeelding": "schema-ex-ov-bus-doorlopende-streep",
+    "opties": [
+      "Ja, er komt niemand aan",
+      "Nee, niet over de doorlopende streep"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Om de bus voorbij te rijden, moet je over de doorlopende streep. Dat is altijd verboden, ook als de bus stilstaat en er niemand aankomt.",
+    "bronnen": [
+      "OPEN-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit op een weg in de bebouwde kom. Voor je staat een lijnbus stil aan een halte op de rijbaan; rechts staat de haltepaal met een geel bordje en reizigers stappen in. In het midden van de weg ligt een doorlopende witte streep en er komt niemand tegemoet.",
+    "opmerking": "Wegcode 72.2 (doorlopende streep niet overschrijden): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-OV-23",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "voorrang-tram-spoorvoertuigen",
+    "type": "meerkeuze",
+    "vraag": "Het oranje licht knippert en er staan geen borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-ov-tram-knipperlicht",
+    "opties": [
+      "De tram",
+      "Jij, de tram komt van links"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een knipperend oranje licht regelt de voorrang niet. Dan gelden de gewone regels, en een tram heeft altijd voorrang.",
+    "bronnen": [
+      "OPEN-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij nacht op een kruispunt in de stad. Het verkeerslicht knippert oranje en er staan geen voorrangsborden. Over de dwarsstraat lopen tramsporen en van links nadert een verlichte tram.",
+    "opmerking": "Wegcode 64.1 (oranjegeel knipperlicht wijzigt de voorrangsregeling niet) en 12.1 (voorrang aan spoorvoertuigen): KB 30 september 2005, 2de graad, dus gewoon.",
+    "groep": "ov-tram-voorrang"
+  },
+  {
+    "id": "EX-OV-24",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-busstrook-afslaan",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechts die oprit in. Mag je over de busstrook rijden?",
+    "afbeelding": "schema-ex-ov-busstrook-oprit",
+    "opties": [
+      "Nee, je rijdt eerst tot het kruispunt",
+      "Ja, om de oprit te bereiken",
+      "Nee, de busstrook is alleen voor bussen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag een busstrook dwarsen om een eigendom of parking in of uit te rijden. Let wel op bussen en fietsers op de strook.",
+    "bronnen": [
+      "OPEN-001",
+      "OPEN-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij valavond op een stadsweg met rechts een busstrook (BUS op het wegdek) en verderop een blauw busstrookbord. Vlak voor je rechts is een oprit naar een bedrijfsparking: het trottoir is daar verlaagd en anders geplaveid, en tussen twee bakstenen pijlers staat een open poort met een blauw P-bordje. Er is geen kruispunt. De rechter richtingaanwijzer knippert en er rijdt geen bus.",
+    "opmerking": "Wegcode 72.5 (andere bestuurders mogen de busstrook dwarsen om een eigendom of parking te bereiken of te verlaten): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon."
+  },
+  {
+    "id": "EX-OV-25",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-voorrang-bestuurder",
+    "type": "meerkeuze",
+    "vraag": "Reizigers van de tram stappen op het zebrapad. Wat doe je?",
+    "afbeelding": "schema-ex-ov-halte-zebra",
+    "opties": [
+      "Je rijdt voorbij met matige snelheid",
+      "Je toetert en rijdt voorzichtig door",
+      "Je stopt voor het zebrapad"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Voetgangers op een zebrapad hebben voorrang. De vluchtheuvel verandert daar niets aan: je stopt en laat ze oversteken.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij valavond in een stadsstraat. Links staat een tram aan een halte met een vluchtheuvel. Net voor je ligt een zebrapad van de vluchtheuvel naar het trottoir, en twee reizigers stappen erop.",
+    "opmerking": "Wegcode 40.4.2 (voorrang aan voetgangers op het zebrapad): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-OV-26",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramhalte",
+    "type": "meerkeuze",
+    "vraag": "Reizigers stappen rechts uit de tram. Jij rijdt links. Wat doe je?",
+    "afbeelding": "schema-ex-ov-halte-links-voorbij",
+    "opties": [
+      "Je rijdt rechts langs de tram",
+      "Je rijdt links voorbij met matige snelheid",
+      "Je wacht tot de tram vertrokken is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Stoppen moet alleen wie langs de kant rijdt waar de reizigers uitstappen. Jij rijdt aan de andere kant, in een eenrichtingsstraat, dus je mag voorbij met matige snelheid.",
+    "bronnen": [
+      "OPEN-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: zicht door de voorruit bij regen in een straat met eenrichtingsverkeer. Het tramspoor ligt rechts, vlak bij het trottoir; daar staat een tram stil aan een halte zonder vluchtheuvel en reizigers stappen uit naar het trottoir. Jij rijdt links van het spoor, waar de rijbaan vrij is.",
+    "opmerking": "Wegcode 40.3.1 (matige snelheid, 3de graad) en 40.3.2 (zonder vluchtheuvel stoppen wie langs de kant van de reizigers rijdt, 3de graad): KB 30 september 2005, dus zwaar. Links voorbij een stilstaande tram op een eenrichtingsrijbaan mag (16.9).",
+    "groep": "ov-tram-halte"
+  }
+]

@@ -1,0 +1,308 @@
+[
+ {
+  "naam": "schema-ex-kwetsbaar-blinde-stok",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-blinde-stok.svg",
+  "titel": "Een man met een witte stok bij regen",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Het regent; er zitten druppels op de voorruit. Er is hier geen zebrapad. Rechts staat een man aan de rand van het trottoir, met zijn gezicht naar de rijbaan. Hij houdt een witte stok vast die op de rand van de rijbaan tikt.",
+  "borden": [],
+  "theorieblok": "voetgangers-kinderen-handicap",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-bromfiets-a",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-bromfiets-a.svg",
+  "titel": "Een bromfiets naast een fietspad",
+  "beschrijving": "Zicht door de voorruit op een weg in de bebouwde kom. Rechts op de rijbaan ligt een rood fietspad, afgebakend met twee onderbroken witte lijnen; het is vrij. Voor je rijdt een bromfietser met helm op de rijbaan, links van het fietspad.",
+  "borden": [],
+  "theorieblok": "bromfiets-fietspad-gebruik",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-bromfiets-b",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-bromfiets-b.svg",
+  "titel": "Een bromfiets op de rijbaan naast een fietspad met borden",
+  "beschrijving": "Zicht door de voorruit op een weg in de bebouwde kom met huizen. Rechts van de rijbaan ligt, gescheiden door een boordsteen, een rood fietspad. Bij het fietspad staat een rond blauw bord met een witte fiets. Daaronder hangt een wit onderbord met een bromfiets, de letter B en het woord VERBODEN. Voor je rijdt een bromfietser met helm op de rijbaan.",
+  "borden": [
+   "Verplicht fietspad",
+   "Onderbord: bromfietsen klasse B verboden op het fietspad"
+  ],
+  "theorieblok": "bromfiets-fietspad-gebruik",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-bromfiets-inhalen",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-bromfiets-inhalen.svg",
+  "titel": "Een bromfiets voor je in de stad",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, met huizen en trottoirs aan beide kanten. Er is geen fietspad. Voor je rijdt rechts op de rijbaan een bromfietser met helm. De andere rijstrook is vrij.",
+  "borden": [],
+  "theorieblok": "inhalen-fietser-afstand",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-bus-overkant",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-bus-overkant.svg",
+  "titel": "Een bus aan een halte aan de overkant",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Aan de overkant, links, staat een bus stil aan een halte; hij komt uit de andere richting. Bij de bus staan kinderen met boekentassen op het trottoir. Een kind loopt vlak voor de bus de rijbaan op.",
+  "borden": [],
+  "theorieblok": "voetgangers-kinderen-handicap",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-dode-hoek",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-dode-hoek.svg",
+  "titel": "Rechts afslaan: zicht in de rechter buitenspiegel",
+  "beschrijving": "Zicht door de voorruit in een straat met rechts een fietspad tussen de rijbaan en het trottoir. Verderop rechts komt een zijstraat uit. Je rechter richtingaanwijzer staat aan: op het dashboard brandt de groene pijl naar rechts. Rechts onderaan zie je groot je rechter buitenspiegel. Daarin zie je de zijkant van je auto en het fietspad achter je: er is niemand te zien.",
+  "borden": [],
+  "theorieblok": "dode-hoek",
+  "bronnen": [
+   "KWET-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-einde-fietspad",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-einde-fietspad.svg",
+  "titel": "Een fietspad dat ophoudt",
+  "beschrijving": "Zicht door de voorruit op een weg in de bebouwde kom. Rechts op de rijbaan ligt een rood fietspad, afgebakend met twee onderbroken witte lijnen. Een eindje voor je houdt het fietspad op; daarna is er alleen nog rijbaan. Een fietser rijdt op het einde van het fietspad en rijdt rechtdoor verder op de rijbaan.",
+  "borden": [],
+  "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-fietsers-naast-buiten",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-fietsers-naast-buiten.svg",
+  "titel": "Twee fietsers naast elkaar op een landweg",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom, tussen akkers. Langs de weg staan witte paaltjes; er is geen fietspad. Voor je rijden twee fietsers met helm naast elkaar op de rechterhelft van de rijbaan. Er komt geen tegenligger.",
+  "borden": [],
+  "theorieblok": "fietsers-zonder-fietspad",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-fietsoversteek",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-fietsoversteek.svg",
+  "titel": "Een fietser op een oversteekplaats",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen tussen weilanden. Een vrijliggend fietspad kruist hier de weg. Op de weg liggen twee rijen witte blokjes. Rechts bij de oversteekplaats staat een blauw vierkant bord met een witte driehoek en een fietser. Een fietser rijdt op de oversteekplaats van links naar rechts en is al op de linkerhelft van de rijbaan. Er zijn geen verkeerslichten.",
+  "borden": [
+   "Oversteekplaats voor fietsers"
+  ],
+  "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+  "bronnen": [
+   "KWET-001",
+   "KWET-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-groep-kinderen",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-groep-kinderen.svg",
+  "titel": "Een schoolklas steekt de straat over",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Een groep kinderen steekt in rijen van twee de rijbaan over, van rechts naar links. Vooraan, al op de linkerhelft, loopt een begeleider in een fluohesje; achteraan, nog op het trottoir rechts, loopt een tweede begeleider in een fluohesje. Midden in de groep is een opening van een paar meter, net voor jou. Er is geen zebrapad.",
+  "borden": [],
+  "theorieblok": "voetgangers-kinderen-handicap",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-kind-trottoir",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-kind-trottoir.svg",
+  "titel": "Een kind fietst op het trottoir",
+  "beschrijving": "Zicht door de voorruit in een woonstraat in de bebouwde kom. Er is geen fietspad. Op het trottoir rechts fietst een jong kind met een helm, weg van jou. Een volwassene wandelt een eind voor het kind op hetzelfde trottoir.",
+  "borden": [],
+  "theorieblok": "fietsers-zonder-fietspad",
+  "bronnen": [
+   "KWET-001",
+   "KWET-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-rechtsaf-voetganger",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-rechtsaf-voetganger.svg",
+  "titel": "Rechts afslaan in een zijstraat",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Iets verder rechts komt een zijstraat uit. Je rechter richtingaanwijzer staat aan: op het dashboard brandt de groene pijl naar rechts. In de zijstraat, vlak na de hoek, steekt een vrouw de rijbaan van de zijstraat over. Er is daar geen zebrapad.",
+  "borden": [],
+  "theorieblok": "afslaan-voorrang-voetgangers",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-ruiters",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-ruiters.svg",
+  "titel": "Twee ruiters op een landweg",
+  "beschrijving": "Zicht door de voorruit op een smalle weg tussen weilanden, buiten de bebouwde kom. Voor je rijden twee ruiters te paard naast elkaar op de rechterhelft van de rijbaan, in dezelfde richting als jij. Eén ruiter draagt een fluohesje. Er komt geen tegenligger.",
+  "borden": [],
+  "theorieblok": "ruiters-en-dieren",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-schapen",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-schapen.svg",
+  "titel": "Een kudde schapen op de weg",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen tussen weilanden, buiten de bebouwde kom. Een eindje voor je steekt een kudde schapen de weg over, van links naar rechts. Links aan de rand van de weg staat een herder met een stok en een zwarte hond. Er zijn ook nog schapen op de rechterhelft van de weg.",
+  "borden": [],
+  "theorieblok": "ruiters-en-dieren",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-schoolstraat-vergunning",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-schoolstraat-vergunning.svg",
+  "titel": "In een schoolstraat met kinderen op de fiets",
+  "beschrijving": "Zicht door de voorruit in een straat bij een school. Je bent een open hek voorbijgereden; rechts naast de rijbaan staat het hek opzij met een rond wit bord met een rode rand en daaronder een blauw bord met het woord Schoolstraat. Voor je rijden twee kinderen met de fiets op de rijbaan en lopen kinderen met boekentassen.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder",
+   "Aanvullend paneel GIII: Schoolstraat"
+  ],
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-speed-pedelecs",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-speed-pedelecs.svg",
+  "titel": "Twee snelle elektrische fietsen naast elkaar",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom zonder fietspad. Voor je rijden twee fietsers naast elkaar op de rechterhelft van de rijbaan. Beiden dragen een helm en hebben achteraan een kleine gele nummerplaat. Verderop komt een auto je tegemoet; er is genoeg plaats om te kruisen.",
+  "borden": [],
+  "theorieblok": "bromfiets-klassen-speed-pedelec",
+  "bronnen": [
+   "KWET-001",
+   "KWET-002",
+   "KWET-003"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-speelstraat",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-speelstraat.svg",
+  "titel": "Een straat met een hek en spelende kinderen",
+  "beschrijving": "Zicht door de voorruit bij de ingang van een woonstraat. Op de rechterhelft van de rijbaan staat een hek met daarop een rond wit bord met een rode rand en daaronder een wit bord met het woord Speelstraat en de uren 14 - 20 u. De linkerhelft is vrij. Verderop spelen kinderen op de rijbaan met een bal en met stoepkrijt.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder"
+  ],
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-step-trottoir",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-step-trottoir.svg",
+  "titel": "Een elektrische step op het trottoir",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Rechts van de rijbaan ligt een rood fietspad met aan beide kanten een onderbroken witte lijn; daarnaast ligt het trottoir. Op het trottoir rechts rijdt een volwassene met een elektrische step voor je uit, in jouw richting. Verderop wandelt een voetganger op het trottoir.",
+  "borden": [],
+  "theorieblok": "kwetsbaar-algemeen",
+  "bronnen": [
+   "KWET-001",
+   "KWET-006"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-uitrit",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-uitrit.svg",
+  "titel": "Uit een garage rijden",
+  "beschrijving": "Bovenaanzicht. Onderaan staat een huis met een open garage. Daarvoor ligt een oprit waarop een blauwe auto staat, met de neus naar boven, vlak voor het trottoir. Boven de oprit ligt eerst een grijs trottoir, dan een rood fietspad en dan de rijbaan met twee rijrichtingen. Op het trottoir, vlak rechts naast de oprit, loopt een voetganger. Op het fietspad rijdt een fietser van links naar rechts, ook vlak bij de oprit. Op de rijbaan rijdt verderop een rode auto.",
+  "borden": [],
+  "theorieblok": "fietsers-voorrang-fietspad-oversteek",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-voetganger-smal",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-voetganger-smal.svg",
+  "titel": "Een voetganger in een smalle straat",
+  "beschrijving": "Zicht door de voorruit in een smalle straat in een dorpskern, in de bebouwde kom. De huizen staan vlak aan de rijbaan; er is geen trottoir en geen berm. Rechts voor je loopt een man op de rijbaan, aan de rechterrand, naar je toe. Er komt een auto je tegemoet. De straat is te smal om de tegenligger te kruisen en tegelijk een meter afstand te houden tot de man.",
+  "borden": [],
+  "theorieblok": "voetgangers-afstand-hindernis",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-wandelaar-buiten",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-wandelaar-buiten.svg",
+  "titel": "Een wandelaar op een landweg bij schemer",
+  "beschrijving": "Zicht door de voorruit op een smalle weg tussen akkers, bij schemer. Er zijn geen huizen en geen straatverlichting. Aan beide kanten van de weg ligt meteen een sloot met water, er is geen berm of voetpad. Links op de rijbaan loopt een wandelaar met een fluohesje je tegemoet, aan de rand van de weg. Er komt geen ander verkeer.",
+  "borden": [],
+  "theorieblok": "voetgangers-afstand-hindernis",
+  "bronnen": [
+   "KWET-001",
+   "KWET-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-wandelgroep",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-wandelgroep.svg",
+  "titel": "Een groep wandelaars op een landweg",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom, tussen weilanden. Er is geen voetpad. Op de linkerkant van de rijbaan komt een groep van zeven wandelaars je achter elkaar tegemoet, aan de rand van de weg. De voorste wandelaar draagt een fluohesje.",
+  "borden": [],
+  "theorieblok": "voetganger-plaats-op-de-weg",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-zebrapad-file",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-zebrapad-file.svg",
+  "titel": "Stilstaand verkeer na een zebrapad",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Vlak voor je ligt een zebrapad. Meteen na het zebrapad staat een rij auto’s stil; de remlichten van de achterste auto branden. Tussen het zebrapad en de laatste auto is bijna geen ruimte. Er is niemand op het zebrapad.",
+  "borden": [
+   "Oversteekplaats voor voetgangers"
+  ],
+  "theorieblok": "zebrapad-voorrang-bestuurder",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-kwetsbaar-zebrapad-licht",
+  "bestand": "img/schemas/schema-ex-kwetsbaar-zebrapad-licht.svg",
+  "titel": "Een zebrapad met verkeerslichten",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Voor je ligt een zebrapad. Rechts, vlak voor het zebrapad, staat een verkeerslicht dat groen is. Een oudere vrouw met een boodschappentas loopt over het zebrapad en is ongeveer halfweg, op de linkerhelft van de rijbaan. Ze loopt naar rechts.",
+  "borden": [],
+  "theorieblok": "zebrapad-voorrang-bestuurder",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ }
+]

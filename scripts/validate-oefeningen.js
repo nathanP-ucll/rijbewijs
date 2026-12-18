@@ -40,6 +40,7 @@ for (const file of files) {
     if (![1, 2, 3].includes(o.moeilijkheid)) err(id, 'moeilijkheid');
     if (!['gewoon', 'zwaar'].includes(o.gewicht)) err(id, 'gewicht');
     if (o.afbeelding && !imgExists(o.afbeelding)) err(id, 'afbeelding bestaat niet: ' + o.afbeelding);
+    if (o.afbeelding && /\.(jpe?g|png|svg|webp)$/i.test(o.afbeelding)) err(id, 'afbeelding zonder extensie noteren: ' + o.afbeelding);
     for (const p of o.paren || []) if (p.linksAfb && !imgExists(p.linksAfb)) err(id, 'linksAfb bestaat niet: ' + p.linksAfb);
     const t = o.type;
     if (t === 'meerkeuze') {

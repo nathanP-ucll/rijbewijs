@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Drie kinderen op de achterbank</title>
+<desc id="d">Bovenaanzicht van de achterbank van een personenauto. Links en rechts staat een kinderzitje met een kind erin; de zitjes nemen bijna de hele bank in. In het midden zit een derde kind van ongeveer 6 jaar zonder zitje; er is geen plaats meer voor een derde zitje. Bij elk kind staat een lengte: 1,05 m, 1,15 m en 1,20 m.</desc>
+
+<rect width="800" height="600" fill="#2a2f38"/>
+<rect x="120" y="120" width="560" height="380" rx="40" fill="#4f5664"/>
+<rect x="120" y="90" width="560" height="70" rx="24" fill="#5a616e"/>
+<rect x="140" y="170" width="170" height="250" rx="40" fill="#c0392b" stroke="#1c2230" stroke-width="3"/><rect x="165" y="210" width="120" height="190" rx="30" fill="#2a2f38"/>
+<rect x="490" y="170" width="170" height="250" rx="40" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/><rect x="515" y="210" width="120" height="190" rx="30" fill="#2a2f38"/>
+<rect x="191" y="250" width="68" height="110" rx="22" fill="#f0b429"/>
+<circle cx="225" cy="244" r="30" fill="#e7b896" stroke="#1c2230" stroke-width="2"/>
+<path d="M 195 240 A 30 30 0 0 1 255 240 Z" fill="#7a4a26"/>
+<rect x="541" y="250" width="68" height="110" rx="22" fill="#2ea36b"/>
+<circle cx="575" cy="244" r="30" fill="#e7b896" stroke="#1c2230" stroke-width="2"/>
+<path d="M 545 240 A 30 30 0 0 1 605 240 Z" fill="#7a4a26"/>
+<rect x="366" y="250" width="68" height="110" rx="22" fill="#8e5bd1"/>
+<circle cx="400" cy="244" r="30" fill="#e7b896" stroke="#1c2230" stroke-width="2"/>
+<path d="M 370 240 A 30 30 0 0 1 430 240 Z" fill="#7a4a26"/>
+<path d="M 199 240 L 219 330 M 251 240 L 231 330" stroke="#15181d" stroke-width="7" stroke-linecap="round"/>
+<path d="M 549 240 L 569 330 M 601 240 L 581 330" stroke="#15181d" stroke-width="7" stroke-linecap="round"/>
+<path d="M 440 225 L 370 345" stroke="#15181d" stroke-width="9" stroke-linecap="round"/><path d="M 362 350 L 440 350" stroke="#15181d" stroke-width="9" stroke-linecap="round"/><rect x="430" y="342" width="22" height="16" rx="3" fill="#b9bec6"/>
+<rect x="179.04" y="446" width="91.92" height="35.96" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="225" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="225" dy="0">1,05 m</tspan></text>
+<rect x="354.04" y="446" width="91.92" height="35.96" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="400" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">1,20 m</tspan></text>
+<rect x="529.04" y="446" width="91.92" height="35.96" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="575" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="575" dy="0">1,15 m</tspan></text>
+</svg>

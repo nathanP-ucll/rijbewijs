@@ -4288,6 +4288,255 @@
   ],
   "bestand": "_handmatig.json"
  },
+ "EX-BM-01": {
+  "status": "ok",
+  "opmerking": "Herzien beeld bekeken (800 en 390 px): rechts verkeer, C31a met nieuw blauw onderbord \"VAN MAANDAG / TOT VRIJDAG\" in grote witte letters, nu ook op 390 px goed leesbaar; kruispunt verderop zichtbaar. Art. 65.2 (onderbord beperkt de betekenis) en 68.3 C31a: op zondag geldt het verbod niet, dus enkel \"Ja\" is juist. C31a staat niet in art. 2-4 KB 30/9/2005: gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-02": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C29 2,5 m aan en op een brug, rechts verkeer. Art. 68.3 C29: hoogte lading inbegrepen; 2,7 m > 2,5 m, dus Nee. Foute opties zijn echt fout. C29 niet in de 2de-4de graad: gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-03": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C1 rechts, witte auto rijdt de straat uit naar ons toe. Art. 68.3 C1 = verboden richting (alleen inrijden vanaf deze kant). Antwoord Ja juist. Het juiste antwoord is geen overtreding en de foute antwoorden (niet uitrijden) ook niet: gewoon terecht ondanks C1 = 3de graad.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-04": {
+  "status": "ok",
+  "opmerking": "Groep \"sn-onderbord-fiets\" klopt met de partners EX-SN-02, EX-SN-03 en EX-SN-26 (zelfde label). Vraag verder ongewijzigd en eerder inhoudelijk juist bevonden (68.3 C3, 68.4).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-05": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C33 (keerverbod) rechts, verderop één kruispunt met zijstraten. Art. 68.3 C33: verbod vanaf het bord tot en met het volgend kruispunt; dus ten vroegste na dat kruispunt. \"Op het kruispunt verderop\" is fout (tot en met), \"pas na bord einde verbod\" is fout (bestaat niet voor C33). C33 niet in 2de-4de graad: gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-06": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C46 rechts, bestelwagen voor je, onderbroken middenstreep, geen tegenligger, rechte weg. Art. 68.3 C46: einde van alle plaatselijke verbodsbepalingen opgelegd aan voertuigen in beweging; C35 (inhaalverbod) is zo een verbod, dus opgeheven. Enige juiste antwoord. Foute antwoorden (wachten met inhalen) zijn geen overtreding: gewoon terecht. Verwant aan BM-17 (einde inhaalverbod), maar ander feit.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-07": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: B1 rechts, haaientanden (punt naar jou) aan de rand van de dwarsweg, vrij zicht, geen verkeer. Art. 76.2: haaientanden = waar je zo nodig stopt om voorrang te verlenen (B1); verplicht stoppen alleen bij B5 (76.1). Enige juiste antwoord. Juiste antwoord is geen overtreding: gewoon terecht. Geen dubbel met EX-VR-08 (stopbord: wel stoppen).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-08": {
+  "status": "ok",
+  "opmerking": "Groep \"wg-verdrijvingsvlak\" klopt: EX-WG-05 heeft het label ook (in zijn lijst [\"wg-verdrijvingsvlak\",\"as-keren-achteruit\"]; site/js/examen.js aanvaardt een label of een lijst). Vraag verder ongewijzigd en eerder inhoudelijk juist bevonden (77.4, 72.2 3de graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-09": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: dambordmarkering (witte vierkanten) tussen jouw rijstrook en de trambedding, tram, halte met wachtende mensen rechts. Art. 77.8: dambord bakent de bijzondere overrijdbare bedding af; stilstaan en parkeren op deze markering verboden (ook 72.6). Enige juiste antwoord Nee. Niet in 2de-4de graad: gewoon terecht. Geen dubbel (WG-18 gaat over de gele streep).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-10": {
+  "status": "ok",
+  "opmerking": "Nieuwe vraag. Beeld bekeken (800 en 390 px): dorpsstraat, rechts verkeer, rond bord met rode rand en \"3 t\" (C21) rechts, leesbaar op gsm; SVG-titel klopt. Wegcode 68.3 C21: \"Verboden toegang voor bestuurders van voertuigen waarvan de massa in beladen toestand hoger is dan de aangeduide massa\" - dus werkelijke massa met lading: 3,2 t > 3 t, enkel \"Nee\" juist, geen uitzondering zonder onderbord. KB 30/9/2005 art. 3, 39/1°: \"Het verkeersbord C21 niet in acht nemen\" = 3de graad: zwaar terecht. Geen dubbel: geen andere C21-vraag in data/oefeningen/examen-*.json. EX-BM-18 (C23, voertuigen voor goederenvervoer zonder onderbord) en EX-BM-25 (onderbord met toegelaten massa bij C43) testen een ander bord en een andere regel; samen in één examen spreken ze elkaar niet tegen. Opties Ja/Nee, geen verwijzingen naar letters.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-11": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken (ook ingezoomd): twee rijstroken in jouw richting, je rijdt rechts, rijstrookverminderingspijlen schuin naar links, de scheidingsstreep heeft vrij korte, dichte trekken. Art. 77.2 en 72.3. Enige juiste antwoord. Gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-12": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: werfvoertuig met D1 (pijl schuin naar links-onder) op de hindernis, kegels, onderbroken middenstreep. Art. 69.3 D1: niet-gebogen pijl op een hindernis = langs die kant voorbijrijden; tijdelijke signalisatie bij werken 78.1.1. Antwoord Links juist. D1 niet in 2de-4de graad: gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-13": {
+  "status": "ok",
+  "opmerking": "Groep \"sn-gps\" klopt met EX-SN-20 (snelheidsbord bij werken, gps toont 120); EX-AS-09 heeft het label nu ook in zijn lijst. Vraag verder ongewijzigd en eerder inhoudelijk juist bevonden (78.1.1, 68.3 C43; zwaar).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-14": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken (nacht): verkeerslicht met oranje lamp aan, daaronder B5, stopstreep. Tekening kan het knipperen niet tonen, maar de vraag zegt het. Art. 6.3 en 61.3 (knipperend oranje regelt de voorrang niet; dan gelden de borden), 67.3 B5 + 76.1. Enige juiste antwoord. B5 negeren = 2de graad (art. 2, 31°): gewoon terecht. Groep vr-licht-bord consistent met EX-VR-22 en EX-VR-30.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-15": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: A15 met blauw onderbord \"↑10 km↑\" in de regen. Onderbord komt exact overeen met het model van art. 66.3 op wegcode.be (zelf gedownload en vergeleken): lengte van het gevaarlijke gedeelte. Enige juiste antwoord. Gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-16": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: A1b zonder onderbord op een rechte weg buiten de kom. Art. 66.2 (Brussel en Vlaanderen): gevaarsborden op ongeveer 150 m; andere afstand wordt met een onderbord aangeduid. Die tekst maakt geen onderscheid binnen/buiten de bebouwde kom; \"Je rijdt in Vlaanderen\" maakt de regionale regel juist. Gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-17": {
+  "status": "ok",
+  "opmerking": "Groep \"sn-zone\" klopt met EX-SN-10 en EX-SN-19 (zonale geldigheid na een kruispunt). Vraag verder ongewijzigd en eerder inhoudelijk juist bevonden (65.5; C35 3de graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-18": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C23 zonder onderbord in een straat. Art. 68.3 C23: verboden voor motorvoertuigen en slepen ontworpen en gebouwd voor goederenvervoer; alleen een onderbord met massa beperkt het (MTM hoger dan aangeduid). Een bestelwagen van 2,8 t voor goederenvervoer valt eronder: Nee juist. Zwaar terecht: C23 niet in acht nemen = 3de graad (art. 3, 39°/2).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-19": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: D1 rechtsaf met wit onderbord M2 (uitgezonderd fietsers) vóór een kruispunt. Art. 69.3 en 69.4 1°: gebod geldt niet voor fietsers (bromfietsers alleen met M3). \"Alleen fietsers\" is het enige juiste antwoord. Gewoon terecht. Verwant aan BM-04 (zelfde soort onderbord), maar gebodsbord i.p.v. verbodsbord: geen groep nodig.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-20": {
+  "status": "ok",
+  "opmerking": "Nieuwe scène en tekst bekeken (800 en 390 px): lichte mist, korte brug over een waterloop, B21 rechts met grote witte pijl omhoog (rechts) en kleinere rode pijl omlaag (links), zoals het echte bord. De tegenligger met lichten staat voorbij het verre einde van de brug; op 390 px lijkt hij nog tussen de borstweringen te staan, maar de vraagtekst zegt nu uitdrukkelijk \"Er rijdt nog niemand op de brug\", dus geen dubbelzinnigheid meer. Art. 67.3 B21: \"Smalle doorgang. Voorrang ten opzichte van de bestuurders die uit de tegenovergestelde richting komen\": enkel \"Jij\" juist; \"De tegenligger\" en \"Wie het snelst rijdt\" fout. B19/B21 staan niet in art. 2-4 KB 30/9/2005: gewoon terecht. Opties mengbaar (geen \"Beide\" of letters). Geen andere smalle-doorgang-vraag in de examenbestanden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-21": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: rood licht, opstelvak met fietssymbool tussen twee stopstrepen, aansluitend op een rood fietspad, fietser wacht in het vak. Art. 77.6: andere bestuurders moeten tijdens rood stoppen voor de eerste stopstreep. Enige juiste antwoord. Gewicht: 77.6 staat niet zelf in de gradenlijst, maar art. 61.1.1 (rood = verboden de stopstreep voorbij te rijden) is 3de graad (art. 3, 36°) en voor auto's is de eerste streep de stopstreep; beide foute antwoorden betekenen die streep bij rood voorbijrijden. Zwaar is verdedigbaar en voor een leerling de veilige keuze. Geen dubbel (EX-LI-08 = rood zonder stopstreep).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-22": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: brede doorlopende witte streep rechts op de rijbaan, geparkeerde auto's rechts ervan, geen borden, bebouwde kom. Art. 75.2: denkbeeldige rand van de rijbaan; deel aan de andere kant voorbehouden voor stilstaan en parkeren (niet op autosnelweg/autoweg). Ja juist. Gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-23": {
+  "status": "ok",
+  "opmerking": "Groep \"wg-rechts-inhalen\" klopt met EX-WG-08, EX-WG-09 en EX-AS-01; zo komt EX-WG-09 (\"Ja, als er rechts genoeg plaats is\") niet samen met BM-23 in één examen. Vraag verder ongewijzigd en eerder inhoudelijk juist bevonden (art. 74).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-24": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: aparte rijbaan achter een vangrail, C5 met blauw onderbord \"uitgezonderd 2+\", 2+ op het wegdek. Art. 68.3 C5: met \"uitgezonderd 2+\" toegankelijk voor voertuigen met ten minste 2 inzittenden (bestuurder telt mee) en voor het geregeld gemeenschappelijk vervoer. Jij + collega = 2: Ja juist. C5 niet in 2de-4de graad: gewoon terecht. Geen dubbel met EX-OV-21 (busstrook F17).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-25": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken: C43 50 met blauw onderbord \"+7t\", vrachtwagen verderop, buiten de kom. Art. 68.3 C43: met massa op een onderbord geldt het verbod alleen voor voertuigen met een MTM hoger dan aangeduid. Personenauto in Vlaanderen buiten de kom: 70 km/u (art. 11.2). Enige juiste antwoord. Zwaar terecht (maximumsnelheid; 90 = te snel).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
+ "EX-BM-26": {
+  "status": "ok",
+  "opmerking": "Foto bekeken (800 en 390 px): Brugge, gevel met C1 + blauw onderbord \"100m\", daaronder E1 met wit pijl-onderbord; geen voertuigen of personen; fotoAnalyse klopt. Unsplash-pagina geopend: Marek Lumi, Unsplash License (gratis), locatie Brugge: credits juist. Art. 68.2: een verbodsbord mag aangekondigd worden met een onderbord dat bij benadering de afstand tot het begin van het verbod aangeeft (zonder pijlen = afstand, met pijlen = lengte zoals 66.3). Enige juiste antwoord. Geen overtreding gekoppeld: gewoon terecht. Andere foto en ander feit dan EX-SN-02.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://unsplash.com/photos/a-street-sign-on-a-brick-building-next-to-a-no-parking-sign-PlVl93NLXeU"
+  ],
+  "bestand": "examen-borden-check.json"
+ },
  "EX-GD-01": {
   "status": "ok",
   "opmerking": "Art. 8.4 (huidige tekst): 'Behalve wanneer zijn voertuig stilstaat of geparkeerd is, mag de bestuurder geen mobiel elektronisch apparaat met een scherm gebruiken, vasthouden noch manipuleren, tenzij het in een daartoe bestemde houder ... bevestigd is.' Stilstaan in de file is geen 'stilstaan' in de zin van art. 2.22 (dat is enkel voor in-/uitstappen of laden/lossen), dus verboden. KB 30/9/2005 art. 3, 2°/2: 3de graad -> zwaar terecht. Foto bekeken: linksgestuurde Audi, bestuurder houdt smartphone in rechterhand; rechts verkeer consistent; geen borden of leesbare platen; fotoAnalyse klopt. Unsplash-licentie en auteur (Alexandre Boucher) nagekeken op de bronpagina: Unsplash License, gratis.",
@@ -4567,6 +4816,1178 @@
   "bronnen": [],
   "bestand": "examen-gedrag-check.json"
  },
+ "EX-KW-01": {
+  "status": "ok",
+  "opmerking": "Art. 40.4.1: ook bij groen voetgangers die regelmatig op de rijbaan zijn laten uitlopen. Staat in KB 2005 art. 3 (3de graad) → zwaar terecht. Beeld 800/390: groene lichten, vrouw op het zebrapad, auto stil (0), stopstreep vóór het zebrapad. Eén juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-02": {
+  "status": "ok",
+  "opmerking": "Art. 40.5 (zebrapad niet oprijden als je er waarschijnlijk moet stoppen); niet in KB 2005 → 1ste graad, gewoon terecht. Beeld: rode auto stil vlak na het zebrapad, geen plaats; duidelijk op 390 px.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-03": {
+  "status": "ok",
+  "opmerking": "Herverificatie groep: label \"kw-afstand-tweewieler\" gedeeld met EX-GD-10 (fietser, buiten de kom, 1,5 m) en EX-KW-26 (bromfiets, in de kom, 1 m). Alle drie testen dezelfde stof: de minimale zijdelingse afstand van 1 m, buiten de bebouwde kom 1,5 m (art. 40.7 voor voetgangers, art. 40ter voor fietsers/tweewielige bromfietsen). Ze komen dus terecht niet samen in één examen. Het label zegt 'tweewieler' terwijl hier een wandelaar staat; dat is alleen cosmetisch. Inhoud en gewicht (40.7 niet in KB 2005 → gewoon) eerder al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-04": {
+  "status": "ok",
+  "opmerking": "Volledig opnieuw gecontroleerd. Art. 40.7: 'Indien deze minimumafstand niet nageleefd kan worden, mag de bestuurder slechts stapvoets rijden en zo nodig moet hij stoppen.' Juist antwoord klopt; 'gewoon voorbijrijden' en 'claxonneren zodat hij tegen de gevel gaat staan' zijn duidelijk fout. Geen trottoir/berm → voetganger mag op de rijbaan (uitleg juist); hij loopt aan zijn linkerkant van de weg, zoals voorzien. Beeld 800/390 px: smalle dorpsstraat, man aan de rechterrand van de rijbaan, gezicht naar ons (komt naar je toe), tegenligger zichtbaar, snelheidsmeter 30; desc/fotoAnalyse kloppen nu met het beeld ('naar je toe'). Gewicht: 40.7 staat niet in KB 30/9/2005 (enkel 40.1 'niet in gevaar brengen' staat in art. 3, 23°); de geteste specifieke plicht is 40.7 → gewoon verdedigbaar en consistent met EX-KW-03. Opties bevatten geen 'Beide' of letterverwijzingen.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+   "https://www.wegcode.be/nl/verkeersovertredingen/overtredingen-per-graad (KB 30 september 2005)"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-05": {
+  "status": "ok",
+  "opmerking": "Art. 40.2 (dubbel voorzichtig tegenover blinden met witte stok, vertragen en zo nodig stoppen). 40.2 staat niet in KB 2005 → gewoon terecht. Beeld: regen, man met witte stok aan de trottoirrand, geen zebrapad; goed leesbaar op 390 px.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-06": {
+  "status": "ok",
+  "opmerking": "Art. 40bis.1: verboden te breken door een groep kinderen in rijen met een leider of die oversteekt onder controle van een leider. KB 2005 3de graad → zwaar terecht. Beeld: klas met twee begeleiders in fluohesje en opening in het midden; begrijpelijk op 390 px.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-07": {
+  "status": "ok",
+  "opmerking": "Art. 42.3: groepen voetgangers met leider volgen de rijbaan rechts; groepen van minstens vijf met leider mogen ook links, maar dan achter elkaar. Ja juist. Regel voor voetgangers, niet in KB 2005 → gewoon. Beeld: zeven wandelaars achter elkaar links, leider in fluohesje vooraan, buiten de kom.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-08": {
+  "status": "ok",
+  "opmerking": "Herverificatie groep: label \"ov-matigen\" gedeeld met EX-OV-06 (tram), EX-OV-10 (autocar) en EX-OV-20 (bus). Alle testen art. 40.3.1 (snelheid matigen langs een stilstaande autocar, autobus, trolleybus, minibus of spoorvoertuig waar reizigers in- of uitstappen); KB 30/9/2005 art. 3, 24° → 3de graad, zwaar, zoals EX-KW-08. Zelfde stof, label terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+   "https://www.wegcode.be/nl/verkeersovertredingen/overtredingen-per-graad (KB 30 september 2005)"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-09": {
+  "status": "ok",
+  "opmerking": "Art. 22septies: toegang voor bewoners, stapvoets, spelende voetgangers voorrang. 22septies 2 staat in KB 2005 3de graad (en het is een snelheidsvraag) → zwaar terecht. Beeld: hek met rond wit bord met rode rand en onderbord SPEELSTRAAT 14 - 20 u, kinderen op straat; leesbaar op 390 px. Niet dubbel met EX-SN-14 (woonerf 20) of EX-SN-16 (voetgangerszone).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-10": {
+  "status": "ok",
+  "opmerking": "Art. 22undecies: met vergunning toegang, stapvoets, doorgang vrijlaten voor voetgangers en fietsers, hen voorrang verlenen, zo nodig stoppen. Niet in KB 2005 → gewoon terecht. Beeld: hek opzij, kinderen te voet en op de fiets, snelheid 5. Blauw onderbord 'Schoolstraat' is dezelfde tekenwijze als EX-GD-12. Niet dubbel met EX-GD-12 (zonder vergunning: mag je erin?).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-11": {
+  "status": "ok",
+  "opmerking": "Art. 22novies: in een fietszone nooit sneller dan 30 km/u, fietsers niet inhalen. Snelheidsvraag → zwaar terecht. Oude bord met 'Fietsstraat' blijft geldig: art. 85.32 wegcode laat F111/F113 met de vermelding 'Fietsstraat' toe tot 1 januari 2035 om een fietszone aan te duiden. Foto (bron geopend): Ifs58, eigen werk, CC BY-SA 4.0, Reinpadstraat Genk, credits juist; geen gezichten of nummerplaten. Rood wegdek + fietssymbool + bord duidelijk, ook op gsm. Niet dubbel: EX-GD-11 en EX-SN-15 testen het inhaalverbod, deze vraag de 30 km/u.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://commons.wikimedia.org/wiki/File:Reinpadstraat_in_Genk.jpg"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-12": {
+  "status": "ok",
+  "opmerking": "Art. 40ter: oversteekplaats voor fietsers met matige snelheid naderen, zo nodig stoppen. KB 2005 3de graad (40ter lid 1-4) → zwaar terecht. Beeld: fietser halfweg de oversteek met blokjesmarkering, blauw bord met fietser; duidelijk.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-13": {
+  "status": "ok",
+  "opmerking": "Art. 19.5: wie van richting verandert, verleent voorrang aan voetgangers die de rijbaan oversteken die hij oprijdt, ook zonder zebrapad. KB 2005 3de graad → zwaar terecht. Beeld: rechter richtingaanwijzer, voetganger op de rijbaan van de zijstraat. Groep gd-afslaan-zwakke gedeeld met EX-GD-16/17: juist. 'Ik'-opties zijn dezelfde stijl als examen-voorrang. (fotoAnalyse zegt 'vrouw', de figuur lijkt een man; niet storend.)",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-14": {
+  "status": "ok",
+  "opmerking": "Dode hoek / schoudercontrole: veiligheidsgedrag; fout antwoord is op zich geen overtreding → gewoon verdedigbaar. Beeld: grote rechter buitenspiegel met leeg fietspad, richtingaanwijzer rechts; duidelijk op 390 px.",
+  "bronnen": [
+   "https://www.vias.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-15": {
+  "status": "ok",
+  "opmerking": "Art. 12.4bis (wie trottoir of fietspad oversteekt, verleent voorrang aan wie het gebruikt) en 12.4 (uit aanpalende eigendom komen = manoeuvre). Beide 2de graad in KB 2005 → gewoon terecht. Bovenaanzicht: blauwe auto op oprit, voetganger op trottoir en fietser op fietspad dichtbij; duidelijk.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-16": {
+  "status": "ok",
+  "opmerking": "Art. 43.2: fietsers mogen met twee naast elkaar, behalve als kruisen niet kan; buiten de kom achter elkaar bij een achteropkomend voertuig. Berm-optie is fout (mag, moet niet, art. 9.1.2 4°). Niet in KB 2005 → gewoon. Beeld: buiten de kom, witte paaltjes, geen fietspad.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-17": {
+  "status": "ok",
+  "opmerking": "Art. 9.1.2 5°: fietsers jonger dan 10 jaar mogen in alle omstandigheden de trottoirs volgen. Ja juist; gewoon. Beeld: kind met helm op het rechtertrottoir.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-18": {
+  "status": "ok",
+  "opmerking": "Volledig opnieuw gecontroleerd. Art. 12.4: 'Wordt niet als manoeuvre beschouwd: zich op het einde van een fietspad op de rijbaan begeven om rechtdoor te rijden'; de fietser moet dus geen voorrang geven. Fietspad volgens art. 74 (twee evenwijdige onderbroken witte strepen) klopt met het beeld. Gewicht zelf nagegaan in KB 30/9/2005: art. 3, 30° (3de graad) = art. 40ter: 'De bestuurder van een auto ... mag een fietser ... niet in gevaar brengen ... zijdelingse afstand van ten minste één meter'. 12.4 lid 1 staat in art. 2, 11° (2de graad), maar dat is de plicht van wie manoeuvreert; de plicht van de autobestuurder hier is 40ter → zwaar terecht. Beeld 800/390 px: rood fietspad met onderbroken lijnen houdt op ter hoogte van de fietser, fietser van achteren gezien (rijdt van je weg), rechtdoor. Precies één juist antwoord; 'doorrijden: hij moet voorrang geven' en 'snel inhalen' zijn fout.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+   "https://www.wegcode.be/nl/verkeersovertredingen/overtredingen-per-graad (KB 30 september 2005)"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-19": {
+  "status": "ok",
+  "opmerking": "Art. 9.1.2 1°: fietsers en bromfietsen klasse A volgen het fietspad met markeringen dat rechts ligt; 2°: klasse B en speed pedelecs mogen kiezen waar max 50 km/u. Gewoon. Beeld: fietspad met onderbroken lijnen en fietssymbool, bromfietser op de rijbaan.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-20": {
+  "status": "ok",
+  "opmerking": "Inhoud juist: art. 9.1.2, 2° (waar max. 50 km/u: bromfiets klasse B mag kiezen tussen fietspad D7/art. 74 en rijbaan) en art. 69.4, 3°: 'Een onderbord van het model M7 ... moet het verkeersbord D7 aanvullen wanneer het fietspad niet mag gevolgd worden door de bestuurders van tweewielige bromfietsen klasse B.' Het getekende onderbord (bromfiets, B, VERBODEN) komt overeen met het officiële model M7 (vergeleken met de afbeelding op wegcode.be). Uitleg nu met het juiste criterium (50 km/u). Beeld 800/390 px: bord + onderbord nu groter; op 390 px CSS-breedte en DPR 3 goed leesbaar, op DPR 1 klein maar herkenbaar. Bromfietser op de rijbaan, snelheidsmeter 35 (bebouwde kom). Ja/Nee, één juist antwoord; gewicht gewoon (verplichting van de bromfietser) juist. Enige fout: de opmerking verwijst naar '65.2' als bron van het verbod; 65.2 beschrijft alleen de vorm van de onderborden (modellen M1–M24), het verbod staat in 69.4, 3°. — Verwerkt: opmerking letterlijk volgens voorstel vervangen; vraag, opties, uitleg en beeld waren al juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-21": {
+  "status": "ok",
+  "opmerking": "Art. 43.2: fietsers en speed pedelecs op de rijbaan mogen met twee naast elkaar, behalve als kruisen niet kan; binnen de kom geen plicht om achter elkaar te gaan. Speed pedelec = tweewielige bromfiets → 1 m bij inhalen (40ter) klopt. Gewoon. Beeld: twee rijders met gele plaatjes, tegenligger kan kruisen. Groep kw-naast-elkaar met KW-16: aanvaardbaar.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-22": {
+  "status": "ok",
+  "opmerking": "Volledig opnieuw gecontroleerd, nieuw beeld. Art. 7bis: 'De gebruikers van gemotoriseerde voortbewegingstoestellen worden gelijkgesteld met fietsers' (enkel toestellen voor personen met verminderde mobiliteit ≤ stapvoets → voetganger), dus 'stapvoets' maakt geen verschil en 'speeltuig' is fout. Art. 9.1.2, 1°: fietspad aangeduid door markeringen (art. 74) moet gevolgd worden als het rechts in de rijrichting ligt; uitzonderingen (trottoir buiten de kom zonder fietspad, 9.1.2 4°; kinderen < 10 jaar, 5°) gelden hier niet: bebouwde kom, er is een fietspad, volwassene. Beeld 800/390 px: rood fietspad met onderbroken witte lijnen aan beide kanten tussen rijbaan en trottoir; stepper op het rechtertrottoir van achteren gezien (achterhoofd, rood achterlicht), step evenwijdig met de trottoirrand → rijdt in jouw richting; het fietspad ligt dus rechts in zijn rijrichting. Desc en fotoAnalyse kloppen. Eén juist antwoord; gewicht gewoon (overtreding van de stepper) juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-23": {
+  "status": "ok",
+  "opmerking": "Herverificatie groep: label \"ruiters-rijbaan\" gedeeld met EX-SI-22 ('Mag deze ruiter hier op de rijbaan rijden?' → Ja). Beide gaan over ruiters op de rijbaan (wegcode 55.4 voor 'twee naast elkaar'; ruiters mogen de rijbaan volgen) met antwoord 'ja'; nauw verwante stof, label terecht zodat ze niet samen in één examen komen. Inhoud en gewicht (gewoon) eerder al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-24": {
+  "status": "ok",
+  "opmerking": "Art. 10.3: vertragen bij vee op de weg, stoppen bij tekenen van angst. KB 2005 2de graad → gewoon terecht. Beeld: kudde schapen op de weg met herder en hond; duidelijk.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-25": {
+  "status": "ok",
+  "opmerking": "Art. 67.3 (B22): fietsers en speed pedelecs mogen bij rood of oranjegeel rechts afslaan, mits voorrang aan andere weggebruikers; art. 61 verwijst ernaar. Gewoon (regel voor fietsers). Foto (bron geopend): ArticCynda, eigen werk, CC BY-SA 4.0, Brussel, credits juist; voetgangers klein en niet centraal, nummerplaat zilveren auto klein en onleesbaar. Bovenaan staat ook een gewoon voorrangsbord; de vraag zegt duidelijk 'dit onderste bord', dus geen verwarring. Groep vr-rood-uitzondering gedeeld met EX-VR-24/25 en EX-LI-04: zinvol.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://commons.wikimedia.org/wiki/File:Brussels_cyclist_privilege.jpg"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-KW-26": {
+  "status": "ok",
+  "opmerking": "Art. 40ter: minstens 1 m tot een fietser of bestuurder van een tweewielige bromfiets, buiten de kom 1,5 m. KB 2005 3de graad (40ter lid 1-4) → zwaar terecht. Beeld: straat in de kom, bromfietser rechts, andere rijstrook vrij. Groep kw-afstand-tweewieler gedeeld met EX-GD-10 (buiten de kom, fietser): juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "KB 30 september 2005 (overtredingen per graad), wegcode.be"
+  ],
+  "bestand": "examen-kwetsbaar-check.json"
+ },
+ "EX-LI-01": {
+  "status": "ok",
+  "opmerking": "Groep-label li-oranje nagekeken: gedeeld met EX-VR-20 (licht springt op oranje, je kan nog veilig stoppen -> stoppen). Beide testen art. 61.1, 2° (vast oranje: stoppen, tenzij je niet meer veilig kan stoppen), elk de andere kant van de regel; zelfde stof, label terecht. Inhoud eerder al ok bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-02": {
+  "status": "ok",
+  "opmerking": "Art. 61.1, 5°: groene pijl samen met rood = alleen in die richting verder, met voorrang aan bestuurders uit andere richtingen en aan voetgangers. Juist antwoord en uitleg kloppen. Gewicht: KB art. 3, 37° (groene pijl bij rood, voorrang niet verlenen) = 3de graad -> zwaar terecht voor de optie 'afslaan'. De optie 'wachten tot het ronde licht groen wordt' is geen overtreding, maar wel fout; zwaar blijft volgens de regel (een fout antwoord = 3de graad) verdedigbaar. Beeld (800/390): rood rond licht met groene pijl rechts, twee voetgangers op het zebrapad in de zijstraat rechts, pinker rechts; duidelijk, ook op gsm.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-03": {
+  "status": "ok",
+  "opmerking": "Art. 61.1, 4°: pijlen hebben dezelfde betekenis als de lichten, beperkt tot hun richting. Rode pijl links = voor jou rood. Gewicht: KB art. 3, 36° (rood licht negeren, verwijst naar 61.1, 1°); een rode pijl heeft volgens 61.1, 4° dezelfde betekenis als rood -> zwaar verdedigbaar. Beeld (800/390): galg met rode pijl links boven de linkse strook en groene pijl rechtdoor boven de rechtse strook, pijlmarkering links op jouw strook, pinker links; goed leesbaar.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-04": {
+  "status": "ok",
+  "opmerking": "Art. 61.1, 9°: knipperend oranje licht met fietssilhouet en pijl geldt alleen voor fietsers en bestuurders van tweewielige bromfietsen. Voor de auto blijft rood gelden. Gewicht: rood negeren = KB art. 3, 36°, 3de graad -> zwaar terecht. Beeld: ingezoomd gecontroleerd, het extra licht toont een oranje fiets met pijl naar rechts; op 390 px klein maar herkenbaar als extra fietslichtje, de vraagtekst beschrijft het ook. Groep vr-rood-uitzondering gedeeld met EX-VR-24, EX-VR-25, EX-KW-25: correct.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-05": {
+  "status": "ok",
+  "opmerking": "Art. 62bis, 3°: oranje (eventueel knipperende) schuin naar onder gerichte pijl = verboden richting, behalve om de strook te verlaten in de richting van de pijl. 'Je moet je strook verlaten naar links' is het enige juiste antwoord; de twee andere zijn fout. Gewicht: 62bis, 3° staat niet in KB 30/9/2005 (alleen 62bis, 1° rood kruis, art. 3, 38°) -> gewoon terecht. Beeld (800/390): jij rijdt rechts (rechts van de onderbroken lijn), boven jouw strook oranje schuine pijl naar links, boven links groene pijl; klopt. Knipperen is op een stilstaand beeld niet te zien, maar de vraag zegt het.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-06": {
+  "status": "ok",
+  "opmerking": "Groep-label li-rood-kruis nagekeken: gedeeld met EX-WG-01 (rood kruis boven je eigen strook -> tijdig van strook wisselen). Beide testen art. 62bis, 1° (rood kruis boven een rijstrook = verboden die strook te volgen); zelfde stof, label terecht. Inhoud eerder al ok bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-07": {
+  "status": "ok",
+  "opmerking": "Art. 14.2: zelfs bij groen mag je een kruispunt niet oprijden als je er waarschijnlijk zou moeten stoppen en het dwarsverkeer zou hinderen. Juist antwoord klopt; 'tot net achter de laatste auto' betekent op het kruispunt blijven staan. Gewicht: 14.2 staat niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): groen licht, rij met remlichten (rode auto, bus) net na het kruispunt, blauwe auto wacht in de dwarsstraat; duidelijk. Verwant met EX-SI-09 (overweg met file), maar andere regel en plaats.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-08": {
+  "status": "ok",
+  "opmerking": "Art. 61.1, 1°: rood = verboden de stopstreep of, zonder stopstreep, het verkeerslicht zelf voorbij te rijden. Juist antwoord en uitleg kloppen. Gewicht: KB art. 3, 36° -> zwaar terecht (beide foute opties = licht voorbijrijden bij rood). Beeld (800/390): geen stopstreep, rood licht rechts, grijze auto in de dwarsstraat. Het licht staat vrij dicht bij de dwarsstraat (fotoAnalyse zegt 'een eind daarna'), maar het verschil tussen 'voor het licht' en 'voorbij het licht' blijft zichtbaar. Geen dubbel met EX-BM-21 (opstelvak met twee stopstrepen: ander feit).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-09": {
+  "status": "ok",
+  "opmerking": "Art. 62: een naar links gerichte groene pijl, afzonderlijk geplaatst bij het uitrijden van een kruispunt, betekent dat het tegenliggend verkeer door een rood licht wordt tegengehouden. Juist antwoord en uitleg kloppen (de toevoeging over voetgangers en fietsers is juist voorzichtig). Gewicht: art. 62 staat niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): apart licht met groene pijl links aan de overkant van het kruispunt, twee tegenliggers wachten aan hun stopstreep, pinker links; klopt.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-10": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 1°: vooraan dim- of grootlichten; grootlicht moet alleen gedoofd worden bij a) tegenligger, b) spoorvoertuig/boot, c) volgen < 50 m, d) onafgebroken en voldoende verlichte rijbaan. Geen van die gevallen -> grootlicht mag. Gewicht: geen overtreding -> gewoon. Beeld (800/390): onverlichte weg met bomen, geen verkeer. Groep li-grootlicht samen met EX-LI-24 (tegenhanger op verlichte weg): logisch.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-11": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 1°, c): dimlicht als je een voertuig op minder dan 50 m volgt, behalve bij inhalen. Juist antwoord en uitleg kloppen. Gewicht: KB art. 2, 22° = 2de graad -> gewoon terecht. Beeld (800/390): blauw grootlichtlampje op het dashboard, donkere auto met achterlichten vlak voor je, geen tegenligger; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-12": {
+  "status": "ok",
+  "opmerking": "Art. 30: tussen het vallen van de avond en het aanbreken van de dag vooraan dim- of grootlichten en achteraan rode lichten; 30.1, 1°, d): op een onafgebroken en voldoende verlichte rijbaan dimlicht. Dimlichten is het enige juiste antwoord. Gewicht: beide foute opties (alleen dagrijlichten, alleen parkeerlichten) = dim-/grootlichten niet gebruiken = KB art. 3, 19°, 3de graad -> zwaar terecht. Foto bekeken: Rouppeplein in Brussel (Hotel Windsor en Hotel A la Grande Cloche herkenbaar, Brussels telefoonnummer 02 op een bestelwagen), blauwe lucht bij valavond, straatlantaarns en caféverlichting branden, auto links met lichten aan. Mensen klein en niet herkenbaar, geen leesbare nummerplaten. Bronpagina Unsplash: fotograaf flickch (@flickch), Unsplash License, locatie 'Brussels, Belgium' -> credits juist.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel",
+   "https://unsplash.com/photos/a-city-street-at-dusk-with-a-few-buildings-in-the-background-dsz-W830DY8"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-13": {
+  "status": "ok",
+  "opmerking": "Art. 30: lichten verplicht 'in alle omstandigheden wanneer het niet meer mogelijk is duidelijk te zien tot op een afstand van ongeveer 200 meter'. 150 m < 200 m -> dimlicht (met achterlichten) verplicht, ook overdag. Gewicht: beide foute opties (niets doen, alleen alarmlichten) = KB art. 3, 19°, 3de graad -> zwaar terecht. Beeld (800/390): hevige regen, grijze lucht, vervaagde tegenligger; duidelijk. Kleine onvolledigheid: bij zo'n felle regen moet volgens 30.1, 2° ook het achtermistlicht aan; dat staat niet in de uitleg (geen fout in de vraag zelf, en het sluit aan bij EX-GD-23).",
+  "voorstel": "Uitleg aanvullen: \"Zie je niet meer duidelijk tot ongeveer 200 meter, dan moet je dimlicht voeren, ook overdag. Dagrijlichten zijn niet genoeg: achteraan branden dan geen lichten. Bij zulke felle regen moet ook je achtermistlicht aan.\"",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-14": {
+  "status": "ok",
+  "opmerking": "Herverificatie (nieuw beeld). Art. 30.1, 1°, a): grootlicht doven en vervangen door dimlicht 'bij het naderen van een tegemoetkomende weggebruiker, op de nodige afstand' - elke weggebruiker, dus ook een fietser. Juist antwoord (op tijd dimmen) en uitleg kloppen; 'grootlicht aanhouden' en 'claxonneren' zijn duidelijk fout. Gewicht: KB 30/9/2005 art. 2, 22° (30.1, 1°, a-c) = 2de graad -> gewoon terecht. Beeld (800 en 390 px): onverlichte weg met bomen, rechts verkeer, fietser in oranje jas met brandend voorlicht aan de rand van de andere rijhelft, blauw grootlichtlampje op het dashboard; de fietser is nu ook op gsm-breedte duidelijk herkenbaar. Groep li-dimmen-tegen gedeeld met EX-WG-28 (zelfde regel 30.1, 1°, a): terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-15": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 1°, b): grootlicht doven bij het naderen van een spoorvoertuig of boot waarvan de bestuurder verblind kan worden; dat geldt ook voor een trein op een spoor naast de weg. Juist antwoord en uitleg kloppen. Gewicht: KB art. 2, 22° = 2de graad -> gewoon terecht. Beeld (800/390): spoorlijn links naast de weg, trein met lampen naar je toe, grootlichtlampje brandt; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-16": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Art. 30.1, 2°: achtermistlichten moeten gebruikt worden 'bij mist of sneeuwval die de zichtbaarheid verminderen tot minder dan 100 m alsook bij felle regen. Deze lichten mogen in geen andere omstandigheden gebruikt worden.' Sneeuw in de berm zonder sneeuwval -> Nee is juist; uitleg klopt. Gewicht: KB art. 2, 22° vermeldt alleen de verplichting om ze te gebruiken, niet het onterecht gebruik -> gewoon terecht. Foto opnieuw bekeken: rechts verkeer, sneeuw in de berm, sneeuwsporen op de weg, het sneeuwt niet, zicht tot in de bocht; geen gezichten of nummerplaten. fotoAnalyse is nu correct aangepast (sneeuwsporen). Credits (Jerry Kavan, Unsplash License) kloppen. Groep li-achtermist staat nu ook op EX-WG-29 en EX-LI-17: terecht. Ja/Nee-vraag, dus geen probleem met het mengen van opties.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel",
+   "https://unsplash.com/photos/person-driving-volkswagen-vehicle-XuDPnpox8tc"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-17": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 2°: bij sneeuwval met zicht < 100 m moet het achtermistlicht aan. 60 m -> aan. Gewicht: niet gebruiken = KB art. 2, 22° (laatste zin), 2de graad -> gewoon terecht. Beeld (800/390): hevige sneeuwval, witte waas, auto voor je alleen nog zichtbaar aan zijn achterlichten; duidelijk. Groep li-achtermist met EX-LI-16 klopt (zie voorstel bij EX-LI-16 voor EX-WG-29).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-18": {
+  "status": "ok",
+  "opmerking": "Herverificatie (nieuw beeld). Art. 31.1.1, 3°: binnen de bebouwde kom mogen standlichten en rode achterlichten vervangen worden door een parkeerlicht als het voertuig evenwijdig met de aslijn staat zonder aanhangwagen; 'Alleen het parkeerlicht dat zich aan de kant van de aslijn van de rijbaan bevindt, mag gebruikt worden.' Art. 31.2: verplicht omdat er geen openbare verlichting brandt. Juist antwoord (parkeerlicht kant rijbaan) klopt; parkeerlicht kant stoep en alarmlichten (art. 32bis, niet als parkeerverlichting) zijn fout. Gewicht: art. 31 staat niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): donkere woonstraat zonder brandende lantaarns, enkele verlichte ramen, blauwe geparkeerde auto rechts nu dicht tegen de stoep, bestelwagen erachter zichtbaar, links geparkeerde auto's; komt overeen met de fotoAnalyse en is leesbaar op gsm. Het vorige probleem (verborgen tweede auto, auto's midden in de rijstrook) is opgelost.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-19": {
+  "status": "ok",
+  "opmerking": "Herverificatie (nieuw beeld). Art. 31.2: 'Het gebruik van de in artikel 31.1. voorgeschreven lichten is alleen verplicht wanneer de openbare verlichting niet toelaat het voertuig van op ongeveer 100 meter duidelijk te zien.' Goed verlichte straat -> Nee is juist; uitleg klopt. Gewicht: geen overtreding in KB 30/9/2005 -> gewoon. Beeld (800/390): lantaarnpalen langs beide kanten dicht bij elkaar, rode geparkeerde auto rechts tegen de stoep, bestelwagen erachter, geparkeerde auto's links; duidelijk het verschil met EX-LI-18 (zelfde straat, nu verlicht). Kleine kanttekening: de lantaarns geven geen zichtbare lichtvlek op de weg (het lichtfilter staat op 12 %), maar de tekst ('goed verlichte straat') draagt de situatie ondubbelzinnig. Ja/Nee-vraag.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-20": {
+  "status": "ok",
+  "opmerking": "Art. 32bis: alle richtingaanwijzers tegelijk mogen gebruikt worden bij pech/sleep (39bis.2), schoolbus (51) of 'om de andere weggebruikers te wijzen op een dreigend gevaar voor ongeval'. Plotse file op de autosnelweg = dreigend gevaar. Juist antwoord en uitleg kloppen. Gewicht: 32bis niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): stilstaande auto's met remlichten verderop, blauwe auto in de binnenspiegel; duidelijk. Groep li-alarm met EX-LI-26: logisch.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-21": {
+  "status": "ok",
+  "opmerking": "Art. 33.2: geluidssignaal toegelaten buiten de bebouwde kom om een bestuurder die je wil inhalen te waarschuwen; art. 33.3: tussen het vallen van de avond en het aanbreken van de dag vervangen door kort en afwisselend groot- en dimlicht, behalve bij dreigend gevaar. Juist antwoord en uitleg kloppen. Gewicht: art. 33 niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): nacht, bestelwagen voor je, pinker links, geen tegenligger; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-22": {
+  "status": "ok",
+  "opmerking": "Herverificatie (nieuw beeld). Art. 12.4: wie een manoeuvre uitvoert (o.a. een parkeerplaats verlaten) moet voorrang verlenen aan de andere weggebruikers; de richtingaanwijzer (art. 13) kondigt alleen aan. Juist antwoord (de naderende auto) klopt; beide 'Jij'-opties zijn fout. Gewicht: KB 30/9/2005 art. 2, 11° (12.4) = 2de graad -> gewoon terecht. Beeld (800/390): dag, woonstraat, rode geparkeerde auto rechts nu dicht tegen de stoep, bestelwagen erachter, geparkeerde auto's links, groene pijl links op het dashboard, blauwe auto in de binnenspiegel; leesbaar op gsm. Dat je zelf geparkeerd staat blijkt vooral uit de tekst, maar het beeld spreekt dat niet tegen. Groep manoeuvre-parkeerplaats gedeeld met EX-WG-25 (zelfde regel 12.4): terecht. Opties zonder 'Beide' of letterverwijzingen, mengen geeft geen probleem.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-23": {
+  "status": "ok",
+  "opmerking": "Groep-label rood-niemand nagekeken: gedeeld met EX-SI-26 (tijdelijk verkeerslicht bij werken, niemand komt door de versmalling -> wachten op groen). Beide testen art. 61.1, 1° (rood licht geldt ook als er geen ander verkeer is), zelfde antwoord; label terecht. Inhoud eerder al ok bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-24": {
+  "status": "ok",
+  "opmerking": "Herverificatie (gewicht). Art. 30.1, 1°, d): grootlicht moet door dimlicht vervangen worden 'wanneer de rijbaan onafgebroken en voldoende verlicht is zodat de bestuurder in staat is tot op ongeveer 100 meter duidelijk te zien' -> dimlicht juist; grootlicht fout; 'alleen standlichten' is onvoldoende (30.1, 1°: vooraan dim- of grootlicht). Gewicht nu gewoon: KB art. 2, 22° noemt alleen 30.1, 1°, a), b) en c), niet d) -> gewoon is verdedigbaar en consistent; de distractor 'alleen standlichten' zou zwaarder zijn, maar de kern van de vraag is grootlicht vs. dimlicht en dat wordt zwaar getest in EX-LI-12. Beeld (800/390): brede weg, lantaarnpalen langs beide kanten tot ver vooruit, geen verkeer; duidelijk op gsm. Groep li-grootlicht gedeeld met EX-LI-10 (grootlicht op onverlichte weg): zelfde stof, terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-25": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 1°: voormistlichten mogen slechts gebruikt worden bij mist, sneeuwval of felle regen. Heldere nacht -> nee. Gewicht: niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): droge, heldere nacht, tegenligger in de verte (op gsm klein maar zichtbaar als lichtpuntje).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-LI-26": {
+  "status": "ok",
+  "opmerking": "Art. 32bis: alarmlichten alleen bij pech/sleep (39bis.2), schoolbus (51) of om te wijzen op een dreigend gevaar voor ongeval. Traag rijden om een huisnummer te zoeken valt daar niet onder. Juist antwoord en uitleg kloppen. Gewicht: niet in KB 30/9/2005 -> gewoon terecht. Beeld (800/390): rustige woonstraat overdag, auto in de binnenspiegel; duidelijk. Groep li-alarm met EX-LI-20 klopt.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-lichten-check.json"
+ },
+ "EX-OV-01": {
+  "status": "ok",
+  "opmerking": "Herverificatie: uitleg aangepast zoals voorgesteld. Art. 12.1 'Elke weggebruiker moet voorrang verlenen aan de spoorvoertuigen'; de rotonde-voorrang (12.3.1) speelt niet tegenover een tram, en de nieuwe uitleg noemt terecht de uitzonderingen (agent, lichten, voorrangsbord: art. 6.2 'De verkeerstekens gaan boven de verkeersregels'), nu in lijn met EX-VR-12. KB 2005 art. 2, 7° (2de graad): gewoon terecht. Beeld (800 en 390 px): rotonde tegen de klok in, B1 enkel op de toegangswegen, geen bord of licht voor de tram, rode auto op de ring rijdt naar de sporen, tram nadert van boven op het voor hem rechtse spoor. Twee opties, precies één juist. Groep ov-tram-voorrang gedeeld met EX-OV-23 en EX-VR-12 (zelfde feit).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-02": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-linksaf-tram' gedeeld met EX-OV-19; beide testen 'links afslaan over het spoor: je laat de tram eerst voorbij' (zelfde stof). Vraag, opties, correct (0), uitleg, gewicht (zwaar, 19.3.3 = KB art. 3) en fotoAnalyse komen overeen met de eerste controle; niets anders veranderd.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-03": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-sporen-rijbaan' gedeeld met EX-OV-08; beide testen 12.1 'sporen in de rijbaan mag je berijden, maar je maakt ze zo snel mogelijk vrij voor de tram' (zelfde stof). Inhoud verder ongewijzigd t.o.v. de eerste controle (correct 2, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-04": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-tram-links' gedeeld met EX-OV-05 en EX-SI-12 (nu ook gelabeld); alle drie testen langs welke kant je een tram inhaalt (art. 16.9). Zelfde stof, dus terecht samen. Inhoud verder ongewijzigd (correct 1, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-05": {
+  "status": "ok",
+  "opmerking": "Art. 16.9, derde lid: 'Het inhalen mag eveneens links geschieden op rijbanen met éénrichtingsverkeer, wanneer de behoeften van het verkeer het rechtvaardigen.' 2de graad, gewoon terecht. Beeld: F1-bord (witte pijl) rechts, één spoor in het midden, ruimte links en rechts; duidelijk op 390 px. Groep ov-tram-links met EX-OV-04 klopt (en EX-SI-12 erbij, zie EX-OV-04). Kleine verbetering (niet verplicht): de uitleg haalt de voorwaarde van de smalle-doorgang-uitzondering (tegenliggers) door elkaar met die van eenrichtingsverkeer.",
+  "voorstel": "Optioneel, uitleg: 'Op een rijbaan met eenrichtingsverkeer mag je een tram ook links inhalen als het verkeer dat nodig maakt, bijvoorbeeld omdat je verderop links moet zijn. Er komt hier geen tegenligger.'",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-06": {
+  "status": "ok",
+  "opmerking": "Art. 40.3.1 (snelheid matigen langs een stilstaand spoorvoertuig met in-/uitstappende reizigers) = KB 2005 art. 3, 24° (3de graad), zwaar terecht. 40.3.2 (stoppen) geldt enkel zonder vluchtheuvel: hier is er een, dus 'stoppen' is niet verplicht en 'matige snelheid' is het enige juiste antwoord. Beeld: tram links, vluchtheuvel met reizigers tussen tram en jouw strook, niemand op de rijbaan; duidelijk op 800 en 390 px. Groep ov-matigen terecht (met EX-OV-10, EX-OV-20, EX-KW-08).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-07": {
+  "status": "ok",
+  "opmerking": "Art. 20.1 'Elk verkeer op buiten de rijbaan aangelegde sporen is verboden.' Niet in KB 2005, dus 1ste graad, gewoon terecht. Beeld: file (0 km/u), grasbedding met sporen achter boordsteen links, bovenleidingpalen; ook op 390 px duidelijk. Contrast met EX-OV-08 (sporen in de rijbaan) is goed.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-08": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-sporen-rijbaan' gedeeld met EX-OV-03 (zelfde feit, 12.1). Inhoud verder ongewijzigd t.o.v. de eerste controle (correct 0, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-09": {
+  "status": "ok",
+  "opmerking": "Herverificatie: gewicht aangepast naar gewoon, zoals voorgesteld. Art. 72.6, 3°: andere voertuigen mogen 'a) op de bijzondere overrijdbare bedding rijden om omheen een hindernis op de rijbaan te rijden; b) ... dwarsen op kruispunten; c) ... dwarsen om een eigendom of een parkeerplaats ... in te nemen of te verlaten'. Voorsorteren erop valt daar niet onder. 72.5/72.6 staan niet in KB 2005 (alleen 72.2 in art. 3, 45°), dus 1ste graad: gewoon terecht. Beeld (800 en 390 px): bedding met sporen en BUS links van jouw strook, brede doorlopende strepen, F18 met tegenrichting-pijl, BUS, TRAM en pijl omhoog; linker pinker. Opties: 'Ja, om je voor te sorteren' en 'Ja, als er geen bus of tram komt' zijn echt fout; precies één juist. Klein, optioneel: de uitleg zegt 'dwarsen ... om een hindernis te omzeilen'; volgens de wet rijd je er dan op (niet dwarsen). Antwoord en leerdoel blijven juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-10": {
+  "status": "ok",
+  "opmerking": "Art. 40.3.1 noemt letterlijk 'een autocar, een autobus, een trolleybus, een minibus of een spoorvoertuig'; geen halte en geen bebouwde kom vereist. 3de graad (KB art. 3, 24°), zwaar terecht. Beeld: buitenweg (70 km/u), touringbus op verharde strook, reizigers in de berm; duidelijk op 390 px. Groep ov-matigen terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-11": {
+  "status": "ok",
+  "opmerking": "Herverificatie (volledig). Art. 19.4 'De bestuurder die van richting verandert moet voorrang verlenen aan de bestuurders en aan de voetgangers die de andere delen van dezelfde openbare weg volgen' = KB 2005 art. 3, 13° (3de graad): zwaar terecht. De busstrook maakt geen deel uit van de rijbaan (72.5, 1°); ervoor erop rijden om af te slaan mag (72.5, 3°, b), maar de bus gaat voor. Beeld (800 en 390 px): rode auto met rechter pinker, zijstraat rechts net vooraan, bus op de busstrook rechtdoor met de voorkant ter hoogte van de auto en de rest erachter, F17-bord; dat strookt nu met de fotoAnalyse ('vlak naast en iets achter'). Twee opties, precies één juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-12": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-bus-vertrek' gedeeld met EX-OV-13 en EX-GD-05; alle drie testen art. 39 (wanneer moet je een bus laten vertrekken: lijnbus, binnen de bebouwde kom). Zelfde stof; de uitleg van EX-GD-05 kan nu niet meer in hetzelfde examen het antwoord verklappen. Inhoud verder ongewijzigd (correct 0, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-13": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-bus-vertrek' gedeeld met EX-OV-12 en EX-GD-05 (art. 39, zelfde stof). Inhoud verder ongewijzigd (correct 1, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-14": {
+  "status": "ok",
+  "opmerking": "Herverificatie: laatste zin van de uitleg aangepast zoals voorgesteld ('Knipperen al zijn richtingaanwijzers, dan moet je sterk vertragen en zo nodig stoppen'), nu letterlijk in lijn met art. 39bis.2. KB 2005 art. 3, 22°: 'De bestuurders moeten dubbel voorzichtig zijn bij het naderen van een voertuig, gesignaleerd zoals bepaald in artikel 39bis.1' (3de graad): zwaar terecht. Beeld (800 en 390 px): witte minibus voor je met achteraan het oranjegele vierkante bord met twee kinderfiguren, geen pinkers; ook op gsm herkenbaar. 'Meteen stoppen' en 'gewone reclame' zijn echt fout; precies één juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-15": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-schoolbus-knipper' gedeeld met EX-GD-04; beide testen de tweede zin van 39bis.2 (alle pinkers van het schoolvervoer: sterk vertragen, zo nodig stoppen), zelfde juiste antwoord. Terecht samen. Inhoud verder ongewijzigd (correct 0, zwaar).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-16": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'vr-rood-uitzondering' (zoals voorgesteld) gedeeld met o.a. EX-VR-24, het spiegelbeeld van hetzelfde feit (lichten met witte tekens op zwarte achtergrond gelden niet voor jou, art. 62ter); de andere vragen in die groep (EX-VR-23, EX-VR-25, EX-LI-04, EX-KW-25) gaan ook over 'welk licht/onderbord geldt voor jou'. Verwant genoeg; de groep vermindert enkel de variatie in één examen. Inhoud verder ongewijzigd (correct 1, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-17": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 6°: parkeren verboden 'op de plaatsen waar de doorgang van spoorvoertuigen zou belemmerd worden' - 2de graad (KB art. 2: 25.1.4°, 6°, 7°), gewoon terecht. Beeld: rechterspoor ca. 1 m van de stoeprand, lege plaats zonder borden, rechter pinker, tram ver op de sporen; een geparkeerde auto zou de tram zichtbaar hinderen. Duidelijk op 390 px. Geen dubbel met EX-WG-19 (15 m van haltebord) of EX-BM-09 (dambord tramhalte).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-18": {
+  "status": "ok",
+  "opmerking": "Herverificatie: het A49-bord is vergroot en dichterbij gezet. Op 390 px is het bord nu ca. 80 px breed en de tram (met stroomafnemer) duidelijk herkenbaar; op 800 px zeer duidelijk. Wegcode bijlage: 'A49. Kruising van een openbare weg door een of meer in de rijbaan aangelegde sporen'; een overweg met slagbomen is A41 (A43 zonder slagbomen). Beeld komt overeen met de fotoAnalyse (landelijke weg, bocht naar links, nog geen sporen). Kennisvraag: gewoon terecht. 'Overweg met slagbomen' en 'tramhalte' zijn echt fout; precies één juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-19": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-linksaf-tram' gedeeld met EX-OV-02 (zelfde feit: links afslaan over het spoor, tram eerst). Het verschil in gewicht (02 zwaar via 19.3.3 tegenligger, 19 gewoon via 12.1 tram van achter) blijft juridisch verdedigbaar. Inhoud verder ongewijzigd (correct 1, gewoon).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-20": {
+  "status": "ok",
+  "opmerking": "Art. 40.3.1 (autobus), 3de graad, zwaar terecht. Beeld: regen, lijnbus in haltehaven, reizigers stappen uit, rijstrook vrij; duidelijk op 390 px. Groep ov-matigen terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-21": {
+  "status": "ok",
+  "opmerking": "Herverificatie: vraag en uitleg aangepast zoals voorgesteld ('Je wil gewoon rechtdoor'). Ja, een taxi mag hier: art. 72.5, 2°: naast de geregelde diensten voor gemeenschappelijk vervoer mogen er ook rijden, 'indien de volgende symbolen, woorden of borden zijn aangebracht op het verkeersbord F17 of op een onderbord: ... b) taxi's TAXI c) fietsen'. Het onderbord toont een fiets en het woord TAXI (ingezoomd gecontroleerd). Voor wie rechtdoor rijdt, geldt geen enkele uitzondering van 72.5, 3° (hindernis, afslaan vlak voor een kruispunt, dwarsen naar eigendom), dus 'Nee, alleen bussen, taxi's en fietsers' is het enige juiste antwoord; 'als er geen bus komt' en 'buiten de spitsuren' (geen onderbord met uren) zijn echt fout. De uitleg noemt nu de uitzonderingen, in lijn met EX-GD-07 en EX-OV-24. 72.5 niet in KB 2005: 1ste graad, gewoon terecht. Beeld: brede onderbroken streep, BUS op het wegdek, fietser op de strook. Kleine kanttekening: op 390 px is 'TAXI' op het onderbord amper leesbaar, maar dat is niet nodig om het juiste antwoord te kiezen (het enige 'Nee'). Strikt genomen zijn het 'lijnbussen' (geregelde diensten), geen autocars; voor dit niveau aanvaardbaar.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-22": {
+  "status": "ok",
+  "opmerking": "Herverificatie: de haltepaal staat nu zichtbaar rechts naast/voor de bus (geel bordje met busicoon), met wachtende reizigers; duidelijk op 800 en 390 px. Art. 72.2 'Een doorlopende streep betekent dat het iedere bestuurder verboden is deze te overschrijden' (geen uitzondering voor een stilstaande bus) = KB 2005 art. 3, 45° (3de graad): zwaar terecht. De bus vult de hele rijstrook, dus voorbijrijden kan enkel over de streep; geen tegenligger, snelheid 0. Twee opties, precies één juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-23": {
+  "status": "ok",
+  "opmerking": "Herverificatie: vraag ('... en er staan geen borden') en opmerking (64.1) aangepast zoals voorgesteld. Art. 64.1: een oranjegeel knipperlicht 'wijzigt de voorrangsregeling niet', dus 12.1: de tram eerst, ook van links. 12.1 = KB 2005 art. 2, 7° (2de graad): gewoon terecht. Beeld (800 en 390 px): nacht, oranje licht brandt, geen borden, tram met stroomafnemer en bovenleiding nadert van links over de dwarsstraat. Groep ov-tram-voorrang nu ook op EX-VR-12 (zelfde feit). Twee opties, precies één juist. Klein: de sporen in de dwarsstraat zijn bij nacht amper zichtbaar en de tram heeft ronde 'buswielen'; de bovenleiding en de optie 'De tram' maken het toch duidelijk.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-24": {
+  "status": "ok",
+  "opmerking": "Herverificatie: de oprit is opnieuw getekend: verlaagd en anders gekleurd trottoir, twee bakstenen pijlers met open poort, blauw P-bordje, vlak voor je rechts; op 390 px herkenbaar. Art. 72.5, 3°, d): andere voertuigen mogen 'de busstrook dwarsen om een eigendom of een parkeerplaats gelegen langsheen de busstrook in te nemen of te verlaten'. Niet in KB 2005: 1ste graad, gewoon terecht. Rechter pinker, geen bus, geen kruispunt. 'Eerst tot het kruispunt' en 'alleen voor bussen' zijn echt fout; precies één juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-25": {
+  "status": "ok",
+  "opmerking": "Art. 40.4.2 (voorrang aan voetgangers op of op het punt het zebrapad op te gaan) = KB art. 3, 27° (3de graad), zwaar terecht. Beeld: tram links aan vluchtheuvel, zebrapad net voor je, twee reizigers stappen erop, 20 km/u; duidelijk op 390 px. Geen dubbel: EX-GD-06 (halte zonder vluchtheuvel, reizigers steken over) en de zebravragen in kwetsbaar/voorrang spelen in een andere situatie.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-OV-26": {
+  "status": "ok",
+  "opmerking": "Groepcontrole: groep 'ov-tram-halte' gedeeld met EX-GD-06; beide gaan over hoe je een tram aan een halte zonder vluchtheuvel voorbijgaat (40.3.1/40.3.2: stoppen aan de kant van de reizigers, anders matigen). Verwante stof, terecht samen. Inhoud verder ongewijzigd (correct 1, zwaar).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-ov-check.json"
+ },
+ "EX-PK-01": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 2°: 'Buiten de rijbaan op de gelijkgrondse berm of, buiten de bebouwde kommen, op eender welke berm' (dus ook in de kom op een gelijkgrondse berm); 1,50 m-regel voor een berm die voetgangers moeten volgen klopt. Beeld (800 en 390 px): bebouwde kom (huizen), brede grasstrook zonder boordsteen, bandensporen, geen middenstreep, geen borden; het rode ding op een paal is een brievenbus. Enig juist antwoord. Gewicht gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-02": {
+  "status": "ok",
+  "opmerking": "Art. 24, 1°: verboden te stilstaan/parkeren 'binnen de bebouwde kommen, op de verhoogde bermen, behoudens plaatselijke reglementering'. 2de graad (art. 2 KB 30/9/2005: 24, lid 1, 1°) = gewoon terecht. Beeld: kom, grijze boordsteen en daarachter hoger gras met bomen. Op 390 px is de boordsteen smal maar zichtbaar; de vraag zegt bovendien 'hogere grasstrook'. Kleine verfijning uitleg: 'tenzij een bord of markering het toelaat' staat er al. Groep pk-verhoogde-berm met PK-03 is logisch (zelfde begrip, tegengesteld antwoord).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-03": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 2°: buiten de kom op eender welke berm; het verbod van art. 24, 1° geldt alleen binnen de kom. Beeld: geen huizen, velden, boordsteen + verhoogd gras, onderbroken middenstreep. De middenstreep maakt optie 3 (op de rijbaan) alleen nog verkeerder (art. 25.1, 9°). Enig juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-04": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 2°: 'langs de buitenkant van de openbare weg een begaanbare strook van ten minste 1,50 meter breed'. Beeld: voetganger op de gelijkgrondse grasberm buiten de kom, afsluiting van de weide. Opties zijn getallen, geen positieverwijzing. Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-05": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 2°: 'Indien de berm niet breed genoeg is, moet het geparkeerd voertuig gedeeltelijk op de berm en gedeeltelijk op de rijbaan opgesteld worden.' Beeld: smalle gelijkgrondse grasstrook rechts tussen rijbaan en sloot, geen middenstreep, geen voetgangers. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-06": {
+  "status": "ok",
+  "opmerking": "Herverificatie: vraag zegt nu 'verkeer in twee richtingen'; in het beeld rijdt bovendien een tegenligger op de linkerhelft. Art. 23.1, 1°: 'Rechts ten opzichte van zijn rijrichting' (links alleen bij eenrichtingsverkeer); 23.1, 2°: 'Indien er geen bruikbare berm is, moet het geparkeerd voertuig op de rijbaan opgesteld worden'; 23.2, 1°: zo ver mogelijk van de aslijn. Beeld (800 en 390 px): rechte landweg zonder strepen of borden, rechts een sloot pal tegen de rijbaan, links grasberm met reflectorpaaltjes. Enig juist antwoord 'Rechts op de rijbaan'; de twee linkse opties zijn fout (23.1, 1°). Geen B9 zichtbaar (25.1, 8° speelt niet). Art. 23 staat niet in de 2de-4de graad -> gewoon terecht. Opties verwijzen niet naar elkaar, mengen is veilig.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-07": {
+  "status": "ok",
+  "opmerking": "Art. 2.41/2.42: de berm ligt 'tussen enerzijds de rijbaan en anderzijds een sloot, een talud, de grenzen van eigendommen' -> hij stopt aan het eerste van die drie, hier de sloot. Beeld: middenstreep, kantstreep, gras, sloot, smalle strook, afsluiting van de weide. Juist; uitleg juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-08": {
+  "status": "ok",
+  "opmerking": "Herverificatie: art. 24, 5°: niet stilstaan of parkeren 'op de rijbaan in de onderbruggingen, in de tunnels en behoudens plaatselijke reglementering onder de bruggen'. Foto opnieuw bekeken (volledig en ingezoomd): geen bord dat stilstaan onder de brug toelaat; het P-bord staat naast het fietspad vóór de brug. fotoAnalyse vermeldt nu het STOP-bord rechts (staat bij het fietspad/de zijweg, speelt geen rol). Kleinigheid: het ruitvormige bordje boven het 70-bord is op de foto te klein om de kleur zeker te benoemen; geen invloed op het antwoord. Uitleg juist ('tenzij een bord het onder de brug toelaat'). KB 30/9/2005: 24, lid 1, 5° staat bij de 2de graad, niet 3de/4de -> gewoon terecht. Precies één juiste optie, opties zelfstandig.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)",
+   "https://commons.wikimedia.org/wiki/File:Spoorbrug_Kapelsesteenweg_4.jpg"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-09": {
+  "status": "ok",
+  "opmerking": "Herverificatie: middenstreep is uit de scène verwijderd; de geparkeerde auto's rechts zijn nu in orde (25.1, 9° speelt niet). Art. 23.4: 'Motorfietsen mogen buiten de rijbaan en de parkeerstroken ... opgesteld worden zonder het verkeer van de andere weggebruikers te hinderen of onveilig te maken'; art. 24, 1° begint met 'onverminderd artikel 23.4'. Beeld (800/390 px): motorstuur, breed trottoir met voetgangers, geen borden. Enig juist antwoord, gewicht gewoon (23.4 niet in 2de-4de graad; 24, 1° is 2de graad). Opties zelfstandig.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-10": {
+  "status": "ok",
+  "opmerking": "Art. 24, 1°: niet op het trottoir, 'behoudens plaatselijke reglementering' (bord/markering). Beeld: smalle straat zonder strepen, auto's met twee wielen op het trottoir, geen borden. Enig juist antwoord, uitleg juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-11": {
+  "status": "ok",
+  "opmerking": "Art. 24, 2°: niet stilstaan/parkeren op de fietspaden. 2de graad -> gewoon terecht. Beeld: rood fietspad met twee evenwijdige onderbroken witte strepen (fietspad volgens art. 74), fietser in de verte. De vraag noemt het zelf 'fietspad', dus geen verwarring met een fietssuggestiestrook. Optioneel een fietssymbool op het rode vlak.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-12": {
+  "status": "ok",
+  "opmerking": "Herverificatie: middenstreep weg; de zijstraat rechts is nu duidelijk zichtbaar (open hoek met grasperk, gele auto in de zijstraat, ook op 390 px herkenbaar), met een vrije strook langs de stoeprand tussen de rode auto en de hoek. Art. 24, 7°: niet stilstaan of parkeren 'op minder dan 5 meter van de verlenging van de naastbijgelegen rand van de dwarsrijbaan, behoudens plaatselijke reglementering'; geen borden of markeringen in de scène. Alle afleiders zijn 'Ja' -> precies één juist antwoord. Gewicht gewoon (24, 7° niet in 2de-4de graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-13": {
+  "status": "ok",
+  "opmerking": "Herverificatie: vraag zegt nu 'het verkeerslicht van dit kruispunt'; beeld toont zijstraten links en rechts, stopstreep en licht op de hoek; middenstreep weg. Art. 24, 8°: niet 'op minder dan 20 meter voor de verkeerslichten op de kruispunten, behoudens plaatselijke reglementering'; slotlid: 'De bepalingen van 9° en 10° gelden niet voor voertuigen ... niet meer dan 1,65 m ... onderkant ... ten minste 2 meter' -> uitzondering geldt niet voor 8°. Uitleg juist. 'Ja, een lage auto ...' is dus echt fout; 'Ja, als het licht groen is' ook. Gewicht gewoon.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-14": {
+  "status": "ok",
+  "opmerking": "Art. 24, 10° + slotlid: uitzondering voor voertuigen tot 1,65 m als de onderkant van het bord minstens 2 m boven de rijbaan zit. 1,50 m en 2,30 m -> Ja. Beeld: woonstraat zonder strepen en zonder kruispunt, kinderbord hoog op een paal, vrije plaats vóór het bord. Geen ander verbod zichtbaar (geen middenstreep, geen kruispunt, geen oversteekplaats). Ja/Nee correct.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-15": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 7°: niet parkeren 'wanneer de vrije doorgang op de rijbaan minder dan 3 meter breed zou worden'. 2de graad -> gewoon terecht. Beeld: eenrichtingsstraat (blauw bord met witte pijl), auto's links geparkeerd, geen strepen. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-16": {
+  "status": "ok",
+  "opmerking": "Herverificatie: vraag zegt nu 'verkeer in twee richtingen'. Art. 25.1, 11°: niet parkeren 'op rijbanen met tweerichtingsverkeer tegenover een ander stilstaand of geparkeerd voertuig, wanneer twee andere voertuigen daardoor elkaar moeilijk zouden kunnen kruisen'. 3,2 m is te smal voor twee auto's (elk ca. 1,8 m) -> 'Nee' juist; 'Ja, er blijft meer dan 3 meter vrij' (25.1, 7° gehaald) is de bedoelde valkuil en echt fout. Beeld (800/390 px): bestelwagen links met voorkant naar jou, rode auto rechts, geen middenstreep. Gewicht gewoon (25.1, 11° niet in 2de-4de graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-17": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 9°: niet parkeren 'op de rijbaan wanneer deze verdeeld is in rijstroken, behalve op de plaatsen waar het verkeersbord E9a of E9b is aangebracht'. Beeld: brede stadsweg, twee rijstroken in jouw richting, doorlopende middenlijn, geen parkeerbord. Enig juist antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-18": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 13°: 'buiten de bebouwde kommen, langs de linkerkant van een rijbaan van een openbare weg met twee rijbanen of op de middenberm die deze rijbanen scheidt'. Beeld: twee rijbanen gescheiden door een grasmiddenberm, velden. Optie 1 ('op elke berm') is de bedoelde valkuil van art. 23.1, 2° maar wordt door 25.1, 13° uitgesloten. Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-19": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 1°: 'Indien het een rijbaan is met éénrichtingsverkeer, mag het evenwel langs de ene of langs de andere kant opgesteld worden.' Beeld: eenrichtingsbord, geparkeerde auto's aan beide kanten, geen strepen (dus geen probleem met 25.1, 9°). Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-20": {
+  "status": "ok",
+  "opmerking": "Art. 24, 11°: niet stilstaan/parkeren 'op de verhoogde inrichtingen, behoudens plaatselijke reglementering'. Pakje afgeven = laden/lossen = stilstaan (art. 2.22), dus ook verboden. Beeld: plateau met witte driehoeken en waarschuwingsbord voor een verkeersdrempel. Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-21": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 8°: buiten de kom niet parkeren op de rijbaan van een weg met bord B9; art. 23.1, 2°: buiten de kom op eender welke berm. Beeld: voorrangsweg buiten de kom (ruit), middenstreep, kantstreep, brede gelijkgrondse grasberm. Optie 'Rechts op de rijbaan' is fout (bovendien ook door 25.1, 9° wegens middenstreep), 'Nergens' is fout. Eén verdedigbaar antwoord.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-22": {
+  "status": "ok",
+  "opmerking": "Art. 24, 3°: niet stilstaan/parkeren op overwegen. KB 30/9/2005 art. 4 (4de graad): 'Het is verboden een voertuig te laten stilstaan of te laten parkeren op de overwegen' (24, lid 1, 3°) -> zwaar terecht. Beeld: overweg zonder slagbomen met Andreaskruis rechts, huis net na de overweg. Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-23": {
+  "status": "ok",
+  "opmerking": "Herverificatie: \"groep\": \"wg-stilstaan\" staat nu op EX-PK-23, net als op EX-WG-18 (gele onderbroken streep: stilstaan mag, parkeren niet) en EX-WG-23 (10 minuten wachten = parkeren). examen.js laat per groep hoogstens 1 vraag toe (2 bij een examen van meer dan 25 vragen), dus geen dubbel gevaar meer. EX-WG-20 (eigen inrit, parkeren) test een ander feit (nummerplaat op de inrit), mag zonder groep. Inhoud: art. 25.1, 3° verbiedt alleen parkeren 'voor de inrij van eigendommen'; art. 2.22: stilstaan = niet langer dan nodig voor in- of uitstappen. Beeld (800/390 px): garagepoort met verlaagde stoeprand, auto's ervoor en erna, geen borden of strepen. Ja/Nee wordt niet gemengd. Gewicht gewoon.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-24": {
+  "status": "ok",
+  "opmerking": "Herverificatie: middenstreep weg uit de scène; tegenligger zichtbaar (tweerichtingsverkeer), alle plaatsen rechts bezet, bumper aan bumper. Art. 23.2, 3°: elk voertuig dat volledig of ten dele op de rijbaan staat 'in één enkele file' -> ook kort stilstaan in tweede rij is verboden; 'heel kort' en 'met alarmlichten' maken het niet toegelaten. Enig juist antwoord, opties zelfstandig. Gewicht gewoon (23.2 niet in 2de-4de graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/overtredingen/overtredingen-per-graad (KB 30/9/2005)"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-25": {
+  "status": "ok",
+  "opmerking": "Art. 25.1, 1°: niet parkeren 'op minder dan 1 meter zowel voor als achter een ander stilstaand of geparkeerd voertuig'. De regel bestaat precies zo. Bovenaanzicht: blauw 0,5 m achter rood, grijs 1,6 m achter blauw, rijrichting met pijl. Optie 'Ja, als de rode auto nog kan wegrijden' is fout: de 1 m geldt los daarvan (de tweede helft van 1° is een bijkomend verbod). Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-PK-26": {
+  "status": "ok",
+  "opmerking": "Art. 24, 6°: 'op de rijbaan nabij de top van een helling en in een bocht wanneer de zichtbaarheid onvoldoende is'. 2de graad -> gewoon. Beeld: bocht naar rechts achter een hoge haag, geen berm. Juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-parkeren-check.json"
+ },
+ "EX-SI-01": {
+  "status": "ok",
+  "opmerking": "Wet klopt: art. 38 (doorgang vrijmaken, voorrang verlenen, zo nodig stoppen); art. 38 staat in de 3de graad (KB 2005 art. 3, 21°), dus zwaar terecht. Beeld (800 en 390 px): nacht, buitenweg, ziekenwagen met blauwe lichten in de binnenspiegel, weg vrij; duidelijk. Enige punt: zelfde feit (wijken voor sirene, zo nodig stoppen) als EX-VR-17 (groen licht, sirene: ziekenwagen laten voorgaan), in een andere situatie. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+  "voorstel": "Geef EX-SI-01 en EX-VR-17 hetzelfde groep-label \"prio-sirene\" (EX-AS-21 en EX-SI-02 niet: die testen een ander feit, reddingsstrook en rood licht).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-02": {
+  "status": "ok",
+  "opmerking": "Art. 38 verplicht doorgang vrijmaken, maar geeft geen afwijking op art. 61.1 (rood = stopstreep niet voorbij); alleen het prioritaire voertuig zelf mag met sirene matig door rood (art. 37.4). Optie 'tot midden op het kruispunt' is ook de stopstreep voorbij, dus fout. Rood licht negeren = 3de graad (KB 2005 art. 3, 36°): zwaar terecht. Beeld: rood licht rechts, stopstreep, ziekenwagen in de spiegel, blauwe auto op het kruispunt: geen ander antwoord mogelijk. Uitleg juist.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-03": {
+  "status": "ok",
+  "opmerking": "Eerstehulpregel: een zwaargewonde niet verplaatsen, behalve bij dreigend gevaar zoals brand of ontploffing. Geen KB-2005-overtreding: gewoon terecht. Beeld: rode auto tegen boom met vlammen en rook, hoofd bestuurder zichtbaar; ook op 390 px duidelijk. Opties Ja/Nee kort, juist antwoord eenduidig.",
+  "voorstel": "",
+  "bronnen": [],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-04": {
+  "status": "ok",
+  "opmerking": "Eerste hulp: slachtoffer niets te eten of te drinken geven. Beeld: gewonde met hoofdwonde, helper met fluohesje en waterfles, auto met alarmlichten, gevarendriehoek; duidelijk op beide breedtes. (fotoAnalyse noemt de helper 'een vrouw'; op de tekening is dat niet herkenbaar, maar zonder belang.)",
+  "voorstel": "",
+  "bronnen": [],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-05": {
+  "status": "ok",
+  "opmerking": "Art. 52.1 (maatregelen voor veiligheid en vlotheid, art. 51) en 52.2 (ter plaatse blijven, samen vaststellen). Bij enkel stoffelijke schade de auto's uit het verkeer halen is juist; wachten op de politie is niet vereist. Art. 52 niet in KB 2005: gewoon. Beeld: bovenaanzicht kruispunt, gele en blauwe auto tegen elkaar, twee bestuurders op het trottoir, wachtende auto's; duidelijk. Groep si-ongeval-verplaatsen met SI-06 terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-06": {
+  "status": "ok",
+  "opmerking": "Art. 52.1, laatste zin: het voertuig moet niet verplaatst worden bij een ongeval met lichamelijk letsel; vraag 'Moet je…?' met antwoord Nee sluit daar exact op aan. Gewoon terecht. Beeld: witte auto schuin, fiets en fietser op de rijbaan, wachtende auto's; duidelijk. Kleine nuance: de uitleg zegt 'verplaats je je auto niet' (de wet zegt 'moet niet'), aanvaardbaar.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-07": {
+  "status": "ok",
+  "opmerking": "Art. 52.2, 2°: ter plaatse blijven en, zonder akkoord, een bevoegd persoon (politie) laten vaststellen. Politie bellen via 101 is juist (101 = politie; 112 = ziekenwagen/brandweer, maar werkt ook). Achtervolgen is fout, laten gaan ook. Gewoon terecht. Beeld: grijze auto met deuk, bestuurder bij zijn portier, alarmlichten-symbool op dashboard; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-08": {
+  "status": "ok",
+  "opmerking": "Art. 20.3, 2° en 64.2: bij rode knipperlichten de overweg niet oprijden / stopstreep niet voorbij, ook met open slagbomen. Art. 20.3 staat in de 4de graad (KB 2005 art. 4, 4°): zwaar terecht. Beeld: andreaskruisen, één rood licht per paal brandt (afwisselend knipperen), slagbomen open, stopstreep zichtbaar, geen trein; op 390 px nog net herkenbaar door de rode gloed.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-09": {
+  "status": "ok",
+  "opmerking": "Art. 20.4: overweg niet oprijden als je er waarschijnlijk zou moeten stoppen; 2de graad (KB 2005 art. 2, 16°/0): gewoon terecht. Beeld: lichten uit, slagbomen open, rode auto vlak na de sporen (perspectief: hooguit ca. 3 m vrij, minder dan een autolengte), wachtrij erachter grotendeels verborgen. Remlichten gloeien zwak. Antwoord eenduidig.",
+  "voorstel": "Optioneel: remlichten van de rode auto feller (grotere gloed) en een tweede auto zichtbaar naast/achter hem, zodat 'het verkeer staat stil' op 390 px meteen leesbaar is.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-10": {
+  "status": "ok",
+  "opmerking": "Art. 64.3: een maanwit knipperlicht aan een overweg betekent dat het signaal voorbijgereden mag worden; art. 20.2 blijft dubbele voorzichtigheid vragen, dus 'Ja, maar je blijft goed opletten' is juist. Gewoon terecht. Beeld: rode lichten uit, wit licht met gloed onder elk kruis, slagbomen open; op 390 px klein maar herkenbaar.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-11": {
+  "status": "ok",
+  "opmerking": "Art. 17.2, 1°: geen voertuig met meer dan twee wielen links inhalen op een overweg met A45/A47, behalve met slagbomen of verkeerslichten. 3de graad (KB 2005 art. 3, 10°): zwaar terecht. Beeld: tractor met zwaailicht vlak voor een spoorlijn, één kruis rechts, geen slagbomen/lichten; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-12": {
+  "status": "ok",
+  "opmerking": "Art. 16.9: spoorvoertuigen op de rijbaan rechts inhalen, ook als ze stilstaan voor reizigers. Links mag alleen bij te smalle doorgang rechts of op eenrichtingsverkeer; geen van beide in deze tweerichtingsstraat met veel ruimte rechts. 16.9 is 2de graad: gewoon terecht. Beeld: tram tussen twee onderbroken strepen in het midden met bovenleiding, eigen rijstrook rechts vrij; duidelijk. Uitleg juist (bij een halte zonder vluchtheuvel komt nog art. 40.3.2 bij, maar dat is niet de situatie).",
+  "voorstel": "Optioneel, uitleg aanvullen: \"Een tram op de rijbaan haal je rechts in, ook als hij stilstaat. Links mag alleen in een eenrichtingsstraat of als er rechts geen plaats is.\"",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-13": {
+  "status": "ok",
+  "opmerking": "Art. 17.1 en 17.2, 3°: niet inhalen bij het naderen van een heuveltop of in een bocht met onvoldoende zicht. 17.2, 3° staat in de 4de graad (KB 2005 art. 4): zwaar terecht. Beeld: weg loopt omhoog tot de horizon en buigt licht naar links, vrachtwagen ervoor. Op 390 px lijkt het eerder een bocht dan een top; het antwoord blijft hetzelfde (art. 17.2, 3° geldt voor beide).",
+  "voorstel": "Optioneel: de top duidelijker maken (weg die zichtbaar 'afbreekt' tegen de lucht, zonder bocht), zodat de optie 'je ziet niet wat achter de top komt' meteen bij het beeld past.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-14": {
+  "status": "ok",
+  "opmerking": "Art. 17.2, 2°: inhaalverbod op kruispunten alleen a) bij voorrang van rechts en b) voor wie voorrang moet verlenen. Op een voorrangsweg (bord B9 zichtbaar) geldt het verbod niet; 17.1 blijft gelden ('als het verder veilig kan'). Gewoon terecht. Beeld: tractor, ruitvormig voorrangswegbord, zijweg rechts; duidelijk. Verwant aan EX-WG-14 (fietser op kruispunt met voorrang van rechts), maar ander feit: geen dubbel.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-15": {
+  "status": "ok",
+  "opmerking": "Art. 72.2: doorlopende streep niet overschrijden; keren over die streep is dus verboden. 3de graad (KB 2005 art. 3, 45°): zwaar terecht. Beeld: enkele doorlopende middenstreep, geen verkeer, U-bocht-icoon op het dashboard; duidelijk. Groep wg-doorlopend terecht (zelfde regel als EX-WG-10/11, EX-AS-16, EX-WG-27).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-16": {
+  "status": "ok",
+  "opmerking": "Art. 35.1.1, lid 1: gordel verplicht voor bestuurder en passagiers op alle plaatsen met gordel, zonder uitzondering voor korte ritten of achterbank. 2de graad: gewoon terecht. Beeld: volwassen passagier achteraan in de spiegel, gordel hangt los; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-17": {
+  "status": "ok",
+  "opmerking": "Wet klopt: art. 35.1.2, lid 1 laat toe dat, als door twee geplaatste en gebruikte kinderbeveiligingssystemen geen derde meer past, een derde kind van 3 jaar of ouder en kleiner dan 135 cm achteraan met de gordel wordt vervoerd. Kind van 6 jaar, 1,20 m, middenplaats met driepuntsgordel: juist. Gewoon terecht. Beeld: twee zitjes met kind, middelste kind met gordel, lengtes 1,05/1,20/1,15 m; duidelijk op beide breedtes. Punt: EX-GD-20 test dezelfde regel (kind < 1,35 m moet in een zitje) en de foute optie hier ('elk kind onder 1,35 m moet in een zitje') is daar het juiste antwoord: samen in één examen verraden ze elkaar of verwarren ze. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+  "voorstel": "Geef EX-SI-17 en EX-GD-20 hetzelfde groep-label \"gd-kind-135\".",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-18": {
+  "status": "ok",
+  "opmerking": "Wet klopt: art. 8.4 verbiedt een mobiel apparaat met scherm te gebruiken of vast te houden, behalve als het voertuig stilstaat of geparkeerd is (in de zin van de wegcode; stoppen in de file is dat niet). Geparkeerd in een vak met motor uit: bellen met de gsm in de hand mag. Gewoon terecht. Beeld: parking met vakken, 0 km/u, 'P motor uit', hand met gsm; duidelijk. Punt: EX-GD-01 (stil in de file, motor draait: nee) test dezelfde regel van de andere kant; samen in één examen geven ze elkaar weg. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+  "voorstel": "Geef EX-SI-18 en EX-GD-01 hetzelfde groep-label \"gd-gsm\".",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-19": {
+  "status": "ok",
+  "opmerking": "Art. 45.1, 4°: de lading mag niet van het voertuig kunnen vallen (2de graad: gewoon terecht). Net of zeil is wettelijk niet voor elke lading verplicht (45.2 noemt alleen stro, voeder enz.), maar de juiste optie zegt 'vastmaken of afdekken met een net', wat klopt. Beeld: open aanhangwagen hoog geladen met losse takken, geen net of band; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-20": {
+  "status": "ok",
+  "opmerking": "Nagekeken op vlaanderen.be (Oefenperiode voorlopig rijbewijs B): bij de algemene beperkingen staat dat je met een voorlopig rijbewijs niet mag rijden 'met een aanhangwagen'; dat geldt voor alle modellen (met en zonder begeleider), ongeacht de massa. Antwoord juist; de doordenker (750 kg geldt pas met rijbewijs B) klopt. Geen KB-2005-overtreding: gewoon. Beeld: auto met L-plaat, kleine aanhangwagen 'MTM 500 kg'; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.vlaanderen.be/rijbewijs-b/oefenperiode-voorlopig-rijbewijs-b"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-21": {
+  "status": "ok",
+  "opmerking": "Art. 21.1 (toegang autosnelweg verboden voor wie met een nood- of hulpkoppeling sleept) en 21.4, 5° (slepen met nood-/hulpkoppeling verboden), via art. 22.2 ook op autowegen; bovendien max. 25 km/u bij noodkoppeling (art. 49.5). Uitleg 'autosnelweg en autoweg' dus juist. Niet in KB 2005: gewoon terecht. Beeld: auto sleept auto met kabel en rood vlaggetje richting bord autosnelweg met pijl naar de oprit; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-22": {
+  "status": "ok",
+  "opmerking": "Art. 9.1.1: bestuurders (ook ruiters/geleiders van rijdieren) volgen de rijbaan; art. 9.1.3: buiten de bebouwde kom mogen ze de gelijkgrondse berm rechts volgen, niet verplicht. Antwoord juist. Foto (bekeken op 800 en 390 px en ingezoomd op de borden): ruiter op wit paard van achteren op een smalle betonweg tussen velden, geen gezicht of nummerplaat herkenbaar; de borden langs de weg zijn achterkanten of kleine routebordjes, geen verbodsbord zichtbaar. Licentie nagekeken: Unsplash License, fotograaf Erwin Bosman (erwinbosman), credits juist.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://unsplash.com/photos/person-riding-a-white-horse-on-a-road-gkKeAvSiQtA"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-23": {
+  "status": "ok",
+  "opmerking": "Gedrag bij winterweer (cursus): bruggen bevriezen eerst. Geen overtreding: gewoon. Beeld: berijpte velden, brug met leuningen over een rivier, 1 °C met sneeuwvlok op het dashboard; duidelijk op beide breedtes.",
+  "voorstel": "",
+  "bronnen": [],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-24": {
+  "status": "ok",
+  "opmerking": "Hele voorruit vrijmaken (zicht, art. 8.3 bestuurder moet zijn voertuig in de hand hebben; cursus winterweer). Gewoon terecht. Beeld: ijsvoorruit met klein kijkgaatje; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-25": {
+  "status": "ok",
+  "opmerking": "De '2 uur'-pauze is geen wettelijke regel voor bestuurders van een personenauto (rij- en rusttijden gelden alleen voor beroepschauffeurs); het is een veiligheidsadvies. De vraag stelt het niet als wet voor ('Wat doe je?'), en de juiste optie is het veilige gedrag, maar de uitleg ('Neem na hoogstens 2 uur rijden een pauze') kan door een leerling als wettelijke plicht gelezen worden. Gewoon terecht. Beeld: autosnelweg, P-bord 1 km, rijtijd 2:05; duidelijk. — Verwerkt: uitleg letterlijk volgens voorstel vervangen.",
+  "voorstel": "Uitleg vervangen door: \"Vermoeidheid sluipt erin zonder dat je het merkt. De wet legt voor een auto geen vaste pauze op, maar het advies is: neem na hoogstens 2 uur rijden een pauze, ook als je je nog fit voelt.\" en in de opmerking 'advies, geen wettelijke regel' vermelden.",
+  "bronnen": [],
+  "bestand": "examen-situaties-check.json"
+ },
+ "EX-SI-26": {
+  "status": "ok",
+  "opmerking": "Art. 61.1: rood = stopstreep of licht niet voorbij; geldt ook voor tijdelijke lichten bij werken. Rood licht negeren = 3de graad (KB 2005 art. 3, 36°): zwaar terecht. Beeld: werken op je rijhelft met hek, kegels, graafmachine, verkeerslicht op geel statief op rood, tegenrichting leeg; duidelijk.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-situaties-check.json"
+ },
  "EX-SN-01": {
   "status": "ok",
   "opmerking": "Tweede controle. Foto bekeken op 800 en 390 px: Belgische weg met rechts verkeer. Rechts staat een bord C43 '50' zonder onderbord en zonder 'zone', goed leesbaar op gsm. Iets verder staat links van dat bord een blauw P-bord met onderbord en pijl. Rechts ligt een gearceerde fietsstrook en in de verte rijden bestel- en vrachtwagens. De fotoAnalyse klopt nu. Wet (bijlage, C43): 'Vanaf het verkeersbord tot en met het volgend kruispunt, of tot elk verkeersbord C43 ... of tot het verkeersbord dat het begin of het einde van een bebouwde kom, van een woonerf of erf, of van een voetgangerszone aanduidt'. De nieuwe uitleg geeft dat juist weer. 'Tot het volgende kruispunt' is juist. 'Tot het einde van de gemeente' is fout. 'Tot je een bord einde 50 ziet' is fout als regel: zo'n bord is niet nodig. Gewicht zwaar: het gaat over de maximumsnelheid. Terecht.",
@@ -4840,6 +6261,239 @@
    "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
   "bestand": "examen-snelheid-check.json"
+ },
+ "EX-AS-01": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Nieuw beeld bekeken op 800 en 390 px: nu twee duidelijke rijen naast elkaar (links een lange rij met remlichten, rechts jouw rij met een paarse voorligger dichtbij en meer auto's verderop, groene auto in de binnenspiegel); geen tegenliggers, dus rijbaan in één richting. Wet: art. 9.5 (meerdere files 'wanneer de verkeersdichtheid het rechtvaardigt' op rijbanen met eenrichtingsverkeer) en 16.2: het sneller rijden van de voertuigen in een rijstrook of een file wordt 'niet als inhalen beschouwd'. 'Ja, in een file mag dat' is het enige juiste antwoord; richtingaanwijzer-optie en 'achter de linkse rij blijven' zijn fout. Uitleg juist (je blijft in je strook). Gewoon terecht. Groep wg-rechts-inhalen gedeeld met EX-WG-08, EX-WG-09 en EX-BM-23: passend.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-02": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Drie groene neerwaartse pijlen boven drie stroken, de spitsstrook rechts is afgebakend met de brede blokmarkering. Wet: art. 62bis 2° (groene pijl = toegelaten richting op de rijstrook) en 22decies. Antwoord juist, afleiders fout, gewoon terecht. Verwant met EX-WG-02 (spitsstrook met lichten uit), maar ander feit; geen dubbel.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-03": {
+  "status": "ok",
+  "opmerking": "Alleen groep nagekeken: 'as-keren-achteruit' wordt gedeeld met EX-WG-05 (afrit gemist: doorrijden tot de volgende afrit, niet achteruit of keren) en EX-WG-26 (keren via middenberm op een autoweg verboden). Alle drie testen art. 21.4 (via 22.2 ook op autowegen): klopt. Rest ongewijzigd en eerder juist bevonden (4de graad, zwaar).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-04": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Nieuwe scène bekeken op 800 en 390 px: drie rijstroken, portaal met boven elke rijstrook een eigen elektronisch bord (90, 90, 100, rode rand), jij op de middelste strook; de borden staan elk boven hun strook en zijn op 390 px leesbaar. Wet: art. 65.4: een bord 'geplaatst boven een rijstrook' geldt 'alleen voor die rijstrook'; art. 65.3: borden met veranderlijke informatie 'behouden hun betekenis' (dus geen advies). Precies één juiste optie. Zwaar terecht als snelheidsvraag (optie 'advies' leidt tot te snel rijden). Geen dubbel gevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-05": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Nacht, regen, portaal met twee borden 70 (rode ring) boven beide rijstroken, op 390 px nog leesbaar. Wet: art. 65.3 en 65.4; geen aparte regel voor nacht of regen in art. 11. Antwoord 70 juist, zwaar terecht (90/120 = te snel).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-06": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Caravan MTM 1.600 kg + auto MTM 2.200 kg = 3.800 kg, labels goed leesbaar op 390 px. Wet: art. 11.2, 1° a) (alle gewesten): 'De snelheid van voertuigen en slepen met een maximale toegelaten massa van meer dan 3,5 ton ... is hier evenwel beperkt tot 90 km per uur.' Wegcode.be (snelheidsbeperkingen): 'Het gaat telkens om de maximaal toegelaten massa van het voertuig of de sleep'; de MTM van de sleep is de som van de MTM's (zo ook de politie in haar caravanbrochures). 90 juist; 100 (autocars) en 120 fout. Zwaar terecht (fout antwoord = te snel). Groep as-sleep-snelheid gedeeld met AS-19: goed. Geen dubbel met EX-GD-25 (rijbewijs, ander feit).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/verkeersreglement/uitleg-bij-het-verkeersreglement/snelheidsbeperkingen"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-07": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Vraag zegt nu 'op de autosnelweg'. Beeld (bovenaanzicht) op 800 en 390 px: drie rijstroken plus pechstrook rechts, rijrichting omhoog, jij met caravan op de middelste strook achter een vrachtwagen, linkse strook vrij. Wet: art. 21.3: bij drie of meer rijstroken mogen 'voertuigen en slepen met een maximale toegelaten massa van meer dan 3,5 ton' alleen de twee rechtse rijstroken gebruiken (behalve F13/F15). Antwoord 'Nee' is het enige juiste; 'als de strook vrij is' en 'bij weinig verkeer' zijn geen uitzonderingen. KB 30/9/2005: 2de graad, dus gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-08": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Vraag zegt nu 'op de autosnelweg' en 'droog, weinig verkeer'. Beeld op 800 en 390 px: twee rijstroken met pechstrook, teller 60 km/u (op 390 px klein maar leesbaar; het getal staat ook in de vraag). Wet: art. 21.2: 'Behalve wanneer een lagere snelheid wordt opgelegd door het verkeersbord C43, mag geen enkele bestuurder op een autosnelweg met een lagere snelheid rijden dan 70 km per uur.' Enige juiste optie 'Nee, minstens 70 km/u'. Gewoon terecht. Groep as-minimumsnelheid met EX-AS-09: klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-09": {
+  "status": "ok",
+  "opmerking": "Alleen groepen nagekeken. 'as-minimumsnelheid' gedeeld met EX-AS-08 (beide art. 21.2): klopt. 'sn-gps' gedeeld met EX-SN-20 (tijdelijk bord bij werken gaat voor), EX-BM-13 (bord bij werken gaat voor de gewone 70), EX-SN-25 en EX-SN-28 (bord/pijl gaat voor op wat je wil of de gps zegt): het gemeenschappelijke feit 'een bord bij werken gaat voor op de gewone regel' maakt AS-09 vooral een tweeling van SN-20 en BM-13, dus het label is terecht. Rest eerder juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-10": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px: twee rijstroken, jij links achter een vrachtwagen die naast/achter een tweede vrachtwagen op de rechtse strook rijdt (hij is aan het inhalen), droog, geen bord. Uitleg nu juist: art. 21.3 geldt alleen bij 'drie of meer rijstroken'; art. 17.2, 6° verbiedt links inhalen 'bij neerslag' op autosnelwegen, autowegen en wegen met minstens vier rijstroken voor voertuigen voor vervoer van zaken boven 7,5 ton (KB 30/9/2005: 2de graad). Bij droog weer en zonder bord mag het, dus 'Ja, dat mag hier' is het enige juiste antwoord; dat geldt ook als de lezer het wegtype niet zeker herkent. Gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-11": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Weg met pechstrook, bord P 2 km, gsm in houder. Wet: art. 21.4, 4° (stilstaan verboden behalve op parkeerstroken E9a). KB 30/9/2005 art. 2, 17°: 2de graad, gewoon terecht. Antwoord juist. Groep as-stilstaan gedeeld met AS-22: goed.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-12": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Bovenaanzicht: jouw auto met alarmlichten op de pechstrook, vangrail rechts. Geen wetsregel, wel het gangbare advies (achter de vangrail wachten). Antwoord juist, afleiders duidelijk minder veilig. Gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-13": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Optie 'Zodra je naast de auto staat' is vervangen door 'Pas als de takeldienst er is'. Beeld op 800 en 390 px: nacht, pechstrook, alarmlicht-knop brandt, fluo hesje op het dashboard. Wet: art. 51.4: op autosnelwegen en autowegen 'moet hij een retro-reflecterende veiligheidsvest dragen, zodra hij zijn voertuig verlaat'. Dat lukt alleen als je het al in de auto aantrekt; de twee andere opties zijn duidelijk fout. Gewoon terecht (geen graad).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-14": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Persoon met hesje loopt met de driehoek terug langs de pechstrook, auto met alarmlichten verderop. Wet: art. 51.2: 'ten minste 30 meter op de gewone wegen en van ten minste 100 meter op de autosnelwegen'. Antwoord 100 m juist, gewoon terecht. Detail: de persoon loopt op de witte lijn naast de rijstrook; liever op de pechstrook tekenen (geen invloed op het antwoord). Groep as-driehoek met AS-15: goed.",
+  "voorstel": "Optioneel: persoon verder rechts op de pechstrook tekenen.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-15": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px toont nu het bord autoweg F9 (wit autosymbool op blauw), op gsm herkenbaar; persoon met fluo hesje en gevarendriehoek achter de rode pechauto op de strook rechts. Wet: art. 51.2: 'ten minste 30 meter op de gewone wegen en van ten minste 100 meter op de autosnelwegen'; een autoweg (art. 2.4, F9) is geen autosnelweg, dus 30 m. Enige juiste optie 30 meter. Gewoon terecht. Groep as-driehoek gedeeld met EX-AS-14 (100 m autosnelweg) en EX-GD-02 (30 m gewone weg): klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-16": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Tunnel, doorlopende witte streep tussen twee rijstroken in dezelfde richting, vrachtwagen voor je. Wet: art. 72.2. KB 30/9/2005 art. 3, 45°: 3de graad, dus zwaar terecht. Groep wg-doorlopend gedeeld met EX-WG-10/11/27 en EX-SI-15: goed.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-17": {
+  "status": "ok",
+  "opmerking": "Nieuwe vraag streng gecontroleerd. Beeld op 800 en 390 px: jij op de rechtse rijstrook, rechts begint een uitvoegstrook (blokmarkering) met een blauw bord met schuine pijl, verderop een rode auto op de afrit, een auto in de binnenspiegel. Wet: er is geen artikel over de uitvoegstrook; art. 21.1 zegt alleen dat je de autosnelweg verlaat op de 'speciaal ingerichte' plaatsen. De regel volgt wel uit art. 10.2: 'Geen enkele bestuurder mag de normale gang van andere bestuurders hinderen door abnormaal traag te rijden ... of door plots te remmen wanneer dit niet om veiligheidsredenen vereist is', samen met 21.2 (minimum 70 km/u) en 10.1, 3° (snelheid aanpassen zodat je kan stoppen/de bocht kan nemen). 'Al op de rijstrook, ruim voor de afrit duidelijk vertragen' hindert het volgende verkeer (10.2) en is niet verdedigbaar; 'pas in de bocht' is te laat (10.1). Vertragen op de uitvoegstrook is de gangbare rijschool- en examenregel (een uitvoegstrook is daar precies voor). Ik vond geen Belgische officiële tekst die het letterlijk zegt (wegcode.be, FOD Mobiliteit FAQ niet), maar ook geen bron die iets anders zegt; het antwoord is het enige verdedigbare. Gewoon terecht. Twee aanbevelingen (geen fout): (1) 'Pas op de uitvoegstrook' kan ook als 'Opgelet op de uitvoegstrook' gelezen of voorgelezen worden; beter 'Pas als je op de uitvoegstrook rijdt'. (2) Het boek (h8-2-2 'De afrit') zegt niets over vertragen op de uitvoegstrook; voeg daar één zin toe: 'Vertraag pas op de uitvoegstrook, niet al op de rijstrook.'",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-18": {
+  "status": "ok",
+  "opmerking": "Alleen groep nagekeken: 'as-invoegen' gedeeld met EX-WG-04 (zelf de autosnelweg oprijden: voorrang verlenen, geen ritsen). Zelfde feit (art. 12.4, invoeger verleent voorrang) vanuit het andere standpunt: label terecht. EX-AS-17 gaat nu over uitvoegen en hoort terecht niet in deze groep.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-19": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px: auto MTM 1.600 kg + aanhangwagen MTM 750 kg, labels leesbaar. Wet: art. 11.2 (Vlaams Gewest): 90 km/u op autosnelwegen geldt voor voertuigen en slepen met een MTM van meer dan 3,5 ton; 2.350 kg is minder, dus 120 km/u. Enige juiste optie. Gewicht zwaar bewust behouden (snelheidsvraag, projectkeuze). Groep as-sleep-snelheid gedeeld met EX-AS-06 (3.800 kg, 90 km/u): klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/verkeersreglement/uitleg-bij-het-verkeersreglement/snelheidsbeperkingen"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-20": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Foto: Unsplash License, G-R Mottez, locatie Wezembeek-Oppem (Vlaams-Brabant), credits kloppen. Autosnelweg met middenberm vanaf een brug; rechterrijbaan met twee rijstroken en afrit rechts; een donkergrijze auto rijdt op de rechtse strook, verder een zilveren auto links. Geen gezichten, geen leesbare platen. fotoAnalyse klopt. Wet: art. 9.3.1 (zo dicht mogelijk bij de rechterrand). Antwoord juist, gewoon terecht. Klein punt: de 'grijze auto' is eerder donkergrijs/bruin; op gsm vindbaar.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://unsplash.com/photos/a-view-of-a-highway-from-a-high-point-of-view-zxOIEIOnjdY"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-21": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px: twee rijstroken in file, jij rechts achter een gele auto, blauwe lichten in de binnenspiegel, pechstrook rechts. Wet: art. 9.8, 1°: bij twee rijstroken begeven 'de bestuurders op de rechterrijstrook [zich] uiterst rechts'; pechstrook verboden (9.7). Enige juiste optie 'uiterst rechts in je rijstrook'. Uitleg nu aangevuld (reddingsstrook al vormen zodra de file ontstaat, zoals FOD Mobiliteit zegt). Gewoon terecht. Groep wg-reddingsstrook gedeeld met EX-WG-06: klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-22": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Bord autoweg (F9), berm met meer in de zon. Wet: art. 22.2: 'De bepalingen van artikel 21.4. en 21.6. gelden op de autowegen'; 21.4, 4°: stilstaan verboden behalve op parkeerstroken E9a. KB 30/9/2005 art. 2, 17°: 2de graad, gewoon terecht. Antwoord en uitleg juist. Groep as-stilstaan met AS-11: goed.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-23": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. File op twee rijstroken, gele takelwagen met oranje zwaailichten op de pechstrook. Wet: art. 9.7, 3°: rijden op de pechstrook toegelaten 'voor takelwagens, om zich bij sterk vertraagd of stilstaand verkeer, naar de plaats van een incident ... te begeven'; art. 32.3 (oranje knipperlichten) klopt met het beeld. Antwoord juist; 'alleen politie en ziekenwagens' fout. Gewoon terecht (fout antwoord is geen overtreding).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-24": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px: viaduct over de weg, voorligger net onder/voorbij de brug, teller 120 km/u. Wet: art. 10.1, 2°: 'een voldoende veiligheidsafstand'; de tweeseconderegel is de vuistregel uit de cursus. 1 seconde bij 120 km/u (ongeveer 33 m) is zeker onvoldoende; 'minstens 2 seconden' is het enige juiste antwoord. Opmerking verwijst nu juist naar 10.1, 2°. Gewoon terecht. Groep wg-volgafstand gedeeld met EX-WG-30 (nat: 3 seconden): klopt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-25": {
+  "status": "ok",
+  "opmerking": "Beeld bekeken op 800 en 390 px. Drie rijstroken, jij links, bord afrit 500 m rechts (op 390 px is '500 m' niet leesbaar, maar de vraag zegt het). Wet: art. 12.4 (van rijstrook veranderen = manoeuvre). Antwoord juist, gewoon terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
+ },
+ "EX-AS-26": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld op 800 en 390 px: zicht vanaf een bromfiets (stuur, teller), bord autoweg F9 rechts vooraan. Wet: art. 22.1: 'Alleen de motorvoertuigen en hun aanhangwagens, met uitzondering van de bromfietsen, de landbouwvoertuigen en de slepen van kermisvoertuigen' zijn toegelaten. Uitleg nu juist (geen verzonnen snelheidsvoorwaarde meer). Enige juiste optie 'Nee'. Gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-snelweg-check.json"
  },
  "EX-VR-01": {
   "status": "ok",
@@ -5510,6 +7164,30 @@
    "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
   ],
   "bestand": "les2-voorrang-nieuw-check.json"
+ },
+ "L3-BE01": {
+  "status": "ok",
+  "opmerking": "Art. 2.41: gelijkgrondse berm = strook tussen rijbaan en sloot/talud/eigendomsgrens op hetzelfde niveau, 'meestal niet met verhard materiaal aangelegd'; art. 23.1, 2°: daar zet je je voertuig. Juist. Vorm: 'ze' voor grasstrook is correct. Zelfde feit als EX-PK-01, maar dat zit in de examenpool en dit in de les (examen.js neemt alleen examenstijl-vragen), dus geen botsing.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-berm-check.json"
+ },
+ "L3-BE02": {
+  "status": "ok",
+  "opmerking": "Herverificatie na aanpassing. Uitleg nu: 'Alleen een bord of markering kan het toelaten' = 'behoudens plaatselijke reglementering' in art. 24, 1° ('op de trottoirs en, binnen de bebouwde kommen, op de verhoogde bermen, behoudens plaatselijke reglementering'). 'Buiten de bebouwde kom mag je wel op elke berm staan' volgt art. 23.1, 2° ('buiten de bebouwde kommen, op eender welke berm'). Precies één juist antwoord; '1,50 m vrijlaten' en 'geen trottoir' zijn echt fout binnen de kom. Opties verwijzen niet naar elkaar. Boekpagina h7-5-4 opnieuw gelezen (tekst, bijschriften, tip) en schema-berm-soorten.svg en schema-berm-mag-het.svg bekeken op 800 en 390 px (ook 390 px x2): klopt met 2.40-2.42 (berm tot sloot/talud/eigendomsgrens, onderscheiden van trottoir en fietspad; gelijkgronds = zelfde hoogte, verhoogd = hoger), 23.1, 2° (kom: alleen gelijkgrondse berm; buiten de kom: elke berm; 1,50 m voor voetgangers langs de buitenkant; te smal -> deels op de berm; geen berm -> rijbaan), 24, 1° en 5° (tip: alleen op de rijbaan onder een brug, behoudens plaatselijke reglementering) en 25.1, 13° (middenberm buiten de kom). Tekst op gsm leesbaar. Eén kleine onvolledigheid in het tweede bijschrift (autosnelweg/autoweg: ook stilstaan verboden, enige uitzondering parkeerstroken met E9a, art. 21.4, 4° en 22.2); geen fout, optioneel voorstel in het rapport.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-berm-check.json"
+ },
+ "L3-BE03": {
+  "status": "ok",
+  "opmerking": "Art. 23.1, 2°: buiten de kom op eender welke berm; te smal -> deels op de berm. De vraag sluit de 1,50 m-regel en 'te smal' uit. Enig juist antwoord, uitleg juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les3-berm-check.json"
  },
  "L3-PL01": {
   "status": "ok",

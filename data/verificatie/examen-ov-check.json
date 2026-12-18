@@ -1,0 +1,211 @@
+{
+  "EX-OV-01": {
+    "status": "ok",
+    "opmerking": "Herverificatie: uitleg aangepast zoals voorgesteld. Art. 12.1 'Elke weggebruiker moet voorrang verlenen aan de spoorvoertuigen'; de rotonde-voorrang (12.3.1) speelt niet tegenover een tram, en de nieuwe uitleg noemt terecht de uitzonderingen (agent, lichten, voorrangsbord: art. 6.2 'De verkeerstekens gaan boven de verkeersregels'), nu in lijn met EX-VR-12. KB 2005 art. 2, 7° (2de graad): gewoon terecht. Beeld (800 en 390 px): rotonde tegen de klok in, B1 enkel op de toegangswegen, geen bord of licht voor de tram, rode auto op de ring rijdt naar de sporen, tram nadert van boven op het voor hem rechtse spoor. Twee opties, precies één juist. Groep ov-tram-voorrang gedeeld met EX-OV-23 en EX-VR-12 (zelfde feit).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-02": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-linksaf-tram' gedeeld met EX-OV-19; beide testen 'links afslaan over het spoor: je laat de tram eerst voorbij' (zelfde stof). Vraag, opties, correct (0), uitleg, gewicht (zwaar, 19.3.3 = KB art. 3) en fotoAnalyse komen overeen met de eerste controle; niets anders veranderd.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-03": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-sporen-rijbaan' gedeeld met EX-OV-08; beide testen 12.1 'sporen in de rijbaan mag je berijden, maar je maakt ze zo snel mogelijk vrij voor de tram' (zelfde stof). Inhoud verder ongewijzigd t.o.v. de eerste controle (correct 2, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-04": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-tram-links' gedeeld met EX-OV-05 en EX-SI-12 (nu ook gelabeld); alle drie testen langs welke kant je een tram inhaalt (art. 16.9). Zelfde stof, dus terecht samen. Inhoud verder ongewijzigd (correct 1, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-05": {
+    "status": "ok",
+    "opmerking": "Art. 16.9, derde lid: 'Het inhalen mag eveneens links geschieden op rijbanen met éénrichtingsverkeer, wanneer de behoeften van het verkeer het rechtvaardigen.' 2de graad, gewoon terecht. Beeld: F1-bord (witte pijl) rechts, één spoor in het midden, ruimte links en rechts; duidelijk op 390 px. Groep ov-tram-links met EX-OV-04 klopt (en EX-SI-12 erbij, zie EX-OV-04). Kleine verbetering (niet verplicht): de uitleg haalt de voorwaarde van de smalle-doorgang-uitzondering (tegenliggers) door elkaar met die van eenrichtingsverkeer.",
+    "voorstel": "Optioneel, uitleg: 'Op een rijbaan met eenrichtingsverkeer mag je een tram ook links inhalen als het verkeer dat nodig maakt, bijvoorbeeld omdat je verderop links moet zijn. Er komt hier geen tegenligger.'",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-06": {
+    "status": "ok",
+    "opmerking": "Art. 40.3.1 (snelheid matigen langs een stilstaand spoorvoertuig met in-/uitstappende reizigers) = KB 2005 art. 3, 24° (3de graad), zwaar terecht. 40.3.2 (stoppen) geldt enkel zonder vluchtheuvel: hier is er een, dus 'stoppen' is niet verplicht en 'matige snelheid' is het enige juiste antwoord. Beeld: tram links, vluchtheuvel met reizigers tussen tram en jouw strook, niemand op de rijbaan; duidelijk op 800 en 390 px. Groep ov-matigen terecht (met EX-OV-10, EX-OV-20, EX-KW-08).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-07": {
+    "status": "ok",
+    "opmerking": "Art. 20.1 'Elk verkeer op buiten de rijbaan aangelegde sporen is verboden.' Niet in KB 2005, dus 1ste graad, gewoon terecht. Beeld: file (0 km/u), grasbedding met sporen achter boordsteen links, bovenleidingpalen; ook op 390 px duidelijk. Contrast met EX-OV-08 (sporen in de rijbaan) is goed.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-08": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-sporen-rijbaan' gedeeld met EX-OV-03 (zelfde feit, 12.1). Inhoud verder ongewijzigd t.o.v. de eerste controle (correct 0, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-09": {
+    "status": "ok",
+    "opmerking": "Herverificatie: gewicht aangepast naar gewoon, zoals voorgesteld. Art. 72.6, 3°: andere voertuigen mogen 'a) op de bijzondere overrijdbare bedding rijden om omheen een hindernis op de rijbaan te rijden; b) ... dwarsen op kruispunten; c) ... dwarsen om een eigendom of een parkeerplaats ... in te nemen of te verlaten'. Voorsorteren erop valt daar niet onder. 72.5/72.6 staan niet in KB 2005 (alleen 72.2 in art. 3, 45°), dus 1ste graad: gewoon terecht. Beeld (800 en 390 px): bedding met sporen en BUS links van jouw strook, brede doorlopende strepen, F18 met tegenrichting-pijl, BUS, TRAM en pijl omhoog; linker pinker. Opties: 'Ja, om je voor te sorteren' en 'Ja, als er geen bus of tram komt' zijn echt fout; precies één juist. Klein, optioneel: de uitleg zegt 'dwarsen ... om een hindernis te omzeilen'; volgens de wet rijd je er dan op (niet dwarsen). Antwoord en leerdoel blijven juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-10": {
+    "status": "ok",
+    "opmerking": "Art. 40.3.1 noemt letterlijk 'een autocar, een autobus, een trolleybus, een minibus of een spoorvoertuig'; geen halte en geen bebouwde kom vereist. 3de graad (KB art. 3, 24°), zwaar terecht. Beeld: buitenweg (70 km/u), touringbus op verharde strook, reizigers in de berm; duidelijk op 390 px. Groep ov-matigen terecht.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-11": {
+    "status": "ok",
+    "opmerking": "Herverificatie (volledig). Art. 19.4 'De bestuurder die van richting verandert moet voorrang verlenen aan de bestuurders en aan de voetgangers die de andere delen van dezelfde openbare weg volgen' = KB 2005 art. 3, 13° (3de graad): zwaar terecht. De busstrook maakt geen deel uit van de rijbaan (72.5, 1°); ervoor erop rijden om af te slaan mag (72.5, 3°, b), maar de bus gaat voor. Beeld (800 en 390 px): rode auto met rechter pinker, zijstraat rechts net vooraan, bus op de busstrook rechtdoor met de voorkant ter hoogte van de auto en de rest erachter, F17-bord; dat strookt nu met de fotoAnalyse ('vlak naast en iets achter'). Twee opties, precies één juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-12": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-bus-vertrek' gedeeld met EX-OV-13 en EX-GD-05; alle drie testen art. 39 (wanneer moet je een bus laten vertrekken: lijnbus, binnen de bebouwde kom). Zelfde stof; de uitleg van EX-GD-05 kan nu niet meer in hetzelfde examen het antwoord verklappen. Inhoud verder ongewijzigd (correct 0, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-13": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-bus-vertrek' gedeeld met EX-OV-12 en EX-GD-05 (art. 39, zelfde stof). Inhoud verder ongewijzigd (correct 1, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-14": {
+    "status": "ok",
+    "opmerking": "Herverificatie: laatste zin van de uitleg aangepast zoals voorgesteld ('Knipperen al zijn richtingaanwijzers, dan moet je sterk vertragen en zo nodig stoppen'), nu letterlijk in lijn met art. 39bis.2. KB 2005 art. 3, 22°: 'De bestuurders moeten dubbel voorzichtig zijn bij het naderen van een voertuig, gesignaleerd zoals bepaald in artikel 39bis.1' (3de graad): zwaar terecht. Beeld (800 en 390 px): witte minibus voor je met achteraan het oranjegele vierkante bord met twee kinderfiguren, geen pinkers; ook op gsm herkenbaar. 'Meteen stoppen' en 'gewone reclame' zijn echt fout; precies één juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-15": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-schoolbus-knipper' gedeeld met EX-GD-04; beide testen de tweede zin van 39bis.2 (alle pinkers van het schoolvervoer: sterk vertragen, zo nodig stoppen), zelfde juiste antwoord. Terecht samen. Inhoud verder ongewijzigd (correct 0, zwaar).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-16": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'vr-rood-uitzondering' (zoals voorgesteld) gedeeld met o.a. EX-VR-24, het spiegelbeeld van hetzelfde feit (lichten met witte tekens op zwarte achtergrond gelden niet voor jou, art. 62ter); de andere vragen in die groep (EX-VR-23, EX-VR-25, EX-LI-04, EX-KW-25) gaan ook over 'welk licht/onderbord geldt voor jou'. Verwant genoeg; de groep vermindert enkel de variatie in één examen. Inhoud verder ongewijzigd (correct 1, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-17": {
+    "status": "ok",
+    "opmerking": "Art. 25.1, 6°: parkeren verboden 'op de plaatsen waar de doorgang van spoorvoertuigen zou belemmerd worden' - 2de graad (KB art. 2: 25.1.4°, 6°, 7°), gewoon terecht. Beeld: rechterspoor ca. 1 m van de stoeprand, lege plaats zonder borden, rechter pinker, tram ver op de sporen; een geparkeerde auto zou de tram zichtbaar hinderen. Duidelijk op 390 px. Geen dubbel met EX-WG-19 (15 m van haltebord) of EX-BM-09 (dambord tramhalte).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-18": {
+    "status": "ok",
+    "opmerking": "Herverificatie: het A49-bord is vergroot en dichterbij gezet. Op 390 px is het bord nu ca. 80 px breed en de tram (met stroomafnemer) duidelijk herkenbaar; op 800 px zeer duidelijk. Wegcode bijlage: 'A49. Kruising van een openbare weg door een of meer in de rijbaan aangelegde sporen'; een overweg met slagbomen is A41 (A43 zonder slagbomen). Beeld komt overeen met de fotoAnalyse (landelijke weg, bocht naar links, nog geen sporen). Kennisvraag: gewoon terecht. 'Overweg met slagbomen' en 'tramhalte' zijn echt fout; precies één juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-19": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-linksaf-tram' gedeeld met EX-OV-02 (zelfde feit: links afslaan over het spoor, tram eerst). Het verschil in gewicht (02 zwaar via 19.3.3 tegenligger, 19 gewoon via 12.1 tram van achter) blijft juridisch verdedigbaar. Inhoud verder ongewijzigd (correct 1, gewoon).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-20": {
+    "status": "ok",
+    "opmerking": "Art. 40.3.1 (autobus), 3de graad, zwaar terecht. Beeld: regen, lijnbus in haltehaven, reizigers stappen uit, rijstrook vrij; duidelijk op 390 px. Groep ov-matigen terecht.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-21": {
+    "status": "ok",
+    "opmerking": "Herverificatie: vraag en uitleg aangepast zoals voorgesteld ('Je wil gewoon rechtdoor'). Ja, een taxi mag hier: art. 72.5, 2°: naast de geregelde diensten voor gemeenschappelijk vervoer mogen er ook rijden, 'indien de volgende symbolen, woorden of borden zijn aangebracht op het verkeersbord F17 of op een onderbord: ... b) taxi's TAXI c) fietsen'. Het onderbord toont een fiets en het woord TAXI (ingezoomd gecontroleerd). Voor wie rechtdoor rijdt, geldt geen enkele uitzondering van 72.5, 3° (hindernis, afslaan vlak voor een kruispunt, dwarsen naar eigendom), dus 'Nee, alleen bussen, taxi's en fietsers' is het enige juiste antwoord; 'als er geen bus komt' en 'buiten de spitsuren' (geen onderbord met uren) zijn echt fout. De uitleg noemt nu de uitzonderingen, in lijn met EX-GD-07 en EX-OV-24. 72.5 niet in KB 2005: 1ste graad, gewoon terecht. Beeld: brede onderbroken streep, BUS op het wegdek, fietser op de strook. Kleine kanttekening: op 390 px is 'TAXI' op het onderbord amper leesbaar, maar dat is niet nodig om het juiste antwoord te kiezen (het enige 'Nee'). Strikt genomen zijn het 'lijnbussen' (geregelde diensten), geen autocars; voor dit niveau aanvaardbaar.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-22": {
+    "status": "ok",
+    "opmerking": "Herverificatie: de haltepaal staat nu zichtbaar rechts naast/voor de bus (geel bordje met busicoon), met wachtende reizigers; duidelijk op 800 en 390 px. Art. 72.2 'Een doorlopende streep betekent dat het iedere bestuurder verboden is deze te overschrijden' (geen uitzondering voor een stilstaande bus) = KB 2005 art. 3, 45° (3de graad): zwaar terecht. De bus vult de hele rijstrook, dus voorbijrijden kan enkel over de streep; geen tegenligger, snelheid 0. Twee opties, precies één juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-23": {
+    "status": "ok",
+    "opmerking": "Herverificatie: vraag ('... en er staan geen borden') en opmerking (64.1) aangepast zoals voorgesteld. Art. 64.1: een oranjegeel knipperlicht 'wijzigt de voorrangsregeling niet', dus 12.1: de tram eerst, ook van links. 12.1 = KB 2005 art. 2, 7° (2de graad): gewoon terecht. Beeld (800 en 390 px): nacht, oranje licht brandt, geen borden, tram met stroomafnemer en bovenleiding nadert van links over de dwarsstraat. Groep ov-tram-voorrang nu ook op EX-VR-12 (zelfde feit). Twee opties, precies één juist. Klein: de sporen in de dwarsstraat zijn bij nacht amper zichtbaar en de tram heeft ronde 'buswielen'; de bovenleiding en de optie 'De tram' maken het toch duidelijk.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-24": {
+    "status": "ok",
+    "opmerking": "Herverificatie: de oprit is opnieuw getekend: verlaagd en anders gekleurd trottoir, twee bakstenen pijlers met open poort, blauw P-bordje, vlak voor je rechts; op 390 px herkenbaar. Art. 72.5, 3°, d): andere voertuigen mogen 'de busstrook dwarsen om een eigendom of een parkeerplaats gelegen langsheen de busstrook in te nemen of te verlaten'. Niet in KB 2005: 1ste graad, gewoon terecht. Rechter pinker, geen bus, geen kruispunt. 'Eerst tot het kruispunt' en 'alleen voor bussen' zijn echt fout; precies één juist.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-OV-25": {
+    "status": "ok",
+    "opmerking": "Art. 40.4.2 (voorrang aan voetgangers op of op het punt het zebrapad op te gaan) = KB art. 3, 27° (3de graad), zwaar terecht. Beeld: tram links aan vluchtheuvel, zebrapad net voor je, twee reizigers stappen erop, 20 km/u; duidelijk op 390 px. Geen dubbel: EX-GD-06 (halte zonder vluchtheuvel, reizigers steken over) en de zebravragen in kwetsbaar/voorrang spelen in een andere situatie.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.wegcode.be/nl/perma/5yjza0ajqn/regulation_regulation"
+    ]
+  },
+  "EX-OV-26": {
+    "status": "ok",
+    "opmerking": "Groepcontrole: groep 'ov-tram-halte' gedeeld met EX-GD-06; beide gaan over hoe je een tram aan een halte zonder vluchtheuvel voorbijgaat (40.3.1/40.3.2: stoppen aan de kant van de reizigers, anders matigen). Verwante stof, terecht samen. Inhoud verder ongewijzigd (correct 1, zwaar).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  }
+}

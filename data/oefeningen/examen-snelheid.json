@@ -439,7 +439,8 @@
     "examen": true,
     "eindtest": false,
     "examenstijl": true,
-    "opmerking": "Fietszone: motorvoertuigen mogen fietsers niet inhalen, maximaal 30. Het oude bord met het woord Fietsstraat blijft geldig tot 2035. Inhalen in een fietszone staat niet in de 2de, 3de of 4de graad van KB 30/9/2005: gewoon."
+    "opmerking": "Fietszone: motorvoertuigen mogen fietsers niet inhalen, maximaal 30. Het oude bord met het woord Fietsstraat blijft geldig tot 2035. Inhalen in een fietszone staat niet in de 2de, 3de of 4de graad van KB 30/9/2005: gewoon.",
+    "groep": "fietszone-inhalen"
   },
   {
     "id": "EX-SN-16",

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een gewonde naast de weg</title>
+<desc id="d">Een ongeval naast een weg. Een man met een bloedende wonde aan zijn hoofd zit op het gras naast de rijbaan, met een deken om. Naast hem knielt een vrouw in een fluohesje met een fles water in haar hand. Op de achtergrond staat een beschadigde auto met de alarmlichten aan en een gevarendriehoek op de weg.</desc>
+
+<rect width="800" height="600" fill="#9cc7ea"/>
+<rect x="0" y="250" width="800" height="350" fill="#86b96b" />
+<polygon points="0,330 800,300 800,400 0,440" fill="#5b6068"/>
+<line x1="0" y1="386" x2="800" y2="351" stroke="#f4f4f0" stroke-width="3" stroke-dasharray="26 22"/>
+<g transform="translate(470 250)"><path d="M 0 80 L 0 50 Q 6 34 30 30 L 60 8 Q 70 2 90 2 L 150 2 Q 170 4 180 26 L 196 46 Q 210 52 210 66 L 210 80 Z" fill="#9aa3ad" stroke="#1c2230" stroke-width="2"/><path d="M 186 40 L 205 52 L 196 64 L 210 70" fill="none" stroke="#1c2230" stroke-width="2"/><circle cx="45" cy="82" r="16" fill="#1c2028"/><circle cx="165" cy="82" r="16" fill="#1c2028"/></g>
+<circle cx="472" cy="300" r="13" fill="#ffb020" opacity=".35"/>
+<circle cx="472" cy="300" r="6" fill="#ffa000" />
+<circle cx="678" cy="300" r="13" fill="#ffb020" opacity=".35"/>
+<circle cx="678" cy="300" r="6" fill="#ffa000" />
+<polygon points="110,398 130,362 150,398" fill="none" stroke="#e02020" stroke-width="5"/>
+<path d="M 210 560 Q 200 470 250 440 L 330 440 Q 370 470 360 560 Z" fill="#c8a46a" stroke="#7a6230" stroke-width="2"/>
+<path d="M 160 560 L 400 560 L 410 590 L 150 590 Z" fill="#3a4a6a"/>
+<circle cx="288" cy="402" r="38" fill="#e7b896" stroke="#1c2230" stroke-width="2"/>
+<path d="M 250 395 A 38 38 0 0 1 326 392 Q 300 372 270 380 Z" fill="#3a2a1a"/>
+<path d="M 300 372 Q 312 386 306 400" stroke="#c0141c" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M 278 420 Q 288 426 298 420" stroke="#1c2230" stroke-width="2" fill="none"/>
+<path d="M 470 590 L 480 470 Q 490 440 530 440 L 570 440 Q 600 450 600 480 L 610 590 Z" fill="#d9f20f" stroke="#8a9a10" stroke-width="2"/>
+<rect x="478" y="520" width="126" height="10" fill="#c9cdd2" />
+<circle cx="540" cy="405" r="34" fill="#c48a60" stroke="#1c2230" stroke-width="2"/>
+<path d="M 506 400 A 34 34 0 0 1 574 398 Q 560 372 520 378 Z" fill="#1a1a1a"/>
+<path d="M 485 480 Q 440 470 410 455" stroke="#d9f20f" stroke-width="22" stroke-linecap="round" fill="none"/>
+<rect x="378" y="420" width="26" height="58" rx="8" fill="#9fd0f0" stroke="#4a7a9a" stroke-width="2"/><rect x="384" y="410" width="14" height="12" fill="#2f6fd6"/>
+</svg>

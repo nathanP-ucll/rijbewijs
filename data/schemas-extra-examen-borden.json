@@ -1,0 +1,341 @@
+[
+ {
+  "naam": "schema-ex-borden-bocht-zonder-onderbord",
+  "bestand": "img/schemas/schema-ex-borden-bocht-zonder-onderbord.svg",
+  "titel": "Een driehoekig bord langs een landweg",
+  "beschrijving": "Zicht door de voorruit op een rechte weg tussen velden. Rechts staat een driehoekig bord met een bocht naar rechts, zonder onderbord. De weg loopt nog een eind rechtdoor; in de verte staan bomen.",
+  "borden": [
+   "Gevaarlijke bocht naar rechts"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-gevaar-weg",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-brede-streep",
+  "bestand": "img/schemas/schema-ex-borden-brede-streep.svg",
+  "titel": "Een straat met een brede witte streep",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Rechts op de rijbaan ligt een brede doorlopende witte streep. Rechts van die streep staan auto’s geparkeerd, daarnaast ligt het voetpad. Er staan geen borden in beeld.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-strepen",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-carpoolstrook",
+  "bestand": "img/schemas/schema-ex-borden-carpoolstrook.svg",
+  "titel": "Een oprit naar een aparte rijbaan",
+  "beschrijving": "Zicht door de voorruit aan het begin van een aparte rijbaan met één rijstrook, tussen een vangrail en een berm. Rechts staat een rond bord met een rode rand en een auto, met daaronder een blauw onderbord. Op het wegdek staat een opschrift. Verderop rijdt een auto.",
+  "borden": [
+   "Verboden toegang voor motorvoertuigen met meer dan twee wielen",
+   "Aanvullend paneel GIV: Uitgezonderd 2+"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-dambord-tramhalte",
+  "bestand": "img/schemas/schema-ex-borden-dambord-tramhalte.svg",
+  "titel": "Een stadsstraat naast een trambedding",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Rechts naast je rijstrook ligt een strook met witte en grijze vierkanten. Daarachter ligt een trambedding met sporen en een tramhalte met wachtende mensen. Verderop nadert een tram.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-dwars-pijlen",
+  "bronnen": [
+   "BORD-001",
+   "OPEN-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-einde-alle-verboden",
+  "bestand": "img/schemas/schema-ex-borden-einde-alle-verboden.svg",
+  "titel": "Een landweg met een bestelwagen voor je",
+  "beschrijving": "Zicht door de voorruit op een weg tussen velden in de late namiddag. Rechts staat een rond wit bord met een zwarte schuine streep. Voor je rijdt een witte bestelwagen. De middenstreep is onderbroken. Er komt geen tegenligger.",
+  "borden": [
+   "Einde van alle plaatselijke verbodsbepalingen"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-manoeuvres-snelheid",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-fietspad-strepen",
+  "bestand": "img/schemas/schema-ex-borden-fietspad-strepen.svg",
+  "titel": "Een auto wacht om links af te slaan",
+  "beschrijving": "Zicht door de voorruit in een dorpsstraat. Voor je staat een auto stil met de linker richtingaanwijzer aan, wachtend om links een zijstraat in te rijden. Rechts naast je rijstrook ligt een smalle rode strook met een fietssymbool tussen twee witte onderbroken strepen. Er komt een tegenligger.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-strepen",
+  "bronnen": [
+   "BORD-001",
+   "KWET-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-gebod-rechts-fietsers",
+  "bestand": "img/schemas/schema-ex-borden-gebod-rechts-fietsers.svg",
+  "titel": "Een kruispunt met een blauw bord",
+  "beschrijving": "Zicht door de voorruit op een kruispunt in de stad. Rechts staat een rond blauw bord met een witte pijl die naar rechts afbuigt, met daaronder een wit onderbord met een fiets. Na het kruispunt loopt de straat rechtdoor verder.",
+  "borden": [
+   "Verplichte rijrichting: rechts afslaan",
+   "Onderbord: uitgezonderd fietsers"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-gebod",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-haaientanden",
+  "bestand": "img/schemas/schema-ex-borden-haaientanden.svg",
+  "titel": "Je nadert een bredere weg",
+  "beschrijving": "Zicht door de voorruit: je rijdt naar een kruispunt met een bredere weg. Rechts staat een driehoekig bord met de punt naar beneden. Op het wegdek liggen witte driehoekjes dwars over je rijstrook. Je ziet ver naar links en naar rechts; er rijdt niemand op de bredere weg.",
+  "borden": [
+   "Voorrang verlenen"
+  ],
+  "type": "oefening",
+  "theorieblok": "markeringen-dwars-pijlen",
+  "bronnen": [
+   "BORD-001",
+   "VOOR-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-hoogte-viaduct",
+  "bestand": "img/schemas/schema-ex-borden-hoogte-viaduct.svg",
+  "titel": "Een lage spoorbrug over de weg",
+  "beschrijving": "Zicht door de voorruit op een weg die onder een lage betonnen spoorbrug door loopt. Op de brug en rechts aan een paal hangt een rond bord met rode rand, twee zwarte driehoekjes en een getal met de letter m. ",
+  "borden": [
+   "Verboden toegang voor voertuigen hoger dan aangeduid"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-keerverbod",
+  "bestand": "img/schemas/schema-ex-borden-keerverbod.svg",
+  "titel": "Een brede straat met een kruispunt",
+  "beschrijving": "Zicht door de voorruit op een brede straat in de stad met een onderbroken middenstreep. Rechts staat een rond bord met een omgekeerde U-pijl. Verderop is een kruispunt met een zijstraat links en rechts; daarna loopt de straat verder.",
+  "borden": [
+   "Verbod te keren tot het volgende kruispunt"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-manoeuvres-snelheid",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-knipperlicht-stop",
+  "bestand": "img/schemas/schema-ex-borden-knipperlicht-stop.svg",
+  "titel": "Een kruispunt bij nacht",
+  "beschrijving": "Zicht door de voorruit bij nacht op een kruispunt. Rechts staat een paal met een verkeerslicht waarvan het oranje licht brandt, en daaronder een achthoekig rood bord. Over je rijstrook ligt een witte doorlopende dwarsstreep. Op de dwarsweg rijdt niemand.",
+  "borden": [
+   "Stoppen en voorrang verlenen"
+  ],
+  "type": "oefening",
+  "theorieblok": "lichten-rangorde",
+  "bronnen": [
+   "LICH-001",
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-linksaf-weekdagen",
+  "bestand": "img/schemas/schema-ex-borden-linksaf-weekdagen.svg",
+  "titel": "Kruispunt in een winkelstraat",
+  "beschrijving": "Zicht door de voorruit in een straat met winkels en huizen. Rechts staat een rond bord met een onderbord. Verderop is een kruispunt met een zijstraat naar links en naar rechts. Er is weinig verkeer.",
+  "borden": [
+   "Verbod links af te slaan aan het volgende kruispunt",
+   "Aanvullend paneel GV: Van maandag tot vrijdag"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-onderborden",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-massa-dorpskern",
+  "bestand": "img/schemas/schema-ex-borden-massa-dorpskern.svg",
+  "titel": "Ingang van een smalle dorpsstraat",
+  "beschrijving": "Zicht door de voorruit op een weg die een smalle straat tussen oude huizen in gaat. Rechts aan de ingang van de straat staat een rond bord met rode rand en wit midden, met een getal en de letter t. Verderop staat een auto geparkeerd. Er komt geen verkeer.",
+  "borden": [
+   "Verboden toegang voor voertuigen met massa boven 3 ton"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-opstelvak",
+  "bestand": "img/schemas/schema-ex-borden-opstelvak.svg",
+  "titel": "Een verkeerslicht met een vak voor fietsers",
+  "beschrijving": "Zicht door de voorruit vlak voor een kruispunt met verkeerslichten. Het licht is rood. Over je rijstrook liggen twee witte dwarsstrepen; het vak ertussen heeft een fietssymbool. Rechts loopt een rood fietspad tot aan het vak. In het vak wacht een fietser.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-dwars-pijlen",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-pijlwagen",
+  "bestand": "img/schemas/schema-ex-borden-pijlwagen.svg",
+  "titel": "Een werfvoertuig op je rijstrook",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom. Op jouw rijstrook staat een wit werfvoertuig met rood-witte strepen en oranje knipperlichten. Boven de laadbak hangt een rond blauw bord met een witte pijl. Voor het voertuig staan kegels. Er komen geen tegenliggers.",
+  "borden": [
+   "Hindernis links voorbijrijden"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-gebod",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-rijstrookvermindering",
+  "bestand": "img/schemas/schema-ex-borden-rijstrookvermindering.svg",
+  "titel": "Een weg met twee rijstroken in jouw richting",
+  "beschrijving": "Zicht door de voorruit: twee rijstroken in jouw richting, je rijdt rechts. De streep tussen de rijstroken heeft korte, dicht bij elkaar liggende trekken. Op jouw rijstrook liggen witte pijlen die schuin naar links wijzen. Links rijdt een auto. Bomen langs de weg.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-dwars-pijlen",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-signalisatiewagen",
+  "bestand": "img/schemas/schema-ex-borden-signalisatiewagen.svg",
+  "titel": "Werken langs een weg buiten de bebouwde kom",
+  "beschrijving": "Zicht door de voorruit bij regen op een weg tussen velden. Rechts op de berm staat een oranje aanhangwagen met twee borden: bovenaan een driehoekig bord met een werkman, daaronder een rond snelheidsbord. Er knipperen oranje lampen. Verderop staan kegels langs de rechterkant.",
+  "borden": [
+   "Werken",
+   "Maximumsnelheid 50 km/u"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-manoeuvres-snelheid",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-slipgevaar-lengte",
+  "bestand": "img/schemas/schema-ex-borden-slipgevaar-lengte.svg",
+  "titel": "Een gevaarsbord met onderbord",
+  "beschrijving": "Zicht door de voorruit bij regen op een weg buiten de bebouwde kom. Rechts staat een driehoekig bord met een slingerende auto en daaronder een blauw onderbord met twee pijlen omhoog en een afstand. Er rijdt een auto voor je.",
+  "borden": [
+   "Glibberige rijbaan",
+   "Aanvullend paneel GII: 10"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-gevaar-weg",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-smalle-brug",
+  "bestand": "img/schemas/schema-ex-borden-smalle-brug.svg",
+  "titel": "Een smalle brug over een beek",
+  "beschrijving": "Zicht door de voorruit bij lichte mist: de weg wordt smaller en gaat over een smalle brug met lage borstweringen. Rechts staat een vierkant blauw bord met een witte en een rode pijl. Aan de overkant, een eind na de brug, komt een auto met lichten aan naar de brug toe. Op de brug rijdt niemand.",
+  "borden": [
+   "Smalle doorgang: voorrang op tegenliggers"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-voorrang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-snelheid-onderbord-massa",
+  "bestand": "img/schemas/schema-ex-borden-snelheid-onderbord-massa.svg",
+  "titel": "Een snelheidsbord met onderbord buiten de bebouwde kom",
+  "beschrijving": "Zicht door de voorruit op een weg tussen velden, buiten de bebouwde kom. Rechts staat een rond snelheidsbord met daaronder een blauw onderbord. Voor je rijdt een vrachtwagen in de verte. Geen huizen in de buurt.",
+  "borden": [
+   "Maximumsnelheid 50 km/u",
+   "Aanvullend paneel GVIIa: 7t"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-onderborden",
+  "bronnen": [
+   "BORD-001",
+   "SNEL-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-verboden-richting-uitrijden",
+  "bestand": "img/schemas/schema-ex-borden-verboden-richting-uitrijden.svg",
+  "titel": "Ingang van een smalle straat",
+  "beschrijving": "Zicht door de voorruit op de ingang van een smalle straat met huizen. Rechts aan de ingang staat een rond rood bord met een witte balk. In de straat rijdt een witte auto naar je toe.",
+  "borden": [
+   "Verboden richting voor iedere bestuurder"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-verboden-toegang-bewoner",
+  "bestand": "img/schemas/schema-ex-borden-verboden-toegang-bewoner.svg",
+  "titel": "Ingang van een woonstraat",
+  "beschrijving": "Zicht door de voorruit op de ingang van een woonstraat met rijhuizen en bomen. Rechts staat een rond bord met rode rand en wit midden, met daaronder een wit onderbord met een fiets. Een fietser rijdt de straat in.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder",
+   "Onderbord: uitgezonderd fietsers"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-vrachtverbod",
+  "bestand": "img/schemas/schema-ex-borden-vrachtverbod.svg",
+  "titel": "Ingang van een dorpskern",
+  "beschrijving": "Zicht door de voorruit op een straat die een dorpskern in loopt. Rechts staat een rond bord met rode rand en een zwarte vrachtwagen, zonder onderbord. Huizen aan beide kanten.",
+  "borden": [
+   "Verboden toegang voor voertuigen voor het vervoer van zaken"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-borden-zone-inhaalverbod",
+  "bestand": "img/schemas/schema-ex-borden-zone-inhaalverbod.svg",
+  "titel": "Een wit zonebord bij een dorpsrand",
+  "beschrijving": "Zicht door de voorruit op een weg tussen velden en enkele huizen. Rechts staat een wit bord met het woord ZONE en een rond bord met twee auto’s. Verderop is een kruispunt. Voor je rijdt een trage auto.",
+  "borden": [
+   "Verbod links in te halen met voertuig met meer dan twee wielen"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-zonale-geldigheid",
+  "bronnen": [
+   "BORD-001",
+   "BORD-002"
+  ]
+ }
+]

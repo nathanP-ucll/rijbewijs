@@ -1,0 +1,767 @@
+[
+  {
+    "id": "EX-AS-01",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "Het is druk. Jouw rij rijdt wat sneller dan de rij links. Mag je zo rechts voorbij de linkse rij rijden?",
+    "afbeelding": "schema-ex-snelweg-file-rijen",
+    "opties": [
+      "Ja, in een file mag dat",
+      "Nee, je moet achter de linkse rij blijven",
+      "Ja, maar alleen met je richtingaanwijzer aan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij druk verkeer met rijen naast elkaar telt het niet als rechts inhalen wanneer jouw rij sneller rijdt. Je blijft wel gewoon in je eigen rijstrook.",
+    "bronnen": [
+      "PLAA-001",
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Rijen naast elkaar bij druk verkeer (wegcode 9.5 en 16.2): geen inhaalmanoeuvre. Beeld toont twee rijen naast elkaar (jij midden in de rechtse rij). Doordenker. Gewoon.",
+    "groep": "wg-rechts-inhalen"
+  },
+  {
+    "id": "EX-AS-02",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Boven de extra rijstrook rechts brandt een groene pijl. Mag je die rijstrook gebruiken?",
+    "afbeelding": "schema-ex-snelweg-spitsstrook-groen",
+    "opties": [
+      "Nee, dat is altijd een pechstrook",
+      "Alleen om naar de afrit te rijden",
+      "Ja, de groene pijl laat het toe"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een groene pijl boven een rijstrook betekent dat je erop mag rijden. Zo wordt deze extra strook bij druk verkeer een gewone rijstrook.",
+    "bronnen": [
+      "SNWG-003",
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Spitsstrook geopend via groene pijl (wegcode 22decies en 62bis). Geen graad bij het juiste antwoord. Doordenker. Gewoon."
+  },
+  {
+    "id": "EX-AS-03",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-verboden-manoeuvres",
+    "type": "meerkeuze",
+    "vraag": "Je merkt dat je de verkeerde oprit hebt genomen. Er komt niemand achter je. Mag je achteruit terugrijden?",
+    "afbeelding": "schema-ex-snelweg-oprit-verkeerd",
+    "opties": [
+      "Ja, als je je alarmlichten aanzet",
+      "Ja, want er komt niemand",
+      "Nee, je rijdt door tot de volgende afrit"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Voorbij dit bord ben je op de autosnelweg. Daar is achteruitrijden en keren verboden, ook als je niemand ziet: andere bestuurders verwachten dat niet.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): achteruitrijden of keren op de autosnelweg is een overtreding van de 4de graad (wegcode 21.4, 3°). Zwaar.",
+    "groep": "as-keren-achteruit"
+  },
+  {
+    "id": "EX-AS-04",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Boven de rijstroken staan verschillende snelheden. Voor welke rijstrook geldt elk bord?",
+    "afbeelding": "schema-ex-snelweg-matrix-per-strook",
+    "opties": [
+      "Voor alle rijstroken, het laagste getal telt",
+      "Alleen voor de rijstrook eronder",
+      "Het is alleen een advies"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een bord boven een rijstrook geldt alleen voor die rijstrook. Het is een echte snelheidsbeperking, ook al is het een elektronisch bord.",
+    "bronnen": [
+      "SNWG-001",
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 65.3 en 65.4: een verkeersteken boven een rijstrook geldt alleen voor die rijstrook; variabele borden hebben dezelfde waarde. Snelheidsvraag. Doordenker. Zwaar. Beeld: scène met drie rijstroken en boven elke rijstrook een eigen lichtbord (90, 90, 100), in plaats van de foto waarop de rijstroken onder het portaal niet te zien waren."
+  },
+  {
+    "id": "EX-AS-05",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Het is nacht en het regent. Hoe snel mag je hier maximaal rijden?",
+    "afbeelding": "schema-ex-snelweg-matrix-70-nacht",
+    "opties": [
+      "70 km/u",
+      "90 km/u",
+      "120 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord boven je rijstrook geeft 70 aan. Dat geldt zolang het bord brandt, ook op een autosnelweg en ook als de weg leeg lijkt.",
+    "bronnen": [
+      "SNEL-001",
+      "LICH-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Variabel snelheidsbord boven de rijstrook (wegcode 65.3 en 65.4). Snelheidsvraag. Zwaar."
+  },
+  {
+    "id": "EX-AS-06",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-voertuigtype",
+    "type": "meerkeuze",
+    "vraag": "Je hebt het juiste rijbewijs voor deze combinatie. Hoe snel mag je op de autosnelweg zonder snelheidsbord?",
+    "afbeelding": "schema-ex-snelweg-caravan-mtm",
+    "opties": [
+      "120 km/u",
+      "100 km/u",
+      "90 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Samen hebben auto en caravan een toegelaten massa van 3.800 kg, meer dan 3,5 ton. Zo’n combinatie mag op de autosnelweg maximaal 90 km/u.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 11.2 (Vlaams Gewest): voertuigen en slepen met een MTM van meer dan 3,5 ton maximaal 90 km/u op autosnelwegen. Snelheidsvraag. Doordenker. Zwaar.",
+    "groep": "as-sleep-snelheid"
+  },
+  {
+    "id": "EX-AS-07",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-rijstroken-inhalen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op de autosnelweg. Je auto met caravan is samen zwaarder dan 3,5 ton. Mag je de vrachtwagen via de linkse rijstrook inhalen?",
+    "afbeelding": "schema-ex-snelweg-caravan-drie-stroken",
+    "opties": [
+      "Nee, je blijft op de twee rechtse rijstroken",
+      "Ja, als de linkse rijstrook vrij is",
+      "Ja, maar alleen bij weinig verkeer"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een autosnelweg met drie of meer rijstroken mogen voertuigen en slepen boven 3,5 ton alleen de twee rechtse rijstroken gebruiken. De linkse blijft voor het andere verkeer.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): de linkse rijstrook gebruiken met een sleep boven 3,5 ton op 3 of meer rijstroken is een overtreding van de 2de graad (wegcode 21.3). Gewoon."
+  },
+  {
+    "id": "EX-AS-08",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-toegelaten-voertuigen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op de autosnelweg. Het is droog en er is weinig verkeer. Mag je hier rustig 60 km/u rijden?",
+    "afbeelding": "schema-ex-snelweg-traag-60",
+    "opties": [
+      "Nee, je rijdt minstens 70 km/u",
+      "Ja, als je rechts blijft",
+      "Ja, traag rijden is altijd veiliger"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op de autosnelweg moet je minstens 70 km/u rijden als het verkeer en het weer dat toelaten. Veel trager rijden hindert het andere verkeer en is gevaarlijk.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 21.2: minimumsnelheid 70 km/u op autosnelwegen, tenzij een bord een lagere snelheid oplegt. Geen graad. Gewoon.",
+    "groep": "as-minimumsnelheid"
+  },
+  {
+    "id": "EX-AS-09",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Op de autosnelweg moet je normaal minstens 70 km/u rijden. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelweg-werken-50",
+    "opties": [
+      "70 km/u",
+      "50 km/u",
+      "90 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord bij de werken legt 50 km/u op. Een lagere snelheid op een bord gaat voor op de gewone minimumsnelheid van de autosnelweg.",
+    "bronnen": [
+      "SNEL-001",
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 21.2: de minimumsnelheid geldt niet als een bord een lagere snelheid oplegt. Snelheidsvraag. Doordenker. Zwaar.",
+    "groep": [
+      "sn-gps",
+      "as-minimumsnelheid"
+    ]
+  },
+  {
+    "id": "EX-AS-10",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-rijstroken-inhalen",
+    "type": "meerkeuze",
+    "vraag": "Het is droog en er staat geen inhaalverbod. Mag de vrachtwagen voor je hier de andere vrachtwagen inhalen?",
+    "afbeelding": "schema-ex-snelweg-vrachtwagen-twee-stroken",
+    "opties": [
+      "Nee, vrachtwagens mogen nooit inhalen",
+      "Nee, alleen op drie rijstroken",
+      "Ja, dat mag hier"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het is droog en er staat geen bord, dus de vrachtwagen mag inhalen. De regel 'alleen de twee rechtse rijstroken' geldt pas vanaf drie rijstroken. Bij regen of sneeuw mogen vrachtwagens boven 7,5 ton op de autosnelweg wel niet links inhalen, ook zonder bord.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 21.3 geldt alleen op autosnelwegen met 3 of meer rijstroken in dezelfde richting. Wegcode 17.2, 6°: bij neerslag mogen voertuigen voor vervoer van zaken boven 7,5 ton op autosnelwegen, autowegen en wegen met minstens 4 rijstroken niet links inhalen, ook zonder bord (KB 30 september 2005: 2de graad). Hier droog en geen bord, dus inhalen mag. Doordenker. Gewoon."
+  },
+  {
+    "id": "EX-AS-11",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-verboden-manoeuvres",
+    "type": "meerkeuze",
+    "vraag": "Je moet dringend iemand bellen. Mag je even op de pechstrook stoppen?",
+    "afbeelding": "schema-ex-snelweg-pechstrook-gsm",
+    "opties": [
+      "Ja, met je alarmlichten aan",
+      "Nee, je rijdt door tot de parking",
+      "Ja, als het gesprek kort is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op de autosnelweg mag je alleen bij pech of nood stilstaan. Een telefoontje is geen noodgeval: je rijdt door naar de parking.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): stilstaan of parkeren op de autosnelweg buiten de parkeerstroken is een overtreding van de 2de graad (wegcode 21.4, 4°). Gewoon.",
+    "groep": "as-stilstaan"
+  },
+  {
+    "id": "EX-AS-12",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-pech",
+    "type": "meerkeuze",
+    "vraag": "Je staat met pech op de pechstrook. Waar wacht je op de takeldienst?",
+    "afbeelding": "schema-ex-snelweg-pech-wachten",
+    "opties": [
+      "In je auto met je gordel om",
+      "Op de pechstrook naast je auto",
+      "Achter de vangrail, weg van de rijbaan"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een auto op de pechstrook kan aangereden worden. Achter de vangrail ben je het veiligst, ook al lijkt de auto beschut.",
+    "bronnen": [
+      "SNWG-004",
+      "ONGE-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Advies van FOD Mobiliteit en Touring bij pech op de autosnelweg; geen graad. Gewoon."
+  },
+  {
+    "id": "EX-AS-13",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-alarmlichten-hesje",
+    "type": "meerkeuze",
+    "vraag": "Je hebt pech op de autosnelweg en moet uitstappen. Wanneer trek je je veiligheidshesje aan?",
+    "afbeelding": "schema-ex-snelweg-pech-nacht-hesje",
+    "opties": [
+      "Voor je uitstapt, nog in de auto",
+      "Pas als de takeldienst er is",
+      "Alleen als je de driehoek plaatst"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op de autosnelweg moet je het hesje dragen zodra je je voertuig verlaat. Trek het dus al in de auto aan, dan ben je meteen zichtbaar.",
+    "bronnen": [
+      "ONGE-001",
+      "SNWG-004"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 51.4: fluorescerend veiligheidsvest dragen bij het verlaten van het voertuig op autosnelweg of autoweg. Geen graad. Gewoon."
+  },
+  {
+    "id": "EX-AS-14",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-gevarendriehoek",
+    "type": "meerkeuze",
+    "vraag": "Je plaatst de gevarendriehoek op de autosnelweg. Hoe ver achter je auto minstens?",
+    "afbeelding": "schema-ex-snelweg-driehoek-autosnelweg",
+    "opties": [
+      "30 meter",
+      "50 meter",
+      "100 meter"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op de autosnelweg rijdt het verkeer snel. Daarom plaats je de driehoek minstens 100 meter achter je auto, zodat bestuurders op tijd kunnen reageren.",
+    "bronnen": [
+      "ONGE-009",
+      "SNWG-004"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 51.2: gevarendriehoek op ten minste 100 m op autosnelwegen. Geen graad. Gewoon.",
+    "groep": "as-driehoek"
+  },
+  {
+    "id": "EX-AS-15",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-gevarendriehoek",
+    "type": "meerkeuze",
+    "vraag": "Je staat met pech op deze autoweg. Hoe ver achter je auto plaats je de gevarendriehoek minstens?",
+    "afbeelding": "schema-ex-snelweg-driehoek-autoweg",
+    "opties": [
+      "30 meter",
+      "100 meter",
+      "150 meter"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "De 100 meter geldt alleen op de autosnelweg. Op een autoweg plaats je de driehoek, net als op een gewone weg, minstens 30 meter achter je auto.",
+    "bronnen": [
+      "ONGE-009"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 51.2: minstens 30 m, op autosnelwegen minstens 100 m; een autoweg is geen autosnelweg. Beeld toont het bord autoweg. Doordenker. Geen graad. Gewoon.",
+    "groep": "as-driehoek"
+  },
+  {
+    "id": "EX-AS-16",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "De vrachtwagen in de tunnel rijdt traag. Mag je hem via de linkse rijstrook inhalen?",
+    "afbeelding": "schema-ex-snelweg-tunnel-streep",
+    "opties": [
+      "Ja, als de linkse rijstrook vrij is",
+      "Nee, je mag de doorlopende streep niet overschrijden",
+      "Ja, in een tunnel telt die streep niet"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Tussen de rijstroken ligt een doorlopende streep. Die mag je niet overschrijden, dus je blijft achter de vrachtwagen tot het einde van de streep.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): een doorlopende streep overschrijden is een overtreding van de 3de graad (wegcode 72.2). Zwaar.",
+    "groep": "wg-doorlopend"
+  },
+  {
+    "id": "EX-AS-17",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-op-en-afrit",
+    "type": "meerkeuze",
+    "vraag": "Je wil de autosnelweg hier verlaten. Wanneer begin je duidelijk te vertragen?",
+    "afbeelding": "schema-ex-snelweg-afrit-uitvoegstrook",
+    "opties": [
+      "Pas als je op de uitvoegstrook rijdt",
+      "Al op de rijstrook, ruim voor de afrit",
+      "Pas in de bocht van de afrit"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op de rijstrook rij je verder op het tempo van het verkeer, anders hinder je wie achter je rijdt. Zet op tijd je richtingaanwijzer aan, rij de uitvoegstrook op en vertraag daar. Zo ben je traag genoeg voor de bocht van de afrit.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Nieuwe vraag (vervangt de vraag over invoegen, die dubbel was met EX-WG-04). De wegcode heeft geen apart artikel over de uitvoegstrook; de regel volgt uit 10.1, 1° (je snelheid mag het verkeer niet hinderen), 10.2 (niet abnormaal traag rijden en niet plots remmen zonder veiligheidsreden; vertragen aankondigen) en 21.2 (minimum 70 km/u op de autosnelweg). Vertragen op de uitvoegstrook is de gangbare rijregel. Geen graad. Gewoon."
+  },
+  {
+    "id": "EX-AS-18",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-op-en-afrit",
+    "type": "meerkeuze",
+    "vraag": "De rode auto rechts wil invoegen. Wie mag eerst?",
+    "afbeelding": "schema-ex-snelweg-invoeger-rechts",
+    "opties": [
+      "De rode auto, want hij komt van rechts",
+      "Jij, de invoeger moet je laten voorgaan",
+      "De rode auto, invoegen gaat om beurten"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie de autosnelweg oprijdt, voert een manoeuvre uit en moet het verkeer op de rijstroken laten voorgaan. Voorrang van rechts geldt hier niet; je kan het invoegen wel vlotter maken als het veilig kan.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 12.4: wie een manoeuvre uitvoert, laat het andere verkeer voorgaan; ritsen geldt alleen bij versmalling en sterk vertraagd verkeer. Doordenker. Gewoon.",
+    "groep": "as-invoegen"
+  },
+  {
+    "id": "EX-AS-19",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-voertuigtype",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met deze auto en aanhangwagen op de autosnelweg. Er staat geen bord. Hoe snel mag je maximaal?",
+    "afbeelding": "schema-ex-snelweg-aanhangwagen-licht",
+    "opties": [
+      "90 km/u",
+      "120 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Auto en aanhangwagen hebben samen een toegelaten massa van 2.350 kg, niet meer dan 3,5 ton. Dan geldt de gewone 120 km/u op de autosnelweg.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 11.2 (Vlaams Gewest): de grens van 90 km/u geldt pas voor voertuigen en slepen met een MTM van meer dan 3,5 ton. Snelheidsvraag. Doordenker. Zwaar.",
+    "groep": "as-sleep-snelheid"
+  },
+  {
+    "id": "EX-AS-20",
+    "les": 0,
+    "onderwerp": "T23",
+    "theorieblok": "snelweg-rijstroken-inhalen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op deze autosnelweg rechtdoor, zoals de grijze auto. Er is weinig verkeer. Welke rijstrook gebruik je?",
+    "afbeelding": "ex-snelweg-rechterrijstrook",
+    "opties": [
+      "De linkse rijstrook",
+      "De rechtse rijstrook",
+      "Maakt niet uit, er is plaats genoeg"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Ook op de autosnelweg rijd je zo veel mogelijk rechts. De linkse rijstrook gebruik je om in te halen en daarna keer je terug naar rechts.",
+    "bronnen": [
+      "SNWG-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Foto vanaf een brug over een Belgische autosnelweg met een middenberm. Op de rijbaan rechts rijdt het verkeer van je weg; die rijbaan heeft twee rijstroken en verderop splitst rechts een afrit af. Er is weinig verkeer: een grijze auto rijdt op de rechtse rijstrook, verder vooruit rijdt een zilveren auto links.",
+    "opmerking": "Wegcode 9.3.1: zo dicht mogelijk bij de rechterrand rijden, ook op de autosnelweg. Geen graad. Gewoon."
+  },
+  {
+    "id": "EX-AS-21",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-pechstrook-reddingsstrook",
+    "type": "meerkeuze",
+    "vraag": "Je staat in de file op de rechtse rijstrook. Achter je nadert een hulpdienst met sirene. Wat doe je?",
+    "afbeelding": "schema-ex-snelweg-reddingsstrook-sirene",
+    "opties": [
+      "Je rijdt over de pechstrook verder",
+      "Je schuift naar links tegen de andere rij",
+      "Je gaat uiterst rechts in je rijstrook"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Bij twee rijstroken gaat de linkse rij naar links en de rechtse rij naar rechts. Zo ontstaat in het midden een reddingsstrook. Doe dat al zodra de file ontstaat, niet pas als je een sirene hoort.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 9.8: reddingsstrook bij file; bij twee rijstroken links uiterst links en rechts uiterst rechts. Geen graad. Gewoon.",
+    "groep": "wg-reddingsstrook"
+  },
+  {
+    "id": "EX-AS-22",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-verboden-manoeuvres",
+    "type": "meerkeuze",
+    "vraag": "Het uitzicht is mooi. Mag je even op de berm van deze autoweg stoppen voor een foto?",
+    "afbeelding": "schema-ex-snelweg-autoweg-berm",
+    "opties": [
+      "Ja, als je volledig op de berm staat",
+      "Ja, met je alarmlichten aan",
+      "Nee, ook op een autoweg mag dat niet"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een autoweg gelden dezelfde verboden als op de autosnelweg: je mag er alleen bij pech of nood stilstaan, ook niet op de berm.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): stilstaan of parkeren op een autoweg is een overtreding van de 2de graad (wegcode 22.2 en 21.4, 4°). Doordenker. Gewoon.",
+    "groep": "as-stilstaan"
+  },
+  {
+    "id": "EX-AS-23",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-pechstrook-reddingsstrook",
+    "type": "meerkeuze",
+    "vraag": "Deze takelwagen rijdt in de file over de pechstrook naar een ongeval verderop. Mag dat?",
+    "afbeelding": "schema-ex-snelweg-takelwagen-pechstrook",
+    "opties": [
+      "Ja, dat mag hij",
+      "Nee, ook hij moet in de file blijven",
+      "Nee, alleen politie en ziekenwagens mogen dat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij file mogen takelwagens die naar een incident rijden de pechstrook gebruiken. Jij mag hem niet volgen: voor gewone bestuurders blijft de pechstrook verboden.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 9.7: rijden op de pechstrook verboden, behalve onder meer voor takelvoertuigen die bij sterk vertraagd of stilstaand verkeer naar een incident rijden. Doordenker. Gewoon."
+  },
+  {
+    "id": "EX-AS-24",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "gedrag-volgafstand",
+    "type": "meerkeuze",
+    "vraag": "De auto voor je rijdt onder de brug door. Jij komt daar 1 seconde later. Is dat genoeg afstand?",
+    "afbeelding": "schema-ex-snelweg-brug-seconden",
+    "opties": [
+      "Ja, bij droog weer volstaat dat",
+      "Nee, houd minstens 2 seconden",
+      "Ja, op de autosnelweg rijdt iedereen even snel"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij 120 km/u is 1 seconde maar ongeveer 33 meter. Houd minstens 2 seconden afstand, zodat je kan reageren en remmen als je voorligger plots remt.",
+    "bronnen": [
+      "GEDR-001",
+      "GEDR-008"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 10.1, 2° (voldoende veiligheidsafstand); de tweeseconderegel is de vuistregel uit de cursus. Geen graad. Gewoon.",
+    "groep": "wg-volgafstand"
+  },
+  {
+    "id": "EX-AS-25",
+    "les": 0,
+    "onderwerp": "T25",
+    "theorieblok": "snelweg-op-en-afrit",
+    "type": "meerkeuze",
+    "vraag": "Je wil de volgende afrit nemen. Die komt binnen 500 m. Wat doe je?",
+    "afbeelding": "schema-ex-snelweg-afrit-links",
+    "opties": [
+      "Je gaat nu al strook per strook naar rechts",
+      "Je blijft links tot vlak voor de afrit",
+      "Je kruist vlak voor de afrit alle stroken"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Ga tijdig en één rijstrook per keer naar rechts, telkens na goed kijken. Op het laatste moment meerdere stroken oversteken is gevaarlijk.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): van rijstrook veranderen zonder voorrang te verlenen is een overtreding van de 2de graad (wegcode 12.4). Gewoon."
+  },
+  {
+    "id": "EX-AS-26",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-toegelaten-voertuigen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een bromfiets klasse B. Mag je deze autoweg op?",
+    "afbeelding": "schema-ex-snelweg-bromfiets-autoweg",
+    "opties": [
+      "Ja, op een autoweg wel",
+      "Ja, als je rechts blijft",
+      "Nee, bromfietsen mogen er niet op"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een autoweg mogen alleen motorvoertuigen rijden, maar bromfietsen zijn er uitdrukkelijk verboden, ook klasse B. Net zoals op de autosnelweg.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 22.1: op autowegen zijn bromfietsen niet toegelaten. Geen graad. Doordenker. Gewoon."
+  }
+]

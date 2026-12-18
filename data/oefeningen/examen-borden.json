@@ -1,0 +1,739 @@
+[
+  {
+    "id": "EX-BM-01",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-onderborden",
+    "type": "meerkeuze",
+    "vraag": "Het is zondag. Mag je aan dit kruispunt links afslaan?",
+    "afbeelding": "schema-ex-borden-linksaf-weekdagen",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het onderbord beperkt het verbod tot maandag tot vrijdag. Op zondag geldt het niet, dus je mag links afslaan als het veilig kan.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het verbod om af te slaan staat niet bij de 2de tot 4de graad, en het juiste antwoord is geen overtreding. Gewoon. Wegcode 65.2 (onderbord met tijd) en 68.3. Doordenker: het onderbord beperkt het verbod."
+  },
+  {
+    "id": "EX-BM-02",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Met de fietsen op het dak is je auto 2,7 m hoog. Mag je onder deze brug door?",
+    "afbeelding": "schema-ex-borden-hoogte-viaduct",
+    "opties": [
+      "Ja, het bord telt alleen de auto zelf",
+      "Nee, de lading telt mee",
+      "Ja, als je heel traag rijdt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord geeft de maximale hoogte aan, lading inbegrepen. Met de fietsen erop ben je te hoog, dus je kiest een andere weg.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het hoogtebord staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 68.3: hoogte lading inbegrepen. Het bord is zelf getekend (de beschikbare bordafbeelding toont 4,50 m). Doordenker."
+  },
+  {
+    "id": "EX-BM-03",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Mag die witte auto zo de straat uitrijden?",
+    "afbeelding": "schema-ex-borden-verboden-richting-uitrijden",
+    "opties": [
+      "Nee, niemand mag deze straat in",
+      "Alleen als de bestuurder er woont",
+      "Ja, het verbod geldt alleen voor wie hier inrijdt"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt alleen het inrijden vanaf jouw kant. In de andere richting mag het verkeer wel rijden, dus die auto mag de straat uit.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is geen overtreding en het foute antwoord ook niet. Gewoon. Wegcode 68.3 (verboden richting). Doordenker: verboden richting is geen verboden toegang."
+  },
+  {
+    "id": "EX-BM-04",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je woont in deze straat. Mag je er met je auto inrijden?",
+    "afbeelding": "schema-ex-borden-verboden-toegang-bewoner",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt de toegang in beide richtingen voor iedere bestuurder. Het onderbord maakt alleen een uitzondering voor fietsers, niet voor bewoners.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): verboden toegang in beide richtingen staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 68.3 en 68.4 (onderbord uitgezonderd). Andere situatie dan de vraag met plaatselijk verkeer: hier is er geen uitzondering voor bewoners.",
+    "groep": "sn-onderbord-fiets"
+  },
+  {
+    "id": "EX-BM-05",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-manoeuvres-snelheid",
+    "type": "meerkeuze",
+    "vraag": "Je wil keren. Waar mag dat ten vroegste?",
+    "afbeelding": "schema-ex-borden-keerverbod",
+    "opties": [
+      "Na het volgende kruispunt",
+      "Op het kruispunt verderop",
+      "Pas na een bord einde verbod"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het verbod om te keren geldt vanaf het bord tot en met het volgende kruispunt. Op dat kruispunt mag het dus nog niet, daarna wel als het veilig kan.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het keerverbod staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 68.3: geldt tot en met het volgend kruispunt. Doordenker."
+  },
+  {
+    "id": "EX-BM-06",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-manoeuvres-snelheid",
+    "type": "meerkeuze",
+    "vraag": "Voor dit bord gold een inhaalverbod. Er komt niemand. Mag je de bestelwagen nu inhalen?",
+    "afbeelding": "schema-ex-borden-einde-alle-verboden",
+    "opties": [
+      "Pas na een bord einde inhaalverbod",
+      "Pas na het volgende kruispunt",
+      "Ja, het inhaalverbod is opgeheven"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord heft alle plaatselijke verboden voor rijdende voertuigen op, ook het inhaalverbod. Je mag dus inhalen, als het veilig kan.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is toegelaten; de foute antwoorden (niet inhalen) zijn geen overtreding. Gewoon. Wegcode 68.3: einde van alle plaatselijke verbodsbepalingen voor voertuigen in beweging. Middenstreep onderbroken, geen tegenligger."
+  },
+  {
+    "id": "EX-BM-07",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je ziet ver naar beide kanten en er komt niemand. Moet je stoppen aan de witte driehoekjes?",
+    "afbeelding": "schema-ex-borden-haaientanden",
+    "opties": [
+      "Ja, altijd volledig stoppen",
+      "Nee, alleen als het nodig is",
+      "Nee, want je hebt hier voorrang"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Witte driehoekjes tonen waar je zo nodig stopt om voorrang te verlenen. Komt er niemand, dan mag je doorrijden. Verplicht stoppen geldt alleen bij een stopbord.",
+    "bronnen": [
+      "BORD-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): voorrang niet verlenen bij dit bord is 2de graad; het juiste antwoord is geen overtreding. Gewoon. Wegcode 76.2 en 67.3."
+  },
+  {
+    "id": "EX-BM-08",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Wat betekent het vlak met witte schuine strepen naast deze afrit?",
+    "afbeelding": "ex-borden-verdrijvingsvlak",
+    "opties": [
+      "Je mag erover als je je afrit bijna mist",
+      "Je mag er even stoppen als je twijfelt",
+      "Je mag er niet op rijden, stilstaan of parkeren"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is een verdrijvingsvlak. Je mag er niet op rijden, stilstaan of parkeren. Hier ligt het bovendien tussen doorlopende strepen, die je niet mag overschrijden.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een Belgische autosnelweg van bovenaf, met een afrit naar rechts. Tussen de rijbaan en de afrit ligt een vlak met witte schuine strepen, aan beide kanten begrensd door een doorlopende witte streep. Op de rijbaan rijdt een blauwe auto langs het vlak; de nummerplaat is onleesbaar gemaakt. Op de berm staat een rood-wit bord dat de splitsing aanduidt, verderop een driehoekig bord met onderbord.",
+    "opmerking": "KB 30 september 2005 (graden): een doorlopende streep overschrijden is 3de graad (wegcode 72.2); het verdrijvingsvlak (wegcode 77.4) wordt hier begrensd door doorlopende strepen. Zwaar. Andere invalshoek dan de vraag over de gemiste afrit: hier gaat het om de betekenis van de markering.",
+    "groep": "wg-verdrijvingsvlak"
+  },
+  {
+    "id": "EX-BM-09",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je passagier wil aan de tramhalte uitstappen. Mag je even stilstaan op de witte vierkanten?",
+    "afbeelding": "schema-ex-borden-dambord-tramhalte",
+    "opties": [
+      "Nee",
+      "Ja, als er geen tram komt",
+      "Ja, als het heel kort is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Deze witte vierkanten bakenen de bedding van het openbaar vervoer af. Stilstaan en parkeren op die markering is altijd verboden, ook heel even.",
+    "bronnen": [
+      "BORD-001",
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): stilstaan op de dambordmarkering staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 77.8 en 72.6. Andere markering dan de gele streep (daar mag stilstaan wel)."
+  },
+  {
+    "id": "EX-BM-10",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je bestelwagen weegt met de lading 3,2 ton. Mag je hier inrijden?",
+    "afbeelding": "schema-ex-borden-massa-dorpskern",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt de toegang voor voertuigen die, met hun lading, zwaarder zijn dan 3 ton. Met 3,2 ton mag je er niet in.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het bord met de maximale massa in beladen toestand niet in acht nemen is 3de graad (39/1°). Zwaar. Wegcode 68.3: verboden toegang voor bestuurders van voertuigen waarvan de massa in beladen toestand hoger is dan de aangeduide massa (werkelijke massa met lading, niet de toegelaten massa). Doordenker: de lege bestelwagen zou wel mogen, met lading niet."
+  },
+  {
+    "id": "EX-BM-11",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Wat kondigen de pijlen op jouw rijstrook aan?",
+    "afbeelding": "schema-ex-borden-rijstrookvermindering",
+    "opties": [
+      "Je rijstrook houdt verderop op",
+      "Hier mag je links inhalen",
+      "Verderop moet je links afslaan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit zijn rijstrookverminderingspijlen, samen met een streep met korte, dichte trekken. Het aantal rijstroken vermindert, dus je voegt tijdig in naar links.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): geen 2de tot 4de graad. Gewoon. Wegcode 77.2 en 72.3 (korte trekken kondigen een doorlopende streep aan)."
+  },
+  {
+    "id": "EX-BM-12",
+    "les": 0,
+    "onderwerp": "T04",
+    "theorieblok": "borden-gebod",
+    "type": "meerkeuze",
+    "vraag": "Langs welke kant rijd je voorbij dit werfvoertuig?",
+    "afbeelding": "schema-ex-borden-pijlwagen",
+    "opties": [
+      "Rechts",
+      "Langs de kant die je wil",
+      "Links"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord met de schuine pijl verplicht je links voorbij te rijden. Een bord op een werfvoertuig is een echt verkeersbord dat je moet volgen. Let op tegenliggers.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het gebodsbord staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 69.3 (pijl op een hindernis) en 78 (signalisatie bij werken). Doordenker: bord op een voertuig."
+  },
+  {
+    "id": "EX-BM-13",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-manoeuvres-snelheid",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen buiten de bebouwde kom. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-borden-signalisatiewagen",
+    "opties": [
+      "50 km/u",
+      "70 km/u",
+      "90 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het snelheidsbord op de aanhangwagen bij de werken is een geldig verkeersbord. Het gaat voor op de gewone 70 km/u buiten de bebouwde kom.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Gaat over de maximumsnelheid: zwaar. Wegcode 78 (tijdelijke signalisatie bij werken) en 68.3. Andere situatie dan de vraag met de gps bij werken: hier een bord op een werfaanhangwagen.",
+    "groep": "sn-gps"
+  },
+  {
+    "id": "EX-BM-14",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-rangorde",
+    "type": "meerkeuze",
+    "vraag": "Het oranje licht knippert. Moet je stoppen aan de streep?",
+    "afbeelding": "schema-ex-borden-knipperlicht-stop",
+    "opties": [
+      "Nee, bij knipperlicht mag je voorzichtig door",
+      "Alleen als er verkeer van rechts komt",
+      "Ja, het stopbord geldt"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een knipperend oranje licht regelt de voorrang niet. Dan gelden de borden, en bij een stopbord moet je altijd stoppen.",
+    "bronnen": [
+      "LICH-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het stopbord niet naleven is 2de graad. Gewoon. Wegcode 6.3 (lichten gaan voor borden, behalve oranjegeel knipperlicht) en 67.3. Doordenker.",
+    "groep": "vr-licht-bord"
+  },
+  {
+    "id": "EX-BM-15",
+    "les": 0,
+    "onderwerp": "T01",
+    "theorieblok": "borden-gevaar-weg",
+    "type": "meerkeuze",
+    "vraag": "Wat betekent het onderbord onder dit bord?",
+    "afbeelding": "schema-ex-borden-slipgevaar-lengte",
+    "opties": [
+      "Het gevaar begint pas over 10 km",
+      "Het slipgevaar duurt 10 km lang",
+      "Je mag hier maximaal 10 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het onderbord met pijlen omhoog geeft de lengte van het gevaarlijke stuk aan. Je moet hier dus 10 km lang rekening houden met slipgevaar.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): geen overtreding. Gewoon. Wegcode 66.3 (onderbord met lengte)."
+  },
+  {
+    "id": "EX-BM-16",
+    "les": 0,
+    "onderwerp": "T01",
+    "theorieblok": "borden-gevaar-weg",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen. Er staat geen onderbord. Waar ligt de bocht ongeveer?",
+    "afbeelding": "schema-ex-borden-bocht-zonder-onderbord",
+    "opties": [
+      "Meteen bij het bord",
+      "Ongeveer 500 m verder",
+      "Ongeveer 150 m verder"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een gevaarsbord staat normaal ongeveer 150 m voor het gevaar. Staat het op een andere afstand, dan staat die afstand op een onderbord.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): geen overtreding. Gewoon. Wegcode 66.2 (Vlaams en Brussels Gewest: ongeveer 150 m)."
+  },
+  {
+    "id": "EX-BM-17",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-zonale-geldigheid",
+    "type": "meerkeuze",
+    "vraag": "Twee kruispunten verder staat er geen nieuw bord. Mag je de trage auto voor je inhalen?",
+    "afbeelding": "schema-ex-borden-zone-inhaalverbod",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het witte bord met het woord zone geldt in de hele zone, niet alleen tot het volgende kruispunt. Het inhaalverbod blijft gelden tot je een bord einde zone ziet.",
+    "bronnen": [
+      "BORD-001",
+      "BORD-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het inhaalverbod niet naleven is 3de graad. Zwaar. Wegcode 65.5 (zonale geldigheid). Doordenker: een gewoon inhaalverbodsbord geldt maar tot het volgende kruispunt, een zonebord niet.",
+    "groep": "sn-zone"
+  },
+  {
+    "id": "EX-BM-18",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een bestelwagen voor goederenvervoer van 2,8 ton. Mag je hier inrijden?",
+    "afbeelding": "schema-ex-borden-vrachtverbod",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Zonder onderbord geldt dit verbod voor elk motorvoertuig dat gebouwd is voor goederenvervoer, ook een kleine bestelwagen. Alleen een onderbord met een massa beperkt het tot zwaardere voertuigen.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het verbod voor vrachtvoertuigen niet naleven is 3de graad. Zwaar. Wegcode 68.3. Doordenker: geen onderbord, dus ook bestelwagens."
+  },
+  {
+    "id": "EX-BM-19",
+    "les": 0,
+    "onderwerp": "T04",
+    "theorieblok": "borden-gebod",
+    "type": "meerkeuze",
+    "vraag": "Wie mag hier rechtdoor rijden?",
+    "afbeelding": "schema-ex-borden-gebod-rechts-fietsers",
+    "opties": [
+      "Alleen fietsers",
+      "Iedereen",
+      "Niemand"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord verplicht je rechts af te slaan. Het onderbord maakt een uitzondering voor fietsers: zij mogen ook rechtdoor.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het gebodsbord staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 69.4 (gebodsbord met onderbord uitgezonderd fietsers). Doordenker."
+  },
+  {
+    "id": "EX-BM-20",
+    "les": 0,
+    "onderwerp": "T02",
+    "theorieblok": "borden-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Er rijdt nog niemand op de brug. Wie mag eerst over de brug?",
+    "afbeelding": "schema-ex-borden-smalle-brug",
+    "opties": [
+      "Jij",
+      "De tegenligger",
+      "Wie het snelst rijdt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit blauwe bord met de witte pijl voor jou geeft je voorrang op tegenliggers in de smalle doorgang. Je rijdt wel voorzichtig, want de tegenligger kan het bord missen.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is geen overtreding; de tegenligger laten gaan ook niet. Gewoon. Wegcode 67.3 (smalle doorgang, voorrang op tegenliggers). Mist: rustig rijden."
+  },
+  {
+    "id": "EX-BM-21",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Het licht is rood. Waar stop je?",
+    "afbeelding": "schema-ex-borden-opstelvak",
+    "opties": [
+      "Aan de tweede streep, vlak voor het licht",
+      "Voor de eerste stopstreep",
+      "In het fietsvak, als er geen fietsers staan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het vak met de fiets tussen twee stopstrepen is voor fietsers en tweewielige bromfietsen tijdens rood. Andere bestuurders stoppen voor de eerste stopstreep.",
+    "bronnen": [
+      "BORD-001",
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): bij rood licht de stopstreep voorbijrijden is 3de graad (wegcode 61.1.1). Voor auto’s is de eerste streep de stopstreep (wegcode 77.6). Zwaar; twijfelgeval omdat het opstelvak zelf niet in de gradenlijst staat."
+  },
+  {
+    "id": "EX-BM-22",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "Mag je rechts van deze brede witte streep parkeren?",
+    "afbeelding": "schema-ex-borden-brede-streep",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een brede doorlopende witte streep geeft hier de rand van de rijbaan aan. Het deel ernaast is bedoeld om stil te staan en te parkeren, dus je mag er parkeren.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is toegelaten. Gewoon. Wegcode 75.2 (denkbeeldige rand; niet op autosnelweg en autoweg). Doordenker: doorlopend, maar je mag erover om te parkeren."
+  },
+  {
+    "id": "EX-BM-23",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "Mag je deze auto rechts voorbij over de rode strook?",
+    "afbeelding": "schema-ex-borden-fietspad-strepen",
+    "opties": [
+      "Ja, want hij slaat links af",
+      "Ja, als er geen fietser aankomt",
+      "Nee, de rode strook is een fietspad"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een smalle strook tussen twee witte onderbroken strepen is een fietspad. Je mag er niet op rijden om voorbij te steken, dus je wacht achter de auto.",
+    "bronnen": [
+      "BORD-001",
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): op het fietspad rijden staat niet bij de 3de of 4de graad. Gewoon. Wegcode 74 (fietspad met twee onderbroken strepen).",
+    "groep": "wg-rechts-inhalen"
+  },
+  {
+    "id": "EX-BM-24",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een collega naast je. Mag je deze rijbaan nemen?",
+    "afbeelding": "schema-ex-borden-carpoolstrook",
+    "opties": [
+      "Ja",
+      "Nee, ze is alleen voor bussen",
+      "Alleen met een elektrische auto"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord verbiedt de toegang voor auto’s, maar het onderbord maakt een uitzondering voor voertuigen met minstens twee inzittenden. Met je collega erbij ben je met twee.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is toegelaten. Gewoon. Wegcode 68.3 (onderbord uitgezonderd 2+). Doordenker."
+  },
+  {
+    "id": "EX-BM-25",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-onderborden",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een personenauto in Vlaanderen buiten de bebouwde kom. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-borden-snelheid-onderbord-massa",
+    "opties": [
+      "50 km/u",
+      "70 km/u",
+      "90 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het onderbord beperkt deze 50 tot voertuigen met een maximale toegelaten massa boven 7 ton. Voor jouw auto blijft de gewone 70 km/u buiten de bebouwde kom gelden.",
+    "bronnen": [
+      "BORD-001",
+      "SNEL-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Gaat over de maximumsnelheid: zwaar. Wegcode 68.3 (snelheidsbord met onderbord massa) en de algemene snelheid buiten de bebouwde kom in het Vlaams Gewest (70). Doordenker."
+  },
+  {
+    "id": "EX-BM-26",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-onderborden",
+    "type": "meerkeuze",
+    "vraag": "Wat betekent het blauwe onderbord onder het bovenste bord?",
+    "afbeelding": "ex-borden-verboden-richting-100m",
+    "opties": [
+      "Het verbod geldt alleen de eerste 100 m",
+      "Je mag 100 m inrijden om te laden en te lossen",
+      "Het verbod begint ongeveer 100 m verder"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een onderbord met een afstand kondigt het verbod aan. Na ongeveer 100 m mag je niet verder in deze richting rijden.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto in Brugge: aan een bakstenen gevel hangen bovenaan een rond rood bord met witte balk en daaronder een blauw onderbord met 100m. Lager hangt aan een oranje beugel een rond blauw bord met rode rand en schuine streep, met een onderbord met een pijl omhoog. Geen voertuigen of personen in beeld.",
+    "opmerking": "KB 30 september 2005 (graden): geen overtreding. Gewoon. Wegcode 68.2 (aankondiging van een verbodsbord met afstand). Het onderste bord (parkeerverbod) hoort niet bij de vraag."
+  }
+]

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
+<title id="t">Een weg met twee rijstroken in jouw richting</title>
+<desc id="d">Zicht door de voorruit: twee rijstroken in jouw richting, je rijdt rechts. De streep tussen de rijstroken heeft korte, dicht bij elkaar liggende trekken. Op jouw rijstrook liggen witte pijlen die schuin naar links wijzen. Links rijdt een auto. Bomen langs de weg.</desc>
+<defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb6e8"/><stop offset="1" stop-color="#d7ebf8"/></linearGradient></defs>
+<rect width="800" height="500" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="201" fill="url(#sky1)" />
+<rect x="0" y="200" width="800" height="300" fill="#7fae62" />
+<g fill="#fff" opacity="0.85"><ellipse cx="140" cy="70" rx="60" ry="16"/><ellipse cx="180" cy="60" rx="40" ry="16"/><ellipse cx="610" cy="95" rx="70" ry="14"/><ellipse cx="650" cy="86" rx="38" ry="13"/></g>
+<polygon points="-815.79,515.79 805.26,515.79 403.85,203 388.45,203" fill="#555a62" />
+<polygon points="-1470,500 -755,500 388.45,203 381.3,203" fill="#6f9e55" />
+<polygon points="-716.5,500 -683.5,500 389.17,203 388.84,203" fill="#fff" />
+<polygon points="-1.5,500 31.5,500 132,418.18 108,418.18" fill="#fff"/><polygon points="170.57,371.43 189.43,371.43 226.59,341.18 211.06,341.18" fill="#fff"/><polygon points="239.4,320 252.6,320 271.83,304.35 260.35,304.35" fill="#fff"/><polygon points="276.46,292.31 286.62,292.31 298.34,282.76 289.24,282.76" fill="#fff"/><polygon points="299.63,275 307.88,275 315.77,268.57 308.23,268.57" fill="#fff"/><polygon points="315.47,263.16 322.42,263.16 328.1,258.54 321.66,258.54" fill="#fff"/><polygon points="327,254.55 333,254.55 337.28,251.06 331.66,251.06" fill="#fff"/><polygon points="335.76,248 341.04,248 344.38,245.28 339.4,245.28" fill="#fff"/><polygon points="342.64,242.86 347.36,242.86 350.03,240.68 345.56,240.68" fill="#fff"/><polygon points="348.19,238.71 352.45,238.71 354.65,236.92 350.58,236.92" fill="#fff"/><polygon points="352.76,235.29 356.65,235.29 358.48,233.8 354.76,233.8" fill="#fff"/><polygon points="356.59,232.43 360.16,232.43 361.71,231.17 358.29,231.17" fill="#fff"/><polygon points="359.85,230 363.15,230 364.48,228.92 361.3,228.92" fill="#fff"/><polygon points="362.65,227.91 365.72,227.91 366.88,226.97 363.91,226.97" fill="#fff"/><polygon points="365.09,226.09 367.96,226.09 368.97,225.26 366.19,225.26" fill="#fff"/><polygon points="367.22,224.49 369.92,224.49 370.81,223.76 368.2,223.76" fill="#fff"/><polygon points="369.12,223.08 371.65,223.08 372.45,222.43 369.98,222.43" fill="#fff"/><polygon points="370.8,221.82 373.2,221.82 373.91,221.24 371.58,221.24" fill="#fff"/><polygon points="372.31,220.69 374.59,220.69 375.23,220.17 373.01,220.17" fill="#fff"/>
+<polygon points="702.5,500 735.5,500 403.36,203 403.03,203" fill="#fff" />
+<polygon points="444.98,333.33 432.17,295.85 366.71,270.43 386.35,270.05 337.64,262.08 330.4,271.13 350.43,270.75 410.03,296.15 413.69,333.33" fill="#fff" />
+<polygon points="414.99,244.44 413.2,239.32 383.81,234.25 393.34,234.16 367.71,232.14 366.33,234.41 375.95,234.32 404.11,239.37 404.56,244.44" fill="#fff" />
+<rect x="657.4" y="128" width="13.2" height="132" fill="#5a4232"/>
+<ellipse cx="664" cy="75.2" rx="88" ry="96.8" fill="#3f7a38" />
+<rect x="514.4" y="168" width="5.87" height="58.67" fill="#5a4232"/>
+<ellipse cx="517.33" cy="144.53" rx="39.11" ry="43.02" fill="#3f7a38" />
+<rect x="457.2" y="184" width="2.93" height="29.33" fill="#5a4232"/>
+<ellipse cx="458.67" cy="172.27" rx="19.56" ry="21.51" fill="#3f7a38" />
+<rect x="72.93" y="152" width="8.8" height="88" fill="#5a4232"/>
+<ellipse cx="77.33" cy="116.8" rx="58.67" ry="64.53" fill="#3f7a38" />
+<rect x="259.83" y="179.43" width="3.77" height="37.71" fill="#5a4232"/>
+<ellipse cx="261.71" cy="164.34" rx="25.14" ry="27.66" fill="#3f7a38" />
+<g><ellipse cx="260" cy="254.55" rx="39.6" ry="4.8" fill="#000" opacity="0.35"/><rect x="224" y="198.55" width="72" height="34.72" rx="4.8" fill="#2f5a85"/><path d="M229.76 219.03 L236.96 197.43 L283.04 197.43 L290.24 219.03 Z" fill="#2f5a85"/><path d="M234.08 217.59 L239.84 200.79 L280.16 200.79 L285.92 217.59 Z" fill="#26313d"/><rect x="226.16" y="222.07" width="12.96" height="5.6" fill="#b3161b"/><rect x="280.88" y="222.07" width="12.96" height="5.6" fill="#b3161b"/><rect x="251.36" y="232.15" width="17.28" height="5.04" fill="#f4f4f4"/><rect x="225.44" y="245.59" width="69.12" height="5.6" fill="#22262c"/><rect x="226.88" y="250.07" width="11.52" height="5.6" fill="#111"/><rect x="281.6" y="250.07" width="11.52" height="5.6" fill="#111"/></g>
+<path d="M0 500 L0 452 Q400 418 800 452 L800 500 Z" fill="#4a5260"/>
+<path d="M0 500 L0 470 Q400 446 800 470 L800 500 Z" fill="#1f232a"/>
+<path d="M95 500 Q100 452 225 448 Q350 452 355 500" fill="none" stroke="#0b0c0f" stroke-width="16"/>
+</svg>

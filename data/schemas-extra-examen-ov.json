@@ -1,0 +1,354 @@
+[
+ {
+  "naam": "schema-ex-ov-a49",
+  "bestand": "img/schemas/schema-ex-ov-a49.svg",
+  "titel": "Een gevaarbord langs een landelijke weg",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg met een bocht naar links verderop. Rechts staat een driehoekig bord met een rode rand en de punt naar boven; erop staat een zwarte tram. Er zijn nog geen sporen te zien.",
+  "borden": [
+   "Kruising met tramsporen in de rijbaan"
+  ],
+  "theorieblok": "openbaar-borden-overzicht",
+  "bronnen": [
+   "OPEN-001",
+   "BORD-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-autocar",
+  "bestand": "img/schemas/schema-ex-ov-autocar.svg",
+  "titel": "Een touringbus langs de kant in de stad",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen, in de bebouwde kom. Rechts voor je staat een hoge touringbus met getinte ruiten geparkeerd langs het trottoir. Er staat geen haltepaal. De linker richtingaanwijzer van de touringbus knippert.",
+  "borden": [],
+  "theorieblok": "openbaar-bushalte-vertrek",
+  "bronnen": [
+   "OPEN-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-autocar-uitstappen",
+  "bestand": "img/schemas/schema-ex-ov-autocar-uitstappen.svg",
+  "titel": "Een touringbus langs een landelijke weg",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg buiten de bebouwde kom, bij zonnig weer. Rechts voor je staat een touringbus stil op een verharde strook naast de weg. Reizigers stappen uit en staan naast de bus in de berm. Er staat geen haltepaal. Er komt geen verkeer tegemoet.",
+  "borden": [],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-bedding-afslaan",
+  "bestand": "img/schemas/schema-ex-ov-bedding-afslaan.svg",
+  "titel": "Een bedding voor bus en tram in het midden van de weg",
+  "beschrijving": "Zicht door de voorruit op een brede stadsweg. In het midden van de weg ligt een strook met tramsporen, aan beide kanten afgebakend met een brede doorlopende witte streep; op de strook staat het woord BUS. Rechts staat een blauw bord met de woorden BUS en TRAM tussen twee pijlen. Ongeveer 60 meter verder is een kruispunt met een zijstraat naar links. Je rijdt op de rijstrook rechts van de strook. Op het dashboard knippert de linker richtingaanwijzer.",
+  "borden": [
+   "Bijzondere overrijdbare bedding"
+  ],
+  "theorieblok": "openbaar-bob",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-bus-buiten-kom",
+  "bestand": "img/schemas/schema-ex-ov-bus-buiten-kom.svg",
+  "titel": "Een bus aan een halte langs een landelijke weg",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg tussen weilanden, buiten de bebouwde kom. Rechts voor je staat een lijnbus aan een bushalte; de haltepaal staat in de berm. De linker richtingaanwijzer van de bus knippert. Er komt geen verkeer tegemoet.",
+  "borden": [],
+  "theorieblok": "openbaar-bushalte-vertrek",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-bus-doorlopende-streep",
+  "bestand": "img/schemas/schema-ex-ov-bus-doorlopende-streep.svg",
+  "titel": "Een bus aan een halte op een weg met een doorlopende middenstreep",
+  "beschrijving": "Zicht door de voorruit op een weg in de bebouwde kom. Voor je staat een lijnbus stil aan een bushalte op de rijbaan, langs het trottoir; reizigers stappen in. In het midden van de weg ligt een doorlopende witte streep. Er komt geen verkeer tegemoet.",
+  "borden": [],
+  "theorieblok": "kruisen",
+  "bronnen": [
+   "OPEN-001",
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-bushalte-matig",
+  "bestand": "img/schemas/schema-ex-ov-bushalte-matig.svg",
+  "titel": "Een bus aan een halte waar reizigers uitstappen",
+  "beschrijving": "Zicht door de voorruit bij regen in een stadsstraat. Rechts voor je staat een lijnbus stil in een haltehaven langs het trottoir. Reizigers stappen uit en lopen het trottoir op. Jouw rijstrook naast de bus is vrij.",
+  "borden": [],
+  "theorieblok": "openbaar-bushalte-vertrek",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-busstrook-fiets-taxi",
+  "bestand": "img/schemas/schema-ex-ov-busstrook-fiets-taxi.svg",
+  "titel": "Een strook met een blauw bord en een onderbord",
+  "beschrijving": "Zicht door de voorruit op een stadsweg. Rechts van jouw rijstrook ligt een strook met een brede onderbroken witte streep en het woord BUS op het wegdek. Rechts staat een blauw vierkant bord met een bus en het woord BUS; eronder hangt een wit onderbord met een fiets en het woord TAXI. Op de strook rijdt een fietser.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "openbaar-busstrook",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-busstrook-oprit",
+  "bestand": "img/schemas/schema-ex-ov-busstrook-oprit.svg",
+  "titel": "Een busstrook en een oprit rechts",
+  "beschrijving": "Zicht door de voorruit op een stadsweg. Rechts van jouw rijstrook ligt een busstrook, afgebakend met een brede onderbroken witte streep en met het woord BUS op het wegdek; verderop rechts staat een blauw bord met een bus en het woord BUS. Vlak voor je rechts is een oprit naar de parking van een bedrijf: het trottoir is daar verlaagd en anders geplaveid, en tussen twee bakstenen pijlers staat een open poort; op de rechterpijler hangt een blauw bordje met een witte P. Er is hier geen kruispunt. Op het dashboard knippert de rechter richtingaanwijzer. Er rijdt geen bus.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "openbaar-busstrook-afslaan",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-halte-links-voorbij",
+  "bestand": "img/schemas/schema-ex-ov-halte-links-voorbij.svg",
+  "titel": "Een tram aan een halte in een straat met eenrichtingsverkeer",
+  "beschrijving": "Zicht door de voorruit in een brede straat met eenrichtingsverkeer; links staat een blauw vierkant bord met een witte pijl naar boven. Het tramspoor ligt rechts in de rijbaan, vlak bij het trottoir. Daarop staat een tram stil aan een halte zonder vluchtheuvel. De deuren aan de rechterkant zijn open: reizigers stappen uit naar het trottoir. Jij rijdt links van het spoor; links van de tram is de rijbaan vrij.",
+  "borden": [
+   "Openbare weg met eenrichtingsverkeer"
+  ],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-halte-vluchtheuvel",
+  "bestand": "img/schemas/schema-ex-ov-halte-vluchtheuvel.svg",
+  "titel": "Een tram aan een halte met een vluchtheuvel",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Links voor je staat een tram stil aan een halte op sporen in het midden van de weg. Tussen de tram en jouw rijstrook ligt een verhoogde vluchtheuvel met een haltepaal; daarop staan reizigers die net uitgestapt zijn. Niemand loopt op jouw rijstrook. Verderop ligt een zebrapad; daar staat niemand.",
+  "borden": [],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-halte-zebra",
+  "bestand": "img/schemas/schema-ex-ov-halte-zebra.svg",
+  "titel": "Reizigers steken over aan een tramhalte",
+  "beschrijving": "Zicht door de voorruit bij valavond in een stadsstraat. Links voor je staat een tram stil aan een halte; tussen de tram en jouw rijstrook ligt een verhoogde vluchtheuvel. Net voor je ligt een zebrapad van de vluchtheuvel naar het trottoir rechts. Twee reizigers die uit de tram komen, stappen op het zebrapad en steken over naar het trottoir.",
+  "borden": [],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-linksaf-tram",
+  "bestand": "img/schemas/schema-ex-ov-linksaf-tram.svg",
+  "titel": "Linksaf bij groen licht met een tram",
+  "beschrijving": "Zicht door de voorruit bij regen op een brede stadsweg. Je rijdt op de rechterstrook. Links van je liggen in het midden van de weg twee tramsporen. Op het linkse spoor komt een tram je tegemoet, met brandende koplampen. Verderop is een kruispunt met een zijstraat naar links. Het verkeerslicht rechts voor het kruispunt is groen. Op het dashboard knippert de linker richtingaanwijzer.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-linksaf-tram-achter",
+  "bestand": "img/schemas/schema-ex-ov-linksaf-tram-achter.svg",
+  "titel": "Links afslaan met een tram in de spiegel",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Je rijdt rechts van twee tramsporen die in het midden van de weg liggen. Verderop is een zijstraat naar links. Op het dashboard knippert de linker richtingaanwijzer. In de linker buitenspiegel zie je een tram die op het spoor naast je van achteren nadert.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-parkeren-sporen",
+  "bestand": "img/schemas/schema-ex-ov-parkeren-sporen.svg",
+  "titel": "Een vrije plaats langs het trottoir naast tramsporen",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Rechts is langs het trottoir een lege plaats; er staan geen borden. Vlak naast het trottoir, op ongeveer een meter van de stoeprand, liggen tramsporen in de rijbaan. Ver voor je rijdt een tram op die sporen. Er staan geen andere auto’s geparkeerd.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "OPEN-001",
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-rechtsaf-busstrook",
+  "bestand": "img/schemas/schema-ex-ov-rechtsaf-busstrook.svg",
+  "titel": "Rechts afslaan naast een busstrook, schuin van bovenaf",
+  "beschrijving": "Schuin bovenaanzicht van een stadsweg met een zijstraat naar rechts. Rechts van de gewone rijstrook ligt een busstrook, afgebakend met een brede onderbroken witte streep; rechts staat een blauw bord met een bus en het woord BUS. De rode auto rijdt op de gewone rijstrook, vlak voor de zijstraat, en zijn rechter richtingaanwijzer knippert. Op de busstrook rijdt een lijnbus rechtdoor; de bus rijdt vlak naast en iets achter de rode auto.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "openbaar-busstrook-afslaan",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-rotonde-tram",
+  "bestand": "img/schemas/schema-ex-ov-rotonde-tram.svg",
+  "titel": "Een rotonde met tramsporen, schuin van bovenaf",
+  "beschrijving": "Schuin bovenaanzicht van een rotonde met twee toegangswegen links en rechts. Op die toegangswegen staan driehoekige borden met een rode rand en de punt naar beneden. Van onder naar boven loopt een grasbedding met twee tramsporen dwars over de rotonde en over het middeneiland. De rode auto rijdt op de rotonde, tegen de wijzers van de klok in, en nadert de sporen achteraan in beeld. Achteraan komt een tram over de grasbedding naar de rotonde toe; hij wil de rotonde oversteken. Er zijn geen verkeerslichten en geen slagbomen.",
+  "borden": [
+   "Voorrang verlenen",
+   "Verplicht rondgaand verkeer"
+  ],
+  "theorieblok": "voorrang-tram-spoorvoertuigen",
+  "bronnen": [
+   "VOOR-001",
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-schoolbus-bord",
+  "bestand": "img/schemas/schema-ex-ov-schoolbus-bord.svg",
+  "titel": "Een minibus met een oranje bord achteraan",
+  "beschrijving": "Zicht door de voorruit op een weg aan de rand van een dorp in de ochtend. Voor je rijdt een witte minibus. Achteraan op de minibus hangt een oranjegeel vierkant bord met twee zwarte kinderfiguren. De richtingaanwijzers van de minibus knipperen niet. Rechts ligt een fietspad met een fietser.",
+  "borden": [],
+  "theorieblok": "openbaar-schoolvervoer",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-schoolbus-overkant",
+  "bestand": "img/schemas/schema-ex-ov-schoolbus-overkant.svg",
+  "titel": "Een stilstaande minibus aan de overkant bij nacht",
+  "beschrijving": "Zicht door de voorruit bij nacht op een weg met huizen. Aan de overkant van de weg staat een minibus stil, met de voorkant naar jou toe. Voorop de minibus hangt een oranjegeel vierkant bord met twee zwarte kinderfiguren. Alle richtingaanwijzers van de minibus knipperen. Op het trottoir naast de minibus staan twee kinderen met schooltassen.",
+  "borden": [],
+  "theorieblok": "openbaar-schoolvervoer",
+  "bronnen": [
+   "OPEN-001",
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-sporen-rijbaan",
+  "bestand": "img/schemas/schema-ex-ov-sporen-rijbaan.svg",
+  "titel": "Tramsporen in een straat bij valavond",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat bij valavond; de straatlantaarns branden. In het asfalt van jouw rijstrook liggen tramsporen, zonder boordsteen of afscheiding. Ook in de andere rijhelft ligt een spoor. Er is geen tram te zien. Verderop rijdt een auto voor je uit.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-sporen-vrijmaken",
+  "bestand": "img/schemas/schema-ex-ov-sporen-vrijmaken.svg",
+  "titel": "Een straat met tramsporen, schuin van bovenaf",
+  "beschrijving": "Schuin bovenaanzicht van een rechte stadsstraat met een tramspoor in elke rijrichting, in de rijbaan. De rode auto rijdt op het rechtse spoor. Achter de rode auto nadert een tram op hetzelfde spoor. Rechts van het spoor is de rijbaan vrij tot aan het trottoir. Er komt geen verkeer tegemoet.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-tram-eenrichting",
+  "bestand": "img/schemas/schema-ex-ov-tram-eenrichting.svg",
+  "titel": "Een tram in een straat met eenrichtingsverkeer",
+  "beschrijving": "Zicht door de voorruit in een brede stadsstraat. Rechts staat een blauw vierkant bord met een witte pijl naar boven. Er zijn geen rijstrookstrepen. In het midden van de rijbaan ligt één tramspoor; daarop rijdt een tram voor je uit. Je rijdt links van het spoor. Er is links en rechts van de tram ruimte.",
+  "borden": [
+   "Openbare weg met eenrichtingsverkeer"
+  ],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "OPEN-001",
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-tram-knipperlicht",
+  "bestand": "img/schemas/schema-ex-ov-tram-knipperlicht.svg",
+  "titel": "Een kruispunt met een knipperend oranje licht bij nacht",
+  "beschrijving": "Zicht door de voorruit bij nacht op een kruispunt in de stad. Rechts voor het kruispunt knippert een oranje verkeerslicht; de andere lichten zijn uit. Er staan geen voorrangsborden. Over de dwarsstraat lopen tramsporen. Van links nadert een tram over die sporen, met brandende koplampen en verlichte ramen.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-tram-sporen-kant",
+  "bestand": "img/schemas/schema-ex-ov-tram-sporen-kant.svg",
+  "titel": "Een tram vlak langs het trottoir",
+  "beschrijving": "Zicht door de voorruit in een rechte stadsstraat met tweerichtingsverkeer. De tramsporen in jouw rijrichting liggen vlak tegen het trottoir rechts. Voor je rijdt daarop een tram; tussen de tram en het trottoir is er geen ruimte. Links van je ligt een onderbroken middenstreep. De rijhelft van de tegenliggers is ver vooruit vrij.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "OPEN-001",
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-trambedding",
+  "bestand": "img/schemas/schema-ex-ov-trambedding.svg",
+  "titel": "Een file naast een trambedding",
+  "beschrijving": "Zicht door de voorruit op een stadsweg. Je staat in een file; voor je staan auto’s met brandende remlichten. Links van jouw rijstrook ligt, achter een lage boordsteen, een grasbedding met twee tramsporen en palen voor de bovenleiding. Er rijdt op dit moment geen tram. Helemaal links ligt de rijbaan voor het verkeer in de andere richting.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-ov-tramlicht-groen",
+  "bestand": "img/schemas/schema-ex-ov-tramlicht-groen.svg",
+  "titel": "Een kruispunt met verkeerslichten en een tram naast je",
+  "beschrijving": "Zicht door de voorruit bij valavond aan een kruispunt in de stad. Rechts voor je staat een gewoon verkeerslicht dat groen is. Links naast je staat een tram stil op sporen in het midden van de weg. Tussen de tram en jouw rijstrook staat een paal met een apart zwart licht met een witte horizontale balk. Voor je is het kruispunt vrij.",
+  "borden": [],
+  "theorieblok": "openbaar-tramlichten",
+  "bronnen": [
+   "OPEN-001",
+   "LICH-001"
+  ],
+  "type": "oefening"
+ }
+]

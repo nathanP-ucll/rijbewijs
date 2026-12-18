@@ -1,0 +1,215 @@
+{
+  "EX-SI-01": {
+    "status": "ok",
+    "opmerking": "Wet klopt: art. 38 (doorgang vrijmaken, voorrang verlenen, zo nodig stoppen); art. 38 staat in de 3de graad (KB 2005 art. 3, 21°), dus zwaar terecht. Beeld (800 en 390 px): nacht, buitenweg, ziekenwagen met blauwe lichten in de binnenspiegel, weg vrij; duidelijk. Enige punt: zelfde feit (wijken voor sirene, zo nodig stoppen) als EX-VR-17 (groen licht, sirene: ziekenwagen laten voorgaan), in een andere situatie. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+    "voorstel": "Geef EX-SI-01 en EX-VR-17 hetzelfde groep-label \"prio-sirene\" (EX-AS-21 en EX-SI-02 niet: die testen een ander feit, reddingsstrook en rood licht).",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-02": {
+    "status": "ok",
+    "opmerking": "Art. 38 verplicht doorgang vrijmaken, maar geeft geen afwijking op art. 61.1 (rood = stopstreep niet voorbij); alleen het prioritaire voertuig zelf mag met sirene matig door rood (art. 37.4). Optie 'tot midden op het kruispunt' is ook de stopstreep voorbij, dus fout. Rood licht negeren = 3de graad (KB 2005 art. 3, 36°): zwaar terecht. Beeld: rood licht rechts, stopstreep, ziekenwagen in de spiegel, blauwe auto op het kruispunt: geen ander antwoord mogelijk. Uitleg juist.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-03": {
+    "status": "ok",
+    "opmerking": "Eerstehulpregel: een zwaargewonde niet verplaatsen, behalve bij dreigend gevaar zoals brand of ontploffing. Geen KB-2005-overtreding: gewoon terecht. Beeld: rode auto tegen boom met vlammen en rook, hoofd bestuurder zichtbaar; ook op 390 px duidelijk. Opties Ja/Nee kort, juist antwoord eenduidig.",
+    "voorstel": "",
+    "bronnen": []
+  },
+  "EX-SI-04": {
+    "status": "ok",
+    "opmerking": "Eerste hulp: slachtoffer niets te eten of te drinken geven. Beeld: gewonde met hoofdwonde, helper met fluohesje en waterfles, auto met alarmlichten, gevarendriehoek; duidelijk op beide breedtes. (fotoAnalyse noemt de helper 'een vrouw'; op de tekening is dat niet herkenbaar, maar zonder belang.)",
+    "voorstel": "",
+    "bronnen": []
+  },
+  "EX-SI-05": {
+    "status": "ok",
+    "opmerking": "Art. 52.1 (maatregelen voor veiligheid en vlotheid, art. 51) en 52.2 (ter plaatse blijven, samen vaststellen). Bij enkel stoffelijke schade de auto's uit het verkeer halen is juist; wachten op de politie is niet vereist. Art. 52 niet in KB 2005: gewoon. Beeld: bovenaanzicht kruispunt, gele en blauwe auto tegen elkaar, twee bestuurders op het trottoir, wachtende auto's; duidelijk. Groep si-ongeval-verplaatsen met SI-06 terecht.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-06": {
+    "status": "ok",
+    "opmerking": "Art. 52.1, laatste zin: het voertuig moet niet verplaatst worden bij een ongeval met lichamelijk letsel; vraag 'Moet je…?' met antwoord Nee sluit daar exact op aan. Gewoon terecht. Beeld: witte auto schuin, fiets en fietser op de rijbaan, wachtende auto's; duidelijk. Kleine nuance: de uitleg zegt 'verplaats je je auto niet' (de wet zegt 'moet niet'), aanvaardbaar.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-07": {
+    "status": "ok",
+    "opmerking": "Art. 52.2, 2°: ter plaatse blijven en, zonder akkoord, een bevoegd persoon (politie) laten vaststellen. Politie bellen via 101 is juist (101 = politie; 112 = ziekenwagen/brandweer, maar werkt ook). Achtervolgen is fout, laten gaan ook. Gewoon terecht. Beeld: grijze auto met deuk, bestuurder bij zijn portier, alarmlichten-symbool op dashboard; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-08": {
+    "status": "ok",
+    "opmerking": "Art. 20.3, 2° en 64.2: bij rode knipperlichten de overweg niet oprijden / stopstreep niet voorbij, ook met open slagbomen. Art. 20.3 staat in de 4de graad (KB 2005 art. 4, 4°): zwaar terecht. Beeld: andreaskruisen, één rood licht per paal brandt (afwisselend knipperen), slagbomen open, stopstreep zichtbaar, geen trein; op 390 px nog net herkenbaar door de rode gloed.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-09": {
+    "status": "ok",
+    "opmerking": "Art. 20.4: overweg niet oprijden als je er waarschijnlijk zou moeten stoppen; 2de graad (KB 2005 art. 2, 16°/0): gewoon terecht. Beeld: lichten uit, slagbomen open, rode auto vlak na de sporen (perspectief: hooguit ca. 3 m vrij, minder dan een autolengte), wachtrij erachter grotendeels verborgen. Remlichten gloeien zwak. Antwoord eenduidig.",
+    "voorstel": "Optioneel: remlichten van de rode auto feller (grotere gloed) en een tweede auto zichtbaar naast/achter hem, zodat 'het verkeer staat stil' op 390 px meteen leesbaar is.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-10": {
+    "status": "ok",
+    "opmerking": "Art. 64.3: een maanwit knipperlicht aan een overweg betekent dat het signaal voorbijgereden mag worden; art. 20.2 blijft dubbele voorzichtigheid vragen, dus 'Ja, maar je blijft goed opletten' is juist. Gewoon terecht. Beeld: rode lichten uit, wit licht met gloed onder elk kruis, slagbomen open; op 390 px klein maar herkenbaar.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-11": {
+    "status": "ok",
+    "opmerking": "Art. 17.2, 1°: geen voertuig met meer dan twee wielen links inhalen op een overweg met A45/A47, behalve met slagbomen of verkeerslichten. 3de graad (KB 2005 art. 3, 10°): zwaar terecht. Beeld: tractor met zwaailicht vlak voor een spoorlijn, één kruis rechts, geen slagbomen/lichten; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-12": {
+    "status": "ok",
+    "opmerking": "Art. 16.9: spoorvoertuigen op de rijbaan rechts inhalen, ook als ze stilstaan voor reizigers. Links mag alleen bij te smalle doorgang rechts of op eenrichtingsverkeer; geen van beide in deze tweerichtingsstraat met veel ruimte rechts. 16.9 is 2de graad: gewoon terecht. Beeld: tram tussen twee onderbroken strepen in het midden met bovenleiding, eigen rijstrook rechts vrij; duidelijk. Uitleg juist (bij een halte zonder vluchtheuvel komt nog art. 40.3.2 bij, maar dat is niet de situatie).",
+    "voorstel": "Optioneel, uitleg aanvullen: \"Een tram op de rijbaan haal je rechts in, ook als hij stilstaat. Links mag alleen in een eenrichtingsstraat of als er rechts geen plaats is.\"",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-13": {
+    "status": "ok",
+    "opmerking": "Art. 17.1 en 17.2, 3°: niet inhalen bij het naderen van een heuveltop of in een bocht met onvoldoende zicht. 17.2, 3° staat in de 4de graad (KB 2005 art. 4): zwaar terecht. Beeld: weg loopt omhoog tot de horizon en buigt licht naar links, vrachtwagen ervoor. Op 390 px lijkt het eerder een bocht dan een top; het antwoord blijft hetzelfde (art. 17.2, 3° geldt voor beide).",
+    "voorstel": "Optioneel: de top duidelijker maken (weg die zichtbaar 'afbreekt' tegen de lucht, zonder bocht), zodat de optie 'je ziet niet wat achter de top komt' meteen bij het beeld past.",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-14": {
+    "status": "ok",
+    "opmerking": "Art. 17.2, 2°: inhaalverbod op kruispunten alleen a) bij voorrang van rechts en b) voor wie voorrang moet verlenen. Op een voorrangsweg (bord B9 zichtbaar) geldt het verbod niet; 17.1 blijft gelden ('als het verder veilig kan'). Gewoon terecht. Beeld: tractor, ruitvormig voorrangswegbord, zijweg rechts; duidelijk. Verwant aan EX-WG-14 (fietser op kruispunt met voorrang van rechts), maar ander feit: geen dubbel.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-15": {
+    "status": "ok",
+    "opmerking": "Art. 72.2: doorlopende streep niet overschrijden; keren over die streep is dus verboden. 3de graad (KB 2005 art. 3, 45°): zwaar terecht. Beeld: enkele doorlopende middenstreep, geen verkeer, U-bocht-icoon op het dashboard; duidelijk. Groep wg-doorlopend terecht (zelfde regel als EX-WG-10/11, EX-AS-16, EX-WG-27).",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-16": {
+    "status": "ok",
+    "opmerking": "Art. 35.1.1, lid 1: gordel verplicht voor bestuurder en passagiers op alle plaatsen met gordel, zonder uitzondering voor korte ritten of achterbank. 2de graad: gewoon terecht. Beeld: volwassen passagier achteraan in de spiegel, gordel hangt los; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-17": {
+    "status": "ok",
+    "opmerking": "Wet klopt: art. 35.1.2, lid 1 laat toe dat, als door twee geplaatste en gebruikte kinderbeveiligingssystemen geen derde meer past, een derde kind van 3 jaar of ouder en kleiner dan 135 cm achteraan met de gordel wordt vervoerd. Kind van 6 jaar, 1,20 m, middenplaats met driepuntsgordel: juist. Gewoon terecht. Beeld: twee zitjes met kind, middelste kind met gordel, lengtes 1,05/1,20/1,15 m; duidelijk op beide breedtes. Punt: EX-GD-20 test dezelfde regel (kind < 1,35 m moet in een zitje) en de foute optie hier ('elk kind onder 1,35 m moet in een zitje') is daar het juiste antwoord: samen in één examen verraden ze elkaar of verwarren ze. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+    "voorstel": "Geef EX-SI-17 en EX-GD-20 hetzelfde groep-label \"gd-kind-135\".",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-18": {
+    "status": "ok",
+    "opmerking": "Wet klopt: art. 8.4 verbiedt een mobiel apparaat met scherm te gebruiken of vast te houden, behalve als het voertuig stilstaat of geparkeerd is (in de zin van de wegcode; stoppen in de file is dat niet). Geparkeerd in een vak met motor uit: bellen met de gsm in de hand mag. Gewoon terecht. Beeld: parking met vakken, 0 km/u, 'P motor uit', hand met gsm; duidelijk. Punt: EX-GD-01 (stil in de file, motor draait: nee) test dezelfde regel van de andere kant; samen in één examen geven ze elkaar weg. — Verwerkt: gedeeld groep-label toegevoegd volgens voorstel.",
+    "voorstel": "Geef EX-SI-18 en EX-GD-01 hetzelfde groep-label \"gd-gsm\".",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-19": {
+    "status": "ok",
+    "opmerking": "Art. 45.1, 4°: de lading mag niet van het voertuig kunnen vallen (2de graad: gewoon terecht). Net of zeil is wettelijk niet voor elke lading verplicht (45.2 noemt alleen stro, voeder enz.), maar de juiste optie zegt 'vastmaken of afdekken met een net', wat klopt. Beeld: open aanhangwagen hoog geladen met losse takken, geen net of band; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  },
+  "EX-SI-20": {
+    "status": "ok",
+    "opmerking": "Nagekeken op vlaanderen.be (Oefenperiode voorlopig rijbewijs B): bij de algemene beperkingen staat dat je met een voorlopig rijbewijs niet mag rijden 'met een aanhangwagen'; dat geldt voor alle modellen (met en zonder begeleider), ongeacht de massa. Antwoord juist; de doordenker (750 kg geldt pas met rijbewijs B) klopt. Geen KB-2005-overtreding: gewoon. Beeld: auto met L-plaat, kleine aanhangwagen 'MTM 500 kg'; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.vlaanderen.be/rijbewijs-b/oefenperiode-voorlopig-rijbewijs-b"
+    ]
+  },
+  "EX-SI-21": {
+    "status": "ok",
+    "opmerking": "Art. 21.1 (toegang autosnelweg verboden voor wie met een nood- of hulpkoppeling sleept) en 21.4, 5° (slepen met nood-/hulpkoppeling verboden), via art. 22.2 ook op autowegen; bovendien max. 25 km/u bij noodkoppeling (art. 49.5). Uitleg 'autosnelweg en autoweg' dus juist. Niet in KB 2005: gewoon terecht. Beeld: auto sleept auto met kabel en rood vlaggetje richting bord autosnelweg met pijl naar de oprit; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-22": {
+    "status": "ok",
+    "opmerking": "Art. 9.1.1: bestuurders (ook ruiters/geleiders van rijdieren) volgen de rijbaan; art. 9.1.3: buiten de bebouwde kom mogen ze de gelijkgrondse berm rechts volgen, niet verplicht. Antwoord juist. Foto (bekeken op 800 en 390 px en ingezoomd op de borden): ruiter op wit paard van achteren op een smalle betonweg tussen velden, geen gezicht of nummerplaat herkenbaar; de borden langs de weg zijn achterkanten of kleine routebordjes, geen verbodsbord zichtbaar. Licentie nagekeken: Unsplash License, fotograaf Erwin Bosman (erwinbosman), credits juist.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://unsplash.com/photos/person-riding-a-white-horse-on-a-road-gkKeAvSiQtA"
+    ]
+  },
+  "EX-SI-23": {
+    "status": "ok",
+    "opmerking": "Gedrag bij winterweer (cursus): bruggen bevriezen eerst. Geen overtreding: gewoon. Beeld: berijpte velden, brug met leuningen over een rivier, 1 °C met sneeuwvlok op het dashboard; duidelijk op beide breedtes.",
+    "voorstel": "",
+    "bronnen": []
+  },
+  "EX-SI-24": {
+    "status": "ok",
+    "opmerking": "Hele voorruit vrijmaken (zicht, art. 8.3 bestuurder moet zijn voertuig in de hand hebben; cursus winterweer). Gewoon terecht. Beeld: ijsvoorruit met klein kijkgaatje; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+    ]
+  },
+  "EX-SI-25": {
+    "status": "ok",
+    "opmerking": "De '2 uur'-pauze is geen wettelijke regel voor bestuurders van een personenauto (rij- en rusttijden gelden alleen voor beroepschauffeurs); het is een veiligheidsadvies. De vraag stelt het niet als wet voor ('Wat doe je?'), en de juiste optie is het veilige gedrag, maar de uitleg ('Neem na hoogstens 2 uur rijden een pauze') kan door een leerling als wettelijke plicht gelezen worden. Gewoon terecht. Beeld: autosnelweg, P-bord 1 km, rijtijd 2:05; duidelijk. — Verwerkt: uitleg letterlijk volgens voorstel vervangen.",
+    "voorstel": "Uitleg vervangen door: \"Vermoeidheid sluipt erin zonder dat je het merkt. De wet legt voor een auto geen vaste pauze op, maar het advies is: neem na hoogstens 2 uur rijden een pauze, ook als je je nog fit voelt.\" en in de opmerking 'advies, geen wettelijke regel' vermelden.",
+    "bronnen": []
+  },
+  "EX-SI-26": {
+    "status": "ok",
+    "opmerking": "Art. 61.1: rood = stopstreep of licht niet voorbij; geldt ook voor tijdelijke lichten bij werken. Rood licht negeren = 3de graad (KB 2005 art. 3, 36°): zwaar terecht. Beeld: werken op je rijhelft met hek, kegels, graafmachine, verkeerslicht op geel statief op rood, tegenrichting leeg; duidelijk.",
+    "voorstel": "",
+    "bronnen": [
+      "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+      "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+    ]
+  }
+}

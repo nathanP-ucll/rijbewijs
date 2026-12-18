@@ -1,0 +1,323 @@
+[
+ {
+  "naam": "schema-ex-situaties-auto-brand",
+  "bestand": "img/schemas/schema-ex-situaties-auto-brand.svg",
+  "titel": "Een auto tegen een boom",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom. Rechts in de berm staat een rode auto met zijn neus tegen een boom. Vooraan bij de motor komen vlammen en rook uit. Door de achterruit zie je de bestuurder nog in de auto zitten. Je bent zelf al gestopt.",
+  "borden": [],
+  "theorieblok": "ongeval-stappenplan",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-015"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-blikschade-kruispunt",
+  "bestand": "img/schemas/schema-ex-situaties-blikschade-kruispunt.svg",
+  "titel": "Twee auto’s botsten op een kruispunt",
+  "beschrijving": "Bovenaanzicht van een kruispunt in een woonwijk. Midden op het kruispunt staan een blauwe en een gele auto tegen elkaar; de gele auto heeft een deuk in de voorkant. Op het trottoir staan de twee bestuurders rechtop en praten met elkaar. Achter de twee auto’s wachten andere auto’s.",
+  "borden": [],
+  "theorieblok": "ongeval-aanrijdingsformulier",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-009"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-brug-ijzel",
+  "bestand": "img/schemas/schema-ex-situaties-brug-ijzel.svg",
+  "titel": "Een weg naar een brug in de winter",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg in de winter. De velden zijn wit berijpt. Een eindje voor je gaat de weg over een brug over een rivier, met leuningen aan beide kanten. Op het scherm in het dashboard staat 1 °C met een sneeuwvlokje.",
+  "borden": [],
+  "theorieblok": "gedrag-weer-ijs",
+  "bronnen": [
+   "GEDR-015"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-derde-kind",
+  "bestand": "img/schemas/schema-ex-situaties-derde-kind.svg",
+  "titel": "Drie kinderen op de achterbank",
+  "beschrijving": "Bovenaanzicht van de achterbank van een personenauto. Links en rechts staat een kinderzitje met een kind erin; de zitjes nemen bijna de hele bank in. In het midden zit een derde kind van ongeveer 6 jaar zonder zitje; er is geen plaats meer voor een derde zitje. Bij elk kind staat een lengte: 1,05 m, 1,15 m en 1,20 m.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes-uitzonderingen",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-fietser-gewond",
+  "bestand": "img/schemas/schema-ex-situaties-fietser-gewond.svg",
+  "titel": "Een fietser op de grond naast een auto",
+  "beschrijving": "Bovenaanzicht van een straat. Een witte auto staat schuin over de rijbaan en blokkeert de weg. Vlak voor de auto ligt een fiets op de grond en daarnaast zit een fietser op de rijbaan; hij houdt zijn been vast. Achter de witte auto wachten twee auto’s.",
+  "borden": [],
+  "theorieblok": "ongeval-hulpverlening-blijven",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-gewonde-drinken",
+  "bestand": "img/schemas/schema-ex-situaties-gewonde-drinken.svg",
+  "titel": "Een gewonde naast de weg",
+  "beschrijving": "Een ongeval naast een weg. Een man met een bloedende wonde aan zijn hoofd zit op het gras naast de rijbaan, met een deken om. Naast hem knielt een vrouw in een fluohesje met een fles water in haar hand. Op de achtergrond staat een beschadigde auto met de alarmlichten aan en een gevarendriehoek op de weg.",
+  "borden": [],
+  "theorieblok": "ongeval-stappenplan",
+  "bronnen": [
+   "ONGE-005",
+   "ONGE-015"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-gordel-achter",
+  "bestand": "img/schemas/schema-ex-situaties-gordel-achter.svg",
+  "titel": "Een passagier achteraan in je binnenspiegel",
+  "beschrijving": "Zicht door de voorruit in een woonstraat. In de grote binnenspiegel zie je een volwassen passagier op de achterbank. Hij draagt zijn veiligheidsgordel niet: de gordel hangt nog naast hem.",
+  "borden": [],
+  "theorieblok": "gedrag-gordel",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-gsm-parking",
+  "bestand": "img/schemas/schema-ex-situaties-gsm-parking.svg",
+  "titel": "Een gsm in de hand op een parking",
+  "beschrijving": "Zicht door de voorruit op een parking met witte vakken. Je auto staat netjes in een parkeervak. De snelheidsmeter staat op 0 en op het scherm staat dat de motor uit is. Je hand houdt een gsm vast.",
+  "borden": [],
+  "theorieblok": "gedrag-gsm",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-heuveltop",
+  "bestand": "img/schemas/schema-ex-situaties-heuveltop.svg",
+  "titel": "Een vrachtwagen voor een heuveltop",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg die omhoog loopt naar een heuveltop. Achter de top zie je de weg niet meer. In het midden van de weg ligt een onderbroken witte streep. Voor je rijdt een vrachtwagen traag de helling op. Er is nog geen tegenligger te zien.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-keren-streep",
+  "bestand": "img/schemas/schema-ex-situaties-keren-streep.svg",
+  "titel": "Een weg met een doorlopende middenstreep",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom. In het midden van de weg ligt een doorlopende witte streep. Rechts is een smalle grasberm met paaltjes. Er komt op dit moment geen verkeer.",
+  "borden": [],
+  "theorieblok": "keren-achteruitrijden",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-lading-takken",
+  "bestand": "img/schemas/schema-ex-situaties-lading-takken.svg",
+  "titel": "Een aanhangwagen vol takken",
+  "beschrijving": "Zijaanzicht van een personenauto met een kleine open aanhangwagen op een oprit. De aanhangwagen is hoog opgeladen met losse takken en bladeren die boven de rand uitsteken. Er ligt geen net of zeil over de lading en er zit geen spanband rond.",
+  "borden": [],
+  "theorieblok": "gedrag-lading",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-overweg-file",
+  "bestand": "img/schemas/schema-ex-situaties-overweg-file.svg",
+  "titel": "Een file achter een overweg",
+  "beschrijving": "Zicht door de voorruit op een weg die een spoorweg kruist, in de schemering. Vlak voor je liggen de sporen. De lichten aan de overweg branden niet en de slagbomen staan rechtop. Meteen na de sporen staat een rij auto’s stil met brandende remlichten; de laatste auto staat vlak achter de sporen.",
+  "borden": [
+   "Overweg voor twee of meer sporen"
+  ],
+  "theorieblok": "openbaar-overweg-gedrag",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-overweg-rood-open",
+  "bestand": "img/schemas/schema-ex-situaties-overweg-rood-open.svg",
+  "titel": "Een overweg met knipperende lichten",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom die een spoorweg kruist. Voor de sporen ligt een witte stopstreep. Links en rechts van de weg staat een paal met een wit kruis met rode rand en daaronder twee rode lichten; aan beide palen brandt het linkse rode licht. De rood-witte slagbomen staan nog rechtop. Je ziet geen trein.",
+  "borden": [
+   "Overweg voor twee of meer sporen"
+  ],
+  "theorieblok": "openbaar-overweg-signalisatie",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-overweg-tractor",
+  "bestand": "img/schemas/schema-ex-situaties-overweg-tractor.svg",
+  "titel": "Een tractor voor een overweg",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg met een onderbroken middenstreep. Voor je rijdt een groene tractor met een oranje zwaailicht traag naar een spoorweg die de weg kruist. Rechts van de weg, vlak voor de sporen, staat een wit kruis met rode rand op een paal. Er zijn geen slagbomen en geen lichten. De weg aan de overkant is vrij; er komt geen tegenligger.",
+  "borden": [
+   "Overweg voor enkel spoor"
+  ],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-overweg-wit",
+  "bestand": "img/schemas/schema-ex-situaties-overweg-wit.svg",
+  "titel": "Een overweg met een wit licht",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom die een spoorweg kruist. Links en rechts van de weg staat een paal met een wit kruis met rode rand. Onder het kruis zitten twee rode lichten die niet branden, en daaronder een wit licht dat knippert. De slagbomen staan rechtop.",
+  "borden": [
+   "Overweg voor twee of meer sporen"
+  ],
+  "theorieblok": "openbaar-overweg-signalisatie",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-pauze",
+  "bestand": "img/schemas/schema-ex-situaties-pauze.svg",
+  "titel": "Een autosnelweg met een bord voor een parking",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met drie rijstroken overdag. Rechts staat een blauw bord met een witte P en het woord parking, 1 km verder. Op het scherm in het dashboard staat: rijtijd 2:05.",
+  "borden": [
+   "Aankondiging van een parking"
+  ],
+  "theorieblok": "gedrag-vermoeidheid",
+  "bronnen": [
+   "GEDR-009"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-sirene-rood",
+  "bestand": "img/schemas/schema-ex-situaties-sirene-rood.svg",
+  "titel": "Een ziekenwagen achter je aan een rood licht",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Je staat als eerste stil voor de stopstreep van een kruispunt; het verkeerslicht rechts is rood. Over het kruispunt rijden auto’s van links naar rechts. Links naast je ligt een doorlopende streep met daarachter de rijstrook voor tegenliggers. In de grote binnenspiegel zie je vlak achter je een ziekenwagen met blauwe lichten.",
+  "borden": [],
+  "theorieblok": "voorrang-reageren-op-hulpdiensten",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-sleepkabel",
+  "bestand": "img/schemas/schema-ex-situaties-sleepkabel.svg",
+  "titel": "Slepen met een sleepkabel bij een oprit",
+  "beschrijving": "Zijaanzicht van een blauwe auto die met een korte sleepkabel een rode auto trekt. Op de kabel hangt een rood vlaggetje. Ze rijden naar een kruispunt waar rechts een blauw bord met een wit autosnelwegsymbool en een pijl naar een oprit staat.",
+  "borden": [
+   "Begin van een autosnelweg"
+  ],
+  "theorieblok": "snelweg-toegelaten-voertuigen",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-tegenpartij-weg",
+  "bestand": "img/schemas/schema-ex-situaties-tegenpartij-weg.svg",
+  "titel": "Na een kleine aanrijding",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Vlak voor je staat een grijze auto met een deuk in de achterbumper. De bestuurder van die auto loopt terug naar zijn portier om in te stappen. Je alarmlichten knipperen op het dashboard. Er zijn geen gewonden te zien.",
+  "borden": [],
+  "theorieblok": "ongeval-hulpverlening-blijven",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-tram-inhalen",
+  "bestand": "img/schemas/schema-ex-situaties-tram-inhalen.svg",
+  "titel": "Een tram voor je in de straat",
+  "beschrijving": "Zicht door de voorruit in een brede stadsstraat met tweerichtingsverkeer. Midden op de rijbaan liggen tramsporen; daarop rijdt een tram traag voor je uit, weg van je. Rechts van de tram is je rijstrook vrij tot aan het trottoir. Links van de tram komen tegenliggers. Boven de straat hangt een bovenleiding.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-voorlopig-aanhangwagen",
+  "bestand": "img/schemas/schema-ex-situaties-voorlopig-aanhangwagen.svg",
+  "titel": "Een auto met L-teken en een kleine aanhangwagen",
+  "beschrijving": "Achteraanzicht van een personenauto op een straat. Op de achterruit hangt een blauw L-teken. Achter de auto hangt een kleine lege aanhangwagen. Op de aanhangwagen staat: MTM 500 kg.",
+  "borden": [],
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-voorrangsweg-inhalen",
+  "bestand": "img/schemas/schema-ex-situaties-voorrangsweg-inhalen.svg",
+  "titel": "Een tractor op een voorrangsweg",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom met een onderbroken middenstreep. Rechts staat een ruitvormig oranjegeel bord met een witte rand. Verderop komt van rechts een zijweg uit. Voor je rijdt een tractor traag. Er komt geen tegenligger en het zicht is goed.",
+  "borden": [
+   "Voorrangsweg"
+  ],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-voorruit-ijs",
+  "bestand": "img/schemas/schema-ex-situaties-voorruit-ijs.svg",
+  "titel": "Een bevroren voorruit",
+  "beschrijving": "Zicht van op de bestuurdersplaats op een voorruit die bijna helemaal bedekt is met ijs. Alleen vlak voor het stuur is een klein rond stukje vrijgekrabd; daardoor zie je een stukje van de straat. De rest van de voorruit is wit en ondoorzichtig.",
+  "borden": [],
+  "theorieblok": "gedrag-weer-ijs",
+  "bronnen": [
+   "GEDR-015"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-werken-licht",
+  "bestand": "img/schemas/schema-ex-situaties-werken-licht.svg",
+  "titel": "Wegenwerken met een tijdelijk verkeerslicht",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen. Op jouw rijhelft liggen wegenwerken achter rood-witte hekken en oranje kegels; het verkeer moet om beurten over de andere rijhelft. Rechts voor de werken staat een tijdelijk verkeerslicht op een geel statief; het licht is rood. Er komt geen tegenligger door de versmalling.",
+  "borden": [],
+  "theorieblok": "lichten-driekleurig",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-situaties-ziekenwagen-spiegel",
+  "bestand": "img/schemas/schema-ex-situaties-ziekenwagen-spiegel.svg",
+  "titel": "Een ziekenwagen in je binnenspiegel",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom, bij nacht. Rechts van de rijbaan ligt een vlakke grasberm met witte paaltjes. In de grote binnenspiegel zie je dat een ziekenwagen met blauwe lichten vlak achter je rijdt. Voor je is de weg vrij.",
+  "borden": [],
+  "theorieblok": "voorrang-reageren-op-hulpdiensten",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ }
+]

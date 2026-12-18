@@ -1,0 +1,732 @@
+[
+  {
+    "id": "EX-PK-01",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Je bent in de bebouwde kom en wil hier parkeren. Waar zet je je auto?",
+    "afbeelding": "schema-ex-parkeren-gras-gelijk-dorp",
+    "opties": [
+      "Op de rijbaan, tegen de grasstrook",
+      "Op de grasstrook, naast de rijbaan",
+      "Half op het gras, half op de rijbaan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Deze grasstrook ligt even hoog als de rijbaan: het is een gelijkgrondse berm. Daar zet je je auto, naast de rijbaan, ook in de bebouwde kom. Lopen er voetgangers over, dan laat je aan de buitenkant 1,50 meter vrij.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 2.41 (gelijkgrondse berm) en 23.1, 2° (opstellen buiten de rijbaan op de gelijkgrondse berm; 1,50 m vrij als voetgangers de berm moeten volgen). Berm in de scène is ongeveer 4 m breed, dus 1,50 m vrijlaten lukt. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-02",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in de bebouwde kom. Mag je je auto op deze hogere grasstrook parkeren?",
+    "afbeelding": "schema-ex-parkeren-gras-verhoogd-dorp",
+    "opties": [
+      "Ja, het is gras en geen trottoir",
+      "Ja, als je 1,50 meter vrijlaat",
+      "Nee, niet in de bebouwde kom"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Deze grasstrook ligt hoger dan de rijbaan: het is een verhoogde berm. In de bebouwde kom mag je daar niet stilstaan of parkeren, tenzij een bord of markering het toelaat.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "groep": "pk-verhoogde-berm",
+    "opmerking": "Wegcode 2.42 (verhoogde berm), 23.1, 2° (buiten de bebouwde kom op eender welke berm) en 24, 1° (binnen de bebouwde kom stilstaan en parkeren op verhoogde bermen verboden, behoudens plaatselijke reglementering). Doordenker: gras lijkt toegelaten, de hoogte beslist. KB 30 september 2005 (graden): wegcode 24, 1° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-03",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt buiten de bebouwde kom. Mag je je auto op deze hogere grasstrook parkeren?",
+    "afbeelding": "schema-ex-parkeren-gras-verhoogd-buiten",
+    "opties": [
+      "Ja, buiten de bebouwde kom mag dat",
+      "Nee, op een verhoogde berm nooit",
+      "Nee, je moet op de rijbaan blijven"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom zet je je auto naast de rijbaan op eender welke berm, ook op een verhoogde. Het verbod op een verhoogde berm geldt alleen in de bebouwde kom.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "groep": "pk-verhoogde-berm",
+    "opmerking": "Wegcode 23.1, 2° (\"buiten de bebouwde kommen, op eender welke berm\") en 24, 1° (verbod op verhoogde bermen alleen binnen de bebouwde kom). Geen borden of andere verboden in de scène. Doordenker (tegenhanger van de vraag in de bebouwde kom). KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-04",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Voetgangers moeten hier over de grasstrook lopen. Je parkeert op die strook. Hoeveel ruimte laat je aan de buitenkant vrij?",
+    "afbeelding": "schema-ex-parkeren-berm-voetganger",
+    "opties": [
+      "Minstens 1 meter",
+      "Minstens 2 meter",
+      "Minstens 1,50 meter"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Moeten voetgangers de berm volgen, dan laat je aan de buitenkant van de weg een strook van minstens 1,50 meter vrij. Zo hoeven ze niet op de rijbaan te lopen.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.1, 2°, tweede lid (begaanbare strook van ten minste 1,50 m langs de buitenkant). KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-05",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "De grasstrook naast de rijbaan is maar 1 meter breed. Je wil hier parkeren. Hoe zet je je auto?",
+    "afbeelding": "schema-ex-parkeren-berm-smal-sloot",
+    "opties": [
+      "Deels op de grasstrook, deels op de rijbaan",
+      "Helemaal op de rijbaan, naast de grasstrook",
+      "Je mag hier nergens parkeren"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Is de berm niet breed genoeg, dan zet je je auto deels op de berm en deels op de rijbaan. Pas als er geen bruikbare berm is, sta je helemaal op de rijbaan.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.1, 2°, derde en vierde lid (berm niet breed genoeg: gedeeltelijk op de berm en gedeeltelijk op de rijbaan; geen bruikbare berm: op de rijbaan). Rijbaan in de scène zonder strepen (geen rijstroken, 25.1, 9° speelt niet), geen borden. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-06",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Op deze weg rijdt verkeer in twee richtingen. Rechts is er geen berm, links wel. Waar zet je je auto?",
+    "afbeelding": "schema-ex-parkeren-berm-alleen-links",
+    "opties": [
+      "Rechts op de rijbaan",
+      "Links op de grasstrook",
+      "Links op de rijbaan, tegen het gras"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een weg met verkeer in twee richtingen parkeer je rechts in je rijrichting. Is er rechts geen bruikbare berm, dan zet je je auto rechts op de rijbaan, zo ver mogelijk van het midden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.1, 1° (rechts ten opzichte van de rijrichting; links enkel bij eenrichtingsverkeer), 23.1, 2° (geen bruikbare berm: op de rijbaan) en 23.2 (zo ver mogelijk van de aslijn). Rijbaan ruim 6 m zonder strepen, dus geen rijstroken en meer dan 3 m vrij (25.1, 7° en 9° spelen niet). Buiten de bebouwde kom, geen voorrangsweg. Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-07",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Je wil hier naast de rijbaan parkeren. Tot waar loopt de berm?",
+    "afbeelding": "schema-ex-parkeren-berm-sloot-weide",
+    "opties": [
+      "Tot aan de afsluiting van de weide",
+      "Tot aan de sloot",
+      "Tot 1,50 meter van de rijbaan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "De berm is de strook tussen de rijbaan en een sloot, een talud of de grens van een eigendom. Hier stopt de berm dus aan de sloot: de weide erachter hoort niet bij de openbare weg.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 2.41 (gelijkgrondse berm: ruimte tussen de rijbaan en een sloot, een talud, de grenzen van eigendommen). De vraag gaat alleen over de definitie van de berm, niet over het al dan niet mogen parkeren in de weide. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-08",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je wil iemand laten uitstappen onder deze spoorbrug. Mag je daar op de rijbaan even stoppen?",
+    "afbeelding": "ex-parkeren-spoorbrug",
+    "opties": [
+      "Ja, kort stilstaan mag daar",
+      "Ja, als je je alarmlichten aanzet",
+      "Nee, niet op de rijbaan onder een brug"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op de rijbaan onder een brug, in een tunnel of in een onderdoorgang mag je niet stilstaan of parkeren, tenzij een bord het onder de brug toelaat. Je hindert er het verkeer en je wordt slecht gezien.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto (Antwerpen, Kapelsesteenweg), genomen vanaf de rechterkant van de weg: een weg met twee rijstroken in jouw richting loopt onder een grote boogvormige spoorbrug door. Rechts naast de rijbaan liggen een grasstrook, een fietspad met een rond blauw fietspadbord en een P-bord, en een geel-zwarte paal met een verkeerslicht. Midden in beeld staan een rond bord met 70, een oranje-gele voorrangsruit en een blauw bord met de rijstroken; links staan blauwe wegwijzers en een geel omleidingsbordje. Onder de brug rijden auto’s en is een groen licht zichtbaar. Helemaal rechts staat een STOP-bord voor het fietspad of de zijweg; het speelt geen rol voor stilstaan onder de brug. Al die elementen maken stoppen onder de brug alleen maar minder toegelaten; geen enkel bord laat stilstaan toe, dus het antwoord blijft nee.",
+    "opmerking": "Wegcode 24, 5° (op de rijbaan in onderbruggingen, tunnels en, behoudens plaatselijke reglementering, onder bruggen). Op de foto geen bord dat stilstaan toelaat. KB 30 september 2005 (graden): wegcode 24, 5° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-09",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met je motorfiets. Mag je hem op dit brede trottoir parkeren?",
+    "afbeelding": "schema-ex-parkeren-motor-trottoir",
+    "opties": [
+      "Nee, een trottoir is alleen voor voetgangers",
+      "Ja, als hij niemand hindert of in gevaar brengt",
+      "Alleen met een parkeerschijf"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een motorfiets mag buiten de rijbaan staan, ook op het trottoir, zolang hij niemand hindert of in gevaar brengt. Voor een auto is het trottoir wel verboden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.4 (motorfietsen mogen buiten de rijbaan en de parkeerstroken staan zonder te hinderen of in gevaar te brengen) en 24, 1° (behoudt de regel van 23.4 voor motorfietsen). Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-10",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Er staat geen bord en er zijn geen markeringen. Mag je hier met twee wielen op het trottoir parkeren, zoals de anderen?",
+    "afbeelding": "schema-ex-parkeren-half-trottoir",
+    "opties": [
+      "Nee, alleen als een bord of markering het toelaat",
+      "Ja, als je 1,50 meter vrijlaat",
+      "Ja, in een smalle straat mag dat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op het trottoir mag je niet stilstaan of parkeren, ook niet met twee wielen. Alleen een bord of markering kan dat toelaten. Dat anderen het doen, maakt het niet toegelaten.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 1° (trottoirs, behoudens plaatselijke reglementering). Doordenker: de andere auto’s doen het fout. KB 30 september 2005 (graden): wegcode 24, 1° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-11",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je passagier wil hier uitstappen. Mag je even op het fietspad stoppen?",
+    "afbeelding": "schema-ex-parkeren-fietspad-uitstappen",
+    "opties": [
+      "Nee, ook niet even",
+      "Ja, als er geen fietser aankomt",
+      "Ja, met je alarmlichten aan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een fietspad mag je niet stilstaan en niet parkeren, ook niet even. Laat je passagier uitstappen op een plaats waar dat wel mag.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 2° (fietspaden). Het fietspad is afgebakend met twee evenwijdige witte onderbroken strepen (74). KB 30 september 2005 (graden): wegcode 24, 2° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-12",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je wil op de vrije plaats rechts parkeren, met je voorkant 3 meter voor de zijstraat. Mag dat?",
+    "afbeelding": "schema-ex-parkeren-vlak-voor-zijstraat",
+    "opties": [
+      "Ja, je staat niet op het kruispunt",
+      "Ja, als je er maar kort staat",
+      "Nee, je blijft minstens 5 meter van de zijstraat"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Bij een kruispunt mag je niet stilstaan of parkeren op minder dan 5 meter van de rand van de kruisende rijbaan, tenzij borden of markeringen iets anders toelaten. Zo blijft het kruispunt overzichtelijk.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 7° (minder dan 5 m van de verlenging van de naastbijgelegen rand van de dwarsrijbaan, behoudens plaatselijke reglementering). Geen markeringen of borden in de scène. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-13",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je auto is maar 1,45 meter hoog. Mag je hier, 10 meter voor het verkeerslicht van dit kruispunt, parkeren?",
+    "afbeelding": "schema-ex-parkeren-voor-verkeerslicht",
+    "opties": [
+      "Ja, een lage auto verbergt het licht niet",
+      "Nee, niet op minder dan 20 meter ervoor",
+      "Ja, als het licht groen is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Voor verkeerslichten op een kruispunt mag je op minder dan 20 meter niet stilstaan of parkeren, tenzij borden of markeringen het toelaten. De uitzondering voor lage voertuigen geldt hier niet: die geldt alleen voor verkeersborden en voor lichten buiten een kruispunt.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 8° (minder dan 20 m voor verkeerslichten op kruispunten, behoudens plaatselijke reglementering) en 24, laatste lid (uitzondering 1,65 m / 2 m geldt alleen voor 9° en 10°). Geen parkeervakken of borden in de scène. Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-14",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je auto is 1,50 meter hoog. De onderkant van dit bord zit op 2,30 meter. Mag je 10 meter voor het bord parkeren?",
+    "afbeelding": "schema-ex-parkeren-hoog-bord",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Normaal mag je op minder dan 20 meter voor een verkeersbord niet stilstaan of parkeren. Dat geldt niet voor een voertuig van hoogstens 1,65 meter als de onderkant van het bord minstens 2 meter hoog zit: dan verberg je het bord niet.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 10° (minder dan 20 m voor verkeersborden) en 24, laatste lid (niet voor voertuigen tot 1,65 m hoog als de onderkant van het bord minstens 2 m boven de rijbaan zit). Rechte woonstraat, geen kruispunt, geen strepen (geen rijstroken), rijbaan ruim 8 m. Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-15",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Als jij hier rechts parkeert, blijft er tussen de auto’s nog maar 2,5 meter over. Mag je hier parkeren?",
+    "afbeelding": "schema-ex-parkeren-smal-eenrichting",
+    "opties": [
+      "Ja, in een eenrichtingsstraat mag dat",
+      "Ja, als je je spiegels inklapt",
+      "Nee, er moet minstens 3 meter vrij blijven"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag niet parkeren als de vrije doorgang op de rijbaan daardoor smaller wordt dan 3 meter. Andere voertuigen, ook hulpdiensten, moeten er nog door kunnen.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 7° (vrije doorgang minder dan 3 m). KB 30 september 2005 (graden): wegcode 25.1, 7° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-16",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Deze straat heeft verkeer in twee richtingen. Als jij hier tegenover de bestelwagen parkeert, blijft er 3,2 meter vrij. Mag je hier parkeren?",
+    "afbeelding": "schema-ex-parkeren-tegenover-bestelwagen",
+    "opties": [
+      "Nee, tegenliggers kunnen elkaar dan moeilijk kruisen",
+      "Ja, er blijft meer dan 3 meter vrij",
+      "Ja, als je dicht tegen het trottoir staat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een weg met verkeer in twee richtingen parkeer je niet tegenover een ander geparkeerd voertuig als twee voertuigen elkaar daardoor moeilijk kunnen kruisen. In 3,2 meter kunnen twee auto’s niet naast elkaar.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 11° (tegenover een ander stilstaand of geparkeerd voertuig als twee andere voertuigen elkaar moeilijk kunnen kruisen). Doordenker: de 3 m-regel is net wel gehaald. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-17",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Er staat geen parkeerbord. Mag je hier rechts op de rijbaan parkeren?",
+    "afbeelding": "schema-ex-parkeren-rijstroken-stad",
+    "opties": [
+      "Ja, aan de rechterkant mag dat",
+      "Ja, als je je alarmlichten aanzet",
+      "Nee, deze rijbaan is in rijstroken verdeeld"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Is de rijbaan in rijstroken verdeeld, dan mag je er niet parkeren, behalve waar een parkeerbord het toelaat. Je auto zou hier een hele rijstrook versperren.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 9° (op de rijbaan die verdeeld is in rijstroken, behalve bij de parkeerborden die het toelaten). Twee rijstroken per richting, geen parkeerstrook of -bord. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-18",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt buiten de bebouwde kom. Mag je op de grasstrook tussen de twee rijbanen parkeren?",
+    "afbeelding": "schema-ex-parkeren-middenberm-gras",
+    "opties": [
+      "Ja, buiten de bebouwde kom mag dat op elke berm",
+      "Nee, op deze middenberm mag dat niet",
+      "Ja, als je niemand hindert"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom mag je niet parkeren op de middenberm tussen twee rijbanen. Je mag er ook niet aan de linkerkant van je rijbaan parkeren.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 13° (buiten de bebouwde kommen, langs de linkerkant van een rijbaan van een openbare weg met twee rijbanen of op de middenberm die deze rijbanen scheidt). Geen autosnelweg of autoweg (geen bord). Doordenker tegenover \"eender welke berm\". KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-19",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Alleen links is er nog plaats. Mag je daar parkeren?",
+    "afbeelding": "schema-ex-parkeren-links-eenrichting",
+    "opties": [
+      "Ja, in een eenrichtingsstraat mag dat",
+      "Nee, je parkeert altijd rechts",
+      "Alleen als je er kort staat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "In een straat met eenrichtingsverkeer mag je links of rechts stilstaan en parkeren. Op een weg met verkeer in twee richtingen sta je rechts.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.1, 1° (rechts; bij eenrichtingsverkeer langs de ene of de andere kant). Straat zonder strepen, ruim genoeg (meer dan 3 m vrij). KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-20",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je wil op dit verhoogde plateau even stoppen om een pakje af te geven. Mag dat?",
+    "afbeelding": "schema-ex-parkeren-plateau-woonstraat",
+    "opties": [
+      "Ja, laden en lossen mag altijd",
+      "Nee, op een verhoogd plateau niet",
+      "Ja, als je er niet langer dan 5 minuten staat"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op een verhoogde inrichting, zoals een plateau of een verkeersdrempel, mag je niet stilstaan of parkeren, tenzij een bord of markering het toelaat. Je stopt ervoor of erna, waar het wel mag.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 11° (op de verhoogde inrichtingen, behoudens plaatselijke reglementering). Plateau midden in de straat, geen kruispunt of zebrapad. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-21",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt buiten de bebouwde kom op deze voorrangsweg en wil parkeren. Waar mag dat?",
+    "afbeelding": "schema-ex-parkeren-voorrangsweg-berm",
+    "opties": [
+      "Op de grasstrook naast de rijbaan",
+      "Rechts op de rijbaan",
+      "Nergens, ook niet naast de weg"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom mag je niet parkeren op de rijbaan van een voorrangsweg. Naast de rijbaan, op de berm, mag het wel.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 8° (buiten de bebouwde kom op de rijbaan van een weg met het voorrangswegbord; het verbod geldt alleen de rijbaan) en 23.1, 2° (op de berm). Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-22",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je passagier woont in het huis net na de overweg. Waar laat je hem uitstappen?",
+    "afbeelding": "schema-ex-parkeren-overweg-uitstappen",
+    "opties": [
+      "Op de overweg, het duurt maar even",
+      "Voorbij de overweg, op een plaats waar het mag",
+      "Op de overweg, met je alarmlichten aan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op een overweg mag je nooit stilstaan of parkeren, ook niet even. Je rijdt de overweg helemaal over en stopt pas waar het mag.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 3° (op de overwegen). KB 30 september 2005: wegcode 24, lid 1, 3° staat bij de 4de graad (hoofdstuk IV). Zwaar."
+  },
+  {
+    "id": "EX-PK-23",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeren-definities",
+    "type": "meerkeuze",
+    "vraag": "Je laat je passagier even uitstappen voor deze garagepoort van iemand anders. Daarna rijd je meteen verder. Mag dat?",
+    "afbeelding": "schema-ex-parkeren-garagepoort-buren",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Voor de inrit van een garage mag je niet parkeren. Kort stilstaan om iemand te laten in- of uitstappen mag wel, als je niemand hindert.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 2.22/2.23 (stilstaan en parkeren), 25.1, 3° (parkeerverbod voor de inrij van eigendommen; geen stilstaanverbod). Straat zonder strepen, geen borden. Doordenker. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon.",
+    "groep": "wg-stilstaan"
+  },
+  {
+    "id": "EX-PK-24",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Alle plaatsen zijn bezet. Mag je even naast de geparkeerde auto’s stoppen om je passagier te laten uitstappen?",
+    "afbeelding": "schema-ex-parkeren-tweede-rij",
+    "opties": [
+      "Ja, als het maar heel kort is",
+      "Ja, met je alarmlichten aan",
+      "Nee, ook niet even in tweede rij"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een voertuig op de rijbaan staat in één rij langs de rand. In tweede rij naast geparkeerde auto’s stilstaan of parkeren mag niet, ook niet even. Zoek een vrije plaats.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 23.2, 3° (elk stilstaand of geparkeerd voertuig dat op de rijbaan staat: in één enkele file). KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-25",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Jij bent de blauwe auto. Je staat maar 50 centimeter achter de rode auto. Mag je zo geparkeerd blijven?",
+    "afbeelding": "schema-ex-parkeren-te-dicht-achter",
+    "opties": [
+      "Nee, je laat minstens 1 meter vrij",
+      "Ja, je raakt de rode auto niet",
+      "Ja, als de rode auto nog kan wegrijden"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag niet parkeren op minder dan 1 meter voor of achter een ander voertuig. Zo kunnen de andere bestuurders nog vlot wegrijden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 25.1, 1° (minder dan 1 m voor of achter een ander stilstaand of geparkeerd voertuig). Rijbaan in het bovenaanzicht zonder strepen. KB 30 september 2005 (graden): staat niet bij de 2de, 3de of 4de graad, dus 1ste graad. Gewoon."
+  },
+  {
+    "id": "EX-PK-26",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je passagier wil uitstappen. Mag je hier in de bocht op de rijbaan stoppen?",
+    "afbeelding": "schema-ex-parkeren-bocht-haag",
+    "opties": [
+      "Ja, als je passagier snel uitstapt",
+      "Ja, als je dicht tegen de haag stopt",
+      "Nee, niet in een bocht waar je weinig ziet"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "In een bocht of bij een heuveltop waar je onvoldoende ziet, mag je op de rijbaan niet stilstaan of parkeren. Wie achter je de bocht doorkomt, ziet je te laat.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 24, 6° (op de rijbaan nabij de top van een helling en in een bocht wanneer de zichtbaarheid onvoldoende is). KB 30 september 2005 (graden): wegcode 24, 6° staat bij de 2de graad (hoofdstuk II), niet bij de 3de of 4de graad. Gewoon."
+  }
+]

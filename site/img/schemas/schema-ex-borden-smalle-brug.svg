@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
+<title id="t">Een smalle brug over een beek</title>
+<desc id="d">Zicht door de voorruit bij lichte mist: de weg wordt smaller en gaat over een smalle brug met lage borstweringen. Rechts staat een vierkant blauw bord met een witte en een rode pijl. Aan de overkant, een eind na de brug, komt een auto met lichten aan naar de brug toe. Op de brug rijdt niemand.</desc>
+<defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9cdd2"/><stop offset="1" stop-color="#dfe2e5"/></linearGradient><linearGradient id="fog2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe2e5" stop-opacity="0.18"/><stop offset="0.5" stop-color="#dfe2e5" stop-opacity="0.18"/><stop offset="0.72" stop-color="#dfe2e5" stop-opacity="0.108"/><stop offset="1" stop-color="#dfe2e5" stop-opacity="0.15"/></linearGradient></defs>
+<rect width="800" height="500" fill="#86b96b"/>
+<rect x="0" y="0" width="800" height="201" fill="url(#sky1)" />
+<rect x="0" y="200" width="800" height="300" fill="#a9b3a6" />
+<polygon points="-815.79,515.79 805.26,515.79 403.85,203 388.45,203" fill="#5f646b" />
+<polygon points="-4880,320 5680,320 2914.29,257.14 -2114.29,257.14" fill="#88a37f" />
+<polygon points="-3661.54,292.31 4461.54,292.31 3178.95,263.16 -2378.95,263.16" fill="#6f9fbf" />
+<polygon points="-2114.29,257.14 2914.29,257.14 532,203 268,203" fill="#9bb39a" />
+<polygon points="207.5,250 464.17,250 403.85,203 388.45,203" fill="#5f646b" />
+<polygon points="-143.53,341.18 581.18,341.18 488,309.09 152,309.09" fill="#5f646b" />
+<polygon points="152,309.09 488,309.09 446.1,257.14 270.1,257.14" fill="#7b7f85" />
+<polygon points="152,309.09 488,309.09 486.82,307.62 155.34,307.62" fill="#4a4e54" />
+<polygon points="269.16,257.55 446.43,257.55 446.1,257.14 270.1,257.14" fill="#4a4e54" />
+<polygon points="270.1,257.14 446.1,257.14 464.17,250 207.5,250" fill="#5f646b" />
+<polygon points="1.8,500 28.2,500 187.54,371.43 172.46,371.43" fill="#fff"/>
+<polygon points="338.74,246.15 342.8,246.15 348.72,241.38 345.08,241.38" fill="#fff"/><polygon points="358.08,231.58 360.86,231.58 363.73,229.27 361.15,229.27" fill="#fff"/><polygon points="368.14,224 370.26,224 371.94,222.64 369.95,222.64" fill="#fff"/><polygon points="374.31,219.35 376.01,219.35 377.12,218.46 375.5,218.46" fill="#fff"/><polygon points="378.48,216.22 379.9,216.22 380.69,215.58 379.31,215.58" fill="#fff"/><polygon points="381.48,213.95 382.71,213.95 383.29,213.48 382.1,213.48" fill="#fff"/><polygon points="383.75,212.24 384.82,212.24 385.28,211.88 384.23,211.88" fill="#fff"/><polygon points="385.52,210.91 386.48,210.91 386.84,210.62 385.9,210.62" fill="#fff"/><polygon points="386.94,209.84 387.81,209.84 388.1,209.6 387.26,209.6" fill="#fff"/><polygon points="388.11,208.96 388.9,208.96 389.14,208.76 388.37,208.76" fill="#fff"/><polygon points="389.09,208.22 389.81,208.22 390.02,208.05 389.31,208.05" fill="#fff"/><polygon points="389.92,207.59 390.59,207.59 390.76,207.45 390.11,207.45" fill="#fff"/><polygon points="390.63,207.06 391.25,207.06 391.4,206.94 390.79,206.94" fill="#fff"/><polygon points="391.25,206.59 391.83,206.59 391.96,206.49 391.39,206.49" fill="#fff"/><polygon points="391.79,206.19 392.33,206.19 392.45,206.09 391.91,206.09" fill="#fff"/><polygon points="392.27,205.83 392.78,205.83 392.88,205.74 392.38,205.74" fill="#fff"/><polygon points="392.69,205.5 393.18,205.5 393.27,205.43 392.79,205.43" fill="#fff"/><polygon points="393.07,205.22 393.53,205.22 393.62,205.15 393.16,205.15" fill="#fff"/><polygon points="393.42,204.96 393.85,204.96 393.93,204.9 393.5,204.9" fill="#fff"/><polygon points="393.73,204.72 394.14,204.72 394.21,204.67 393.8,204.67" fill="#fff"/><polygon points="394.01,204.51 394.41,204.51 394.47,204.46 394.08,204.46" fill="#fff"/><polygon points="394.27,204.32 394.65,204.32 394.71,204.27 394.33,204.27" fill="#fff"/><polygon points="394.51,204.14 394.87,204.14 394.92,204.1 394.56,204.1" fill="#fff"/><polygon points="394.73,203.97 395.08,203.97 395.12,203.93 394.78,203.93" fill="#fff"/><polygon points="394.93,203.82 395.26,203.82 395.31,203.79 394.98,203.79" fill="#fff"/><polygon points="395.11,203.68 395.44,203.68 395.48,203.65 395.16,203.65" fill="#fff"/><polygon points="395.29,203.55 395.6,203.55 395.64,203.52 395.33,203.52" fill="#fff"/><polygon points="395.45,203.43 395.75,203.43 395.79,203.4 395.49,203.4" fill="#fff"/><polygon points="395.6,203.31 395.89,203.31 395.93,203.29 395.64,203.29" fill="#fff"/><polygon points="395.74,203.21 396.02,203.21 396.06,203.18 395.78,203.18" fill="#fff"/><polygon points="395.87,203.11 396.15,203.11 396.18,203.08 395.91,203.08" fill="#fff"/><polygon points="396,203.02 396.26,203.02 396.28,203 396.02,203" fill="#fff"/>
+<rect x="1386.86" y="-5.71" width="37.71" height="377.14" fill="#5a4232"/>
+<ellipse cx="1405.71" cy="-156.57" rx="251.43" ry="276.57" fill="#9aa69a" opacity="0.6"/>
+<rect x="-716.5" y="20" width="33" height="330" fill="#5a4232"/>
+<ellipse cx="-700" cy="-112" rx="220" ry="242" fill="#9aa69a" opacity="0.6"/>
+<rect x="551.41" y="157.65" width="7.76" height="77.65" fill="#5a4232"/>
+<ellipse cx="555.29" cy="126.59" rx="51.76" ry="56.94" fill="#9aa69a" opacity="0.6"/>
+<rect x="221.07" y="168" width="5.87" height="58.67" fill="#5a4232"/>
+<ellipse cx="224" cy="144.53" rx="39.11" ry="43.02" fill="#9aa69a" opacity="0.6"/>
+<rect x="303.2" y="210.9" width="39.6" height="16.94" rx="2.2" fill="#b0473f"/><path d="M306.37 211.52 L311.12 199.2 L334.88 199.2 L339.63 211.52 Z" fill="#2c3a48"/><rect x="305.18" y="214.6" width="7.92" height="3.08" fill="#fff8d0"/><rect x="332.9" y="214.6" width="7.92" height="3.08" fill="#fff8d0"/><circle cx="309.14" cy="216.14" r="11.88" fill="#fff6c8" opacity="0.4"/><circle cx="336.86" cy="216.14" r="11.88" fill="#fff6c8" opacity="0.4"/><rect x="304.78" y="227.54" width="6.34" height="3.08" fill="#111"/><rect x="334.88" y="227.54" width="6.34" height="3.08" fill="#111"/>
+<polygon points="152,309.09 270.1,257.14 270.1,219.43 152,237.09" fill="#b7b2a8" stroke="#8c877e" stroke-width="0.6"/>
+<polygon points="152,237.09 270.1,219.43 270.1,214.4 152,227.49" fill="#d8d3c8"/>
+<polygon points="488,309.09 446.1,257.14 446.1,219.43 488,237.09" fill="#b7b2a8" stroke="#8c877e" stroke-width="0.6"/>
+<polygon points="488,237.09 446.1,219.43 446.1,214.4 488,227.49" fill="#d8d3c8"/>
+<rect x="0" y="0" width="800" height="500" fill="url(#fog2)" />
+<rect x="665.04" y="72" width="8.28" height="269.18" fill="#8d949e"/>
+<g><title>Verkeersbord: Smalle doorgang: voorrang op tegenliggers</title><rect x="627.76" y="72" width="82.82" height="124.24" rx="4.97" fill="rgb(0,0,255)" stroke="#fff" stroke-width="4.14"/>
+<polygon points="677.87,183.81 690.3,183.81 690.3,109.27 698.99,109.27 684.08,84.42 669.18,109.27 677.87,109.27" fill="#fff"/>
+<polygon points="649.3,99.33 655.92,99.33 655.92,151.51 661.72,151.51 652.61,168.9 643.5,151.51 649.3,151.51" fill="rgb(255,0,0)"/>
+</g>
+<path d="M0 500 L0 452 Q400 418 800 452 L800 500 Z" fill="#4a5260"/>
+<path d="M0 500 L0 470 Q400 446 800 470 L800 500 Z" fill="#1f232a"/>
+<path d="M95 500 Q100 452 225 448 Q350 452 355 500" fill="none" stroke="#0b0c0f" stroke-width="16"/>
+</svg>
