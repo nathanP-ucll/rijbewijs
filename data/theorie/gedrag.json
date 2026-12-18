@@ -9,8 +9,8 @@
       ],
       "titel": "Alcohol: de wettelijke grenzen",
       "titelKort": "Alcoholgrenzen",
-      "kort": ["Gewone bestuurder: 0,5 g/l bloed of 0,22 mg/l adem","Professionele bestuurder: 0,2 g/l bloed of 0,09 mg/l adem","Vanaf ongeveer 0,8 g/l: rijbewijs 15 dagen ingetrokken","Beste keuze: rijd je, dan drink je niet"],
-      "uitleg": "Rijden onder invloed van alcohol wordt beoordeeld met een meting: een **ademtest** (in mg alcohol per liter uitgeademde lucht) of een **bloedproef** (in gram alcohol per liter bloed, g/l; 1 g/l = 1 promille). Er zijn drie belangrijke grenzen:\n\n- **Gewone bestuurders**: vanaf **0,5 g/l** bloed (0,5 promille) of **0,22 mg/l** uitgeademde lucht ben je strafbaar.\n- **Professionele bestuurders**: een lagere grens, vanaf **0,2 g/l** bloed of **0,09 mg/l** adem.\n- Wie hoger scoort, krijgt zwaardere gevolgen. Vanaf ongeveer **0,8 g/l** (0,35 mg/l) wordt je rijbewijs bovendien ter plaatse **15 dagen ingetrokken**.\n\nZelfs een lage hoeveelheid alcohol (al vanaf ongeveer 0,2 g/l) kan je rijgedrag beïnvloeden. De enige veilige keuze is dus: als je rijdt, drink je niet.",
+      "kort": ["Gewone bestuurder: 0,5 g/l bloed of 0,22 mg/l adem","Professionele bestuurder: 0,2 g/l bloed of 0,09 mg/l adem","Vanaf ongeveer 0,8 g/l: rijbewijs meestal meteen 15 dagen kwijt","Beste keuze: rijd je, dan drink je niet"],
+      "uitleg": "Rijden onder invloed van alcohol wordt beoordeeld met een meting: een **ademtest** (in mg alcohol per liter uitgeademde lucht) of een **bloedproef** (in gram alcohol per liter bloed, g/l; 1 g/l = 1 promille). Er zijn drie belangrijke grenzen:\n\n- **Gewone bestuurders**: vanaf **0,5 g/l** bloed (0,5 promille) of **0,22 mg/l** uitgeademde lucht ben je strafbaar.\n- **Professionele bestuurders**: een lagere grens, vanaf **0,2 g/l** bloed of **0,09 mg/l** adem.\n- Wie hoger scoort, krijgt zwaardere gevolgen. Vanaf ongeveer **0,8 g/l** (0,35 mg/l) neemt de politie je rijbewijs in de praktijk bovendien meteen af, voor **15 dagen**. Dat is een richtlijn van het parket; volgens de wet kan het al vanaf 0,5 g/l.\n\nZelfs een lage hoeveelheid alcohol (al vanaf ongeveer 0,2 g/l) kan je rijgedrag beïnvloeden. De enige veilige keuze is dus: als je rijdt, drink je niet.",
       "regels": [
         {
           "bestuurder": "Gewone bestuurder (ook beginnende bestuurder, nu nog)",
@@ -23,7 +23,7 @@
           "adem (mg/l)": "0,09"
         },
         {
-          "bestuurder": "Rijbewijs 15 dagen ingetrokken ter plaatse",
+          "bestuurder": "Rijbewijs meestal meteen 15 dagen kwijt",
           "bloed (g/l)": "vanaf 0,8",
           "adem (mg/l)": "vanaf 0,35"
         }
@@ -93,7 +93,7 @@
       "titel": "Alcoholslot",
       "titelKort": "Alcoholslot",
       "kort": ["Motor start pas na blaastest onder 0,09 mg/l","Verplicht vanaf 1,8 promille of zware recidive","Mogelijk vanaf 0,8 promille","Duur: 1 tot 3 jaar, of levenslang","Je betaalt zelf en volgt een programma"],
-      "uitleg": "Een **alcoholslot** is een blaastoestel in de wagen: de motor start pas na een blaastest die onder **0,09 mg/l** blijft (minder dan 0,2 promille). De rechter kan het opleggen na een veroordeling voor rijden onder invloed.\n\n- **Verplicht** voor de rechter bij een alcoholintoxicatie van minstens **1,8 promille** (de rechter moet afwijken uitdrukkelijk motiveren), of bij zware recidive: tweemaal minstens **1,2 promille** binnen **3 jaar**.\n- **Mogelijk** (niet verplicht) vanaf 0,8 promille, bij dronkenschap of lichtere recidive.\n- Duur: **1 tot 3 jaar**, of levenslang.\n- Het slot moet door een erkend dienstencentrum in elk voertuig geplaatst worden dat je wil besturen; je betaalt de kosten zelf en volgt een omkaderingsprogramma.\n- Zonder alcoholslot mag je gedurende de veroordeling geen motorvoertuig besturen waarvoor een rijbewijs nodig is.",
+      "uitleg": "Een **alcoholslot** is een blaastoestel in de wagen: de motor start pas na een blaastest die onder **0,09 mg/l** blijft (minder dan 0,2 promille). De rechter kan het opleggen na rijden met 0,8 promille of meer, dronkenschap of herhaling.\n\n- **Verplicht** voor de rechter bij een alcoholintoxicatie van minstens **1,8 promille** (de rechter moet afwijken uitdrukkelijk motiveren), of bij zware recidive: tweemaal minstens **1,2 promille** binnen **3 jaar**.\n- **Mogelijk** (niet verplicht) vanaf 0,8 promille, bij dronkenschap of lichtere recidive.\n- Duur: **1 tot 3 jaar**, of levenslang.\n- Het slot moet door een erkend dienstencentrum in elk voertuig geplaatst worden dat je wil besturen; je betaalt de kosten zelf en volgt een omkaderingsprogramma.\n- Zonder alcoholslot mag je gedurende de veroordeling geen motorvoertuig besturen waarvoor een rijbewijs nodig is.",
       "regels": [],
       "kaders": [
         {

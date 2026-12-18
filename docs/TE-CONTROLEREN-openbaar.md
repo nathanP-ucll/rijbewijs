@@ -9,7 +9,7 @@ Niet in de theorie opgenomen of enkel voorzichtig geformuleerd. Hoofdbron: gecon
 5. **E-borden voor haltes**: de KB bevat geen E-bord voor bus/tramhaltes (E-borden gaan over parkeren). Haltebord heeft geen code in de KB. F19 = eenrichtingsverkeer, geen openbaarvervoerbord. B-borden voor bus/tram niet gevonden. Opdracht vermeldde ze; niet opgenomen.
 6. **Voorrang bus bij vertrek uit halte**: bevestigd, enkel binnen de bebouwde kom (art. 39), enkel bus en trolleybus.
 7. **Overgangsdatum busstrook taxi/schoolvervoer**: omzendbrief AWV 2024/13 noemt 1 januari 2027, de huidige KB-tekst (art. 85.33) noemt 31 mei 2027. Theorie volgt de KB-tekst; datum later opnieuw nakijken.
-8. **Nieuwe wegcode 1 juni 2027**: nieuwe regels voor busstrook/tram (onder meer gerapporteerd: stilstaan/parkeren op busstrook verboden) komen van commerciële sites en zijn niet geverifieerd; niet opgenomen. Cursus vermeldt enkel de datum.
+8. **Nieuwe wegcode 1 juni 2027**: nieuwe regels voor busstrook/tram (onder meer gerapporteerd: stilstaan/parkeren op busstrook verboden) komen van commerciële sites en zijn niet geverifieerd; niet opgenomen. Cursus vermeldt enkel de datum. *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 9. **Strafgraden** (bv. overtreding rode lichten/overweg): niet geverifieerd, niet opgenomen.
 10. **Pech op overweg, plaats van de locatiegegevens**: bronnen spreken elkaar licht tegen (sticker op paal vs. op lichtmast). Theorie zegt enkel "locatiegegevens ter plaatse".
 

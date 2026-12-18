@@ -96,6 +96,9 @@
 <rect x="565.56" y="456" width="128.88" height="52.48" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
 <text x="630" y="476" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="630" dy="0">30 m achter</tspan><tspan x="630" dy="21.24">de auto</tspan></text>
 <line x1="540" y1="142" x2="540" y2="468" stroke="#1c2230" stroke-width="3" stroke-dasharray="4 6"/>
+<line x1="528" y1="142" x2="552" y2="142" stroke="#1c2230" stroke-width="3" />
+<line x1="528" y1="228" x2="552" y2="228" stroke="#1c2230" stroke-width="3" />
+<line x1="528" y1="468" x2="552" y2="468" stroke="#1c2230" stroke-width="3" />
 <circle cx="162" cy="63" r="18" fill="#1c2230" opacity=".12"/>
 <circle cx="160" cy="60" r="18" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
 <circle cx="155.5" cy="55.5" r="9" fill="#58ad62" />

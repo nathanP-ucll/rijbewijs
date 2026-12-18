@@ -10,7 +10,7 @@ Wat hieronder "open" staat, is NIET (of enkel voorzichtig) in het boek opgenomen
    Inhoud volgens https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg: bij pech of ongeval alle
    richtingaanwijzers verplicht als dat kan, anders de driehoek op 100 m op autosnelweg en autoweg; hesje ook op autowegen
    en in tunnels. In h10 staat dit op een aparte pagina (10.6) met "gepland". Alle vermeldingen van 2027 zijn weg.
-   LET OP: de FOD-pagina zelf vermeldt nog "1 juni 2027" (verouderd).
+   LET OP: de FOD-pagina zelf vermeldt nog "1 juni 2027" (verouderd). *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 2. **Brandwonden 20 minuten koelen**: Rode Kruis-affiche mei 2026 (handen, 20 min koelen, 112 bij ernstig, bedekken; ernstig: nat verband of plastic folie).
 3. **Vluchtmisdrijf strafmaat**: Wegverkeerswet art. 33 op wegcode.be (nieuwe straf-niveaus): basis geldboete 1.600-16.000 euro, rechter kan verval geven;
    met gewonden zwaarder niveau en verval van minstens 3 maanden, herstel na theoretisch en praktisch examen en onderzoeken. Boek blijft algemeen ("hoge geldboete, rijverbod; met gewonden ook cel, minstens 3 maanden rijverbod, opnieuw examens").

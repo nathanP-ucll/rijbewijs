@@ -19,7 +19,7 @@ Algemeen: alle artikelnummers/afstanden komen uit de tekst van het KB van 1/12/1
 - Boetebedragen werden bewust niet opgenomen (Touring noemt eerste graad; bedrag kan wijzigen).
 
 ## Staat van de regelgeving (2026-11)
-- Het KB 1975 is nog in werking; de nieuwe **Code van de openbare weg** gaat in op **1 juni 2027** (uitgesteld van 1/9/2026): o.a. afschaffing halfmaandelijks beurtelings parkeren, C35 ook voor motorfietsen, stilstaanverbod bijkomend op busstroken/rotondes/plaatsen voor personen met een handicap, gevarendriehoek niet meer altijd verplicht. In de theorie enkel als "toekomst"-kader.
+- Het KB 1975 is nog in werking; de nieuwe **Code van de openbare weg** gaat in op **1 juni 2027** (uitgesteld van 1/9/2026): o.a. afschaffing halfmaandelijks beurtelings parkeren, C35 ook voor motorfietsen, stilstaanverbod bijkomend op busstroken/rotondes/plaatsen voor personen met een handicap, gevarendriehoek niet meer altijd verplicht. In de theorie enkel als "toekomst"-kader. *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 - KB 12/3/2023: busstrook en bijzondere overrijdbare bedding maken geen deel meer uit van de rijbaan (verwerkt).
 - "Voorrang verliezen na stoppen" valt buiten dit thema (thema voorrang).
 

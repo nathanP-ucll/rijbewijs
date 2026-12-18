@@ -1,6 +1,6 @@
 # Te controleren: borden (les 1)
 
-Bron voor alle bordcodes en benamingen: geconsolideerd KB 1/12/1975 (wegcode.be, gedownload 30/10/2026), BORD-001, aangevuld met MB 11/10/1976 (BORD-002). Tot 1 juni 2027 blijft dit de geldende tekst; de nieuwe Code van de openbare weg (KB 3/6/2024) is uitgesteld naar 1 juni 2027 (BORD-004, BORD-005).
+Bron voor alle bordcodes en benamingen: geconsolideerd KB 1/12/1975 (wegcode.be, gedownload 30/10/2026), BORD-001, aangevuld met MB 11/10/1976 (BORD-002). Tot 1 juni 2027 blijft dit de geldende tekst; de nieuwe Code van de openbare weg (KB 3/6/2024) is uitgesteld naar 1 juni 2027 (BORD-004, BORD-005). *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 
 ## Open punten
 
@@ -14,6 +14,6 @@ Bron voor alle bordcodes en benamingen: geconsolideerd KB 1/12/1975 (wegcode.be,
 8. **Afschaffing "voorrang verliezen na stoppen"**: buiten dit thema (voorrang, les 2) en hier niet geverifieerd. Niet in de bordentheorie opgenomen.
 9. **Gele lijnen.** In de geconsolideerde tekst komt alleen de gele onderbroken streep langs de rijbaanrand voor (art. 75.1.2, parkeerverbod op de rijbaan langs de streep). Gele zigzaglijnen, gele doorlopende lijnen e.d. staan niet in het KB; ze zijn niet opgenomen. Het curriculum-item T10 vermeldt "gele lijnen" dus enkel de onderbroken gele rand.
 10. **Examenrelevantie F-borden.** F25-F77 (bewegwijzering/voorzieningen) zijn beknopt behandeld; controleer met proefexamens welke daarvan echt gevraagd worden.
-11. **E5, E7, E11** verliezen hun betekenis op 1 juni 2027 (BORD-003). Als de cursus na die datum gebruikt wordt, moeten die blokken herzien worden.
+11. **E5, E7, E11** verliezen hun betekenis op 1 juni 2027 (BORD-003). Als de cursus na die datum gebruikt wordt, moeten die blokken herzien worden. *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 12. **Wallonie**: art. 66.1, 66.2, 67.1, 68.1 en 69.1 (plaatsing en afstand van de borden) staan in het KB expliciet "enkel Brussels en Vlaams Gewest"; voor Wallonie gelden eigen plaatsingsregels. De theorie vermeldt de 150 m-regel enkel als Vlaams/Brussels.
 13. **Artikel 22bis**: woonerf/erf = max. 20 km/u (BORD-001). Dit verschilt van de 30 km/u in zone 30 en de wegen van F99; controleer coherentie met het thema snelheden.

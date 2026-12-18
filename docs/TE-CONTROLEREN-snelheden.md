@@ -9,7 +9,7 @@ Niet in de theorie opgenomen of bewust voorzichtig geformuleerd:
 5. **Overzichtstabel wegcode.be (tabelvorm)** niet rechtstreeks gelezen; cijfers per massaklasse zijn afgeleid uit art. 11.2/11.3 en gecontroleerd met veiligverkeer.be (consistent).
 6. **Brusselse autosnelwegen**: 120 km/u is de wettelijke standaard, maar volgens veiligverkeer.be bijna overal lager bebord. Geen lijst van wegen gecontroleerd.
 7. **Fietsstraat/fietszone 30, speelstraat, voetgangerszone, vakantiezone details**: niet uitgewerkt (buiten curriculum T08/T09); vakantiezone enkel kort vermeld op basis van art. 2.49.
-8. **Nieuwe Code van de openbare weg (1 juni 2027)**: uitstel bevestigd via vlaanderen.be (besluit 5 juni 2026, nog voorontwerp met Raad van State); inhoud van eventuele nieuwe snelheidsregels onbekend en niet opgenomen.
+8. **Nieuwe Code van de openbare weg (1 juni 2027)**: uitstel bevestigd via vlaanderen.be (besluit 5 juni 2026, nog voorontwerp met Raad van State); inhoud van eventuele nieuwe snelheidsregels onbekend en niet opgenomen. *(Update 18/12/2026: uitgesteld naar 1 januari 2028, zie wegcode.be-nieuws van 9/12/2026.)*
 9. **Wallonie**: aangekondigde gefaseerde snelheidswijziging na wegclassificatie 2027 werd enkel via een zoekresultaat gevonden, niet geverifieerd. Niet opgenomen.
 10. De geconsolideerde tekst werd gelezen op wegcode.be (privaat site met FOD-steun), niet rechtstreeks op ejustice/Staatsblad; origineel Staatsblad-nazicht aanbevolen voor definitieve eindcontrole.
 11. Bronnen waren het bij Brussel eens (30 / 70 buiten kom); een toeristische site (belgievakantieland.nl) zei 50 en is genegeerd als onbetrouwbaar.

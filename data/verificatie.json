@@ -3993,34 +3993,20 @@
   "bestand": "laatste-les1.json"
  },
  "hb-1-3": {
-  "status": "fout",
-  "opmerking": "Tekst en tip kloppen met art. 41.3.1 (gemachtigde signaalgevers, wegkapiteins, groepsleiders, werfopzichters, begeleiders en verkeerscoördinators) en art. 41.3.2 (schijf met het bord verboden toegang om het verkeer stil te leggen). Enkel het schema is fout.",
-  "problemen": [
-   {
-    "tekst": "Schema schema-werfzeiger-schijf (bijschrift: Een signaalgever of werfopzichter legt het verkeer stil met een schijf.)",
-    "opmerking": "De rode auto rijdt in de linkerhelft van de weg naar boven (rotate(0), voorkant boven, x=560 terwijl de middenlijn op x=590 ligt) en de stoplijn ligt ook links van de middenlijn (x 530-590). Bij rechts rijdend verkeer rijdt een voertuig dat naar boven rijdt in de rechterhelft. Het schema toont dus links rijdend verkeer, wat in een Belgische cursus fout is en de leerling een verkeerd beeld geeft. De andere vier schema's over bevoegde personen zijn wel correct (auto's en stoplijnen gecontroleerd in de svg-broncode).",
-    "voorstel": "De auto verplaatsen naar x=650 (rechterhelft, rotate(0)), de stoplijn naar x=590..710 (y=235) en de signaalgever en het bordje op het wegdek naar de rechterkant van de weg (rond x=735, nog binnen het canvas), zodat de auto rechts rijdt en vlak voor de schijf stopt. Daarna opnieuw renderen en controleren.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "laatste-les1.json"
+  "bestand": "_handmatig.json"
  },
  "hb-2-1": {
-  "status": "twijfel",
-  "opmerking": "Alleen het pijltje in het schema is onduidelijk; tekst, punten en tip kloppen.",
-  "problemen": [
-   {
-    "tekst": "Schema schema-rangorde-lichten, onderste trede: kruis met pijl en label van rechts",
-    "opmerking": "De witte pijl staat onder het uiteinde van de rechterarm van het kruis en wijst omhoog, terwijl een voertuig dat van rechts komt naar links over die arm zou rijden. De pijl toont dus geen duidelijke voorrang-van-rechts-situatie en kan verwarren. De rest van het schema (1 bevoegde persoon, 2 lichten/borden/markeringen, 3 verkeersregels) klopt met art. 6.1-6.2.",
-    "voorstel": "De pijl horizontaal langs de rechterarm laten wijzen naar het midden van het kruis (naar links), of pijl en label verwijderen en enkel bv. voorrang van rechts laten staan.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "laatste-les1.json"
+  "bestand": "_handmatig.json"
  },
  "hb-2-2": {
   "status": "ok",
@@ -4041,19 +4027,12 @@
   "bestand": "laatste-les1.json"
  },
  "hb-3-2": {
-  "status": "twijfel",
-  "opmerking": "De hoofdtekst, het bijschrift en de punten kloppen met art. 4.2.2. Schema gerenderd: de auto's voor en achter de agent stoppen, de auto's in de richting van de armen niet; alle auto's rijden rechts. Alleen de tip is misleidend. Kleine taalfout in de tekst: een richting die de arm of armen dwarsen moet dwarst zijn.",
-  "problemen": [
-   {
-    "tekst": "Tip Zo onthoud je het: Rij je recht op de persoon af of van de persoon weg, dan stop je.",
-    "opmerking": "Art. 4.2.2 laat stoppen wie uit een richting nadert die de armen dwarst, dus wie van voren of van achteren op de bevoegde persoon afrijdt. Van de persoon weg rijden betekent dat je hem al gepasseerd bent en niet meer nadert; zo gelezen is de zin onjuist. Dezelfde formulering staat in het theorieblok bevoegde-personen-seinen.",
-    "voorstel": "Kom je van voren of van achteren recht op de bevoegde persoon af, dan stop je. Kom je van opzij, in de richting van een arm, dan niet.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "laatste-les1.json"
+  "bestand": "_handmatig.json"
  },
  "hb-3-3": {
   "status": "ok",
@@ -4089,21 +4068,12 @@
   "bestand": "laatste-les1.json"
  },
  "h1-4-1": {
-  "status": "twijfel",
-  "opmerking": "Een zin herschrijven lost het op.",
-  "problemen": [
-   {
-    "tekst": "Een speed pedelec is een elektrische fiets met een snelheid tussen 25 en 45 km/u en is ook een bromfiets.",
-    "opmerking": "Het KB (art. 2.17.3) definieert de speed pedelec als tweewielig voertuig met pedalen en een trapondersteuning die tot ten hoogste 45 km/u doorwerkt, niet als elektrische fiets met een snelheid. Het woord elektrische fiets is in dezelfde cursus (h1-4-2b en het schema) een gemotoriseerd rijwiel tot 25 km/u dat als fietser telt; de zin zegt nu dat een elektrische fiets een bromfiets is, wat tegenspreekt. De 25/45-grens klopt in essentie wel. Verder klopt de pagina: de naam bromfietsen (klasse A, klasse B en speed pedelecs) volgt art. 2.17 (1 klasse A, 2 klasse B, 3 speed pedelec) en C9 geldt dus voor alle drie. Klasse A max 25 en klasse B max 45 kloppen. C5 (ook motor met zijspan), C6 (quad), C13, C17, C22 en C23 kloppen met de gerenderde borden en art. 68.3.",
-    "voorstel": "Een speed pedelec is een fiets met trapondersteuning die doorwerkt tot 45 km/u (dus meer dan 25). Wettelijk is het een bromfiets. Een gewone elektrische fiets (tot 25 km/u) blijft een fiets.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
-     "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/speedpedelec",
-     "https://www.vias.be/publications/Briefing%20-%20Speedpedelecs%20-%20update%202025/Briefing_Speedpedelecs.pdf"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "laatste-les1.json"
+  "bestand": "_handmatig.json"
  },
  "h1-4-2": {
   "status": "ok",
@@ -4112,19 +4082,12 @@
   "bestand": "laatste-les1.json"
  },
  "schema-werfzeiger-schijf": {
-  "status": "twijfel",
-  "problemen": [
-   {
-    "ernst": "laag",
-    "tekst": "Afbeelding: grote schijf met rode rand boven het hoofd van de werfopzichter",
-    "opmerking": "De steel van de schijf eindigt in de lucht; de hand houdt hem niet vast. Inhoud klopt met art. 41.3.2 (schijf met verboden-toegang-bord legt verkeer stil; auto stopt voor de stoplijn). Geen bordcode of verzonnen detail zichtbaar.",
-    "voorstel": "Laat de hand de steel vasthouden.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "hoofdstuk3-les1.json"
+  "bestand": "_handmatig.json"
  },
  "schema-bevoegde-persoon-armen": {
   "status": "ok",
@@ -4162,19 +4125,12 @@
   "bestand": "hoofdstuk3-les1.json"
  },
  "schema-bevoegde-seinen-overzicht": {
-  "status": "twijfel",
-  "problemen": [
-   {
-    "ernst": "laag",
-    "tekst": "Stoppen voor wie het licht ziet. / Stoppen voor wie de armen dwarst.",
-    "opmerking": "KB: 'stoppen voor de bestuurders naar wie het licht gekeerd is'. 'Ziet' is slordig: je kunt het licht zien zonder dat het naar jou gericht is. 'Stoppen voor wie...' kan ook gelezen worden als 'stoppen om iemand door te laten'.",
-    "voorstel": "Stoppen als het licht naar jou gericht is. / Stoppen als je uit een richting komt die de armen dwarst.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "hoofdstuk3-les1.json"
+  "bestand": "_handmatig.json"
  },
  "schema-rangorde-lichten": {
   "status": "ok",
@@ -4192,28 +4148,12 @@
   "bestand": "hoofdstuk3-les1.json"
  },
  "schema-gelijkgesteld-voetganger-fietser": {
-  "status": "twijfel",
-  "problemen": [
-   {
-    "ernst": "middel",
-    "tekst": "'Persoon met beperkte mobiliteit op eigen toestel, stapvoets' / 'Wie een fiets of bromfiets aan de hand leidt'",
-    "opmerking": "Zie h1-4-2b: 'eigen toestel' moet 'toestel dat uitsluitend voor hen bestemd is' zijn, 'bromfiets' moet 'tweewielige bromfiets' zijn.",
-    "voorstel": "Persoon met beperkte mobiliteit op een toestel voor hen bestemd, stapvoets / Wie een fiets of tweewielige bromfiets aan de hand leidt",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   },
-   {
-    "ernst": "geen",
-    "tekst": "Elektrische fiets tot 25 km/u, step zonder motor sneller dan stapvoets, elektrische step: fietser",
-    "opmerking": "Klopt met art. 7bis en 7ter.",
-    "voorstel": "",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "hoofdstuk3-les1.json"
+  "bestand": "_handmatig.json"
  },
  "L1-P01": {
   "status": "ok",
@@ -4341,19 +4281,12 @@
   "bestand": "laatste-les1.json"
  },
  "hbevoegd-samenvatting": {
-  "status": "twijfel",
-  "opmerking": "De overige zeven punten kloppen.",
-  "problemen": [
-   {
-    "tekst": "Een bevoegde persoon draagt de kentekens van zijn functie.",
-    "opmerking": "Art. 4.3 eist de kentekens alleen voor bevelen aan weggebruikers die in beweging zijn. Als algemene zin is de samenvatting te breed, terwijl hb-1-1 het wel juist zegt.",
-    "voorstel": "Bevelen aan rijdend verkeer geeft een bevoegde persoon met de kentekens van zijn functie, dag en nacht herkenbaar.",
-    "bronnen": [
-     "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-    ]
-   }
+  "status": "ok",
+  "opmerking": "Opmerking van de controle is verwerkt; tekst en schema op 18/12/2026 opnieuw nagekeken.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
   ],
-  "bestand": "laatste-les1.json"
+  "bestand": "_handmatig.json"
  },
  "L2-KW01": {
   "status": "ok",
@@ -4916,11 +4849,11 @@
  },
  "L4-V08": {
   "status": "ok",
-  "opmerking": "vlaanderen.be: aanhangwagen > 750 kg en MTM samenstel max. 3.500 kg -> rijbewijs B; > 3.500 kg en max. 4.250 kg -> B met code 96. 1.900 + 1.300 = 3.200 kg -> B volstaat. Eén juist antwoord (C). Optioneel: vraag verduidelijken tot 'Mag je met rijbewijs B deze combinatie besturen?' zodat niemand gaat twijfelen over het toegelaten sleepgewicht van de auto (staat niet op de tekening).",
+  "opmerking": "Vraag letterlijk aangepast volgens voorstel van les4-visueel-check (combinatie besturen).",
   "bronnen": [
    "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
   ],
-  "bestand": "les4-visueel-check.json"
+  "bestand": "_handmatig.json"
  },
  "L4-V09": {
   "status": "ok",

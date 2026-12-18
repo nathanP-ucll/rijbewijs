@@ -234,6 +234,7 @@ const veh = (s, nr, label, x, y) => ({ nr, label, ...pct(s, x, y) });
   s.label(R + 120, 236, '10 m achter\nde auto', { size: 18, stroke: INK });
   s.label(R + 120, 476, '30 m achter\nde auto', { size: 18, stroke: INK });
   s.line(R + 30, 142, R + 30, 468, INK, 3, 'stroke-dasharray="4 6"');
+  [142, 228, 468].forEach(y => s.line(R + 18, y, R + 42, y, INK, 3)); // maatstreepjes: auto, B, A
   [[160, 60], [180, 330], [150, 520], [690, 80], [700, 330], [650, 560]].forEach(([x, y]) => tree(s, x, y, 18));
   done(s, { blok: 'ongeval-gevarendriehoek', bron: ['ONGE-001'] }, { zones: [zA, zB, zC] });
 })();
