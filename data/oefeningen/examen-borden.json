@@ -52,7 +52,8 @@
     "examen": true,
     "eindtest": false,
     "examenstijl": true,
-    "opmerking": "KB 30 september 2005 (graden): het hoogtebord staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 68.3: hoogte lading inbegrepen. Het bord is zelf getekend (de beschikbare bordafbeelding toont 4,50 m). Doordenker."
+    "opmerking": "KB 30 september 2005 (graden): het hoogtebord staat niet bij de 2de tot 4de graad. Gewoon. Wegcode 68.3: hoogte lading inbegrepen. Het bord is zelf getekend (de beschikbare bordafbeelding toont 4,50 m). Doordenker.",
+    "groep": "bx-brug-hoogte"
   },
   {
     "id": "EX-BM-03",
@@ -562,7 +563,8 @@
     "examen": true,
     "eindtest": false,
     "examenstijl": true,
-    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is geen overtreding; de tegenligger laten gaan ook niet. Gewoon. Wegcode 67.3 (smalle doorgang, voorrang op tegenliggers). Mist: rustig rijden."
+    "opmerking": "KB 30 september 2005 (graden): het juiste antwoord is geen overtreding; de tegenligger laten gaan ook niet. Gewoon. Wegcode 67.3 (smalle doorgang, voorrang op tegenliggers). Mist: rustig rijden.",
+    "groep": "bx-doorgang"
   },
   {
     "id": "EX-BM-21",
@@ -648,7 +650,10 @@
     "eindtest": false,
     "examenstijl": true,
     "opmerking": "KB 30 september 2005 (graden): op het fietspad rijden staat niet bij de 3de of 4de graad. Gewoon. Wegcode 74 (fietspad met twee onderbroken strepen).",
-    "groep": "wg-rechts-inhalen"
+    "groep": [
+      "wg-rechts-inhalen",
+      "bm-fietspad-strepen"
+    ]
   },
   {
     "id": "EX-BM-24",

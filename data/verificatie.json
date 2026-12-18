@@ -4537,6 +4537,229 @@
   ],
   "bestand": "examen-borden-check.json"
  },
+ "EX-BX-01": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"bx-doorgang\" staat ook op EX-BM-20 en EX-BX-03 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-02": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"bx-brug-hoogte\" staat ook op EX-BM-02 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-03": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Foto (gezien) toont rechts B19: rond bord met rode rand, zwarte pijl omlaag, rode pijl omhoog; de tegenligger rijdt al uit de doorgang. Uitleg juist. Gewicht zwaar nu terecht: KB 30/9/2005 art. 3, 5° (3de graad) citeert wegcode 15.2: 'De bestuurder, waarvan het doorrijden belemmerd wordt door een hindernis ... moet vertragen en, zo nodig, stoppen om de tegemoetkomende weggebruikers doorgang te verlenen.' (B19 zelf staat niet in de graadlijsten; de 3de graad komt via 15.2.) Opties gemengd zonder probleem. Groep bx-doorgang gedeeld met EX-BX-01 en EX-BM-20: terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-04": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Bord 20 duidelijk op de foto; gele naambordjes zijn geen F1. C43: 'Vanaf het verkeersbord tot en met het volgend kruispunt' (wegcode 68.3). Nieuwe uitleg ('gaat voor op de gewone 30 km/u van Brussel') klopt met art. 11.1 Brussel en spreekt BX-10/BX-19 niet meer tegen. 30 en 50 fout. Zwaar (maximumsnelheid).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-05": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"sn-onderbord-fiets\" (naast bx-bev-fietser) staat ook op EX-SN-03, EX-SN-02, EX-SN-26 en EX-BM-04 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-06": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Foto: alleen grondmarkering 'Rue cyclable / Fietsstraat', geen bord F111. 'Ja' is in elke lezing juist: 'Motorvoertuigen hebben toegang tot fietszones.' (wegcode 22novies). Nieuwe uitleg zegt nu correct dat 30 km/u en niet inhalen gelden waar het bord fietszone staat. Gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-07": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"pk-onderbrug\" (naast bx-tunnel-stilstaan) staat ook op EX-PK-08 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-08": {
+  "status": "ok",
+  "opmerking": "Parkeerbord met onderbord TAXIS (+ 18 m) en gele TAXI-markering: plaats voorbehouden voor taxi's (art. 70.2.1). Gewoon terecht. Foto Auguste Ortsstraat Brussel, Raf24, CC BY-SA 3.0/GFDL klopt (Commons-bestandsgeschiedenis noemt ook Lemonnierlaan, beide Brussel). Alle platen vervaagd; voetgangers van achteren, gezichten niet herkenbaar. Leesbaar op 390. Geen dubbel.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://commons.wikimedia.org/wiki/File:Rue_Auguste_Orts.jpg"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-09": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld (800/390): F4b goed leesbaar, rechts verkeer, snelheidsmeter nu op 26 (geen hint meer). Wegcode 11.1 Brussel: 'Binnen de bebouwde kommen is de snelheid beperkt tot 30 km per uur'; C43 30 boven F1 geldt in heel de kom (68.3). 30 enig juist, zwaar. Groep bx-kom30 nu ook op EX-SN-30. (Optioneel, niet nodig: Vlaams tegenstuk EX-SN-11 heeft een ander antwoord.)",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-10": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld: kruispunt nu duidelijk op 800 en 390 px (verkeerslichten, stopstreep, kruisende rode auto), bord 50 vlak ervoor. C43 geldt 'tot en met het volgend kruispunt' (68.3); daarna 30 (11.1 Brussel en de premisse). 30 enig juist, zwaar. Groep [bx-kom30, sn-bord-kruispunt] klopt met EX-SN-30, EX-SN-01 en EX-SN-18.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-11": {
+  "status": "ok",
+  "opmerking": "Art. 22bis 4° a: in een woonerf is parkeren verboden behalve op met P afgebakende plaatsen of waar een bord het toelaat. Beeld (800/390): bord woonerf, P-vak links met auto's, rechts lege strook zonder P. Gewoon terecht. Geen dubbel (EX-SN-14/GD-13 testen snelheid/kind).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-12": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Bord + onderbord nu groot getekend: 'Uitgezonderd laden en lossen van 6 tot 10 h' leesbaar op 390 px. Wegcode 22sexies.1 2° noemt laden/lossen (a) en taxi's die personen laten in- en uitstappen (b) apart: iemand afzetten is geen laden of lossen. 'Nee' enig juist; gewoon terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-13": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Onderbord leesbaar op gsm (zie BX-12). Wegcode 22sexies.1 2° a: toegang voor 'de voertuigen die in die zones moeten laden of lossen', binnen de beperkingen op het bord (6 tot 10 h). Om 11 uur dus nee; 'altijd' fout. Gewoon terecht. Groep met BX-12 terecht (zelfde bord).",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-14": {
+  "status": "ok",
+  "opmerking": "NIEUWE vraag. Wet juist: wegcode 72.5 3°: 'De andere voertuigen mogen: a) op de busstrook rijden om omheen een hindernis op de rijbaan te rijden'; de busstrook is afgebakend door 'brede witte onderbroken strepen' (72.5 1°), zoals getekend. Beeld (800/390): bestelwagen met alarmlichten op jouw strook, F17 en BUS-markering rechts, links een doorlopende streep met tegenligger: 'Ja' enig juist, beide 'Nee'-opties echt fout. Gewoon terecht (72.5 staat niet in KB 30/9/2005 graad 2-4). Opties mengbaar. DUBBEL/PARTNER: EX-OV-21 ('Je wil gewoon rechtdoor. Mag je met je personenauto op deze strook rijden?' -> Nee) gebruikt hetzelfde getekende straatbeeld met dezelfde busstrook en test dezelfde regel (wanneer mag een auto op de busstrook, 72.5 3°); de uitleg van OV-21 noemt zelfs de hindernis-uitzondering, en de foute optie van BX-14 ('Nee, alleen bussen mogen op de busstrook') is bijna het juiste antwoord van OV-21. Samen in één examen verraden ze elkaar. EX-GD-07 (file, 300 m voor afslaan) en EX-OV-24 (oprit) testen andere uitzonderingen van 72.5 3° en een ander feit: geen gedeeld label nodig. — Verwerkt: groep [\"bx-busstrook-hindernis\",\"ov-busstrook-auto\"], EX-OV-21 kreeg \"ov-busstrook-auto\".",
+  "voorstel": "groep van EX-BX-14 -> [\"bx-busstrook-hindernis\", \"ov-busstrook-auto\"] en EX-OV-21 groep \"ov-busstrook-auto\" (OV-21 heeft nu geen groep). Geen tekstwijziging.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-15": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"wg-stilstaan\" (naast bx-laden-e1) staat ook op EX-WG-23, EX-WG-18 en EX-PK-23 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-16": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld nu met duidelijk onderbord parkeerschijf onder het P-bord. Wegcode 27.1.3 (schijf niet wijzigen voor het voertuig de plaats verlaten heeft; 'Het is verboden onjuiste aanduidingen op de schijf te laten verschijnen'). 'Nee' enig juist, gewoon.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-17": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Onderbord met grote parkeerschijf nu duidelijk op 800 en 390 px: wie het bord leest, weet dat de schijf verplicht is. 5 minuten winkelen = parkeren (2.23); schijf op werkdagen 9-18 u (27.1). 'Ja' enig juist, gewoon. Groep [bx-schijf, wg-schijf] klopt met EX-WG-21/22 en EX-BX-16.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-18": {
+  "status": "ok",
+  "opmerking": "Herverificatie: alleen groep nagekeken. Label \"ov-rechtsaf-busstrook\" (naast bx-busstrook-fiets) staat ook op EX-OV-11 in data/oefeningen/examen-*.json; overeenkomstig het eerdere voorstel. Inhoud was bij de eerste controle al juist bevonden.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-19": {
+  "status": "ok",
+  "opmerking": "C43 50 geldt tot het volgende kruispunt (art. 68.3); in de getekende tunnel geen kruispunt -> 50. 70 en 30 fout. Zwaar terecht. Beeld (800/390) duidelijk. Geen dubbel (SN-01 vraagt tot waar het bord geldt).",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-20": {
+  "status": "ok",
+  "opmerking": "C1 met onderbord UITGEZONDERD + fiets (M2, art. 68.4): verbod geldt niet voor fietsers, wel voor auto's. C1 negeren = 3de graad (KB art. 3, 39°) -> zwaar terecht. Beeld: zijstraat rechts zichtbaar, fietser komt eruit. Klein punt: het bord staat recht naar jou gericht op de hoek, waardoor het ook voor de rechtdoorgaande weg kan lijken; de vraag zegt wel 'deze zijstraat'. 'UITGEZONDERD' onleesbaar op 390 maar fietssymbool zichtbaar.",
+  "voorstel": "Optioneel: het bord iets in de zijstraat zetten of schuin draaien zodat duidelijk is dat het voor de zijstraat geldt.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-21": {
+  "status": "ok",
+  "opmerking": "Art. 4.2 1° letterlijk: arm rechtop = stoppen voor alle weggebruikers, behalve voor wie zich op een kruispunt bevindt en dit moet vrijmaken. Antwoord enig juist. Bevel negeren = art. 4.1, 3de graad -> zwaar terecht. Beeld: agent met opgestoken arm, kruisende auto rechts; dat je al op het kruispunt bent, haal je vooral uit de tekst (ok). Geen dubbel: EX-VR-26/27/28 testen andere tekens.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-22": {
+  "status": "ok",
+  "opmerking": "NIEUWE vraag. Wet: 'Ja' is juridisch het enige juiste antwoord. Wegcode 2.7: fietspad = deel van de openbare weg voorbehouden 'door de verkeersborden D7, D9 of door de wegmarkeringen bedoeld in artikel 74'; art. 74: 'afgebakend door twee evenwijdige witte onderbroken strepen'. Art. 75 gaat over de rand van de rijbaan (witte/gele streep) en speelt hier niet. Een gekleurde strook met alleen fietssymbolen is in de wegcode niets apart en blijft rijbaan; FOD Mobiliteit (fiche 'Samen op weg') omschrijft de fietssuggestiestrook als 'al dan niet gekleurd, soms met symbolen; zonder 2 stippellijnen of verkeersbord' en geeft de fietser daar geen voorrang. Beeld (800/390): rode stroken links en rechts zonder strepen en zonder bord, tegenligger komt aan; duidelijk. Gewoon terecht. Opties mengbaar. TWEE PROBLEMEN: (1) Cursus: h5-6-1 zegt alleen 'Een fietspad herken je aan een bord of aan twee onderbroken witte lijnen' plus de tip 'Op een fietspad mag je met de auto niet rijden'. Nergens staat dat een rode strook zonder lijnen bij de rijbaan hoort en dat je erop mag rijden; het woord fietssuggestiestrook komt in data/boek nergens voor. De leerling moet het afleiden uit een negatie (moeilijkheid 3, strikvraag) en wordt eerder naar 'rood = fietspad' geduwd. (2) PARTNER: EX-BM-23 ('Mag je deze auto rechts voorbij over de rode strook?' -> 'Nee, de rode strook is een fietspad', rode strook MET twee witte onderbroken strepen) test hetzelfde feit (herkennen van een fietspad aan zijn markering, 2.7/74) in spiegelbeeld, met letterlijk dezelfde optie 'Nee, de rode strook is een fietspad'. Samen in één examen verraadt de ene de andere. — Verwerkt: zin over de fietssuggestiestrook letterlijk toegevoegd op boekpagina h5-6-1; groep [\"bx-fietssuggestie\",\"bm-fietspad-strepen\"], EX-BM-23 kreeg [\"wg-rechts-inhalen\",\"bm-fietspad-strepen\"].",
+  "voorstel": "(1) Boek data/boek/h5.json, pagina h5-6-1 ('Het fietspad', theorieblok fietspad-verplichting), in het tekstblok na de eerste alinea toevoegen: \"Een rode strook met fietssymbolen, zonder bord en zonder witte onderbroken lijnen, is geen fietspad. Zo'n fietssuggestiestrook hoort bij de rijbaan: ook auto's mogen erop rijden, maar ze letten goed op fietsers.\" (2) groep van EX-BX-22 -> [\"bx-fietssuggestie\", \"bm-fietspad-strepen\"] en EX-BM-23 groep -> [\"wg-rechts-inhalen\", \"bm-fietspad-strepen\"].",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://mobilit.belgium.be/sites/default/files/domain/Weg-Route/Verkeersveiligheid/2020_Route_NL_Fiche_Samen%20op%20de%20weg.pdf"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-23": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Opties nu even lang (middelste/rechtse/linkse rijstrook); gemengd geen probleem. Wegcode 19.3 2° b: 'op een rijbaan met éénrichtingsverkeer, zo dicht mogelijk bij de linkerrand ervan blijven.' F19 en drie rijstroken goed zichtbaar. Gewoon terecht. Klein punt, geen fout: de zijstraat links is op het beeld nauwelijks als straat herkenbaar (grote blinde gevel), maar de vraag zegt het zelf.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-24": {
+  "status": "ok",
+  "opmerking": "Art. 19.2 1°: 'Het verlaten van een rotonde is een richtingsverandering waarbij de richtingaanwijzers wel gebruikt moeten worden.' Rechter richtingaanwijzer. Beeld: rechts verkeer (tegen de klok), haaientanden aan de juiste kant van elke toegang, stippellijn naar de rechterhelft van de uitrit. Geen D5-bord getekend (in bovenaanzicht aanvaardbaar). Gewoon terecht. Geen dubbel.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-25": {
+  "status": "ok",
+  "opmerking": "Art. 19.2 1°: 'Het oprijden van een rotonde wordt beschouwd als een richtingsverandering waarbij de richtingaanwijzers niet moeten gebruikt worden.' 'Moet' maakt 'Nee' enig juist. Beeld correct. Zelfde groep als BX-24: terecht.",
+  "voorstel": "",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
+ "EX-BX-26": {
+  "status": "ok",
+  "opmerking": "Herverificatie. Beeld nu met rood fietspad tussen twee witte onderbroken strepen rond de rotonde (wegcode 74); fietser erop met pijl verder rond, tegen de klok; rode auto met rechter richtingaanwijzer, stippellijn naar de uitrit rechts. Duidelijk op 390 px. Daarmee klopt de rechtsgrond: 19.2 1° (verlaten = richtingsverandering), 19.4 ('De bestuurder die van richting verandert moet voorrang verlenen aan de bestuurders' op andere delen van de weg) en 12.4bis ('De bestuurder die een trottoir of een fietspad oversteekt, moet voorrang verlenen'). 19.4 = KB art. 3, 13° (3de graad): zwaar terecht.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.ejustice.just.fgov.be/eli/besluit/2005/09/30/2005014182/justel"
+  ],
+  "bestand": "examen-brussel-check.json"
+ },
  "EX-GD-01": {
   "status": "ok",
   "opmerking": "Art. 8.4 (huidige tekst): 'Behalve wanneer zijn voertuig stilstaat of geparkeerd is, mag de bestuurder geen mobiel elektronisch apparaat met een scherm gebruiken, vasthouden noch manipuleren, tenzij het in een daartoe bestemde houder ... bevestigd is.' Stilstaan in de file is geen 'stilstaan' in de zin van art. 2.22 (dat is enkel voor in-/uitstappen of laden/lossen), dus verboden. KB 30/9/2005 art. 3, 2°/2: 3de graad -> zwaar terecht. Foto bekeken: linksgestuurde Audi, bestuurder houdt smartphone in rechterhand; rechts verkeer consistent; geen borden of leesbare platen; fotoAnalyse klopt. Unsplash-licentie en auteur (Alexandre Boucher) nagekeken op de bronpagina: Unsplash License, gratis.",

@@ -1,0 +1,227 @@
+[
+ {
+  "naam": "schema-ex-brussel-agent-arm",
+  "bestand": "img/schemas/schema-ex-brussel-agent-arm.svg",
+  "titel": "Een agent midden op een kruispunt",
+  "beschrijving": "Zicht door de voorruit. Je auto is al een kruispunt in de stad opgereden: vlak voor je en links en rechts liggen de dwarse straten, met huizen op de hoeken verderop. Midden op het kruispunt, schuin links voor je, staat een politieagent met een fluohesje die naar jou kijkt en één arm recht omhoog steekt. Rechts wacht een auto in de dwarse straat.",
+  "borden": [],
+  "theorieblok": "bevoegde-personen-seinen",
+  "bronnen": [
+   "LICH-001",
+   "LICH-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-busstrook-fiets",
+  "bestand": "img/schemas/schema-ex-brussel-busstrook-fiets.svg",
+  "titel": "Een fietser op de busstrook",
+  "beschrijving": "Zicht door de voorruit op een stadsweg. Je rijdt op de gewone rijstrook. Rechts ligt een strook die met een brede onderbroken witte streep is afgebakend; op de grond staat BUS. Rechts staat een blauw bord met het woord BUS en daaronder een wit bordje met een fiets. Op die strook rijdt een fietser in jouw richting, een eindje voor je uit. Verderop komt rechts een zijstraat uit. Op je dashboard brandt de groene pijl naar rechts: je richtingaanwijzer staat aan.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "afslaan-voorrang-voetgangers",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-busstrook-hindernis",
+  "bestand": "img/schemas/schema-ex-brussel-busstrook-hindernis.svg",
+  "titel": "Een bestelwagen in panne voor een busstrook",
+  "beschrijving": "Zicht door de voorruit op een stadsweg met één rijstrook in elke richting, gescheiden door een witte doorlopende streep. Op de linkse rijstrook komen auto’s je tegemoet. Rechts van jouw rijstrook ligt een strook die met een brede onderbroken witte streep is afgebakend; op de grond staat BUS en rechts staat een blauw bord met het woord BUS. Een eindje voor je staat een witte bestelwagen stil op jouw rijstrook met al zijn richtingaanwijzers knipperend. De strook rechts is vrij.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "openbaar-busstrook-afslaan",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-einde-zone30",
+  "bestand": "img/schemas/schema-ex-brussel-einde-zone30.svg",
+  "titel": "Een bord einde zone 30 in een stadsstraat",
+  "beschrijving": "Zicht door de voorruit in een straat in de stad met huizenrijen aan beide kanten. Rechts staat een wit rechthoekig bord met het woord ZONE en het getal 30 in grijs, doorstreept met een zwarte schuine streep. Na het bord loopt de straat rechtdoor verder; daar is geen ander snelheidsbord te zien.",
+  "borden": [
+   "Einde van een zone 30"
+  ],
+  "theorieblok": "snelheden-brussel-30",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-004",
+   "SNEL-006"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-fietser-rechts",
+  "bestand": "img/schemas/schema-ex-brussel-fietser-rechts.svg",
+  "titel": "Een fietser komt van rechts uit een zijstraat",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Verderop is een kruispunt zonder verkeerslichten, zonder markeringen en zonder voorrangsborden voor jou. Rechts komt een smalle zijstraat uit. Op de hoek van die zijstraat staat een rond rood bord met een witte horizontale balk, met daaronder een wit bordje met het woord UITGEZONDERD en een fiets. Uit die zijstraat komt een fietser die naar het kruispunt rijdt.",
+  "borden": [
+   "Verboden richting voor iedere bestuurder",
+   "Onderbord: uitgezonderd fietsers"
+  ],
+  "theorieblok": "borden-verbod-toegang",
+  "bronnen": [
+   "BORD-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-fietssuggestiestrook",
+  "bestand": "img/schemas/schema-ex-brussel-fietssuggestiestrook.svg",
+  "titel": "Een smalle straat met rode stroken langs de randen",
+  "beschrijving": "Zicht door de voorruit in een smalle straat in de stad met verkeer in twee richtingen en zonder middenstreep. Langs beide randen van de rijbaan ligt een rode strook met witte fietssymbolen; die stroken zijn niet afgebakend met witte strepen en er staat geen bord. Een auto komt je tegemoet. Aan beide kanten zijn trottoirs en huizen.",
+  "borden": [],
+  "theorieblok": "fietspad-verplichting",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-laan-50",
+  "bestand": "img/schemas/schema-ex-brussel-laan-50.svg",
+  "titel": "Een brede laan met een kruispunt verderop",
+  "beschrijving": "Zicht door de voorruit op een brede laan in de stad met twee rijstroken in jouw richting en een middenberm met bomen links. Rechts staat een rond bord met het getal 50. Verderop is een kruispunt met verkeerslichten die groen tonen: links en rechts komen brede zijstraten uit, met huizen op de hoeken; in de zijstraat rechts wacht een auto. Na het kruispunt gaat de laan rechtdoor; daar is geen bord te zien.",
+  "borden": [
+   "Maximumsnelheid 50 km/u"
+  ],
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-laan-eenrichting",
+  "bestand": "img/schemas/schema-ex-brussel-laan-eenrichting.svg",
+  "titel": "Een brede laan met eenrichtingsverkeer",
+  "beschrijving": "Zicht door de voorruit op een brede laan in de stad met drie rijstroken, allemaal in jouw richting. Je rijdt op de middelste rijstrook. Rechts staat een blauw vierkant bord met een witte pijl naar boven. Verderop komt links een zijstraat uit.",
+  "borden": [
+   "Openbare weg met eenrichtingsverkeer"
+  ],
+  "theorieblok": "voorsorteren",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-parkeerschijf",
+  "bestand": "img/schemas/schema-ex-brussel-parkeerschijf.svg",
+  "titel": "Parkeerplaatsen met een blauw bord",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat met een parkeerstrook langs de rechterkant, afgebakend met een witte lijn. Rechts staat een blauw bord met een witte letter P en daaronder een wit bordje met een grote blauwe parkeerschijf. Er staan enkele auto’s geparkeerd.",
+  "borden": [
+   "Parkeren toegelaten"
+  ],
+  "theorieblok": "blauwe-zone-betalend-parkeren",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-parkeerverbod",
+  "bestand": "img/schemas/schema-ex-brussel-parkeerverbod.svg",
+  "titel": "Een bord met een rode schuine streep",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Rechts naast de rijbaan staat op het trottoir een rond blauw bord met een rode rand en één rode schuine streep. Langs de rechterkant is een vrije plaats aan de rand van de rijbaan. Verderop rijden een paar auto’s.",
+  "borden": [
+   "Parkeerverbod"
+  ],
+  "theorieblok": "stilstaan-parkeren-definities",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-rotonde-fietser",
+  "bestand": "img/schemas/schema-ex-brussel-rotonde-fietser.svg",
+  "titel": "Een auto en een fietser bij een rotonde met fietspad, van bovenaf",
+  "beschrijving": "Een rotonde van schuin bovenaf gezien, met vier toegangswegen. Het verkeer rijdt tegen de wijzers van de klok in. Rond de rotonde loopt een rood fietspad met witte onderbroken randen, dat ook over de armen loopt. De rode auto is jouw auto: hij rijdt op de rotonde en wil de afrit naar rechts nemen, zoals de stippellijn toont; zijn rechter richtingaanwijzer knippert. Op het fietspad rijdt rechts voor jouw auto een fietser met een oranje jas; een witte pijl toont dat hij op het fietspad verder rond de rotonde rijdt, over de afrit die jij wil nemen.",
+  "borden": [],
+  "theorieblok": "fietsers-rotonde",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-rotonde-oprijden",
+  "bestand": "img/schemas/schema-ex-brussel-rotonde-oprijden.svg",
+  "titel": "Een auto voor een rotonde, van bovenaf",
+  "beschrijving": "Een rotonde van schuin bovenaf gezien, met vier toegangswegen. Het verkeer rijdt tegen de wijzers van de klok in. De rode auto is jouw auto: hij staat onderaan aan de ingang van de rotonde, net voor de witte driehoekjes. Een stippellijn toont dat hij de rotonde oprijdt en ze pas verlaat langs de afrit bovenaan, recht tegenover hem.",
+  "borden": [],
+  "theorieblok": "voorrang-rotonde",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-003",
+   "VOOR-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-rotonde-verlaten",
+  "bestand": "img/schemas/schema-ex-brussel-rotonde-verlaten.svg",
+  "titel": "Een auto op een rotonde, van bovenaf",
+  "beschrijving": "Een rotonde van schuin bovenaf gezien, met vier toegangswegen. Het verkeer rijdt tegen de wijzers van de klok in. De rode auto is jouw auto: hij rijdt op de rotonde en nadert de afrit naar rechts. Een stippellijn toont dat hij die afrit wil nemen. Op de andere armen wachten enkele auto’s.",
+  "borden": [],
+  "theorieblok": "voorrang-rotonde",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-003",
+   "VOOR-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-tunnel-50",
+  "bestand": "img/schemas/schema-ex-brussel-tunnel-50.svg",
+  "titel": "De ingang van een tunnel in de stad",
+  "beschrijving": "Zicht door de voorruit op een weg die naar beneden loopt naar de ingang van een tunnel in de stad. Je rijdt op de rechtse van twee rijstroken. Rechts staat vlak voor de tunnel een rond bord met het getal 50. Boven op de tunnel zie je gebouwen en bomen.",
+  "borden": [
+   "Maximumsnelheid 50 km/u"
+  ],
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-voetgangerszone",
+  "bestand": "img/schemas/schema-ex-brussel-voetgangerszone.svg",
+  "titel": "De ingang van een winkelstraat",
+  "beschrijving": "Zicht door de voorruit op de ingang van een winkelstraat zonder trottoirs. Rechts staat een wit bord met het woord ZONE, een blauw vlak met twee voetgangers en een tekst over laden en lossen van 6 tot 10 uur, met onderaan een fiets. In de straat wandelen veel mensen over de hele breedte; aan beide kanten zijn winkels.",
+  "borden": [
+   "Begin van een voetgangerszone"
+  ],
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-brussel-woonerf-parkeren",
+  "bestand": "img/schemas/schema-ex-brussel-woonerf-parkeren.svg",
+  "titel": "Een woonerf met parkeervakken",
+  "beschrijving": "Zicht door de voorruit bij het inrijden van een straat zonder trottoirs, met een wegdek in rode klinkers. Rechts staat een blauw rechthoekig bord met een huis, een wandelaar, een spelend kind en een auto. Links zijn enkele parkeervakken met witte lijnen en de letter P op de grond; daar staan twee auto’s. Rechts langs de huizen is een lege strook zonder markeringen. Een vrouw met een kinderwagen wandelt verderop.",
+  "borden": [
+   "Begin van een woonerf of erf"
+  ],
+  "theorieblok": "voorrang-woonerf-erf",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ }
+]

@@ -1,0 +1,781 @@
+[
+  {
+    "id": "EX-BX-01",
+    "les": 0,
+    "onderwerp": "T02",
+    "theorieblok": "borden-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Aan de andere kant van deze smalle doorgang komt een auto aan. Wie mag eerst door de doorgang?",
+    "afbeelding": "ex-brussel-brug-voorrang",
+    "opties": [
+      "Ik",
+      "De andere auto"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord met de witte pijl groter dan de rode betekent dat jij voorrang hebt op wie je tegemoetkomt. De andere auto moet wachten tot jij door de smalle doorgang bent.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een smalle doorgang onder een oude bakstenen spoorbrug in Sint-Pieters-Woluwe (Brussel). De weg is net breed genoeg voor één auto. Rechts staan onder elkaar: een driehoekig bord met kinderen, een blauw vierkant bord met een witte pijl omhoog en een kleinere rode pijl omlaag, een rond bord met 3 m 35 tussen twee zwarte driehoekjes, en een rond bord met 20. Aan de andere kant van de doorgang staat een donkere auto in de straat. Geen leesbare nummerplaten.",
+    "opmerking": "Bord voorrang ten opzichte van tegenliggers (wegcode 68, bord voorrang ten opzichte van tegenliggers). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-doorgang"
+  },
+  {
+    "id": "EX-BX-02",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een bestelwagen van 3,50 meter hoog. Mag je door deze doorgang rijden?",
+    "afbeelding": "ex-brussel-brug-voorrang",
+    "opties": [
+      "Ja, als je stapvoets rijdt",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het ronde bord met 3 m 35 verbiedt de doorgang voor voertuigen die, met lading, hoger zijn dan 3,35 meter. Traag rijden helpt niet: je wagen past er niet onder.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een smalle doorgang onder een oude bakstenen spoorbrug in Sint-Pieters-Woluwe (Brussel). De weg is net breed genoeg voor één auto. Rechts staan onder elkaar: een driehoekig bord met kinderen, een blauw vierkant bord met een witte pijl omhoog en een kleinere rode pijl omlaag, een rond bord met 3 m 35 tussen twee zwarte driehoekjes, en een rond bord met 20. Aan de andere kant van de doorgang staat een donkere auto in de straat. Geen leesbare nummerplaten.",
+    "opmerking": "Verbodsbord hoogtebeperking (wegcode 68, bord hoogtebeperking). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-brug-hoogte"
+  },
+  {
+    "id": "EX-BX-03",
+    "les": 0,
+    "onderwerp": "T02",
+    "theorieblok": "borden-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Wie mag eerst door deze smalle doorgang?",
+    "afbeelding": "ex-brussel-brug-tegenligger",
+    "opties": [
+      "Ik",
+      "De auto die uit de doorgang komt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het ronde bord met de rode pijl naar boven betekent dat jij de tegenliggers moet laten voorgaan. Bovendien rijdt de andere auto al in de doorgang: je wacht tot hij erdoor is.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van dezelfde spoorbrug in Sint-Pieters-Woluwe (Brussel), van de andere kant. Rechts staan onder elkaar: een rond bord met 3 m 35, een rond bord met rode rand met een zwarte pijl omlaag en een rode pijl omhoog, een rond bord met 20, een driehoekig bord met kinderen met het bordje HERHALING, en gele naambordjes Sint-Pieters-Woluwe. Uit de doorgang links komt een donkere auto naar je toe gereden. Geen leesbare nummerplaten.",
+    "opmerking": "Bord voorrang verlenen aan tegenliggers (wegcode 68) en kruisen bij een hindernis (wegcode 15.2): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "bx-doorgang"
+  },
+  {
+    "id": "EX-BX-04",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Brussel naar deze spoorbrug. Hoe snel mag je hier maximaal rijden?",
+    "afbeelding": "ex-brussel-brug-tegenligger",
+    "opties": [
+      "30 km/u",
+      "20 km/u",
+      "50 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het snelheidsbord met 20 geldt hier tot het volgende kruispunt. Een snelheidsbord gaat voor op de gewone 30 km/u van Brussel.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van dezelfde spoorbrug in Sint-Pieters-Woluwe (Brussel), van de andere kant. Rechts staan onder elkaar: een rond bord met 3 m 35, een rond bord met rode rand met een zwarte pijl omlaag en een rode pijl omhoog, een rond bord met 20, een driehoekig bord met kinderen met het bordje HERHALING, en gele naambordjes Sint-Pieters-Woluwe. Uit de doorgang links komt een donkere auto naar je toe gereden. Geen leesbare nummerplaten.",
+    "opmerking": "Snelheidsbord 20 (wegcode 68); gaat over de maximumsnelheid: zwaar.",
+    "groep": "bx-brug-20"
+  },
+  {
+    "id": "EX-BX-05",
+    "les": 0,
+    "onderwerp": "T06",
+    "theorieblok": "borden-aanwijzing-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt deze straat in Brussel in. Verderop komt een fietser je tegemoet. Wat doe je?",
+    "afbeelding": "ex-brussel-eenrichting-parkeren",
+    "opties": [
+      "Je knippert met je lichten: hij rijdt in de verkeerde richting",
+      "Je houdt rechts en laat hem veilig kruisen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bordje onder het eenrichtingsbord toont een fiets met pijlen in beide richtingen: fietsers mogen hier in de andere richting rijden. Je houdt dus rechts en laat genoeg ruimte om veilig te kruisen.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een woonstraat in Oudergem (Brussel) met huizenrijen en bomen. Rechts staat een blauw vierkant bord met een witte pijl naar boven en daaronder een wit bordje met een fiets en pijlen omhoog en omlaag. Langs de linkerkant staan auto’s geparkeerd; rechts staat één auto langs het trottoir. Er rijdt geen verkeer. Nummerplaten zijn onleesbaar gemaakt.",
+    "opmerking": "Eenrichtingsweg met uitzondering voor fietsers (wegcode 71, eenrichtingsbord met onderbord) en kruisen (wegcode 15). Strikvraag. Niet in de lijst van zware graden: gewoon.",
+    "groep": [
+      "bx-bev-fietser",
+      "sn-onderbord-fiets"
+    ]
+  },
+  {
+    "id": "EX-BX-06",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietszone-fietsstraat",
+    "type": "meerkeuze",
+    "vraag": "Je wil met je auto door deze straat in Brussel rijden. Mag dat?",
+    "afbeelding": "ex-brussel-fietsstraat",
+    "opties": [
+      "Ja",
+      "Nee, hier mogen alleen fietsers rijden"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Deze markering duidt een fietsstraat aan. Auto’s mogen er ook rijden, maar de fietsers zijn er de baas. Staat aan het begin het bord fietszone, dan rijd je hoogstens 30 km/u en haal je fietsers niet in.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een straat in Sint-Gillis (Brussel) met hoge stadshuizen. Op het wegdek ligt een grote blauwe markering met de woorden Rue cyclable en Fietsstraat en een witte fietser voor een rode auto. Verderop staat een kleiner fietssymbool op de weg en rijdt een fietser. Aan beide kanten staan auto’s geparkeerd. Nummerplaten zijn onleesbaar gemaakt.",
+    "opmerking": "Fietszone (wegcode 22novies): motorvoertuigen hebben toegang; max. 30 km/u en niet inhalen gelden waar het bord begin fietszone staat. Op de foto is alleen de grondmarkering te zien. Strikvraag. Toegang zelf is geen overtreding: gewoon.",
+    "groep": "bx-fietsstraat"
+  },
+  {
+    "id": "EX-BX-07",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt deze tunnel in Brussel in. Je passagier wil in de tunnel uitstappen. Mag je daar even stoppen op de rijbaan?",
+    "afbeelding": "ex-brussel-tunnel-belliard",
+    "opties": [
+      "Ja, als je je alarmlichten aanzet",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "In een tunnel mag je op de rijbaan niet stilstaan, ook niet even. Achteropkomend verkeer verwacht daar geen stilstaande auto en kan nergens heen. Je passagier stapt pas uit op een plaats waar dat mag.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto, genomen door de voorruit, van een stadsweg met twee rijstroken die tussen hoge muren naar de ingang van de Belliardtunnel in Brussel loopt. Boven de tunnelingang hangen lichtpanelen met groene pijlen boven de rijstroken. Voor je rijden enkele auto’s de tunnel in; links rijdt een donkere terreinwagen. Nummerplaten zijn niet leesbaar.",
+    "opmerking": "Verbod op stilstaan en parkeren op de rijbaan in tunnels (wegcode 24, 5°): 2de graad, dus gewoon.",
+    "groep": [
+      "bx-tunnel-stilstaan",
+      "pk-onderbrug"
+    ]
+  },
+  {
+    "id": "EX-BX-08",
+    "les": 0,
+    "onderwerp": "T05",
+    "theorieblok": "borden-parkeren-toegelaten",
+    "type": "meerkeuze",
+    "vraag": "Je wil in Brussel even gaan winkelen. Mag je je auto hier achter de taxi parkeren?",
+    "afbeelding": "ex-brussel-taxi-standplaats",
+    "opties": [
+      "Nee, deze plaats is voor taxi’s",
+      "Ja, als er nog plaats vrij is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het parkeerbord met het bordje TAXIS en de gele markering TAXI betekenen dat deze plaats alleen voor taxi’s is. Ook als er plaats vrij is, mag jij er niet parkeren.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een brede straat in het centrum van Brussel. Rechts staat een blauw bord met een witte P, daaronder een blauw bordje met TAXIS en een wit bordje met 18 m en een pijl omhoog. Op de grond staat in geel TAXI met gele blokjes. Daar staat een zwarte taxi met een taxilicht op het dak, met een politiebusje ervoor. Nummerplaten zijn onleesbaar gemaakt.",
+    "opmerking": "Parkeren voorbehouden voor taxi’s (wegcode 70.2.1, parkeerbord met opschrift). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-taxi"
+  },
+  {
+    "id": "EX-BX-09",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-brussel-30",
+    "type": "meerkeuze",
+    "vraag": "Je bent Brussel binnengereden voorbij een bord 30 boven het bord met de naam van de stad. Nu rijd je voorbij dit bord. Hoe snel mag je daarna maximaal?",
+    "afbeelding": "schema-ex-brussel-einde-zone30",
+    "opties": [
+      "50 km/u",
+      "30 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord 30 boven het bord van de stad geldt op alle wegen in de bebouwde kom. Het einde van deze zone 30 verandert daar niets aan: je blijft 30 km/u rijden, tot een ander snelheidsbord iets anders zegt. In Brussel is 30 km/u trouwens de gewone snelheid in de bebouwde kom.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-004",
+      "SNEL-006"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Snelheidsbord 30 boven het bord begin bebouwde kom geldt op alle openbare wegen binnen de bebouwde kom (wegcode 68.3). Strikvraag. Gaat over de maximumsnelheid: zwaar.",
+    "groep": "bx-kom30"
+  },
+  {
+    "id": "EX-BX-10",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je bent Brussel binnengereden voorbij een bord 30 boven het bord met de naam van de stad. Na het kruispunt op deze laan staat geen nieuw bord. Hoe snel mag je daar maximaal?",
+    "afbeelding": "schema-ex-brussel-laan-50",
+    "opties": [
+      "30 km/u",
+      "50 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord 50 geldt maar tot het volgende kruispunt. Daarna geldt weer de 30 km/u die voor heel de bebouwde kom van Brussel is aangeduid.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002",
+      "SNEL-004"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Snelheidsbord geldt tot het volgende kruispunt; daarna weer de 30 van het bord boven het bord begin bebouwde kom (wegcode 68.3). Strikvraag. Gaat over de maximumsnelheid: zwaar.",
+    "groep": [
+      "bx-kom30",
+      "sn-bord-kruispunt"
+    ]
+  },
+  {
+    "id": "EX-BX-11",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-woonerf-erf",
+    "type": "meerkeuze",
+    "vraag": "Je wil in dit woonerf parkeren. Mag je je auto rechts op de lege strook zonder markeringen zetten?",
+    "afbeelding": "schema-ex-brussel-woonerf-parkeren",
+    "opties": [
+      "Nee",
+      "Ja, als je niemand hindert"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "In een woonerf mag je alleen parkeren op plaatsen die met een P zijn aangeduid of waar een bord het toelaat. De lege strook rechts is daar geen van.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Woonerf: parkeren alleen op met P afgebakende plaatsen (wegcode 22bis, 4°). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-woonerf-p"
+  },
+  {
+    "id": "EX-BX-12",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Het is 9 uur. Je wil met je auto een vriend afzetten aan een winkel in deze straat. Mag je de straat inrijden?",
+    "afbeelding": "schema-ex-brussel-voetgangerszone",
+    "opties": [
+      "Ja, het is voor 10 uur",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "In deze voetgangerszone mogen voertuigen tussen 6 en 10 uur alleen binnen om te laden en te lossen. Iemand afzetten is geen laden of lossen: je zet je vriend af aan de rand van de zone.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Voetgangerszone: toegang alleen voor de vermelde uitzonderingen, hier laden en lossen van 6 tot 10 h (wegcode 22sexies). Strikvraag. Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-voetgangerszone"
+  },
+  {
+    "id": "EX-BX-13",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Het is 11 uur. Je moet met je bestelwagen een pakje leveren in een winkel in deze straat. Mag je de straat inrijden?",
+    "afbeelding": "schema-ex-brussel-voetgangerszone",
+    "opties": [
+      "Nee, alleen van 6 tot 10 uur",
+      "Ja, om te leveren mag dat altijd"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord laat laden en lossen alleen toe van 6 tot 10 uur. Daarna is de straat alleen voor voetgangers, en voor fietsers zoals het bord toont.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Voetgangerszone met uren voor laden en lossen (wegcode 22sexies). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-voetgangerszone"
+  },
+  {
+    "id": "EX-BX-14",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-busstrook-afslaan",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Brussel. Deze bestelwagen staat in panne op jouw rijstrook. Mag je over de busstrook rond hem rijden?",
+    "afbeelding": "schema-ex-brussel-busstrook-hindernis",
+    "opties": [
+      "Nee, alleen bussen mogen op de busstrook",
+      "Ja",
+      "Nee, je wacht tot hij weggesleept is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Met een gewone auto mag je niet over de busstrook rijden, behalve om rond een hindernis op de rijbaan te rijden, zoals deze wagen in panne. Je laat wel eerst bussen en andere weggebruikers op de busstrook voorgaan en gaat daarna terug naar je eigen rijstrook.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Busstrook: andere voertuigen mogen erop rijden om omheen een hindernis op de rijbaan te rijden (wegcode 72.5, 3° a); van rijstrook veranderen is een manoeuvre: voorrang aan wie er rijdt (wegcode 12.4). Links eromheen kan niet over de doorlopende streep. Strikvraag. Het foute antwoord (blijven wachten) is geen overtreding: gewoon.",
+    "groep": [
+      "bx-busstrook-hindernis",
+      "ov-busstrook-auto"
+    ]
+  },
+  {
+    "id": "EX-BX-15",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeren-definities",
+    "type": "meerkeuze",
+    "vraag": "Je wil hier even stoppen om een zware doos uit te laden voor een winkel. Mag dat?",
+    "afbeelding": "schema-ex-brussel-parkeerverbod",
+    "opties": [
+      "Ja",
+      "Nee, hier mag je niet stoppen"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt parkeren, niet stilstaan. Zolang je niet langer blijft staan dan nodig om te laden of te lossen, sta je stil en dat mag hier.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Stilstaand voertuig: niet langer dan nodig voor in- of uitstappen of laden en lossen (wegcode 2.22); het parkeerverbodsbord verbiedt alleen parkeren (wegcode 70.2.1). Strikvraag. Gewoon.",
+    "groep": [
+      "bx-laden-e1",
+      "wg-stilstaan"
+    ]
+  },
+  {
+    "id": "EX-BX-16",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "blauwe-zone-betalend-parkeren",
+    "type": "meerkeuze",
+    "vraag": "Je staat hier geparkeerd met je parkeerschijf. Je tijd is bijna om. Mag je de schijf verzetten en blijven staan?",
+    "afbeelding": "schema-ex-brussel-parkeerschijf",
+    "opties": [
+      "Nee",
+      "Ja, zo blijf je in orde"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "De tijd op je parkeerschijf mag je niet veranderen zolang je auto op dezelfde plaats staat. Is je tijd om, dan moet je wegrijden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Aanduidingen van de parkeerschijf niet wijzigen voor het voertuig de plaats verlaten heeft (wegcode 27.1.3). Strikvraag. Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-schijf"
+  },
+  {
+    "id": "EX-BX-17",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "blauwe-zone-betalend-parkeren",
+    "type": "meerkeuze",
+    "vraag": "Het is dinsdag, 11 uur. Je parkeert hier om 5 minuten een brood te kopen. Moet je je parkeerschijf leggen?",
+    "afbeelding": "schema-ex-brussel-parkeerschijf",
+    "opties": [
+      "Nee, voor 5 minuten hoeft dat niet",
+      "Ja"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bordje met de parkeerschijf onder het parkeerbord betekent dat je hier je parkeerschijf moet leggen. Wie zijn auto achterlaat om te winkelen, parkeert, ook al is het maar 5 minuten.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Parkeren = langer stilstaan dan nodig voor in- of uitstappen of laden en lossen (wegcode 2.23); parkeerbord met onderbord parkeerschijf: schijf verplicht op werkdagen van 9 tot 18 uur (wegcode 27.2, 27.1 en 70.2.1). Strikvraag. Gewoon.",
+    "groep": [
+      "bx-schijf",
+      "wg-schijf"
+    ]
+  },
+  {
+    "id": "EX-BX-18",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "afslaan-voorrang-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Je wil verderop rechts de zijstraat in. De fietser op de busstrook rijdt rechtdoor. Wie mag eerst?",
+    "afbeelding": "schema-ex-brussel-busstrook-fiets",
+    "opties": [
+      "De fietser",
+      "Ik, want ik rijd op de gewone rijstrook"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het bordje onder het busbord toont dat fietsers op deze busstrook mogen rijden. Wie afslaat, laat het verkeer voorgaan dat rechtdoor rijdt op een ander deel van de weg, zoals deze busstrook.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-007"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 19.4 (bij afslaan voorrang aan bestuurders op andere delen van de openbare weg): KB 30 september 2005, 3de graad, dus zwaar. Busstrook met fiets op onderbord (wegcode 72.5).",
+    "groep": [
+      "bx-busstrook-fiets",
+      "ov-rechtsaf-busstrook"
+    ]
+  },
+  {
+    "id": "EX-BX-19",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Brussel deze tunnel in. Hoe snel mag je in de tunnel maximaal?",
+    "afbeelding": "schema-ex-brussel-tunnel-50",
+    "opties": [
+      "50 km/u",
+      "30 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het snelheidsbord vlak voor de tunnel zegt 50 km/u. Het geldt tot het volgende kruispunt, en in de tunnel is er geen.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Snelheidsbord 50 geldt tot het volgende kruispunt (wegcode 68.3). Strikvraag (Brussel 30). Gaat over de maximumsnelheid: zwaar.",
+    "groep": "bx-tunnel-snelheid"
+  },
+  {
+    "id": "EX-BX-20",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechts deze zijstraat inrijden. Mag dat?",
+    "afbeelding": "schema-ex-brussel-fietser-rechts",
+    "opties": [
+      "Ja, het bordje eronder laat dat toe",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het rode bord met de witte balk verbiedt je de straat in te rijden. Het bordje eronder maakt alleen een uitzondering voor fietsers, niet voor auto’s.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Bord verboden richting met onderbord uitgezonderd fietsers (wegcode 68.3): KB 30 september 2005, 3de graad (bord verboden richting niet in acht nemen), dus zwaar. Strikvraag.",
+    "groep": "bx-verboden-richting"
+  },
+  {
+    "id": "EX-BX-21",
+    "les": 0,
+    "onderwerp": "T16",
+    "theorieblok": "bevoegde-personen-seinen",
+    "type": "meerkeuze",
+    "vraag": "Je bent het kruispunt al opgereden. De agent steekt zijn arm recht omhoog. Wat doe je?",
+    "afbeelding": "schema-ex-brussel-agent-arm",
+    "opties": [
+      "Je stopt meteen waar je staat",
+      "Je rijdt verder en maakt het kruispunt vrij"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een opgestoken arm betekent stoppen voor wie het kruispunt nadert. Wie al op het kruispunt rijdt, moet het juist vrijmaken, anders blokkeer je het verkeer.",
+    "bronnen": [
+      "LICH-001",
+      "LICH-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Arm rechtop gestoken: stoppen, behalve wie al op het kruispunt is en het moet vrijmaken (wegcode 4.2, 1°). Bevel van een bevoegd persoon negeren (wegcode 4.1): KB 30 september 2005, 3de graad, dus zwaar. Strikvraag.",
+    "groep": "bx-agent"
+  },
+  {
+    "id": "EX-BX-22",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietspad-verplichting",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Brussel door deze smalle straat. Er komt een auto aan. Mag je naar rechts op de rode strook rijden om hem te kruisen?",
+    "afbeelding": "schema-ex-brussel-fietssuggestiestrook",
+    "opties": [
+      "Ja",
+      "Nee, de rode strook is een fietspad",
+      "Nee, je stopt en laat hem eerst door"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een fietspad herken je aan een fietspadbord of aan twee witte onderbroken strepen. Deze rode strook heeft geen van beide: het is een fietssuggestiestrook en die hoort bij de rijbaan. Je mag erop rijden, maar je let goed op fietsers.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Fietspad = voorbehouden door een fietspadbord of door twee evenwijdige witte onderbroken strepen (wegcode 2.7 en 74). Een fietssuggestiestrook (alleen kleur en fietssymbolen) staat niet in de wegcode en is deel van de rijbaan; alle weggebruikers mogen erover rijden (Vlaamse overheid, fietsbrochure; politie). Strikvraag. Het foute antwoord is geen overtreding: gewoon.",
+    "groep": [
+      "bx-fietssuggestie",
+      "bm-fietspad-strepen"
+    ]
+  },
+  {
+    "id": "EX-BX-23",
+    "les": 0,
+    "onderwerp": "T28",
+    "theorieblok": "voorsorteren",
+    "type": "meerkeuze",
+    "vraag": "Je wil verderop links de zijstraat in. Waar ga je op tijd rijden?",
+    "afbeelding": "schema-ex-brussel-laan-eenrichting",
+    "opties": [
+      "Op de middelste rijstrook",
+      "Op de rechtse rijstrook",
+      "Op de linkse rijstrook"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een weg met eenrichtingsverkeer sorteer je voor links afslaan voor op de linkse rijstrook, zo dicht mogelijk bij de linkerrand. Zo hinder je het verkeer dat rechtdoor rijdt niet.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Links afslaan op een eenrichtingsweg: zo dicht mogelijk bij de linkerrand (wegcode 19.3, 2° b). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-links-eenrichting"
+  },
+  {
+    "id": "EX-BX-24",
+    "les": 0,
+    "onderwerp": "T13",
+    "theorieblok": "voorrang-rotonde",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt in de rode auto. Je wil de rotonde verlaten zoals de stippellijn toont. Wat doe je?",
+    "afbeelding": "schema-ex-brussel-rotonde-verlaten",
+    "opties": [
+      "Je zet je linker richtingaanwijzer aan",
+      "Je zet je rechter richtingaanwijzer aan",
+      "Je geeft geen teken"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een rotonde verlaten is van richting veranderen. Daarom zet je je rechter richtingaanwijzer op tijd aan, zodat anderen weten dat je eraf gaat.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-003",
+      "VOOR-004"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Richtingaanwijzer bij het verlaten van een rotonde (wegcode 19.2, 1°). Niet in de lijst van zware graden: gewoon.",
+    "groep": "bx-rotonde-sein"
+  },
+  {
+    "id": "EX-BX-25",
+    "les": 0,
+    "onderwerp": "T13",
+    "theorieblok": "voorrang-rotonde",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt in de rode auto. Moet je je richtingaanwijzer aanzetten om de rotonde op te rijden?",
+    "afbeelding": "schema-ex-brussel-rotonde-oprijden",
+    "opties": [
+      "Ja, je linker",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij het oprijden van een rotonde hoef je geen richtingaanwijzer te gebruiken. Pas als je de rotonde verlaat, zet je je rechter richtingaanwijzer aan.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-003",
+      "VOOR-004"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Geen richtingaanwijzer verplicht bij het oprijden van een rotonde (wegcode 19.2, 1°). Strikvraag. Gewoon.",
+    "groep": "bx-rotonde-sein"
+  },
+  {
+    "id": "EX-BX-26",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietsers-rotonde",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt in de rode auto en wil de rotonde verlaten zoals de stippellijn toont. De fietser op het fietspad rijdt verder rond de rotonde. Wie mag eerst?",
+    "afbeelding": "schema-ex-brussel-rotonde-fietser",
+    "opties": [
+      "De fietser",
+      "Ik"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een rotonde verlaten is van richting veranderen. Wie van richting verandert, laat het verkeer voorgaan dat rechtdoor rijdt op een ander deel van de weg, zoals dit fietspad. Je laat de fietser dus eerst voorbij.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Het fietspad maakt geen deel uit van de rijbaan (wegcode 2.7). Wie van richting verandert, verleent voorrang aan bestuurders die de andere delen van dezelfde openbare weg volgen (wegcode 19.4); het verlaten van een rotonde is een richtingsverandering (wegcode 19.2, 1°); wie een fietspad oversteekt, verleent voorrang aan wie het volgt (wegcode 12.4bis). Wegcode 19.4: KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "bx-rotonde-fietser"
+  }
+]

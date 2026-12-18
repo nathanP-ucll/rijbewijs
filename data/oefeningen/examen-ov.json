@@ -330,7 +330,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Scène: schuin bovenaanzicht van een stadsweg met een zijstraat naar rechts. Rechts van de rijstrook ligt een busstrook met een blauw busstrookbord. De rode auto wil rechts afslaan; op de busstrook rijdt een bus rechtdoor, vlak naast en iets achter de auto.",
-    "opmerking": "Wegcode 19.4 (wie van richting verandert verleent voorrang aan bestuurders op andere delen van dezelfde openbare weg): KB 30 september 2005, 3de graad, dus zwaar."
+    "opmerking": "Wegcode 19.4 (wie van richting verandert verleent voorrang aan bestuurders op andere delen van dezelfde openbare weg): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "ov-rechtsaf-busstrook"
   },
   {
     "id": "EX-OV-12",
@@ -632,7 +633,8 @@
     "eindtest": false,
     "examenstijl": true,
     "fotoAnalyse": "Scène: zicht door de voorruit op een stadsweg. Rechts ligt een strook met een brede onderbroken streep en het woord BUS. Het blauwe busstrookbord heeft een wit onderbord met een fiets en het woord TAXI. Op de strook rijdt een fietser.",
-    "opmerking": "Wegcode 72.5 (busstrook: enkel voor autobussen en de op het bord vermelde gebruikers; andere voertuigen mogen er enkel op om een hindernis te omzeilen, vlak voor een kruispunt van richting te veranderen of de strook te dwarsen naar een eigendom of parkeerplaats): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon."
+    "opmerking": "Wegcode 72.5 (busstrook: enkel voor autobussen en de op het bord vermelde gebruikers; andere voertuigen mogen er enkel op om een hindernis te omzeilen, vlak voor een kruispunt van richting te veranderen of de strook te dwarsen naar een eigendom of parkeerplaats): niet vermeld in KB 30 september 2005, dus 1ste graad; gewoon.",
+    "groep": "ov-busstrook-auto"
   },
   {
     "id": "EX-OV-22",

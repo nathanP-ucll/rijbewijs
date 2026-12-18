@@ -873,6 +873,7 @@
     "examen": true,
     "eindtest": false,
     "examenstijl": true,
-    "opmerking": "Een snelheidsbord 30 boven het bord begin bebouwde kom geldt voor alle wegen van die kom (wegcode, bord begin bebouwde kom). Maximumsnelheid: zwaar."
+    "opmerking": "Een snelheidsbord 30 boven het bord begin bebouwde kom geldt voor alle wegen van die kom (wegcode, bord begin bebouwde kom). Maximumsnelheid: zwaar.",
+    "groep": "bx-kom30"
   }
 ]

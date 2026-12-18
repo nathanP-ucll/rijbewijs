@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een auto op een rotonde, van bovenaf</title>
+<desc id="d">Een rotonde van schuin bovenaf gezien, met vier toegangswegen. Het verkeer rijdt tegen de wijzers van de klok in. De rode auto is jouw auto: hij rijdt op de rotonde en nadert de afrit naar rechts. Een stippellijn toont dat hij die afrit wil nemen. Op de andere armen wachten enkele auto’s.</desc>
+
+<rect x="0" y="0" width="800" height="600" fill="#8fb36d" />
+<rect x="30" y="132.6" width="200" height="93" fill="#c9b79a" stroke="#8a7a66"/>
+<rect x="580" y="132.6" width="200" height="93" fill="#c9b79a" stroke="#8a7a66"/>
+<rect x="30" y="411.6" width="200" height="93" fill="#c9b79a" stroke="#8a7a66"/>
+<rect x="580" y="411.6" width="200" height="93" fill="#c9b79a" stroke="#8a7a66"/>
+<rect x="330" y="-10" width="140" height="310" fill="#5b6068"/>
+<rect x="330" y="300" width="140" height="310" fill="#5b6068"/>
+<rect x="400" y="256.6" width="420" height="86.8" fill="#5b6068"/>
+<rect x="-20" y="256.6" width="420" height="86.8" fill="#5b6068"/>
+<ellipse cx="400" cy="300" rx="200" ry="124" fill="#5b6068" />
+<ellipse cx="400" cy="300" rx="95" ry="58.9" fill="#7fae62" stroke="#c4c1ba" stroke-width="8"/>
+<line x1="400" y1="172.9" x2="400" y2="2.4" stroke="#f4f4f0" stroke-width="2" stroke-dasharray="14 12"/>
+<line x1="400" y1="427.1" x2="400" y2="597.6" stroke="#f4f4f0" stroke-width="2" stroke-dasharray="14 12"/>
+<line x1="605" y1="300" x2="880" y2="300" stroke="#f4f4f0" stroke-width="2" stroke-dasharray="14 12"/>
+<line x1="195" y1="300" x2="-80" y2="300" stroke="#f4f4f0" stroke-width="2" stroke-dasharray="14 12"/>
+<polygon points="406,427.44 418,427.44 412,436.44" fill="#f4f4f0"/>
+<polygon points="394,172.56 382,172.56 388,163.56" fill="#f4f4f0"/>
+<polygon points="192,301.44 192,313.44 183,307.44" fill="#f4f4f0"/>
+<polygon points="608,298.56 608,286.56 617,292.56" fill="#f4f4f0"/>
+<polygon points="424,427.44 436,427.44 430,436.44" fill="#f4f4f0"/>
+<polygon points="376,172.56 364,172.56 370,163.56" fill="#f4f4f0"/>
+<polygon points="192,312.6 192,324.6 183,318.6" fill="#f4f4f0"/>
+<polygon points="608,287.4 608,275.4 617,281.4" fill="#f4f4f0"/>
+<polygon points="442,427.44 454,427.44 448,436.44" fill="#f4f4f0"/>
+<polygon points="358,172.56 346,172.56 352,163.56" fill="#f4f4f0"/>
+<polygon points="192,323.76 192,335.76 183,329.76" fill="#f4f4f0"/>
+<polygon points="608,276.24 608,264.24 617,270.24" fill="#f4f4f0"/>
+<polygon points="458,427.44 470,427.44 464,436.44" fill="#f4f4f0"/>
+<polygon points="342,172.56 330,172.56 336,163.56" fill="#f4f4f0"/>
+<polygon points="192,333.68 192,345.68 183,339.68" fill="#f4f4f0"/>
+<polygon points="608,266.32 608,254.32 617,260.32" fill="#f4f4f0"/>
+<path d="M 540 377.7 Q 605 355.8 660 321.7 L 780 321.7" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 12" opacity=".95"/>
+<g transform="translate(510 383.7) rotate(70) scale(1 0.8)"><rect x="-15" y="-30" width="30" height="60" rx="8" fill="#d64545" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="-17" width="22" height="12" rx="3" fill="#3b4a5a"/><rect x="-11" y="12" width="22" height="9" rx="3" fill="#3b4a5a"/></g>
+<g transform="translate(365 138.8) rotate(180) scale(1 0.8)"><rect x="-15" y="-30" width="30" height="60" rx="8" fill="#2f6fd6" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="-17" width="22" height="12" rx="3" fill="#3b4a5a"/><rect x="-11" y="12" width="22" height="9" rx="3" fill="#3b4a5a"/></g>
+<g transform="translate(120 321.7) rotate(90) scale(1 0.8)"><rect x="-15" y="-30" width="30" height="60" rx="8" fill="#ececec" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="-17" width="22" height="12" rx="3" fill="#3b4a5a"/><rect x="-11" y="12" width="22" height="9" rx="3" fill="#3b4a5a"/></g>
+</svg>
