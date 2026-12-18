@@ -1,0 +1,432 @@
+[
+ {
+  "id": "L4-V01",
+  "les": 4,
+  "onderwerp": "T32",
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "type": "situatie",
+  "vraag": "Het is nacht. De wegen buiten de bebouwde kom zijn niet verlicht. Welke bestuurder mag nu zijn grootlicht gebruiken?",
+  "afbeelding": "schema-les4v-grootlicht",
+  "modus": "klik",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (rijdt 30 m achter een andere auto)",
+    "x": 20.38,
+    "y": 78.33
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (er komt een tegenligger aan)",
+    "x": 53.37,
+    "y": 78.33
+   },
+   {
+    "nr": 3,
+    "label": "auto 3 (alleen op de weg)",
+    "x": 86.38,
+    "y": 78.33
+   }
+  ],
+  "correct": 3,
+  "uitleg": "Op een donkere weg zonder ander verkeer mag je grootlicht gebruiken: auto 3. Auto 1 volgt een auto op minder dan 50 meter. Dan gebruik je dimlicht, behalve als je inhaalt. Auto 2 krijgt een tegenligger. Dan schakel je op tijd naar dimlicht, zodat je hem niet verblindt.",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V02",
+  "les": 4,
+  "onderwerp": "T32",
+  "theorieblok": "gedrag-mistlichten",
+  "type": "meerkeuze",
+  "vraag": "In welke situatie moet je je achtermistlicht aanzetten?",
+  "afbeelding": "schema-les4v-mist-zicht",
+  "opties": [
+   "In situatie A",
+   "In situatie B",
+   "In situatie C",
+   "In geen van de drie situaties"
+  ],
+  "correct": [
+   1
+  ],
+  "meerdere": false,
+  "uitleg": "Je achtermistlicht moet aan bij mist of sneeuwval als je minder dan 100 meter ver ziet, en ook bij felle regen: hier is dat situatie B. In A zie je ongeveer 150 meter ver. Dan blijft het achtermistlicht uit. Ook in C blijft het uit: het is wel nacht, maar er is geen mist. Het achtermistlicht is fel en verblindt wie achter je rijdt.",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V03",
+  "les": 4,
+  "onderwerp": "T31",
+  "theorieblok": "gedrag-kinderzitjes",
+  "type": "hotspot",
+  "vraag": "Je vervoert een baby in een kinderzitje dat naar achteren kijkt. De airbag vooraan rechts staat aan en je kan hem niet uitschakelen. Op welke plaatsen mag het zitje? Klik op alle juiste plaatsen.",
+  "afbeelding": "schema-les4v-kinderzitje-plaats",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A (vooraan rechts)",
+    "x": 52,
+    "y": 41,
+    "w": 13,
+    "h": 20,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B (achteraan links)",
+    "x": 35,
+    "y": 66,
+    "w": 13,
+    "h": 20,
+    "correct": true
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C (achteraan rechts)",
+    "x": 52,
+    "y": 66,
+    "w": 13,
+    "h": 20,
+    "correct": true
+   }
+  ],
+  "uitleg": "Een zitje dat naar achteren kijkt, mag vooraan alleen als de airbag voor die plaats uitgeschakeld is. Dat kan hier niet, dus plaats A mag niet. Achteraan, op plaats B en C, mag het wel: daar is een gordel en geen voorairbag. Een airbag klapt met grote kracht open. Tegen een zitje dat naar achteren kijkt, is dat levensgevaarlijk.",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-004"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V04",
+  "les": 4,
+  "onderwerp": "T34",
+  "theorieblok": "ongeval-gevarendriehoek",
+  "type": "hotspot",
+  "vraag": "Je auto heeft pech op een gewone weg buiten de bebouwde kom en kan niet weg. Waar plaats je de gevarendriehoek? Klik op de juiste plaats.",
+  "afbeelding": "schema-les4v-driehoek-gewone-weg",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A (30 m achter de auto)",
+    "x": 52.5,
+    "y": 71.67,
+    "w": 9.5,
+    "h": 12.67,
+    "correct": true
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B (10 m achter de auto)",
+    "x": 52.5,
+    "y": 31.67,
+    "w": 9.5,
+    "h": 12.67,
+    "correct": false
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C (op de auto)",
+    "x": 52.5,
+    "y": 9.67,
+    "w": 9.5,
+    "h": 14,
+    "correct": false
+   }
+  ],
+  "uitleg": "Op een gewone weg zet je de gevarendriehoek rechtop, minstens 30 meter achter je auto, aan de kant van het verkeer dat aankomt: plaats A. Zo zien bestuurders hem van op ongeveer 50 meter. Op 10 meter (B) staat hij te dicht. Op je auto (C) mag alleen in de bebouwde kom, als 30 meter daar niet lukt.",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V05",
+  "les": 4,
+  "onderwerp": "T34",
+  "theorieblok": "ongeval-alarmlichten-hesje",
+  "type": "hotspot",
+  "vraag": "Je auto heeft pech en staat op de pechstrook van de autosnelweg. Je hebt je fluohesje aan. Waar wacht je met je passagiers op de pechhulp? Klik op de juiste plaats.",
+  "afbeelding": "schema-les4v-pech-wachten",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Plaats A (op de pechstrook voor de auto)",
+    "x": 48.75,
+    "y": 15,
+    "w": 9.5,
+    "h": 18.33,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Plaats B (achter de vangrail)",
+    "x": 65,
+    "y": 60,
+    "w": 15,
+    "h": 20,
+    "correct": true
+   },
+   {
+    "id": "plaats-c",
+    "label": "Plaats C (in de auto)",
+    "x": 48.75,
+    "y": 43,
+    "w": 9.5,
+    "h": 14,
+    "correct": false
+   }
+  ],
+  "uitleg": "Op de autosnelweg breng je iedereen in veiligheid achter de vangrail: plaats B. In de auto (C) of op de pechstrook (A) ben je in gevaar als een ander voertuig op de pechstrook of tegen je auto rijdt.",
+  "bronnen": [
+   "ONGE-001",
+   "TECH-006"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V06",
+  "les": 4,
+  "onderwerp": "T34",
+  "theorieblok": "ongeval-alarmlichten-hesje",
+  "type": "situatie",
+  "vraag": "Drie bestuurders stappen uit hun auto. Wie moet volgens de wegcode een fluohesje dragen?",
+  "afbeelding": "schema-les4v-fluohesje",
+  "modus": "klik",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "persoon 1 (pech op de pechstrook van een autosnelweg)",
+    "x": 25.75,
+    "y": 64.33
+   },
+   {
+    "nr": 2,
+    "label": "persoon 2 (geparkeerd in een straat in de bebouwde kom)",
+    "x": 59.38,
+    "y": 56.67
+   },
+   {
+    "nr": 3,
+    "label": "persoon 3 (pech in de berm van een gewone weg)",
+    "x": 87,
+    "y": 64
+   }
+  ],
+  "correct": 1,
+  "uitleg": "Sta je met pech stil op een autosnelweg of autoweg, op een plek waar stilstaan verboden is? Dan draag je een fluohesje zodra je uitstapt: persoon 1. Trek het dus al in de auto aan. Op andere wegen, zoals bij persoon 2 en 3, is het niet verplicht. Het is wel slim, zeker bij pech, 's nachts of bij slecht zicht. In elke auto moet wel een fluohesje liggen.",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V07",
+  "les": 4,
+  "onderwerp": "T34",
+  "theorieblok": "ongeval-stabiele-zijligging",
+  "type": "meerkeuze",
+  "vraag": "Je vindt iemand die niet reageert. Je hebt 112 gebeld. Het slachtoffer ademt normaal en je denkt niet dat de rug of de nek gekwetst is. In welke houding leg je het slachtoffer?",
+  "afbeelding": "schema-les4v-houding-slachtoffer",
+  "opties": [
+   "In houding A",
+   "In houding B",
+   "In houding C",
+   "Je zet het slachtoffer recht en geeft het wat water"
+  ],
+  "correct": [
+   1
+  ],
+  "meerdere": false,
+  "uitleg": "Reageert het slachtoffer niet, maar ademt het normaal? Leg het dan in stabiele zijligging: houding B. Zo blijft de luchtweg open. Blijf erbij en kijk elke minuut of het nog normaal ademt. Geef een slachtoffer niets te eten of te drinken.",
+  "bronnen": [
+   "ONGE-008",
+   "ONGE-004"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V08",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-traject",
+  "type": "meerkeuze",
+  "vraag": "Je hebt rijbewijs B. Mag je met deze auto deze aanhangwagen trekken? Op de tekening staat van elk de maximaal toegelaten massa (MTM).",
+  "afbeelding": "schema-les4v-aanhangwagen-mtm",
+  "opties": [
+   "Nee, met rijbewijs B mag de aanhangwagen hoogstens 750 kg zijn",
+   "Nee, daarvoor heb je code 96 nodig",
+   "Ja, want auto en aanhangwagen samen zijn hoogstens 3.500 kg",
+   "Ja, maar alleen als de aanhangwagen leeg is"
+  ],
+  "correct": [
+   2
+  ],
+  "meerdere": false,
+  "uitleg": "Een aanhangwagen van meer dan 750 kg mag met rijbewijs B, als auto en aanhangwagen samen hoogstens 3.500 kg zijn. Hier is dat 1.900 kg + 1.300 kg = 3.200 kg. Je rekent met de MTM, niet met wat er nu in ligt. Code 96 heb je pas nodig als het samen meer dan 3.500 kg is.",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "moeilijkheid": 3,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V09",
+  "les": 4,
+  "onderwerp": "T36",
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "type": "meerkeuze",
+  "vraag": "Je rijdt met een voorlopig rijbewijs. Het is een gewone week, zonder feestdagen. Op welk moment mag je niet rijden?",
+  "afbeelding": "schema-les4v-voorlopig-momenten",
+  "opties": [
+   "Op moment A",
+   "Op moment B",
+   "Op moment C",
+   "Op moment D"
+  ],
+  "correct": [
+   2
+  ],
+  "meerdere": false,
+  "uitleg": "Met een voorlopig rijbewijs rijd je niet van 22 uur tot 6 uur de volgende ochtend op vrijdag, zaterdag en zondag, op de avond voor een wettelijke feestdag en op de feestdag zelf. Zondag om 23 uur (C) mag je dus niet rijden. Vrijdag om 20 uur is nog voor 22 uur. Woensdag om 23 uur mag, want dat is geen weekend en geen nacht voor een feestdag. Zaterdag overdag mag ook.",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V10",
+  "les": 4,
+  "onderwerp": "T39",
+  "theorieblok": "techniek-dashboard-symbolen",
+  "type": "meerkeuze",
+  "vraag": "Tijdens het rijden gaat dit lampje rood branden en het blijft branden. Wat doe je?",
+  "afbeelding": "schema-les4v-dashboard-thermometer",
+  "opties": [
+   "Je stopt zodra het veilig kan en laat de motor afkoelen",
+   "Je rijdt rustig verder en laat het binnenkort nakijken",
+   "Je zet je grootlicht uit",
+   "Je doet niets: de auto test zijn lampjes tijdens het rijden"
+  ],
+  "correct": [
+   0
+  ],
+  "meerdere": false,
+  "uitleg": "De thermometer betekent dat je motor te warm is. Rood betekent gevaar: stop zodra het veilig kan en laat de motor afkoelen. Rijd je door, dan kan je motor kapot gaan. Lost het probleem niet op? Rijd niet verder en bel pechhulp. Bij een oranje lampje mag je meestal voorzichtig verder en laat je het snel nakijken.",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V11",
+  "les": 4,
+  "onderwerp": "T38",
+  "theorieblok": "techniek-banden",
+  "type": "hotspot",
+  "vraag": "Je meet het profiel van je banden in de brede groeven in het midden van het loopvlak. Welke band mag je volgens de wet niet meer gebruiken? Klik op de band.",
+  "afbeelding": "schema-les4v-bandprofiel",
+  "zones": [
+   {
+    "id": "plaats-a",
+    "label": "Band A (3 mm)",
+    "x": 8.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29,
+    "correct": false
+   },
+   {
+    "id": "plaats-b",
+    "label": "Band B (7 mm)",
+    "x": 38.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29,
+    "correct": false
+   },
+   {
+    "id": "plaats-c",
+    "label": "Band C (1,2 mm)",
+    "x": 68.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29,
+    "correct": true
+   }
+  ],
+  "uitleg": "Het profiel moet minstens 1,6 mm diep zijn. Band C heeft maar 1,2 mm: die moet je laten vervangen. Band A mag nog volgens de wet. Toch vervang je een zomerband best al rond 3 mm, want met minder profiel rem je slechter op een nat wegdek.",
+  "bronnen": [
+   "TECH-008",
+   "GEDR-014"
+  ],
+  "moeilijkheid": 1,
+  "gewicht": "gewoon",
+  "examen": false,
+  "eindtest": true
+ },
+ {
+  "id": "L4-V12",
+  "les": 4,
+  "onderwerp": "T40",
+  "theorieblok": "techniek-lez",
+  "type": "meerkeuze",
+  "vraag": "Je rijdt in Gent met een dieselauto met Euronorm 3. Je hebt geen toelating en je wil geen dagpas kopen. Je komt aan dit bord. Wat doe je?",
+  "afbeelding": "schema-les4v-lez-bord",
+  "opties": [
+   "Je mag binnen, want de zone geldt alleen overdag",
+   "Je mag binnen, want de zone geldt alleen voor vrachtwagens",
+   "Je mag binnen, als je er niet parkeert",
+   "Je rijdt de zone niet in en kiest een andere weg"
+  ],
+  "correct": [
+   3
+  ],
+  "meerdere": false,
+  "uitleg": "Dit bord toont het begin van een lage-emissiezone. Daar mogen alleen voertuigen binnen die weinig vervuilen. In Gent mag een diesel pas vrij binnen vanaf Euro 5. Met een diesel Euro 3 mag je alleen binnen met een LEZ-dagpas. Die kan je maar een paar keer per jaar kopen. De zone geldt 24 uur op 24 en 7 dagen op 7, ook voor personenauto's. Rijd je binnen zonder toelating of dagpas, dan krijg je een boete.",
+  "bronnen": [
+   "TECH-015",
+   "TECH-017"
+  ],
+  "moeilijkheid": 2,
+  "gewicht": "gewoon",
+  "examen": true,
+  "eindtest": true
+ }
+]

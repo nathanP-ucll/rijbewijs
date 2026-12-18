@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Drie banden met een ander profiel</title>
+<desc id="d">Drie autobanden naast elkaar, gezien op het loopvlak. Onder elke band staat de diepte van het profiel, gemeten in de brede groeven in het midden van het loopvlak. Band A: 3 mm. Band B: 7 mm. Band C: 1,2 mm. Hoe dieper het profiel, hoe donkerder en breder de groeven getekend zijn.</desc>
+
+<rect width="800" height="560" fill="#e9edf3"/>
+<rect x="80" y="36" width="170" height="400" fill="#1c2230" rx="40" opacity=".15"/>
+<rect x="75" y="30" width="170" height="400" fill="#2b2e33" rx="40" stroke="#1c2230" stroke-width="3"/>
+<rect x="107.14" y="44" width="9.71" height="372" fill="#15171a" rx="3"/>
+<rect x="139.14" y="44" width="9.71" height="372" fill="#15171a" rx="3"/>
+<rect x="171.14" y="44" width="9.71" height="372" fill="#15171a" rx="3"/>
+<rect x="203.14" y="44" width="9.71" height="372" fill="#15171a" rx="3"/>
+<line x1="83" y1="60" x2="101" y2="70" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="60" x2="219" y2="70" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="94" x2="101" y2="104" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="94" x2="219" y2="104" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="128" x2="101" y2="138" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="128" x2="219" y2="138" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="162" x2="101" y2="172" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="162" x2="219" y2="172" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="196" x2="101" y2="206" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="196" x2="219" y2="206" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="230" x2="101" y2="240" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="230" x2="219" y2="240" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="264" x2="101" y2="274" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="264" x2="219" y2="274" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="298" x2="101" y2="308" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="298" x2="219" y2="308" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="332" x2="101" y2="342" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="332" x2="219" y2="342" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="366" x2="101" y2="376" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="366" x2="219" y2="376" stroke="#15171a" stroke-width="4" />
+<line x1="83" y1="400" x2="101" y2="410" stroke="#15171a" stroke-width="4" />
+<line x1="237" y1="400" x2="219" y2="410" stroke="#15171a" stroke-width="4" />
+<rect x="124.12" y="454" width="71.76" height="38.32" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="160" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="160" dy="0">3 mm</tspan></text>
+<rect x="67" y="22" width="186" height="416" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="67" y="22" width="186" height="416" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="160" cy="70" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="160" y="76.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="160" dy="0">A</tspan></text>
+<rect x="320" y="36" width="170" height="400" fill="#1c2230" rx="40" opacity=".15"/>
+<rect x="315" y="30" width="170" height="400" fill="#2b2e33" rx="40" stroke="#1c2230" stroke-width="3"/>
+<rect x="344" y="44" width="16" height="372" fill="#0b0c0e" rx="3"/>
+<rect x="376" y="44" width="16" height="372" fill="#0b0c0e" rx="3"/>
+<rect x="408" y="44" width="16" height="372" fill="#0b0c0e" rx="3"/>
+<rect x="440" y="44" width="16" height="372" fill="#0b0c0e" rx="3"/>
+<line x1="323" y1="60" x2="341" y2="70" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="60" x2="459" y2="70" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="94" x2="341" y2="104" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="94" x2="459" y2="104" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="128" x2="341" y2="138" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="128" x2="459" y2="138" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="162" x2="341" y2="172" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="162" x2="459" y2="172" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="196" x2="341" y2="206" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="196" x2="459" y2="206" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="230" x2="341" y2="240" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="230" x2="459" y2="240" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="264" x2="341" y2="274" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="264" x2="459" y2="274" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="298" x2="341" y2="308" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="298" x2="459" y2="308" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="332" x2="341" y2="342" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="332" x2="459" y2="342" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="366" x2="341" y2="376" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="366" x2="459" y2="376" stroke="#0b0c0e" stroke-width="4" />
+<line x1="323" y1="400" x2="341" y2="410" stroke="#0b0c0e" stroke-width="4" />
+<line x1="477" y1="400" x2="459" y2="410" stroke="#0b0c0e" stroke-width="4" />
+<rect x="364.12" y="454" width="71.76" height="38.32" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="400" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">7 mm</tspan></text>
+<rect x="307" y="22" width="186" height="416" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="307" y="22" width="186" height="416" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="400" cy="70" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="400" y="76.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">B</tspan></text>
+<rect x="560" y="36" width="170" height="400" fill="#1c2230" rx="40" opacity=".15"/>
+<rect x="555" y="30" width="170" height="400" fill="#2b2e33" rx="40" stroke="#1c2230" stroke-width="3"/>
+<rect x="588.56" y="44" width="6.89" height="372" fill="#24262a" rx="3"/>
+<rect x="620.56" y="44" width="6.89" height="372" fill="#24262a" rx="3"/>
+<rect x="652.56" y="44" width="6.89" height="372" fill="#24262a" rx="3"/>
+<rect x="684.56" y="44" width="6.89" height="372" fill="#24262a" rx="3"/>
+<line x1="565" y1="60" x2="575" y2="66" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="60" x2="705" y2="66" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="94" x2="575" y2="100" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="94" x2="705" y2="100" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="128" x2="575" y2="134" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="128" x2="705" y2="134" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="162" x2="575" y2="168" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="162" x2="705" y2="168" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="196" x2="575" y2="202" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="196" x2="705" y2="202" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="230" x2="575" y2="236" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="230" x2="705" y2="236" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="264" x2="575" y2="270" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="264" x2="705" y2="270" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="298" x2="575" y2="304" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="298" x2="705" y2="304" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="332" x2="575" y2="338" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="332" x2="705" y2="338" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="366" x2="575" y2="372" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="366" x2="705" y2="372" stroke="#24262a" stroke-width="2" />
+<line x1="565" y1="400" x2="575" y2="406" stroke="#24262a" stroke-width="2" />
+<line x1="715" y1="400" x2="705" y2="406" stroke="#24262a" stroke-width="2" />
+<rect x="575" y="44" width="130" height="372" fill="#4a4d53" rx="10" opacity=".35"/>
+<rect x="590.68" y="454" width="98.64" height="38.32" rx="9" fill="#ffffff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="640" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="640" dy="0">1,2 mm</tspan></text>
+<rect x="547" y="22" width="186" height="416" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="547" y="22" width="186" height="416" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="640" cy="70" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="640" y="76.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="640" dy="0">C</tspan></text>
+</svg>

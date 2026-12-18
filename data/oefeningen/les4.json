@@ -67,7 +67,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-003",
@@ -264,7 +264,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-010",
@@ -406,7 +406,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-015",
@@ -497,7 +497,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-018",
@@ -749,7 +749,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-025",
@@ -816,7 +816,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-028",
@@ -1249,7 +1249,7 @@
   "moeilijkheid": 3,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-043",
@@ -1306,7 +1306,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-045",
@@ -1394,7 +1394,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true,
+  "eindtest": false,
   "gewijzigd": true
  },
  {
@@ -1867,7 +1867,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true,
+  "eindtest": false,
   "gewijzigd": true
  },
  {
@@ -2013,7 +2013,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": true,
-  "eindtest": true,
+  "eindtest": false,
   "gewijzigd": true
  },
  {
@@ -2109,7 +2109,7 @@
   "moeilijkheid": 2,
   "gewicht": "gewoon",
   "examen": false,
-  "eindtest": true
+  "eindtest": false
  },
  {
   "id": "L4-068",

@@ -945,7 +945,7 @@
             {
               "type": "schema",
               "afb": "schema-gedrag4-mistlicht",
-              "bijschrift": "Het voormistlicht mag bij mist, sneeuw of felle regen. Het achtermistlicht moet bij zicht onder 100 meter of bij felle regen."
+              "bijschrift": "Het voormistlicht mag bij mist, sneeuwval of felle regen. Het achtermistlicht moet bij mist of sneeuwval met zicht onder 100 meter, en bij felle regen."
             },
             {
               "type": "tekst",

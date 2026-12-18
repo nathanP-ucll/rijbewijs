@@ -1,0 +1,286 @@
+[
+ {
+  "naam": "schema-les4v-aanhangwagen-mtm",
+  "bestand": "img/schemas/schema-les4v-aanhangwagen-mtm.svg",
+  "titel": "Een auto met een aanhangwagen",
+  "beschrijving": "Zijaanzicht van een personenauto die een aanhangwagen met één as trekt. Boven de auto staat: MTM 1.900 kg. Boven de aanhangwagen staat: MTM 1.300 kg.",
+  "borden": [],
+  "theorieblok": "rijbewijs-traject",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les4v-bandprofiel",
+  "bestand": "img/schemas/schema-les4v-bandprofiel.svg",
+  "titel": "Drie banden met een ander profiel",
+  "beschrijving": "Drie autobanden naast elkaar, gezien op het loopvlak. Onder elke band staat de diepte van het profiel, gemeten in de brede groeven in het midden van het loopvlak. Band A: 3 mm. Band B: 7 mm. Band C: 1,2 mm. Hoe dieper het profiel, hoe donkerder en breder de groeven getekend zijn.",
+  "borden": [],
+  "theorieblok": "techniek-banden",
+  "bronnen": [
+   "TECH-008",
+   "GEDR-014"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 8.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29
+   },
+   {
+    "id": "B",
+    "x": 38.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29
+   },
+   {
+    "id": "C",
+    "x": 68.38,
+    "y": 3.93,
+    "w": 23.25,
+    "h": 74.29
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-dashboard-thermometer",
+  "bestand": "img/schemas/schema-les4v-dashboard-thermometer.svg",
+  "titel": "Een rood lampje op het dashboard",
+  "beschrijving": "Een dashboard met links de snelheidsmeter en rechts de toerenteller. Daartussen staan drie lampjes. Twee lampjes zijn uit. Het middelste lampje brandt rood: het toont een thermometer in golvende vloeistof.",
+  "borden": [],
+  "theorieblok": "techniek-dashboard-symbolen",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les4v-driehoek-gewone-weg",
+  "bestand": "img/schemas/schema-les4v-driehoek-gewone-weg.svg",
+  "titel": "Pech op een gewone weg: de gevarendriehoek",
+  "beschrijving": "Bovenaanzicht van een gewone weg met twee rijrichtingen buiten de bebouwde kom, tussen velden; niet op schaal. Bovenaan staat een rode auto met pech aan de rechterkant van de weg, met alle richtingaanwijzers aan. Het verkeer op die helft rijdt van onder naar boven naar de auto toe. Drie plaatsen zijn aangeduid: plaats C op de auto zelf, plaats B 10 meter achter de auto en plaats A 30 meter achter de auto.",
+  "borden": [],
+  "theorieblok": "ongeval-gevarendriehoek",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 52.5,
+    "y": 71.67,
+    "w": 9.5,
+    "h": 12.67
+   },
+   {
+    "id": "B",
+    "x": 52.5,
+    "y": 31.67,
+    "w": 9.5,
+    "h": 12.67
+   },
+   {
+    "id": "C",
+    "x": 52.5,
+    "y": 9.67,
+    "w": 9.5,
+    "h": 14
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-fluohesje",
+  "bestand": "img/schemas/schema-les4v-fluohesje.svg",
+  "titel": "Drie bestuurders stappen uit",
+  "beschrijving": "Drie bovenaanzichten naast elkaar. Telkens stapt een bestuurder uit zijn stilstaande auto; niemand draagt een fluohesje. Persoon 1: de auto heeft pech en staat op de pechstrook van een autosnelweg, met de alarmlichten aan. Persoon 2: de auto staat geparkeerd langs het trottoir in een straat in de bebouwde kom; de bestuurder staat op het trottoir. Persoon 3: de auto heeft pech en staat in de berm van een gewone weg buiten de bebouwde kom, met de alarmlichten aan.",
+  "borden": [],
+  "theorieblok": "ongeval-alarmlichten-hesje",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "type": "oefening",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "persoon 1 (pech op de pechstrook van een autosnelweg)",
+    "x": 25.75,
+    "y": 64.33
+   },
+   {
+    "nr": 2,
+    "label": "persoon 2 (geparkeerd in een straat in de bebouwde kom)",
+    "x": 59.38,
+    "y": 56.67
+   },
+   {
+    "nr": 3,
+    "label": "persoon 3 (pech in de berm van een gewone weg)",
+    "x": 87,
+    "y": 64
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-grootlicht",
+  "bestand": "img/schemas/schema-les4v-grootlicht.svg",
+  "titel": "Nacht op een onverlichte weg",
+  "beschrijving": "Drie bovenaanzichten naast elkaar van een onverlichte weg met twee rijrichtingen buiten de bebouwde kom, bij nacht. Er is geen straatverlichting. Alle auto’s hebben hun koplampen aan. Links rijdt auto 1 ongeveer 30 meter achter een grijze auto in dezelfde richting. In het midden rijdt auto 2, en er komt hem een tegenligger tegemoet. Rechts rijdt auto 3 alleen op een lege weg: er is geen ander verkeer te zien.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening",
+  "voertuigen": [
+   {
+    "nr": 1,
+    "label": "auto 1 (rijdt 30 m achter een andere auto)",
+    "x": 20.38,
+    "y": 78.33
+   },
+   {
+    "nr": 2,
+    "label": "auto 2 (er komt een tegenligger aan)",
+    "x": 53.37,
+    "y": 78.33
+   },
+   {
+    "nr": 3,
+    "label": "auto 3 (alleen op de weg)",
+    "x": 86.38,
+    "y": 78.33
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-houding-slachtoffer",
+  "bestand": "img/schemas/schema-les4v-houding-slachtoffer.svg",
+  "titel": "Drie houdingen van een slachtoffer",
+  "beschrijving": "Drie bovenaanzichten onder elkaar van een persoon die op de grond ligt. Houding A: op de rug, met de armen langs het lichaam en het gezicht naar boven. Houding B: op de zij, met het hoofd wat achterover, de bovenste hand onder de wang, de onderste arm uitgestrekt en het bovenste been gebogen in heup en knie. Houding C: op de buik, met het gezicht naar de grond en de armen langs het lichaam.",
+  "borden": [],
+  "theorieblok": "ongeval-stabiele-zijligging",
+  "bronnen": [
+   "ONGE-008",
+   "ONGE-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les4v-kinderzitje-plaats",
+  "bestand": "img/schemas/schema-les4v-kinderzitje-plaats.svg",
+  "titel": "Waar mag het kinderzitje?",
+  "beschrijving": "Bovenaanzicht van een personenauto met vier zitplaatsen, de voorkant boven. Vooraan links zit de bestuurder achter het stuur. Elke zitplaats heeft een gordel. Drie lege zitplaatsen zijn aangeduid: plaats A vooraan rechts naast de bestuurder, plaats B achteraan links en plaats C achteraan rechts.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-004"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 52,
+    "y": 41,
+    "w": 13,
+    "h": 20
+   },
+   {
+    "id": "B",
+    "x": 35,
+    "y": 66,
+    "w": 13,
+    "h": 20
+   },
+   {
+    "id": "C",
+    "x": 52,
+    "y": 66,
+    "w": 13,
+    "h": 20
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-lez-bord",
+  "bestand": "img/schemas/schema-les4v-lez-bord.svg",
+  "titel": "Een bord aan de rand van de stad",
+  "beschrijving": "Een weg die een stad in loopt, gezien door de voorruit. Rechts naast de weg staat een groot verkeersbord: een rechthoekig wit bord met bovenaan het woord ZONE en daaronder een rode cirkel met een auto die rook uitstoot. Verderop staan huizen.",
+  "borden": [
+   "Begin van een lage-emissiezone"
+  ],
+  "theorieblok": "techniek-lez",
+  "bronnen": [
+   "TECH-015",
+   "TECH-017"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les4v-mist-zicht",
+  "bestand": "img/schemas/schema-les4v-mist-zicht.svg",
+  "titel": "Drie keer een ander zicht",
+  "beschrijving": "Drie tekeningen naast elkaar van een weg buiten de bebouwde kom, gezien door de voorruit van de bestuurder, met paaltjes langs de kant. Situatie A: mist, je ziet ongeveer 150 meter ver. Situatie B: dichte mist, je ziet ongeveer 60 meter ver. Situatie C: het is nacht en droog, zonder mist.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-les4v-pech-wachten",
+  "bestand": "img/schemas/schema-les4v-pech-wachten.svg",
+  "titel": "Pech op de autosnelweg: waar wacht je?",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met twee rijstroken naar boven, rechts een pechstrook, een vangrail en daarachter een grasberm. Een rode auto met pech staat op de pechstrook, met alle richtingaanwijzers aan. Drie plaatsen zijn aangeduid: plaats A op de pechstrook vóór de auto, plaats B in de grasberm achter de vangrail, iets achter de auto, en plaats C in de auto zelf.",
+  "borden": [],
+  "theorieblok": "ongeval-alarmlichten-hesje",
+  "bronnen": [
+   "ONGE-001",
+   "TECH-006"
+  ],
+  "type": "oefening",
+  "zones": [
+   {
+    "id": "A",
+    "x": 48.75,
+    "y": 15,
+    "w": 9.5,
+    "h": 18.33
+   },
+   {
+    "id": "B",
+    "x": 65,
+    "y": 60,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "id": "C",
+    "x": 48.75,
+    "y": 43,
+    "w": 9.5,
+    "h": 14
+   }
+  ]
+ },
+ {
+  "naam": "schema-les4v-voorlopig-momenten",
+  "bestand": "img/schemas/schema-les4v-voorlopig-momenten.svg",
+  "titel": "Vier momenten in een gewone week",
+  "beschrijving": "Vier kaartjes met elk een dag en een uur in een gewone week zonder feestdagen. Moment A: vrijdag om 20.00 uur. Moment B: woensdag om 23.00 uur. Moment C: zondag om 23.00 uur. Moment D: zaterdag om 14.00 uur. Bij elk moment staat een klokje en een zon of een maan.",
+  "borden": [],
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "oefening"
+ }
+]

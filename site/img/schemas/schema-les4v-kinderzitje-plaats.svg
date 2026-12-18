@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Waar mag het kinderzitje?</title>
+<desc id="d">Bovenaanzicht van een personenauto met vier zitplaatsen, de voorkant boven. Vooraan links zit de bestuurder achter het stuur. Elke zitplaats heeft een gordel. Drie lege zitplaatsen zijn aangeduid: plaats A vooraan rechts naast de bestuurder, plaats B achteraan links en plaats C achteraan rechts.</desc>
+
+<rect width="800" height="600" fill="#d9d4c7"/>
+<line x1="0" y1="0" x2="0" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="40" y1="0" x2="40" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="80" y1="0" x2="80" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="120" y1="0" x2="120" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="160" y1="0" x2="160" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="200" y1="0" x2="200" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="240" y1="0" x2="240" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="280" y1="0" x2="280" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="320" y1="0" x2="320" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="360" y1="0" x2="360" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="400" y1="0" x2="400" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="440" y1="0" x2="440" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="480" y1="0" x2="480" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="520" y1="0" x2="520" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="560" y1="0" x2="560" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="600" y1="0" x2="600" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="640" y1="0" x2="640" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="680" y1="0" x2="680" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="720" y1="0" x2="720" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<line x1="760" y1="0" x2="760" y2="600" stroke="#cfc9bb" stroke-width="1.5" />
+<rect x="256" y="38" width="300" height="545" fill="#1c2230" rx="70" opacity=".15"/>
+<rect x="250" y="30" width="300" height="545" fill="#2f6fd6" rx="70" stroke="#1c2230" stroke-width="4"/>
+<path d="M 290 170 Q 400 130 510 170 L 520 205 L 280 205 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="3"/>
+<rect x="272" y="205" width="256" height="295" fill="#e6e2d8" rx="24" stroke="#1c2230" stroke-width="3"/>
+<rect x="280" y="212" width="240" height="26" fill="#3a3f48" rx="8"/>
+<path d="M 280 500 L 520 500 L 505 540 Q 400 553 295 540 Z" fill="#b9d3e6" stroke="#1c2230" stroke-width="3"/>
+<rect x="280" y="38" width="50" height="14" fill="#fff3a8" rx="6"/>
+<rect x="470" y="38" width="50" height="14" fill="#fff3a8" rx="6"/>
+<rect x="228" y="210" width="24" height="16" fill="#2f6fd6" rx="5" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="548" y="210" width="24" height="16" fill="#2f6fd6" rx="5" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="284" y="250" width="96" height="112" fill="#5b5f68" rx="16" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="292" y="334" width="80" height="24" fill="#474b53" rx="8"/>
+<line x1="368" y1="256" x2="302" y2="340" stroke="#9aa3ad" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<rect x="420" y="250" width="96" height="112" fill="#5b5f68" rx="16" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="428" y="334" width="80" height="24" fill="#474b53" rx="8"/>
+<line x1="504" y1="256" x2="438" y2="340" stroke="#9aa3ad" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<rect x="284" y="400" width="96" height="112" fill="#5b5f68" rx="16" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="292" y="484" width="80" height="24" fill="#474b53" rx="8"/>
+<line x1="368" y1="406" x2="302" y2="490" stroke="#9aa3ad" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<rect x="420" y="400" width="96" height="112" fill="#5b5f68" rx="16" stroke="#1c2230" stroke-width="2.5"/>
+<rect x="428" y="484" width="80" height="24" fill="#474b53" rx="8"/>
+<line x1="504" y1="406" x2="438" y2="490" stroke="#9aa3ad" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<circle cx="332" cy="260" r="26" fill="none" stroke="#1c2230" stroke-width="6"/>
+<g transform="translate(332 305) rotate(0)"><ellipse cx="0" cy="0" rx="17" ry="10" fill="#8e5bd1" stroke="#1c2230" stroke-width="2"/><circle cx="0" cy="0" r="8" fill="#f1c9a5" stroke="#1c2230" stroke-width="1.5"/><path d="M -7 -3 A 8 8 0 0 1 7 -3 Z" fill="#5b3b25"/></g>
+<rect x="416" y="246" width="104" height="120" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="416" y="246" width="104" height="120" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="468" cy="306" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="468" y="312.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="468" dy="0">A</tspan></text>
+<rect x="280" y="396" width="104" height="120" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="280" y="396" width="104" height="120" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="332" cy="456" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="332" y="462.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="332" dy="0">B</tspan></text>
+<rect x="416" y="396" width="104" height="120" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#1c2230" stroke-width="5" stroke-dasharray="12 8" opacity=".55"/>
+<rect x="416" y="396" width="104" height="120" rx="8" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 8"/>
+<circle cx="468" cy="456" r="17" fill="#fff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="468" y="462.46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22.950000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="468" dy="0">C</tspan></text>
+</svg>

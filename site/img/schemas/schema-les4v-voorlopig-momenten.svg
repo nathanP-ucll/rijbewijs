@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
+<title id="t">Vier momenten in een gewone week</title>
+<desc id="d">Vier kaartjes met elk een dag en een uur in een gewone week zonder feestdagen. Moment A: vrijdag om 20.00 uur. Moment B: woensdag om 23.00 uur. Moment C: zondag om 23.00 uur. Moment D: zaterdag om 14.00 uur. Bij elk moment staat een klokje en een zon of een maan.</desc>
+
+<rect width="800" height="500" fill="#e9edf3"/>
+<rect x="24.5" y="35" width="180" height="440" fill="#1c2230" rx="16" opacity=".12"/>
+<rect x="20.5" y="30" width="180" height="440" fill="#ffffff" rx="16" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 20.5 46 Q 20.5 30 36.5 30 L 184.5 30 Q 200.5 30 200.5 46 L 200.5 180 L 20.5 180 Z" fill="#f2a65a"/>
+<circle cx="140.5" cy="150" r="28" fill="#ffcf5a" />
+<rect x="20.5" y="150" width="180" height="30" fill="#e07b3c" />
+<text x="110.5" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="110.5" dy="0">vrijdag</tspan></text>
+<circle cx="110.5" cy="330" r="56" fill="#fffdf7" stroke="#1c2230" stroke-width="5"/>
+<line x1="110.5" y1="280" x2="110.5" y2="288" stroke="#1c2230" stroke-width="4" />
+<line x1="135.5" y1="286.7" x2="131.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="153.8" y1="305" x2="146.87" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="160.5" y1="330" x2="152.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="153.8" y1="355" x2="146.87" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="135.5" y1="373.3" x2="131.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="110.5" y1="380" x2="110.5" y2="372" stroke="#1c2230" stroke-width="4" />
+<line x1="85.5" y1="373.3" x2="89.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="67.2" y1="355" x2="74.13" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="60.5" y1="330" x2="68.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="67.2" y1="305" x2="74.13" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="85.5" y1="286.7" x2="89.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="110.5" y1="330" x2="84.52" y2="345" stroke="#1c2230" stroke-width="7" stroke-linecap="round"/>
+<line x1="110.5" y1="330" x2="110.5" y2="286" stroke="#1c2230" stroke-width="4" stroke-linecap="round"/>
+<circle cx="110.5" cy="330" r="5" fill="#1c2230" />
+<text x="110.5" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="110.5" dy="0">20.00 uur</tspan></text>
+<circle cx="50.5" cy="60" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="50.5" y="68.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="50.5" dy="0">A</tspan></text>
+<rect x="217.5" y="35" width="180" height="440" fill="#1c2230" rx="16" opacity=".12"/>
+<rect x="213.5" y="30" width="180" height="440" fill="#ffffff" rx="16" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 213.5 46 Q 213.5 30 229.5 30 L 377.5 30 Q 393.5 30 393.5 46 L 393.5 180 L 213.5 180 Z" fill="#1b2238"/>
+<circle cx="337.5" cy="96" r="22" fill="#f3efd2" />
+<circle cx="347.5" cy="88" r="19" fill="#1b2238" />
+<circle cx="237.5" cy="70" r="2" fill="#e8ecf5" />
+<circle cx="273.5" cy="120" r="2" fill="#e8ecf5" />
+<circle cx="253.5" cy="150" r="2" fill="#e8ecf5" />
+<circle cx="363.5" cy="150" r="2" fill="#e8ecf5" />
+<text x="303.5" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="303.5" dy="0">woensdag</tspan></text>
+<circle cx="303.5" cy="330" r="56" fill="#fffdf7" stroke="#1c2230" stroke-width="5"/>
+<line x1="303.5" y1="280" x2="303.5" y2="288" stroke="#1c2230" stroke-width="4" />
+<line x1="328.5" y1="286.7" x2="324.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="346.8" y1="305" x2="339.87" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="353.5" y1="330" x2="345.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="346.8" y1="355" x2="339.87" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="328.5" y1="373.3" x2="324.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="303.5" y1="380" x2="303.5" y2="372" stroke="#1c2230" stroke-width="4" />
+<line x1="278.5" y1="373.3" x2="282.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="260.2" y1="355" x2="267.13" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="253.5" y1="330" x2="261.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="260.2" y1="305" x2="267.13" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="278.5" y1="286.7" x2="282.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="303.5" y1="330" x2="288.5" y2="304.02" stroke="#1c2230" stroke-width="7" stroke-linecap="round"/>
+<line x1="303.5" y1="330" x2="303.5" y2="286" stroke="#1c2230" stroke-width="4" stroke-linecap="round"/>
+<circle cx="303.5" cy="330" r="5" fill="#1c2230" />
+<text x="303.5" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="303.5" dy="0">23.00 uur</tspan></text>
+<circle cx="243.5" cy="60" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="243.5" y="68.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="243.5" dy="0">B</tspan></text>
+<rect x="410.5" y="35" width="180" height="440" fill="#1c2230" rx="16" opacity=".12"/>
+<rect x="406.5" y="30" width="180" height="440" fill="#ffffff" rx="16" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 406.5 46 Q 406.5 30 422.5 30 L 570.5 30 Q 586.5 30 586.5 46 L 586.5 180 L 406.5 180 Z" fill="#1b2238"/>
+<circle cx="530.5" cy="96" r="22" fill="#f3efd2" />
+<circle cx="540.5" cy="88" r="19" fill="#1b2238" />
+<circle cx="430.5" cy="70" r="2" fill="#e8ecf5" />
+<circle cx="466.5" cy="120" r="2" fill="#e8ecf5" />
+<circle cx="446.5" cy="150" r="2" fill="#e8ecf5" />
+<circle cx="556.5" cy="150" r="2" fill="#e8ecf5" />
+<text x="496.5" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="496.5" dy="0">zondag</tspan></text>
+<circle cx="496.5" cy="330" r="56" fill="#fffdf7" stroke="#1c2230" stroke-width="5"/>
+<line x1="496.5" y1="280" x2="496.5" y2="288" stroke="#1c2230" stroke-width="4" />
+<line x1="521.5" y1="286.7" x2="517.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="539.8" y1="305" x2="532.87" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="546.5" y1="330" x2="538.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="539.8" y1="355" x2="532.87" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="521.5" y1="373.3" x2="517.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="496.5" y1="380" x2="496.5" y2="372" stroke="#1c2230" stroke-width="4" />
+<line x1="471.5" y1="373.3" x2="475.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="453.2" y1="355" x2="460.13" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="446.5" y1="330" x2="454.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="453.2" y1="305" x2="460.13" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="471.5" y1="286.7" x2="475.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="496.5" y1="330" x2="481.5" y2="304.02" stroke="#1c2230" stroke-width="7" stroke-linecap="round"/>
+<line x1="496.5" y1="330" x2="496.5" y2="286" stroke="#1c2230" stroke-width="4" stroke-linecap="round"/>
+<circle cx="496.5" cy="330" r="5" fill="#1c2230" />
+<text x="496.5" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="496.5" dy="0">23.00 uur</tspan></text>
+<circle cx="436.5" cy="60" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="436.5" y="68.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="436.5" dy="0">C</tspan></text>
+<rect x="603.5" y="35" width="180" height="440" fill="#1c2230" rx="16" opacity=".12"/>
+<rect x="599.5" y="30" width="180" height="440" fill="#ffffff" rx="16" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 599.5 46 Q 599.5 30 615.5 30 L 763.5 30 Q 779.5 30 779.5 46 L 779.5 180 L 599.5 180 Z" fill="#8cc6ee"/>
+<circle cx="719.5" cy="100" r="26" fill="#ffd75a" />
+<text x="689.5" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="689.5" dy="0">zaterdag</tspan></text>
+<circle cx="689.5" cy="330" r="56" fill="#fffdf7" stroke="#1c2230" stroke-width="5"/>
+<line x1="689.5" y1="280" x2="689.5" y2="288" stroke="#1c2230" stroke-width="4" />
+<line x1="714.5" y1="286.7" x2="710.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="732.8" y1="305" x2="725.87" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="739.5" y1="330" x2="731.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="732.8" y1="355" x2="725.87" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="714.5" y1="373.3" x2="710.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="689.5" y1="380" x2="689.5" y2="372" stroke="#1c2230" stroke-width="4" />
+<line x1="664.5" y1="373.3" x2="668.5" y2="366.37" stroke="#1c2230" stroke-width="2" />
+<line x1="646.2" y1="355" x2="653.13" y2="351" stroke="#1c2230" stroke-width="2" />
+<line x1="639.5" y1="330" x2="647.5" y2="330" stroke="#1c2230" stroke-width="4" />
+<line x1="646.2" y1="305" x2="653.13" y2="309" stroke="#1c2230" stroke-width="2" />
+<line x1="664.5" y1="286.7" x2="668.5" y2="293.63" stroke="#1c2230" stroke-width="2" />
+<line x1="689.5" y1="330" x2="715.48" y2="315" stroke="#1c2230" stroke-width="7" stroke-linecap="round"/>
+<line x1="689.5" y1="330" x2="689.5" y2="286" stroke="#1c2230" stroke-width="4" stroke-linecap="round"/>
+<circle cx="689.5" cy="330" r="5" fill="#1c2230" />
+<text x="689.5" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="689.5" dy="0">14.00 uur</tspan></text>
+<circle cx="629.5" cy="60" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="629.5" y="68.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="629.5" dy="0">D</tspan></text>
+</svg>

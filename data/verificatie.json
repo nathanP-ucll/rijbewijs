@@ -4854,5 +4854,103 @@
    "https://www.touring.be/nl/node/5986"
   ],
   "bestand": "les4-techniek-nieuw-check.json"
+ },
+ "L4-V01": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 1° KB 1/12/1975: grootlicht moet gedoofd en door dimlicht vervangen worden a) bij het naderen van een tegemoetkomende weggebruiker en c) wanneer het voertuig een ander voertuig op minder dan 50 meter volgt, behalve bij inhalen; d) op een onafgebroken en voldoende verlichte rijbaan (hier uitgesloten: onverlicht). Tekening (gerenderd): rechts verkeer in alle drie panelen, auto 1 volgt de grijze auto op 30 m (maatlijn), tegenligger van auto 2 rijdt op de linkerhelft naar beneden, auto 3 alleen. Markers 1-2-3 staan op de juiste auto's. Eén verdedigbaar antwoord (auto 3); uitleg juist.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V02": {
+  "status": "ok",
+  "opmerking": "Art. 30.1, 2°: 'wanneer het voertuig voorzien is van achtermistlichten, moeten deze lichten gebruikt worden bij mist of sneeuwval die de zichtbaarheid verminderen tot minder dan 100 m alsook bij felle regen. Deze lichten mogen in geen andere omstandigheden gebruikt worden.' A (mist, ~150 m) = uit, B (dichte mist, ~60 m) = aan, C (nacht, droog) = uit. Enkel B is juist. Tekening toont het antwoord niet (zicht staat als feit in het kaartje). Uitleg juist maar onvolledig over de regel; aanbevolen (niet verplicht) eerste zin: 'Je achtermistlicht moet aan bij mist of sneeuwval als je minder dan 100 meter ver ziet, en ook bij felle regen: hier is dat situatie B.'",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V03": {
+  "status": "ok",
+  "opmerking": "Art. 35.1.1: 'Kinderen van minder dan 18 jaar worden niet in een naar achteren gericht kinderbeveiligingssysteem op een passagierszitplaats met een voorairbag vervoerd, tenzij deze airbag is uitgeschakeld of automatisch op toereikende wijze wordt uitgeschakeld.' Tekening: bestuurder vooraan links (BE), zones A/B/C liggen exact op de drie lege zetels. Juiste set B+C. Kleine taalsuggestie uitleg: 'daar is een gordel en geen airbag vooraan' -> 'daar is een gordel en geen voorairbag'.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V04": {
+  "status": "ok",
+  "opmerking": "Art. 51.2: driehoek ongeveer verticaal, ten minste 30 m op gewone wegen (100 m op autosnelwegen), zichtbaar van op ongeveer 50 m; binnen de bebouwde kom, waar 30 m niet kan, op kleinere afstand en eventueel op het voertuig. Art. 51.1: driehoek verplicht als de auto niet verplaatst kan worden ('kan niet weg' staat in de vraag). Tekening: rechts verkeer (pijl naar boven op de rechterhelft), auto rechts op de rijbaan met alarmlichten, zones exact op de kaders A/B/C. Eén juist antwoord (A). Optionele verfijning tekening: de stippellijn loopt van de auto tot net op hoogte van A; zet er een tikje op hoogte van B bij (of laat de persoon weg), zodat de lijn duidelijk een meetlat is en niet het looppad naar A suggereert.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V05": {
+  "status": "ok",
+  "opmerking": "Geen wegcodebepaling over de wachtplaats; algemeen veiligheidsadvies (Touring, Rijkswaterstaat): alle inzittenden in veiligheid achter de vangrail, op afstand van het voertuig. Tekening: twee rijstroken naar boven, pechstrook rechts, vangrail, B in de berm achter de vangrail iets stroomopwaarts van de auto; zones exact op A/B/C. Eén juist antwoord (B). Fluohesje dragen is consistent met art. 51.4.",
+  "bronnen": [
+   "https://www.touring.be/nl/node/5178",
+   "https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/pech-op-de-snelweg"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V06": {
+  "status": "ok",
+  "opmerking": "Art. 51.4: 'Wanneer op autosnelwegen en autowegen de bestuurder van een pechvoertuig op een plek terechtkomt waar hij niet mag stoppen of parkeren, moet hij een retro-reflecterende veiligheidsvest dragen, zodra hij zijn voertuig verlaat.' Enkel persoon 1. Bij 2 en 3 is dragen niet verplicht volgens de wegcode. Tekening: rechts verkeer in alle panelen (tegenliggers rijden links naar beneden), markers naast de juiste personen. Aanbevolen toevoeging aan de uitleg (meenemen is wel verplicht, art. 70bis technisch reglement 'Een retro-reflecterende veiligheidsvest moet zich aan boord van elke auto bevinden'): 'In elke auto moet wel een fluohesje liggen.'",
+  "bronnen": [
+   "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation",
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V07": {
+  "status": "ok",
+  "opmerking": "Rode Kruis-Vlaanderen / Gezondheid en Wetenschap: bewusteloos en normaal ademend (zonder vermoeden van wervelletsel) -> stabiele zijligging, ademhaling elke minuut controleren, niets te eten of drinken. Tekening: A rug, B zijligging met hand onder de wang en gebogen bovenste been, C buik. Duidelijk te onderscheiden; geen opties die ook verdedigbaar zijn. Eén juist antwoord (B).",
+  "bronnen": [
+   "https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid",
+   "https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V08": {
+  "status": "ok",
+  "opmerking": "vlaanderen.be: aanhangwagen > 750 kg en MTM samenstel max. 3.500 kg -> rijbewijs B; > 3.500 kg en max. 4.250 kg -> B met code 96. 1.900 + 1.300 = 3.200 kg -> B volstaat. Eén juist antwoord (C). Optioneel: vraag verduidelijken tot 'Mag je met rijbewijs B deze combinatie besturen?' zodat niemand gaat twijfelen over het toegelaten sleepgewicht van de auto (staat niet op de tekening).",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V09": {
+  "status": "ok",
+  "opmerking": "vlaanderen.be (oefenperiode voorlopig rijbewijs B): 'Met het voorlopig rijbewijs mag u niet rijden vanaf 22 uur tot en met 6 uur van de daaropvolgende dag op: vrijdagen, zaterdagen, zondagen, de vooravond van wettelijke feestdagen, feestdagen zelf.' Geldt voor M18 en M36, geen leeftijdsuitzondering vermeld. A vr 20u mag, B wo 23u mag (week zonder feestdagen), C zo 23u mag niet, D za 14u mag. Eén juist antwoord (C). Maan staat bij B en C (beide 23u), dus geen weggever. Aanbevolen volledige regel in de uitleg: 'Met een voorlopig rijbewijs rijd je niet van 22 uur tot 6 uur de volgende ochtend op vrijdag, zaterdag en zondag, op de avond voor een wettelijke feestdag en op de feestdag zelf.'",
+  "bronnen": [
+   "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b/oefenperiode-voorlopig-rijbewijs-b"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V10": {
+  "status": "ok",
+  "opmerking": "Geen wettelijke regel; algemene technische kennis: rood koelvloeistof-temperatuurlampje = motor oververhit, zo snel als veilig kan stoppen en motor laten afkoelen. Tekening: rood thermometersymbool met golven, overige lampjes uit; geeft het antwoord niet weg. Opties B/C/D zijn duidelijk fout. Kleine nuance (optioneel): 'Rustig verder rijden mag alleen bij een oranje lampje' is te absoluut; beter: 'Bij een oranje lampje mag je meestal voorzichtig verder en laat je het snel nakijken.' Eventueel toevoegen: 'Open de dop van het koelvloeistofreservoir niet zolang de motor heet is.'",
+  "bronnen": [],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V11": {
+  "status": "ok",
+  "opmerking": "Technisch reglement KB 15/3/1968 (banden M1): 'de overblijvende diepte van de tekening van de band [bedraagt] meer dan 1,6 mm over de drie vierden van het loopvlak'; slijtage-indicatoren liggen in de brede groeven in het centrale gedeelte. C (1,2 mm) is niet toegelaten, A en B wel. Zones dekken exact de drie banden. Eén juist antwoord. Nuance (cursusbreed, verandert niets aan deze oefening): de wet zegt 'meer dan 1,6 mm', de cursus zegt 'minstens 1,6 mm'.",
+  "bronnen": [
+   "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos"
+  ],
+  "bestand": "les4-visueel-check.json"
+ },
+ "L4-V12": {
+  "status": "ok",
+  "opmerking": "Vraag en uitleg letterlijk vervangen door het voorstel van les4-visueel-check (dagpas Gent).",
+  "bronnen": [
+   "https://stad.gent/nl/mobiliteit-openbare-werken/lage-emissiezone/toelatingsvoorwaarden-voor-de-lage-emissiezone",
+   "https://stad.gent/nl/mobiliteit-openbare-werken/lage-emissiezone/lez-dagpas-kopen"
+  ],
+  "bestand": "_handmatig.json"
  }
 }

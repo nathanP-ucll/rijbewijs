@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Drie houdingen van een slachtoffer</title>
+<desc id="d">Drie bovenaanzichten onder elkaar van een persoon die op de grond ligt. Houding A: op de rug, met de armen langs het lichaam en het gezicht naar boven. Houding B: op de zij, met het hoofd wat achterover, de bovenste hand onder de wang, de onderste arm uitgestrekt en het bovenste been gebogen in heup en knie. Houding C: op de buik, met het gezicht naar de grond en de armen langs het lichaam.</desc>
+
+<rect width="800" height="600" fill="#e9edf3"/>
+<rect x="20" y="15" width="760" height="180" fill="#cfd8c2" rx="14" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 330 87 L 470 87" fill="none" stroke="#1c2230" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 87 L 470 87" fill="none" stroke="#3b4a66" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 123 L 470 123" fill="none" stroke="#1c2230" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 123 L 470 123" fill="none" stroke="#3b4a66" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 59 L 330 55" fill="none" stroke="#1c2230" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 59 L 330 55" fill="none" stroke="#2f6fd6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 151 L 330 155" fill="none" stroke="#1c2230" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 151 L 330 155" fill="none" stroke="#2f6fd6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="63" width="140" height="84" fill="#2f6fd6" rx="26" stroke="#1c2230" stroke-width="2.5"/>
+<circle cx="337" cy="55" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="337" cy="155" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="176" cy="105" r="30" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M 150 87 A 30 30 0 0 0 150 123 L 156 117 L 156 93 Z" fill="#5b3b25"/>
+<circle cx="180" cy="95" r="3.2" fill="#1c2230" />
+<circle cx="180" cy="115" r="3.2" fill="#1c2230" />
+<path d="M 186 103 L 191 106 L 186 108" fill="none" stroke="#1c2230" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 195 97 Q 200 105 195 113" fill="none" stroke="#b5643f" stroke-width="3" stroke-linecap="round"/>
+<rect x="478" y="75" width="18" height="24" fill="#333" rx="6"/>
+<rect x="478" y="111" width="18" height="24" fill="#333" rx="6"/>
+<circle cx="56" cy="51" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="56" y="59.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="56" dy="0">A</tspan></text>
+<rect x="20" y="210" width="760" height="180" fill="#cfd8c2" rx="14" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 340 294 L 470 290" fill="none" stroke="#1c2230" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340 294 L 470 290" fill="none" stroke="#2e3a52" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="474" y="278" width="22" height="18" fill="#333" rx="6"/>
+<path d="M 340 306 L 372 370 L 450 372" fill="none" stroke="#1c2230" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340 306 L 372 370 L 450 372" fill="none" stroke="#3b4a66" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="452" y="362" width="22" height="18" fill="#333" rx="6"/>
+<path d="M 228 286 L 236 236 L 300 230" fill="none" stroke="#1c2230" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 228 286 L 236 236 L 300 230" fill="none" stroke="#26569f" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="306" cy="230" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<rect x="212" y="276" width="140" height="50" fill="#2f6fd6" rx="22" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M 236 310 L 214 352 L 172 340" fill="none" stroke="#1c2230" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 236 310 L 214 352 L 172 340" fill="none" stroke="#2f6fd6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="304" r="30" fill="#f1c9a5" stroke="#1c2230" stroke-width="2.5"/>
+<path d="M 152 294 A 30 30 0 0 1 206 288 L 196 298 Q 176 290 158 304 Z" fill="#5b3b25"/>
+<circle cx="166" cy="314" r="3.2" fill="#1c2230" />
+<path d="M 154 320 L 146 327 L 156 329" fill="#f1c9a5" stroke="#1c2230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="170" cy="342" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="56" cy="246" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="56" y="254.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="56" dy="0">B</tspan></text>
+<rect x="20" y="405" width="760" height="180" fill="#cfd8c2" rx="14" stroke="#c9d1de" stroke-width="3"/>
+<path d="M 330 477 L 470 477" fill="none" stroke="#1c2230" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 477 L 470 477" fill="none" stroke="#3b4a66" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 513 L 470 513" fill="none" stroke="#1c2230" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 513 L 470 513" fill="none" stroke="#3b4a66" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 449 L 330 445" fill="none" stroke="#1c2230" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 449 L 330 445" fill="none" stroke="#2f6fd6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 541 L 330 545" fill="none" stroke="#1c2230" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 220 541 L 330 545" fill="none" stroke="#2f6fd6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="453" width="140" height="84" fill="#2f6fd6" rx="26" stroke="#1c2230" stroke-width="2.5"/>
+<line x1="225" y1="495" x2="330" y2="495" stroke="#26569f" stroke-width="3" />
+<circle cx="337" cy="445" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="337" cy="545" r="9" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="176" cy="495" r="30" fill="#5b3b25" stroke="#1c2230" stroke-width="2.5"/>
+<circle cx="178" cy="465" r="7" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<circle cx="178" cy="525" r="7" fill="#f1c9a5" stroke="#1c2230" stroke-width="2"/>
+<rect x="474" y="465" width="26" height="22" fill="#333" rx="8"/>
+<rect x="474" y="503" width="26" height="22" fill="#333" rx="8"/>
+<circle cx="56" cy="441" r="22" fill="#ffffff" stroke="#1c2230" stroke-width="2.5"/>
+<text x="56" y="449.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29.700000000000003" font-weight="800" fill="#1c2230" text-anchor="middle" ><tspan x="56" dy="0">C</tspan></text>
+</svg>
