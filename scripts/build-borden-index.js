@@ -52,7 +52,7 @@ const N = {
   D9b: ['Pad voor voetgangers en fietsers, fietsers rechts (verplicht)', 0], D10: ['Voetgangers en fietsers (verplicht gedeeld pad)', 0],
   D11: ['Verplichte weg voor voetgangers', 1], D13: ['Verplichte weg voor ruiters', 1],
   E1: ['Parkeerverbod', 1], E3: ['Stilstaan en parkeren verboden', 1], E5: ['Parkeerverbod van de 1e tot de 15e van de maand', 1],
-  E7: ['Parkeerverbod van de 16e tot het einde van de maand', 1], E9: ['Parkeren toegelaten', 1], E9a: ['Voorbehouden parkeerplaats (onderbord duidt voor wie)', 0],
+  E7: ['Parkeerverbod van de 16e tot het einde van de maand', 1], E9: ['Parkeren toegelaten', 1], E9a: ['Parkeren toegelaten', 1],
   E9a_Handicap: ['Parkeerplaats voorbehouden voor personen met een handicap', 1], E9a_Parkeerschijf: ['Parkeerplaats met parkeerschijf', 1],
   E9b: ["Parkeren uitsluitend voor personenauto's en motorfietsen", 1], E9c: ['Parkeren uitsluitend voor vrachtwagens', 1], E9d: ['Parkeren uitsluitend voor autocars', 1],
   E9e: ['Verplicht parkeren op de berm of het trottoir', 1], E9f: ['Verplicht parkeren deels op de berm of het trottoir', 1], E9g: ['Verplicht parkeren op de rijbaan', 1],
