@@ -1,0 +1,370 @@
+[
+ {
+  "naam": "schema-ex-weg-achteruit-camera",
+  "bestand": "img/schemas/schema-ex-weg-achteruit-camera.svg",
+  "titel": "Het beeld van je achteruitrijcamera",
+  "beschrijving": "Zicht op het dashboard van je auto. Je staat in een parkeervak en je wil er achteruit uitrijden. In het midden van het dashboard toont het scherm het beeld van de achteruitrijcamera: de witte lijnen van de parkeervakken, de hulplijnen in groen, geel en rood, en een voetganger die vlak achter je auto voorbijloopt.",
+  "borden": [],
+  "theorieblok": "keren-achteruitrijden",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-afrit-gemist",
+  "bestand": "img/schemas/schema-ex-weg-afrit-gemist.svg",
+  "titel": "De afrit ligt al naast je",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Rechts loopt de afrit al weg van de autosnelweg. Tussen jouw rijstrook en de afrit ligt een driehoekig vlak dat aan beide kanten begrensd is door een doorlopende witte streep en helemaal gevuld is met evenwijdige schuine witte strepen. Waar dat vlak eindigt, staat een vangrail en loopt rechts naast je rijstrook weer een pechstrook. Op een groot blauw bord boven de afrit staat een schuine pijl naar rechts.",
+  "borden": [],
+  "theorieblok": "snelweg-verboden-manoeuvres",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-autoweg-middenberm",
+  "bestand": "img/schemas/schema-ex-weg-autoweg-middenberm.svg",
+  "titel": "Een opening in de middenberm",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijstroken in jouw richting en een middenberm met gras en een vangrail. Rechts staat een blauw vierkant bord met een witte auto erop. Je rijdt op de linkse rijstrook. Verderop is er een opening in de middenberm, zonder vangrail, waar je naar de rijbaan in de andere richting zou kunnen rijden. Er rijdt een auto aan de andere kant.",
+  "borden": [
+   "Autoweg"
+  ],
+  "theorieblok": "snelweg-verboden-manoeuvres",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-bushalte",
+  "bestand": "img/schemas/schema-ex-weg-bushalte.svg",
+  "titel": "Een bushalte en een vrije plaats erachter",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Rechts op het trottoir staat een bushalte met een wachthuisje en een paal met een bord waarop een bus staat. Er staat geen bus. Net voorbij de halte is er langs de rand van de rijbaan een vrije plaats, ongeveer 10 meter na het bord van de halte.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-dubbele-streep",
+  "bestand": "img/schemas/schema-ex-weg-dubbele-streep.svg",
+  "titel": "Twee strepen naast elkaar in het midden",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom. In het midden liggen twee strepen naast elkaar: aan jouw kant een doorlopende streep, aan de kant van de tegenliggers een onderbroken streep. Voor je rijdt traag een witte bestelwagen. Er komt geen tegenligger aan.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-eigen-inrit",
+  "bestand": "img/schemas/schema-ex-weg-eigen-inrit.svg",
+  "titel": "Een garagepoort aan de straat",
+  "beschrijving": "Zicht door de voorruit in een woonstraat in de bebouwde kom. Rechts staat een huis met een garagepoort. Voor de poort is de rand van het trottoir verlaagd, zodat je de garage kan in- en uitrijden. Op de poort hangt geen nummerplaat. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-gele-streep",
+  "bestand": "img/schemas/schema-ex-weg-gele-streep.svg",
+  "titel": "Een straat met een gele streep langs de rand",
+  "beschrijving": "Zicht door de voorruit in een straat met eenrichtingsverkeer in de bebouwde kom. Op de rand van het trottoir rechts, over de hele lengte van de straat, ligt een gele onderbroken streep. Er staan geen verkeersborden. Er zijn geen zebrapaden of kruispunten in de buurt.",
+  "borden": [],
+  "theorieblok": "parkeerverbod-plaatsen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-ingehaald-spiegel",
+  "bestand": "img/schemas/schema-ex-weg-ingehaald-spiegel.svg",
+  "titel": "Een auto in je linker buitenspiegel",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom, met een onderbroken middenstreep. Er komt geen tegenligger aan. Links onderaan zie je je linker buitenspiegel. Daarin zie je een auto die links van de middenstreep rijdt en vlak naast je komt: hij is je aan het inhalen.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-inhaalverbod-bromfiets",
+  "bestand": "img/schemas/schema-ex-weg-inhaalverbod-bromfiets.svg",
+  "titel": "Een bord en een bromfietser",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom, met een onderbroken middenstreep. Rechts staat het ronde bord met een rode en een zwarte auto naast elkaar. Voor je rijdt een bromfietser met helm, op twee wielen. De weg is recht en er komt geen tegenligger aan.",
+  "borden": [
+   "Verbod links in te halen met voertuig met meer dan twee wielen"
+  ],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-kruisen-hindernis",
+  "bestand": "img/schemas/schema-ex-weg-kruisen-hindernis.svg",
+  "titel": "Een geparkeerde bestelwagen en een tegenligger",
+  "beschrijving": "Zicht door de voorruit in een smalle straat in de bebouwde kom zonder middenstreep. Rechts voor je, aan jouw kant van de rijbaan, staat een geparkeerde witte bestelwagen. Er is niet genoeg plaats om er tegelijk met een tegenligger langs te rijden. Er komt een grijze auto tegemoet, aan zijn eigen kant van de straat, ongeveer even ver van de bestelwagen als jij.",
+  "borden": [],
+  "theorieblok": "kruisen",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-kruispunt-fietser",
+  "bestand": "img/schemas/schema-ex-weg-kruispunt-fietser.svg",
+  "titel": "Een fietser vlak voor een kruispunt",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, zonder middenstreep. Verderop ligt een kruispunt met een zijstraat links en rechts. Er staan geen verkeersborden en er liggen geen haaientanden. Voor je rijdt een fietser op de rijbaan, vlak voor het kruispunt. Er komt niemand uit de zijstraten en er zijn geen tegenliggers.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-lichte-mist",
+  "bestand": "img/schemas/schema-ex-weg-lichte-mist.svg",
+  "titel": "Lichte mist op een weg buiten de bebouwde kom",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom, overdag. Er hangt lichte mist: dichtbij is alles scherp, hoe verder weg, hoe grijzer. De reflectorpaaltjes langs de weg en een auto een eind voor je zijn nog goed te zien; pas heel ver weg verdwijnen de bomen in de mist. Het regent niet en het wegdek is droog.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-middenstrook",
+  "bestand": "img/schemas/schema-ex-weg-middenstrook.svg",
+  "titel": "Autosnelweg met drie rijstroken",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met drie rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Voor je, op de middelste rijstrook, rijdt een witte bestelwagen trager dan jij. De rechtse rijstrook voor je is helemaal vrij, de linkse ook. Er is weinig verkeer.",
+  "borden": [],
+  "theorieblok": "snelweg-rijstroken-inhalen",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-003"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-nacht-knipperen",
+  "bestand": "img/schemas/schema-ex-weg-nacht-knipperen.svg",
+  "titel": "Nacht: een tegenligger knippert met zijn lichten",
+  "beschrijving": "Zicht door de voorruit bij nacht op een onverlichte weg met één rijstrook per richting buiten de bebouwde kom. Je eigen grootlicht verlicht de weg ver voor je. Er komt een tegenligger aan, die snel na elkaar zijn grootlicht aan en uit doet: zijn koplampen stralen fel.",
+  "borden": [],
+  "theorieblok": "gedrag-grootlicht-dimlicht",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-nat-volgafstand",
+  "bestand": "img/schemas/schema-ex-weg-nat-volgafstand.svg",
+  "titel": "Achter een vrachtwagen op een natte autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Het heeft geregend en het wegdek is nat. Je rijdt op de rechtse rijstrook achter een vrachtwagen die waterstof opspat. Langs de rechterkant van de weg staan paaltjes op gelijke afstand. Het is niet donker en het regent niet meer hard.",
+  "borden": [],
+  "theorieblok": "gedrag-volgafstand",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-oprit-druk",
+  "bestand": "img/schemas/schema-ex-weg-oprit-druk.svg",
+  "titel": "Op de invoegstrook van een autosnelweg",
+  "beschrijving": "Zicht door de voorruit vanaf de invoegstrook van een autosnelweg. Je rijdt op de invoegstrook rechts. Links daarvan, achter een brede onderbroken streep, liggen twee rijstroken van de autosnelweg met druk verkeer: op de rechtse rijstrook rijden de auto’s dicht achter elkaar, ook vlak naast je. Verderop loopt de invoegstrook smal uit en houdt ze op.",
+  "borden": [],
+  "theorieblok": "snelweg-op-en-afrit",
+  "bronnen": [
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-parkeerschijf",
+  "bestand": "img/schemas/schema-ex-weg-parkeerschijf.svg",
+  "titel": "Een parkeerschijf en de klok in je auto",
+  "beschrijving": "Zicht vanuit de bestuurdersplaats op het dashboard van een geparkeerde auto. Door de voorruit zie je een straat met een blauw parkeerbord met een parkeerschijf erop. Op het schermpje in het dashboard staat het uur: 14.10. Op het dashboard ligt een blauwe parkeerschijf; de pijl staat nog op 12.00.",
+  "borden": [
+   "Parkeerplaats met parkeerschijf"
+  ],
+  "theorieblok": "blauwe-zone-betalend-parkeren",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-parkeerverbod-wachten",
+  "bestand": "img/schemas/schema-ex-weg-parkeerverbod-wachten.svg",
+  "titel": "Je staat stil naast een parkeerverbodsbord",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Je auto staat stil langs de rechterrand van de rijbaan. Vlak voor je, rechts op het trottoir, staat een rond blauw bord met een rode rand en één rode schuine streep. Er hangt geen onderbord. Verder in de straat rijdt een auto weg.",
+  "borden": [
+   "Parkeerverbod"
+  ],
+  "theorieblok": "stilstaan-parkeren-definities",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-pechstrook-file",
+  "bestand": "img/schemas/schema-ex-weg-pechstrook-file.svg",
+  "titel": "File op de autosnelweg, je afrit komt eraan",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee rijstroken in jouw richting. Je staat in de file op de rechtse rijstrook. Rechts van de rijbaan ligt de pechstrook, afgebakend met een doorlopende witte streep; de pechstrook is leeg. Rechts staat een blauw wegwijsbord met een schuine pijl naar rechts en de afstand 300 m tot de afrit.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001",
+   "SNWG-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-reddingsstrook-drie",
+  "bestand": "img/schemas/schema-ex-weg-reddingsstrook-drie.svg",
+  "titel": "File op een autosnelweg met drie rijstroken",
+  "beschrijving": "Bovenaanzicht van een autosnelweg met drie rijstroken in dezelfde richting, naar boven. Rechts ligt de pechstrook, links de middenberm met een vangrail. Er ontstaat file: op elke rijstrook staan auto’s achter elkaar. Jouw auto is blauw en staat op de middelste rijstrook; erbij staat het woord jij.",
+  "borden": [],
+  "theorieblok": "snelweg-pechstrook-reddingsstrook",
+  "bronnen": [
+   "SNWG-001",
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-ritsen-werken",
+  "bestand": "img/schemas/schema-ex-weg-ritsen-werken.svg",
+  "titel": "Een rijstrook die ophoudt",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijstroken in jouw richting, gescheiden door een onderbroken streep. Je rijdt op de rechtse rijstrook. Verderop is de rechtse rijstrook afgesloten door wegwerkzaamheden: rood-witte schrikhekken en oranje kegels staan schuin over de rijstrook. Ervoor staat een driehoekig bord met een werkman. Er is file: op de linkse rijstrook staan de auto’s dicht achter elkaar bijna stil, de remlichten branden. Op jouw rijstrook is er nog plaats tot aan de afsluiting.",
+  "borden": [
+   "Werken"
+  ],
+  "theorieblok": "ritsen",
+  "bronnen": [
+   "PLAA-001",
+   "PLAA-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-schijf-avond",
+  "bestand": "img/schemas/schema-ex-weg-schijf-avond.svg",
+  "titel": "Parkeren bij een blauw bord met een parkeerschijf",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, bij schemering. De straatlampen branden. Rechts, vlak voor je, staat een blauw parkeerbord met een P en daaronder een duidelijk zichtbare parkeerschijf; er staan geen uren of dagen op het bord. Langs de rand van de rijbaan is plaats om te parkeren. Op het schermpje in het dashboard staat: di 19.15.",
+  "borden": [
+   "Parkeren toegelaten"
+  ],
+  "theorieblok": "blauwe-zone-betalend-parkeren",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-spitsstrook-uit",
+  "bestand": "img/schemas/schema-ex-weg-spitsstrook-uit.svg",
+  "titel": "Autosnelweg met een extra rijstrook rechts",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met twee gewone rijstroken in jouw richting. Rechts daarvan ligt een extra rijstrook, afgebakend met een onderbroken streep met lange strepen dicht bij elkaar. Je rijdt op de rechtse gewone rijstrook. Er staat file: de auto’s voor je op de twee gewone rijstroken staan stil of rijden heel traag. Boven elke rijstrook hangt op een portaal een lichtpaneel; alle panelen zijn uit, ook dat boven de extra rijstrook. Op de extra rijstrook rijdt niemand.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "LICH-001",
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-tractor-doorlopend",
+  "bestand": "img/schemas/schema-ex-weg-tractor-doorlopend.svg",
+  "titel": "Een tractor op een landelijke weg",
+  "beschrijving": "Zicht door de voorruit op een landelijke weg met één rijstrook per richting buiten de bebouwde kom. In het midden ligt een doorlopende witte streep. Voor je rijdt traag een groene tractor. Er komt geen tegenligger aan.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-tunnel-rood-kruis",
+  "bestand": "img/schemas/schema-ex-weg-tunnel-rood-kruis.svg",
+  "titel": "In een tunnel met lichten boven de rijstroken",
+  "beschrijving": "Zicht door de voorruit in een tunnel van een autosnelweg met twee rijstroken in jouw richting. Je rijdt op de rechtse rijstrook. Boven de rijbaan hangen verderop twee lichtpanelen, telkens boven het midden van een rijstrook. Boven de linkse rijstrook brandt een groene pijl naar beneden. Boven de rechtse rijstrook, de jouwe, brandt een rood kruis. Verderop rijden een paar auto’s op de linkse rijstrook.",
+  "borden": [],
+  "theorieblok": "lichten-boven-rijstroken",
+  "bronnen": [
+   "LICH-001",
+   "SNWG-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-voorligger-haalt-in",
+  "bestand": "img/schemas/schema-ex-weg-voorligger-haalt-in.svg",
+  "titel": "Een auto haalt een vrachtwagen in",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom, met een onderbroken middenstreep. Rechts voor je rijdt een vrachtwagen. Een blauwe auto rijdt links van de middenstreep en is die vrachtwagen aan het inhalen. Jij rijdt achter de vrachtwagen. Er komt geen tegenligger aan.",
+  "borden": [],
+  "theorieblok": "inhaalverbod",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-voorligger-links",
+  "bestand": "img/schemas/schema-ex-weg-voorligger-links.svg",
+  "titel": "Een auto voor je met zijn linker richtingaanwijzer aan",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom met één rijstrook per richting en een onderbroken middenstreep. Voor je staat een rode auto met zijn linker richtingaanwijzer aan. Hij is naar links gegaan, tot tegen de middenstreep, om links een zijstraat in te rijden. Rechts naast hem is er genoeg plaats. Er komen tegenliggers aan.",
+  "borden": [],
+  "theorieblok": "inhalen-regels",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-voorsorteren-gps",
+  "bestand": "img/schemas/schema-ex-weg-voorsorteren-gps.svg",
+  "titel": "Twee rijstroken met pijlen voor een kruispunt",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijstroken in jouw richting voor een kruispunt met verkeerslichten. Op de linkse rijstrook staat een pijl naar links, op de rechtse rijstrook een pijl rechtdoor. Je rijdt op de rechtse rijstrook. Tussen de twee rijstroken ligt hier een doorlopende witte streep. Naast je op de linkse rijstrook rijden auto’s. Op het scherm van je gps in het dashboard staat een pijl naar links.",
+  "borden": [],
+  "theorieblok": "voorsorteren",
+  "bronnen": [
+   "PLAA-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-weg-werfstrepen",
+  "bestand": "img/schemas/schema-ex-weg-werfstrepen.svg",
+  "titel": "Werken: witte en oranje strepen op de weg",
+  "beschrijving": "Zicht door de voorruit op een weg met één rijstrook per richting buiten de bebouwde kom. In het midden ligt een witte onderbroken streep die rechtdoor loopt. Over de witte markeringen heen liggen oranje strepen: een oranje doorlopende streep vertrekt vlak voor je bij de witte middenstreep en buigt schuin naar rechts af, en ook de oranje rand van je rijstrook buigt naar rechts, over de verharde berm. Links sluiten rood-witte hekken met oranje kegels de linkerkant van de rijbaan af, waar gewerkt wordt; de tegenligger rijdt daar rechts naast. Rechts staat een driehoekig bord met een werkman. Er komt een tegenligger aan.",
+  "borden": [
+   "Werken"
+  ],
+  "theorieblok": "markeringen-strepen",
+  "bronnen": [
+   "BORD-001"
+  ],
+  "type": "oefening"
+ }
+]

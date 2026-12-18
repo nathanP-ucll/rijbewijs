@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Het beeld van je achteruitrijcamera</title>
+<desc id="d">Zicht op het dashboard van je auto. Je staat in een parkeervak en je wil er achteruit uitrijden. In het midden van het dashboard toont het scherm het beeld van de achteruitrijcamera: de witte lijnen van de parkeervakken, de hulplijnen in groen, geel en rood, en een voetganger die vlak achter je auto voorbijloopt.</desc>
+
+<rect width="800" height="560" fill="#1f232b"/>
+<rect x="0" y="0" width="800" height="210" fill="#9fb3c6" />
+<rect x="0" y="150" width="800" height="60" fill="#6d737c" />
+<path d="M 250 210 L 260 160 Q 400 130 540 160 L 550 210 Z" fill="#2ea36b" stroke="#1c2230" stroke-width="2"/>
+<path d="M -10 230 Q 400 190 810 230 L 810 560 L -10 560 Z" fill="#1f232b"/>
+<rect x="210" y="240" width="380" height="250" fill="#0b0d11" rx="14"/>
+<clipPath id="scr"><rect x="220" y="250" width="360" height="230" rx="6"/></clipPath><g clip-path="url(#scr)">
+<rect x="220" y="250" width="360" height="230" fill="#7c8189" />
+<rect x="220" y="250" width="360" height="60" fill="#a7b3bf" />
+<rect x="220" y="310" width="360" height="30" fill="#8f6a50" />
+<line x1="340" y1="342" x2="200" y2="480" stroke="#fff" stroke-width="5"/>
+<line x1="460" y1="342" x2="600" y2="480" stroke="#fff" stroke-width="5"/>
+<rect x="452" y="350" width="12" height="46" fill="#2c3542" />
+<rect x="468" y="350" width="12" height="46" fill="#2c3542" />
+<rect x="444" y="310" width="44" height="46" fill="#b8574b" rx="8"/>
+<circle cx="466" cy="300" r="13" fill="#f1c9a5" stroke="#1c2230" stroke-width="1.5"/>
+<path d="M 250 480 L 305 360" stroke="#2fe06a" stroke-width="4" fill="none"/><path d="M 550 480 L 495 360" stroke="#2fe06a" stroke-width="4" fill="none"/>
+<path d="M 290 400 L 510 400" stroke="#ffd21f" stroke-width="4"/><path d="M 265 445 L 535 445" stroke="#ff3a3a" stroke-width="4"/>
+</g>
+<text x="254" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="900" fill="#fff" text-anchor="middle" ><tspan x="254" dy="0">R</tspan></text>
+<path d="M 92 564 A 118 76 0 0 1 328 564" fill="none" stroke="#0b0d11" stroke-width="20"/>
+</svg>

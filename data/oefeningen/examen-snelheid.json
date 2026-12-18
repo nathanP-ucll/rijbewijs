@@ -1,0 +1,877 @@
+[
+  {
+    "id": "EX-SN-01",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt voorbij dit bord. Tot waar geldt deze 50?",
+    "afbeelding": "ex-snelheid-bord-50",
+    "opties": [
+      "Tot het volgende kruispunt",
+      "Tot het einde van de gemeente",
+      "Tot je een bord einde 50 ziet"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een gewoon snelheidsbord geldt tot en met het volgende kruispunt. Een nieuw snelheidsbord, het begin of einde van de bebouwde kom, een woonerf of een voetgangerszone beëindigt het eerder. Een bord einde 50 is niet nodig: aan het kruispunt stopt het bord vanzelf.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van een Belgische weg in de lente. Rechts naast de rijbaan staat een rond bord met rode rand en het getal 50, zonder onderbord en zonder het woord zone. Iets verder links van het bord 50 staat een blauw parkeerbord met een onderbord met pijl. Rechts ligt een fietsstrook met arcering. In de verte rijden bestelwagens en vrachtwagens; nummerplaten zijn niet leesbaar.",
+    "opmerking": "Geldigheid van het gewone snelheidsbord: van het bord tot en met het volgende kruispunt (wegcode, borden maximumsnelheid). Gaat over de maximumsnelheid: zwaar.",
+    "groep": "sn-bord-kruispunt"
+  },
+  {
+    "id": "EX-SN-02",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-toegang",
+    "type": "meerkeuze",
+    "vraag": "Mag je hier met je auto inrijden?",
+    "afbeelding": "ex-snelheid-verboden-richting-brugge",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt het inrijden voor alle bestuurders. Het onderbord maakt alleen een uitzondering voor fietsers en bromfietsen klasse A, niet voor auto’s.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zwart-witfoto uit Brugge. Op de paal staat een rond bord met een brede witte horizontale balk (verboden richting). Daaronder hangt een onderbord met het woord uitgezonderd, een fiets en een bromfiets met de letter A. Het bord staat aan het begin van een geplaveide weg langs een muur bij een rei; ondanks het ontbreken van kleur zijn vorm en balk duidelijk.",
+    "opmerking": "KB 30/9/2005: het bord verboden richting niet naleven is een overtreding van de 3de graad. Zwaar.",
+    "groep": "sn-onderbord-fiets"
+  },
+  {
+    "id": "EX-SN-03",
+    "les": 0,
+    "onderwerp": "T06",
+    "theorieblok": "borden-aanwijzing-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt deze straat in. Wie kan je hier tegemoetkomen?",
+    "afbeelding": "ex-snelheid-eenrichting-fietsers",
+    "opties": [
+      "Niemand, het is eenrichtingsverkeer",
+      "Alle tweewielers, ook motorfietsen",
+      "Fietsers en bromfietsen klasse A"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord met de pijl betekent eenrichtingsverkeer. Het onderbord toont dat fietsers en bromfietsen klasse A wel in beide richtingen mogen rijden. Reken dus op tegenliggers op twee wielen.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto van de Twijnstraat in Brugge, bijgesneden rond de borden. Op de hoek van een wit gebouw hangt een blauw vierkant bord met een witte pijl omhoog (eenrichtingsverkeer). Daaronder hangt een wit onderbord met een fiets en een bromfiets met de letter A, met een pijl omlaag links en een pijl omhoog rechts: beide richtingen. Links zie je nog de gevels van de straat; er zijn geen voertuigen of nummerplaten in beeld.",
+    "opmerking": "Aanwijzingsbord eenrichtingsverkeer met onderbord voor fietsers en bromfietsen klasse A. Een fout antwoord is geen zware overtreding (niet in de 2de, 3de of 4de graad van KB 30/9/2005): gewoon.",
+    "groep": "sn-onderbord-fiets"
+  },
+  {
+    "id": "EX-SN-04",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-autosnelweg-autoweg",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met je auto op deze autosnelweg. Er staat geen snelheidsbord. Hoe snel mag je maximaal?",
+    "afbeelding": "ex-snelheid-autosnelweg",
+    "opties": [
+      "130 km/u",
+      "90 km/u",
+      "120 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een autosnelweg mag je met een personenauto maximaal 120 km/u rijden, in alle drie de gewesten. Staat er een lager bord, dan volg je dat bord.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto vanaf een brug over een Belgische autosnelweg: drie rijstroken per richting, een middenberm met vangrail en hoge verlichtingspalen. Rechts buigt een afrit af met een oranje-wit richtingsbord. Er is geen snelheidsbord te zien en nummerplaten zijn te klein om te lezen.",
+    "opmerking": "Maximumsnelheid op de autosnelweg (wegcode, maximumsnelheid buiten de bebouwde kom). Gaat over de maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-05",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-bebouwde-kom",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen dit dorp binnen. Er staat geen snelheidsbord. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelheid-kom-begin",
+    "opties": [
+      "30 km/u",
+      "50 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bord met de naam van de gemeente toont het begin van de bebouwde kom. In Vlaanderen mag je daar maximaal 50 km/u, tenzij een bord iets anders zegt.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Maximumsnelheid in de bebouwde kom in het Vlaams Gewest. Gaat over de maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-06",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-buiten-bebouwde-kom",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen voorbij dit bord. Daarna rijd je 80 km/u. Rijd je te snel?",
+    "afbeelding": "schema-ex-snelheid-kom-einde-nacht",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het doorstreepte gemeentebord betekent: einde van de bebouwde kom. Buiten de bebouwde kom mag je in Vlaanderen maximaal 70 km/u, ook ’s nachts. 90 mag alleen als een bord dat aangeeft.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Maximumsnelheid buiten de bebouwde kom in het Vlaams Gewest (70, 90 alleen met bord). Gaat over de maximumsnelheid: zwaar.",
+    "groep": "sn-buitenkom"
+  },
+  {
+    "id": "EX-SN-07",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-buiten-bebouwde-kom",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen buiten de bebouwde kom. Er staat geen snelheidsbord. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelheid-2x2-markering",
+    "opties": [
+      "120 km/u",
+      "90 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Deze weg heeft twee rijstroken per richting, maar de richtingen zijn alleen door strepen gescheiden. Dan geldt in Vlaanderen 70 km/u. Voor 120 is een middenberm of andere echte scheiding nodig, en 90 mag alleen met een bord.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Vlaams Gewest: 120 alleen op autosnelwegen en op wegen met minstens 2 rijstroken per richting die anders dan door markeringen gescheiden zijn; met alleen markeringen 70 (90 enkel met bord). Maximumsnelheid: zwaar.",
+    "groep": "sn-buitenkom"
+  },
+  {
+    "id": "EX-SN-08",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-buiten-bebouwde-kom",
+    "type": "meerkeuze",
+    "vraag": "Dit is geen autosnelweg. Je rijdt in Vlaanderen buiten de bebouwde kom en ziet geen snelheidsbord. Hoe snel mag je maximaal?",
+    "afbeelding": "schema-ex-snelheid-2x2-middenberm",
+    "opties": [
+      "70 km/u",
+      "120 km/u",
+      "90 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op een weg met minstens twee rijstroken per richting en een middenberm of andere echte scheiding mag je buiten de bebouwde kom 120 km/u. Staat er een lager bord, dan volg je dat bord.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Vlaams Gewest: 120 buiten de bebouwde kom op wegen met minstens 2 rijstroken per richting, gescheiden anders dan door markeringen. In de praktijk staat er vaak een bord 90 of 70; daarom zegt de vraag uitdrukkelijk dat er geen bord staat. Maximumsnelheid: zwaar. Beeld: je rijdt links (inhalen); achter de middenberm met vangrail is de andere rijbaan met twee rijstroken en tegenliggers zichtbaar.",
+    "groep": "sn-buitenkom"
+  },
+  {
+    "id": "EX-SN-09",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-autosnelweg-autoweg",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen buiten de bebouwde kom deze autoweg op. Er is één rijstrook per richting en geen snelheidsbord. Hoe snel mag je maximaal?",
+    "afbeelding": "schema-ex-snelheid-autoweg",
+    "opties": [
+      "70 km/u",
+      "90 km/u",
+      "120 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een autoweg heeft geen eigen maximumsnelheid. Met één rijstrook per richting en zonder bord geldt buiten de bebouwde kom in Vlaanderen 70 km/u.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Autoweg volgt de gewone regel buiten de bebouwde kom (Vlaams Gewest 70; 120 alleen bij 2 rijstroken per richting met fysieke scheiding). Maximumsnelheid: zwaar.",
+    "groep": "sn-buitenkom"
+  },
+  {
+    "id": "EX-SN-10",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "snelheden-zone-30",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt voorbij dit bord en slaat verderop een zijstraat in. Daar staat geen bord. Hoe snel mag je daar maximaal?",
+    "afbeelding": "schema-ex-snelheid-zone30-kruispunt",
+    "opties": [
+      "50 km/u",
+      "30 km/u",
+      "20 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is een zonebord: de 30 km/u geldt in alle straten van de zone, ook na kruispunten. De regel stopt pas aan het bord einde zone.",
+    "bronnen": [
+      "SNEL-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Zone 30: snelheid beperkt tot 30 binnen de hele zone tot het bord einde zone. Maximumsnelheid: zwaar.",
+    "groep": "sn-zone"
+  },
+  {
+    "id": "EX-SN-11",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "snelheden-zone-30",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen in de bebouwde kom. Hoe snel mag je na dit bord maximaal?",
+    "afbeelding": "schema-ex-snelheid-zone30-einde",
+    "opties": [
+      "30 km/u tot het volgende kruispunt",
+      "70 km/u",
+      "50 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord toont het einde van de zone 30. In de bebouwde kom in Vlaanderen geldt daarna weer 50 km/u, tenzij een ander bord iets anders zegt.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Einde zone 30 in de bebouwde kom (Vlaams Gewest): opnieuw 50. Maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-12",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "snelheden-schoolomgeving",
+    "type": "meerkeuze",
+    "vraag": "Het is zaterdag en de school is dicht. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelheid-schoolomgeving",
+    "opties": [
+      "30 km/u",
+      "50 km/u, de school is dicht",
+      "20 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is het begin van een schoolomgeving. De 30 km/u geldt altijd, ook in het weekend. Alleen een onderbord met uren of dagen kan de regel beperken, en dat staat hier niet.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Schoolomgeving (begin zone 30 met bord kinderen): 30 in de hele zone. Zonder onderbord met tijdsaanduiding geldt de beperking altijd. Maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-13",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-onderborden",
+    "type": "meerkeuze",
+    "vraag": "Het is 22 uur. Je rijdt in Vlaanderen in de bebouwde kom. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelheid-bord30-uren-nacht",
+    "opties": [
+      "50 km/u",
+      "30 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het onderbord beperkt het snelheidsbord tot de uren van 7 tot 19 uur. Om 22 uur geldt het bord niet. Dan geldt de gewone snelheid van de bebouwde kom: 50 km/u.",
+    "bronnen": [
+      "SNEL-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Onderbord met tijdsaanduiding beperkt de geldigheid van het bord. Buiten die uren geldt de algemene regel van de bebouwde kom in Vlaanderen (50). Maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-14",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "snelheden-woonerf-erf",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt deze straat in. Hoe snel mag je hier maximaal?",
+    "afbeelding": "schema-ex-snelheid-woonerf",
+    "opties": [
+      "30 km/u",
+      "Stapvoets",
+      "20 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord toont het begin van een woonerf. Daar mag je maximaal 20 km/u rijden. Voetgangers mogen de hele breedte van de straat gebruiken en kinderen mogen er spelen.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Woonerf en erf: maximaal 20 km/u. Stapvoets geldt in een voetgangerszone, speelstraat en schoolstraat, niet in een woonerf. Maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-15",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietszone-fietsstraat",
+    "type": "meerkeuze",
+    "vraag": "Twee fietsers rijden voor je in deze straat. Mag je ze inhalen?",
+    "afbeelding": "schema-ex-snelheid-fietsstraat",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord toont een fietszone (vroeger fietsstraat). Daar mag je met een motorvoertuig geen fietsers inhalen. Je rijdt er ook nooit sneller dan 30 km/u.",
+    "bronnen": [
+      "BORD-001",
+      "SNEL-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Fietszone: motorvoertuigen mogen fietsers niet inhalen, maximaal 30. Het oude bord met het woord Fietsstraat blijft geldig tot 2035. Inhalen in een fietszone staat niet in de 2de, 3de of 4de graad van KB 30/9/2005: gewoon."
+  },
+  {
+    "id": "EX-SN-16",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Het is 8 uur. Je komt hier een winkel beleveren. Hoe snel mag je in deze zone rijden?",
+    "afbeelding": "schema-ex-snelheid-voetgangerszone",
+    "opties": [
+      "Stapvoets",
+      "20 km/u",
+      "30 km/u"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is een voetgangerszone. Het onderbord laat laden en lossen toe van 6 tot 10 uur. Wie er mag rijden, rijdt stapvoets en laat voetgangers voorgaan.",
+    "bronnen": [
+      "BORD-001",
+      "SNEL-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30/9/2005: in een voetgangerszone niet stapvoets rijden is een overtreding van de 3de graad. Zwaar."
+  },
+  {
+    "id": "EX-SN-17",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-zone-30",
+    "type": "meerkeuze",
+    "vraag": "Hoe snel mag je over dit kruispuntplateau rijden?",
+    "afbeelding": "schema-ex-snelheid-plateau",
+    "opties": [
+      "50 km/u",
+      "40 km/u",
+      "30 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het gevaarsbord kondigt een verhoogde inrichting aan. Over een plateau op een kruispunt dat zo aangekondigd is, rijd je niet sneller dan 30 km/u. Je vertraagt dus op tijd. Voorbij het plateau geldt weer de gewone snelheid.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode, regel over verhoogde inrichtingen: aan kruispunten aangekondigd door het gevaarsbord voor een verhoogde inrichting rijdt men erover met hoogstens 30 km/u. Maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-18",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in Vlaanderen in de bebouwde kom. Na het kruispunt staat geen nieuw bord. Hoe snel mag je daar maximaal?",
+    "afbeelding": "schema-ex-snelheid-bord70-kom-kruispunt",
+    "opties": [
+      "70 km/u",
+      "50 km/u",
+      "30 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een gewoon snelheidsbord geldt maar tot het volgende kruispunt. Daarna geldt weer de gewone snelheid van de bebouwde kom: 50 km/u in Vlaanderen.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Een gewoon snelheidsbord geldt tot en met het volgende kruispunt; in de bebouwde kom mag het ook een hogere snelheid opleggen. Daarna 50 in Vlaanderen. Maximumsnelheid: zwaar.",
+    "groep": "sn-bord-kruispunt"
+  },
+  {
+    "id": "EX-SN-19",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-zonale-geldigheid",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op een bedrijventerrein in een zone 50 en ziet dit bord. Na het volgende kruispunt staat geen bord. Hoe snel mag je daar?",
+    "afbeelding": "schema-ex-snelheid-bord30-in-zone50",
+    "opties": [
+      "30 km/u",
+      "50 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een gewoon snelheidsbord in een zone geldt maar tot het volgende kruispunt. Daarna geldt opnieuw de snelheid van de zone, hier 50 km/u. De zone stopt pas aan het bord einde zone.",
+    "bronnen": [
+      "BORD-002",
+      "SNEL-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode, regels over snelheidszones (Vlaams Gewest): wanneer binnen de zone een gewoon snelheidsbord een andere snelheid aanduidt, dan geldt vanaf het volgende kruispunt opnieuw de zonale snelheid; binnen de zone mag geen snelheidsbord met een hogere snelheid dan de zonale snelheid staan (daarom een bord 30 in een zone 50 en niet een bord 50 in een zone 30). Afleider 70: wie denkt dat na het kruispunt de gewone snelheid buiten de bebouwde kom geldt. Maximumsnelheid: zwaar.",
+    "groep": "sn-zone"
+  },
+  {
+    "id": "EX-SN-20",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-c43-zones",
+    "type": "meerkeuze",
+    "vraag": "Je gps toont 120. Hoe snel mag je hier maximaal rijden?",
+    "afbeelding": "schema-ex-snelheid-werken-gps",
+    "opties": [
+      "120 km/u",
+      "90 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Bij werken staan tijdelijke snelheidsborden. Die gaan altijd voor op de gewone regel en op wat je gps toont. Hier mag je dus maximaal 70 km/u.",
+    "bronnen": [
+      "SNEL-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Verkeersborden gaan voor op de algemene regels; een gps is geen verkeersteken. Tijdelijke borden bij werken gelden volledig. Maximumsnelheid: zwaar.",
+    "groep": "sn-gps"
+  },
+  {
+    "id": "EX-SN-21",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "snelheden-aangepast",
+    "type": "meerkeuze",
+    "vraag": "Je ziet door de mist nog maar 50 meter ver. Er staat geen snelheidsbord. Wat doe je?",
+    "afbeelding": "schema-ex-snelheid-mist",
+    "opties": [
+      "Je blijft dicht bij de lichten van je voorligger",
+      "Je rijdt zo traag dat je binnen 50 meter kunt stoppen",
+      "Je houdt de gewone maximumsnelheid aan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je moet altijd kunnen stoppen binnen de afstand die je vrij voor je ziet. Bij dichte mist rijd je dus veel trager dan de maximumsnelheid en hou je meer afstand.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-003"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Snelheid aanpassen aan zicht en weer (wegcode, aangepaste snelheid): 2de graad volgens KB 30/9/2005 en geen vaste maximumsnelheid: gewoon."
+  },
+  {
+    "id": "EX-SN-22",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "snelheden-aangepast",
+    "type": "meerkeuze",
+    "vraag": "Het regent hard. Mag je hier 90 km/u rijden?",
+    "afbeelding": "schema-ex-snelheid-regen-bord90",
+    "opties": [
+      "Ja, als dat veilig kan",
+      "Nee, bij regen geldt hier 70 km/u",
+      "Nee, bij regen rijd je 20 km/u minder"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "In België bestaat er geen aparte maximumsnelheid voor regen: het bord 90 blijft gelden. Maar als de regen het zicht of de grip vermindert, rijd je trager.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-003"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Geen wettelijke regenlimiet voor personenauto’s in België; wel de plicht de snelheid aan te passen. Gaat over de maximumsnelheid: zwaar."
+  },
+  {
+    "id": "EX-SN-23",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-manoeuvres-snelheid",
+    "type": "meerkeuze",
+    "vraag": "Deze tractor rijdt traag. Mag je hem hier inhalen?",
+    "afbeelding": "schema-ex-snelheid-inhaalverbod-tractor",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt tot het volgende kruispunt een voertuig met meer dan twee wielen links in te halen. Een tractor heeft vier wielen, dus je blijft erachter, ook al rijdt hij traag.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30/9/2005: het inhaalverbodsbord niet naleven is een overtreding van de 3de graad. Zwaar.",
+    "groep": "sn-inhaalverbod"
+  },
+  {
+    "id": "EX-SN-24",
+    "les": 0,
+    "onderwerp": "T03",
+    "theorieblok": "borden-verbod-manoeuvres-snelheid",
+    "type": "meerkeuze",
+    "vraag": "Mag je deze motorfiets hier inhalen?",
+    "afbeelding": "schema-ex-snelheid-inhaalverbod-motor",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit inhaalverbod geldt alleen voor voertuigen met meer dan twee wielen. Een motorfiets zonder zijspan heeft twee wielen: die mag je inhalen als het verder veilig kan.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Het inhaalverbod geldt niet voor tweewielers. Wie het fout heeft, haalt niet in: dat is geen overtreding, dus gewoon. Beeld: motorfiets herkenbaar aan breed achterwiel, uitlaat rechts, nummerplaat, spiegels en een voorovergebogen berijder in leren jas.",
+    "groep": "sn-inhaalverbod"
+  },
+  {
+    "id": "EX-SN-25",
+    "les": 0,
+    "onderwerp": "T04",
+    "theorieblok": "borden-gebod",
+    "type": "meerkeuze",
+    "vraag": "Je gps zegt: sla hier links af. Wat doe je?",
+    "afbeelding": "schema-ex-snelheid-gps-rechtdoor",
+    "opties": [
+      "Je rijdt rechtdoor",
+      "Je slaat links af",
+      "Je slaat links af als er niemand komt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord met de pijl verplicht je om rechtdoor te rijden. Een verkeersbord gaat altijd voor op je gps. Je zoekt verderop een andere weg.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Gebodsbord verplichte rijrichting: niet in de 2de, 3de of 4de graad van KB 30/9/2005 (1ste graad): gewoon.",
+    "groep": "sn-gps"
+  },
+  {
+    "id": "EX-SN-26",
+    "les": 0,
+    "onderwerp": "T07",
+    "theorieblok": "borden-onderborden",
+    "type": "meerkeuze",
+    "vraag": "Je wil via deze straat de file op de grote weg ontwijken. Mag je hier inrijden?",
+    "afbeelding": "schema-ex-snelheid-plaatselijk-verkeer",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt de toegang voor alle bestuurders. Het onderbord laat alleen plaatselijk verkeer toe: wie in de straat moet zijn, zoals bewoners, bezoekers en leveranciers. Doorgaand verkeer mag er niet in.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Verboden toegang in beide richtingen met onderbord uitgezonderd plaatselijk verkeer; dat bord staat niet in de 2de, 3de of 4de graad van KB 30/9/2005: gewoon.",
+    "groep": "sn-onderbord-fiets"
+  },
+  {
+    "id": "EX-SN-27",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "Mag je deze bestelwagen hier inhalen?",
+    "afbeelding": "schema-ex-snelheid-dubbele-streep",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij twee strepen naast elkaar kijk je naar de streep aan jouw kant. Die is hier doorlopend: je mag ze niet overschrijden, dus je mag niet inhalen.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30/9/2005: een doorlopende streep overschrijden is een overtreding van de 3de graad. Zwaar."
+  },
+  {
+    "id": "EX-SN-28",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-dwars-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je zit in de linkse rijstrook, maar je moet rechtdoor. Wat doe je?",
+    "afbeelding": "schema-ex-snelheid-voorsorteren",
+    "opties": [
+      "Je rijdt toch rechtdoor",
+      "Je steekt de streep over naar rechts",
+      "Je volgt de pijl naar links"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Zit je in een strook met een pijl, dan moet je op het kruispunt die richting volgen. De doorlopende streep mag je niet overschrijden. Je slaat dus links af en zoekt daarna een andere weg.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Voorsorteerpijlen moeten gevolgd worden. Een fout antwoord (de doorlopende streep overschrijden) is een overtreding van de 3de graad volgens KB 30/9/2005: zwaar.",
+    "groep": "sn-gps"
+  },
+  {
+    "id": "EX-SN-29",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-voertuigtype",
+    "type": "meerkeuze",
+    "vraag": "Met je rijbewijs B mag je ook met een bromfiets klasse B rijden. Hoe snel mag je daarmee maximaal?",
+    "afbeelding": "schema-ex-snelheid-bromfiets",
+    "opties": [
+      "25 km/u",
+      "45 km/u",
+      "50 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een bromfiets klasse B mag nooit sneller dan 45 km/u, ook niet waar auto’s 50 mogen. Een bromfiets klasse A mag maximaal 25 km/u.",
+    "bronnen": [
+      "SNEL-001",
+      "SNEL-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Maximumsnelheid per voertuigsoort (wegcode, snelheid volgens de aard van het voertuig: bromfiets klasse B 45, klasse A 25). De vraag gaat over je eigen snelheid als bestuurder van een bromfiets klasse B (toegelaten met rijbewijs B): maximumsnelheid, dus zwaar."
+  },
+  {
+    "id": "EX-SN-30",
+    "les": 0,
+    "onderwerp": "T08",
+    "theorieblok": "snelheden-bebouwde-kom",
+    "type": "meerkeuze",
+    "vraag": "Een paar straten verder zie je geen snelheidsbord meer. Hoe snel mag je daar maximaal?",
+    "afbeelding": "schema-ex-snelheid-kom-met-30",
+    "opties": [
+      "50 km/u",
+      "30 km/u",
+      "70 km/u"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Staat het snelheidsbord boven het bord van de gemeente, dan geldt die snelheid in de hele bebouwde kom. Je rijdt er dus overal maximaal 30 km/u, tot je de kom verlaat of een ander bord ziet.",
+    "bronnen": [
+      "SNEL-001",
+      "BORD-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Een snelheidsbord 30 boven het bord begin bebouwde kom geldt voor alle wegen van die kom (wegcode, bord begin bebouwde kom). Maximumsnelheid: zwaar."
+  }
+]

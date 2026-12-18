@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een kind naast een meetlat</title>
+<desc id="d">Een kind staat naast een meetlat met streepjes van 1,00 m tot 1,40 m. De bovenkant van het hoofd komt tot aan 1,30 m. Rechts staat de achterbank van een auto met een gordel.</desc>
+
+<rect width="800" height="600" fill="#eef2f6"/>
+<rect x="0" y="520" width="800" height="80" fill="#c9c1b2" />
+<rect x="140" y="25" width="40" height="495" fill="#f6e7b4" stroke="#8a7a50" stroke-width="2"/>
+<line x1="140" y1="190" x2="180" y2="190" stroke="#1c2230" stroke-width="3" />
+<text x="130" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="end" ><tspan x="130" dy="0">1,00 m</tspan></text>
+<line x1="140" y1="157" x2="180" y2="157" stroke="#1c2230" stroke-width="3" />
+<text x="130" y="163" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="end" ><tspan x="130" dy="0">1,10 m</tspan></text>
+<line x1="140" y1="124" x2="180" y2="124" stroke="#1c2230" stroke-width="3" />
+<text x="130" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="end" ><tspan x="130" dy="0">1,20 m</tspan></text>
+<line x1="140" y1="91" x2="180" y2="91" stroke="#1c2230" stroke-width="3" />
+<text x="130" y="97" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="end" ><tspan x="130" dy="0">1,30 m</tspan></text>
+<line x1="140" y1="58" x2="180" y2="58" stroke="#1c2230" stroke-width="3" />
+<text x="130" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1c2230" text-anchor="end" ><tspan x="130" dy="0">1,40 m</tspan></text>
+<line x1="160" y1="173.5" x2="180" y2="173.5" stroke="#1c2230" stroke-width="2" />
+<line x1="160" y1="140.5" x2="180" y2="140.5" stroke="#1c2230" stroke-width="2" />
+<line x1="160" y1="107.5" x2="180" y2="107.5" stroke="#1c2230" stroke-width="2" />
+<line x1="160" y1="74.5" x2="180" y2="74.5" stroke="#1c2230" stroke-width="2" />
+<line x1="185" y1="91" x2="275" y2="91" stroke="#d63a3a" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="240" cy="125" r="32" fill="#e7b896" stroke="#1c2230" stroke-width="2"/>
+<path d="M 208 121 A 32 32 0 0 1 272 121 Z" fill="#7a4a26"/>
+<rect x="202" y="161" width="76" height="160" rx="22" fill="#2f6fd6" stroke="#1c2230" stroke-width="2"/>
+<rect x="208" y="316" width="28" height="204" fill="#3a3f4a"/><rect x="244" y="316" width="28" height="204" fill="#3a3f4a"/>
+<path d="M 470 520 L 470 400 Q 470 380 490 380 L 720 380 Q 740 380 740 400 L 740 520 Z" fill="#4a505c"/>
+<path d="M 480 380 L 480 200 Q 480 175 505 175 L 705 175 Q 730 175 730 200 L 730 380 Z" fill="#5a616e"/>
+<path d="M 700 190 L 560 470" stroke="#1c2230" stroke-width="12" stroke-linecap="round"/><rect x="545" y="462" width="34" height="22" rx="4" fill="#b9bec6"/>
+</svg>

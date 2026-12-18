@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Links afslaan bij groen licht</title>
+<desc id="d">Bovenaanzicht van een kruispunt met verkeerslichten. Een blauwe auto staat midden op het kruispunt en slaat links af: zijn linker richtingaanwijzer knippert. Het verkeerslicht voor de auto is groen. In de straat waar de auto inrijdt, ligt een zebrapad. Daarop steken drie voetgangers over; hun voetgangerslicht is ook groen. Er komt geen tegenligger.</desc>
+<defs><marker id="ahffffff" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 z" fill="#ffffff"/></marker></defs>
+<rect width="800" height="600" fill="#86b96b"/>
+<rect x="360" y="0" width="140" height="300" fill="#4a4f57" />
+<rect x="360" y="300" width="140" height="300" fill="#4a4f57" />
+<rect x="0" y="230" width="430" height="140" fill="#4a4f57" />
+<rect x="430" y="230" width="370" height="140" fill="#4a4f57" />
+<rect x="360" y="230" width="140" height="140" fill="#4a4f57" />
+<line x1="430" y1="0" x2="430" y2="222" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="430" y1="378" x2="430" y2="600" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="0" y1="300" x2="352" y2="300" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<line x1="508" y1="300" x2="800" y2="300" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/>
+<rect x="0" y="202" width="360" height="28" fill="#c9c9c4" />
+<rect x="0" y="370" width="360" height="28" fill="#c9c9c4" />
+<rect x="500" y="202" width="300" height="28" fill="#c9c9c4" />
+<rect x="500" y="370" width="300" height="28" fill="#c9c9c4" />
+<rect x="332" y="0" width="28" height="202" fill="#c9c9c4" />
+<rect x="500" y="0" width="28" height="202" fill="#c9c9c4" />
+<rect x="332" y="398" width="28" height="202" fill="#c9c9c4" />
+<rect x="500" y="398" width="28" height="202" fill="#c9c9c4" />
+<rect x="290" y="230" width="44" height="140" fill="none" />
+<rect x="290" y="230" width="44" height="9" fill="#fff"/><rect x="290" y="248" width="44" height="9" fill="#fff"/><rect x="290" y="266" width="44" height="9" fill="#fff"/><rect x="290" y="284" width="44" height="9" fill="#fff"/><rect x="290" y="302" width="44" height="9" fill="#fff"/><rect x="290" y="320" width="44" height="9" fill="#fff"/><rect x="290" y="338" width="44" height="9" fill="#fff"/><rect x="290" y="356" width="44" height="9" fill="#fff"/>
+<rect x="433" y="377" width="64" height="6" fill="#fff" />
+<rect x="541" y="394" width="18" height="52" fill="#20242b" rx="4"/>
+<circle cx="550" cy="405" r="6" fill="#3a3f47" />
+<circle cx="550" cy="420" r="6" fill="#3a3f47" />
+<circle cx="550" cy="435" r="6" fill="#2fd16a" />
+<rect x="300" y="400" width="20" height="44" fill="#20242b" rx="4"/>
+<g fill="#2fd16a" transform="translate(310 431)"><circle cx="0" cy="-8" r="2.6"/><path d="M -3 -5 L 3 -5 L 5 4 L 2 4 L 3 10 L 0 10 L -1 5 L -3 10 L -6 10 L -3 2 Z"/></g>
+<circle cx="310" cy="412" r="5" fill="#3a3f47" />
+<rect x="300" y="156" width="20" height="44" fill="#20242b" rx="4"/>
+<g fill="#2fd16a" transform="translate(310 187)"><circle cx="0" cy="-8" r="2.6"/><path d="M -3 -5 L 3 -5 L 5 4 L 2 4 L 3 10 L 0 10 L -1 5 L -3 10 L -6 10 L -3 2 Z"/></g>
+<circle cx="310" cy="168" r="5" fill="#3a3f47" />
+<g transform="translate(440 310) rotate(-40)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><circle cx="-15" cy="-27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/><circle cx="-15" cy="27" r="5" fill="#ff9d00" stroke="#fff" stroke-width="1.5"/></g>
+<path d="M 440 285 Q 420 265 310 265" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M 440 285 Q 420 265 310 265" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 8" marker-end="url(#ahffffff)"/>
+<g transform="translate(312 260) rotate(90)"><ellipse cx="0" cy="0" rx="12" ry="6.5" fill="#c0392b" stroke="#fff" stroke-width="1.5"/><circle cx="0" cy="0" r="6" fill="#f1c9a5" stroke="#1c2230" stroke-width="1.5"/></g>
+<g transform="translate(308 305) rotate(90)"><ellipse cx="0" cy="0" rx="12" ry="6.5" fill="#2d4a8a" stroke="#fff" stroke-width="1.5"/><circle cx="0" cy="0" r="6" fill="#f1c9a5" stroke="#1c2230" stroke-width="1.5"/></g>
+<g transform="translate(314 340) rotate(-90)"><ellipse cx="0" cy="0" rx="12" ry="6.5" fill="#2e7d5a" stroke="#fff" stroke-width="1.5"/><circle cx="0" cy="0" r="6" fill="#f1c9a5" stroke="#1c2230" stroke-width="1.5"/></g>
+</svg>

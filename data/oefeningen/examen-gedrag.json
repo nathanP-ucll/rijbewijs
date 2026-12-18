@@ -1,0 +1,885 @@
+[
+  {
+    "id": "EX-GD-01",
+    "les": 0,
+    "onderwerp": "T30",
+    "theorieblok": "gedrag-gsm",
+    "type": "meerkeuze",
+    "vraag": "Je staat stil in de file en je motor draait. Mag je zo je gsm gebruiken?",
+    "afbeelding": "ex-gedrag-gsm-file",
+    "opties": [
+      "Ja, want je rijdt op dat moment niet",
+      "Nee, ook stilstaand in de file niet",
+      "Ja, maar alleen om kort te bellen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Ook in de file of voor een rood licht neem je deel aan het verkeer. Je gsm in je hand houden en gebruiken mag dan niet. Een vaste houder of handsfree mag wel.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een bestuurder zit achter het stuur; zijn linkerhand ligt op het stuur en met zijn rechterhand houdt hij een smartphone vast ter hoogte van de middenconsole. Door de voorruit zie je wazig een straat met huizen. Er zijn geen borden of leesbare nummerplaten te zien. Of de auto rijdt of stilstaat, kun je niet zien; dat staat in de vraag.",
+    "opmerking": "Wegcode 8.4: gsm vasthouden en gebruiken als bestuurder, ook als je in het verkeer stilstaat. KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-02",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-gevarendriehoek",
+    "type": "meerkeuze",
+    "vraag": "Je staat met pech op een gewone weg buiten de bebouwde kom. Hoe ver achter je auto zet je de gevarendriehoek?",
+    "afbeelding": "ex-gedrag-driehoek",
+    "opties": [
+      "Minstens 30 meter",
+      "Minstens 5 meter",
+      "Minstens 300 meter"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een gewone weg zet je de driehoek minstens 30 meter achter je auto, zodat wie aankomt tijdig kan vertragen. Hij moet op ongeveer 50 meter goed te zien zijn. Op de autosnelweg is dat minstens 100 meter.",
+    "bronnen": [
+      "ONGE-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een rode gevarendriehoek met oranje vlak staat aan de rand van een natte landelijke weg, op de witte kantstreep naast de berm met hoog gras. Verderop zie je huizen en bomen; er rijdt geen verkeer. De auto met pech is niet in beeld. Niets op de foto toont een afstand, die moet je zelf kennen.",
+    "opmerking": "Wegcode 51 (gevarendriehoek). Staat niet in het KB van 30 september 2005 bij de 2de tot 4de graad, dus gewoon."
+  },
+  {
+    "id": "EX-GD-03",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+    "type": "meerkeuze",
+    "vraag": "Deze tram komt je tegemoet. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-tram-tegemoet",
+    "opties": [
+      "Je wacht tot de tram voor jou uitwijkt",
+      "Je rijdt over de sporen en laat hem rechts",
+      "Je houdt rechts, de tram rijdt links van je"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een tram kan niet uitwijken: hij volgt zijn sporen. Je kruist hem zoals elk tegemoetkomend voertuig, rechts: je houdt rechts en de tram rijdt links van je voorbij.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een rechte stadsstraat met huizen en trottoirs aan beide kanten. In de linkerhelft van de rijbaan (de kant van de tegenliggers) liggen tramsporen; daarop rijdt een tram recht naar je toe, onder een bovenleiding. Rechts van je is de rijbaan vrij tot aan het trottoir: geen geparkeerde auto’s, de doorgang is niet smal.",
+    "opmerking": "Wegcode 15.1 (kruisen langs rechts) en 15.4 (links kruisen van een tram enkel als rechts niet kan). KB 30 september 2005: kruisen langs rechts is 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-04",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-schoolvervoer",
+    "type": "meerkeuze",
+    "vraag": "Deze bus staat stil en alle richtingaanwijzers knipperen. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-schoolbus",
+    "opties": [
+      "Je rijdt voorbij aan de gewone snelheid",
+      "Je claxonneert en haalt vlot in",
+      "Je vertraagt sterk en stopt zo nodig"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dat is een bus voor schoolvervoer: kinderen stappen in of uit. Ze kunnen plots oversteken. Daarom matig je je snelheid sterk en stop je als het nodig is.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Schuin rechts voor je staat een bus stil aan de rand van een weg buiten een dorp. Achteraan hangt een oranjegeel vierkant bord met twee kinderen en de oranje lichten links en rechts knipperen samen. Naast de bus staan twee kinderen met een boekentas op de berm.",
+    "opmerking": "Wegcode 39bis.2 (schoolvervoer met knipperende richtingaanwijzers): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-05",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-bushalte-vertrek",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in de bebouwde kom. De lijnbus aan de halte zet zijn linker richtingaanwijzer aan. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-bus-vertrek",
+    "opties": [
+      "Je laat de bus vertrekken",
+      "Je haalt de bus snel nog in",
+      "Je claxonneert, want jij rijdt al"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "In de bebouwde kom laat je een lijnbus die aangeeft dat hij de halte verlaat, vertrekken. Zo nodig vertraag of stop je. Dat geldt niet voor een autocar (touringbus).",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat met huizen. Rechts voor je staat een lijnbus met een gele band aan een haltepaal; zijn linker richtingaanwijzer knippert. Op het trottoir staat iemand naast de haltepaal.",
+    "opmerking": "Wegcode 39 (lijnbus verlaat halte in de bebouwde kom). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-06",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramhalte",
+    "type": "meerkeuze",
+    "vraag": "De tram staat aan een halte zonder vluchtheuvel. Reizigers lopen voor je over de rijbaan. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-tram-halte",
+    "opties": [
+      "Je rijdt traag tussen de reizigers door",
+      "Je stopt en laat de reizigers oversteken",
+      "Je haalt de tram links in"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Aan een tramhalte zonder vluchtheuvel stop je als reizigers in- of uitstappen. Wacht tot ze veilig op het trottoir zijn.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit: links op de rijbaan staat een tram stil, met de sporen in de rijbaan. Er is geen vluchtheuvel. Drie reizigers lopen over de rijbaan voor je naar het trottoir rechts, waar een tramhalte met wachthuisje staat.",
+    "opmerking": "Wegcode 40.3.2 (stoppen bij een tramhalte zonder vluchtheuvel als reizigers in- of uitstappen): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-07",
+    "les": 0,
+    "onderwerp": "T20",
+    "theorieblok": "openbaar-busstrook-afslaan",
+    "type": "meerkeuze",
+    "vraag": "Je staat in de file. Je moet pas 300 meter verder rechts afslaan. Mag je de busstrook nu al nemen?",
+    "afbeelding": "schema-ex-gedrag-busstrook",
+    "opties": [
+      "Nee, alleen vlak voor het afslaan",
+      "Ja, om sneller bij de afslag te zijn",
+      "Ja, als er geen bus aankomt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een busstrook mag je maar in een paar gevallen even gebruiken, bijvoorbeeld vlak voor het kruispunt waar je afslaat. Om de file te ontwijken mag het nooit.",
+    "bronnen": [
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een stadsstraat: je staat achter een rode auto met remlichten in een file. Rechts ligt een strook met het woord BUS, gescheiden door een brede onderbroken streep, en rechts staat een blauw bord met BUS. Verderop is een zijstraat naar rechts.",
+    "opmerking": "Gebruik van de busstrook (wegcode 72.5). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-08",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-voorrang-bestuurder",
+    "type": "meerkeuze",
+    "vraag": "De bestelwagen rechts van je stopt vlak voor het zebrapad. Je ziet niemand. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-zebrapad-bestelwagen",
+    "opties": [
+      "Je rijdt door, het zebrapad lijkt vrij",
+      "Je haalt hem links in, maar traag",
+      "Je stopt ook, er kan iemand oversteken"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je ziet niet wat er achter de bestelwagen gebeurt; misschien steekt er iemand over. Een voertuig dat stopt voor een zebrapad mag je niet links inhalen. Je stopt dus ook.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-005"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg met twee rijstroken in jouw richting. Rechts naast je staat een hoge witte bestelwagen stil vlak voor een zebrapad; wat erachter is, zie je niet. Op de middenberm links staat een blauw bord voor een oversteekplaats voor voetgangers.",
+    "opmerking": "Wegcode 17.2.5° (niet links inhalen van een voertuig dat stopt voor een oversteekplaats voor voetgangers): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-09",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-fietsers-en-steps",
+    "type": "meerkeuze",
+    "vraag": "Deze man staat aan het zebrapad met zijn fiets aan de hand. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-zebrapad-fiets",
+    "opties": [
+      "Je rijdt door, een fietser heeft geen voorrang",
+      "Je stopt en laat hem oversteken",
+      "Je claxonneert zodat hij wacht"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie zijn fiets aan de hand meeneemt, is een voetganger. Een voetganger die klaarstaat om het zebrapad over te steken, laat je oversteken. Alleen wie fietsend het zebrapad oprijdt, heeft daar geen voorrang.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-005"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat in de bebouwde kom. Voor je ligt een zebrapad met een blauw bord ernaast. Rechts staat een man op het trottoir aan de rand van het zebrapad; hij leidt een fiets aan de hand en kijkt naar de overkant.",
+    "opmerking": "Wegcode 40.4.2 (voorrang aan voetgangers op of aan een zebrapad): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-10",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "inhalen-fietser-afstand",
+    "type": "meerkeuze",
+    "vraag": "Je wil deze fietser voorbijrijden. Hoeveel zijdelingse afstand laat je minstens?",
+    "afbeelding": "schema-ex-gedrag-fietser-landweg",
+    "opties": [
+      "1 meter",
+      "1,5 meter",
+      "50 centimeter"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je rijdt hier buiten de bebouwde kom: geen huizen, wel akkers en witte paaltjes. Daar laat je minstens 1,5 meter tussen jou en de fietser. In de bebouwde kom is dat minstens 1 meter.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg met twee rijrichtingen tussen akkers, zonder huizen of straatverlichting, met witte paaltjes langs de kant. Vlak voor je rechts rijdt een fietser (gele jas, rode helm) aan de rand van de rijbaan; de fiets met twee wielen en kader is duidelijk te zien. Er is geen ander verkeer.",
+    "opmerking": "Wegcode 40ter (zijdelingse afstand van minstens 1 meter, buiten de bebouwde kom 1,5 meter): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-11",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "fietszone-fietsstraat",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt achter deze twee fietsers. Mag je ze inhalen?",
+    "afbeelding": "schema-ex-gedrag-fietszone",
+    "opties": [
+      "Ja, met minstens 1 meter afstand",
+      "Ja, als je niet sneller rijdt dan 30",
+      "Nee, hier mag je fietsers niet inhalen"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord duidt een fietszone aan (oude naam: fietsstraat). Daar mag je niet sneller dan 30 km/u en mag je fietsers niet inhalen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat met huizen. Rechts staat een blauw rechthoekig bord met het woord Fietsstraat, een fietser en een rode auto erachter. Twee fietsers rijden naast elkaar op de rechterhelft van de rijbaan voor je.",
+    "opmerking": "Fietszone (wegcode 22novies). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon. De snelheid (30) is niet de kern van de vraag."
+  },
+  {
+    "id": "EX-GD-12",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Je wil een kind afzetten aan de school. Je hebt geen vergunning. Mag je deze straat inrijden?",
+    "afbeelding": "schema-ex-gedrag-schoolstraat",
+    "opties": [
+      "Nee, het hek sluit de straat voor jou af",
+      "Ja, stapvoets om het kind af te zetten",
+      "Ja, als je meteen weer wegrijdt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is een schoolstraat: op de uren van het hek mogen alleen voetgangers, fietsers, speed pedelecs, hulpdiensten en wie een vergunning heeft erin. Een kind afzetten is geen uitzondering.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat bij een school. Over de rijbaan staat een hek met een rond wit bord met rode rand en daaronder een blauw bord met het woord Schoolstraat. Achter het hek lopen kinderen met boekentassen; rechts staat een driehoekig bord met twee kinderen.",
+    "opmerking": "Schoolstraat (wegcode 22novies). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-13",
+    "les": 0,
+    "onderwerp": "T09",
+    "theorieblok": "voetgangerszone-speelstraat-woonerf",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt in deze straat. Midden op de weg staat een kind met een bal. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-woonerf",
+    "opties": [
+      "Je stopt zo nodig en laat het kind spelen",
+      "Je claxonneert zodat het kind opzij gaat",
+      "Je rijdt er aan 20 km/u langs"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Dit is een woonerf. Voetgangers mogen er de hele breedte van de weg gebruiken en kinderen mogen er spelen. Je mag ze niet in gevaar brengen of hinderen en stopt als het nodig is.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een smalle, geplaveide straat zonder trottoir, met huizen dicht bij elkaar. Rechts staat een blauw bord met een wandelaar, een spelend kind, een auto en een huis. Midden op de straat staat een kind met een bal.",
+    "opmerking": "Wegcode 22bis (woonerf: voetgangers niet in gevaar brengen, zo nodig stoppen): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-14",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "bromfiets-fietspad-gebruik",
+    "type": "meerkeuze",
+    "vraag": "Op deze weg mag je 70 km/u. Waar hoort deze speed pedelec te rijden?",
+    "afbeelding": "schema-ex-gedrag-speed-pedelec",
+    "opties": [
+      "Op de rijbaan, zoals een auto",
+      "Waar hij wil, hij kiest zelf",
+      "Op het fietspad"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een speed pedelec volgt hier dezelfde regel als een bromfiets klasse B. Mag je er sneller dan 50 km/u en is er een bruikbaar fietspad, dan moet hij het fietspad volgen. Bij 50 km/u of minder mag hij kiezen.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-003"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom. Rechts staat een rond bord met rode rand en het getal 70; rechts van de rijbaan ligt een vrij rood fietspad achter een grasstrook, met ernaast een rond blauw bord met een witte fiets (fietspad). Voor je rijdt een speed pedelec op de rijbaan; de bestuurder draagt een witte helm en boven het achterwiel hangt een kleine gele nummerplaat.",
+    "opmerking": "Gaat over de plaats van bromfietsen (klasse B) en speed pedelecs op de weg. Voor de bestuurder van de auto geen overtreding van de 2de tot 4de graad, dus gewoon."
+  },
+  {
+    "id": "EX-GD-15",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "portier-openen",
+    "type": "meerkeuze",
+    "vraag": "Je staat geparkeerd en wil uitstappen. Je ziet dit in je linkerspiegel. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-portier",
+    "opties": [
+      "Je opent je portier snel en stapt uit",
+      "Je wacht tot de fietser voorbij is",
+      "Je opent je portier op een kier"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag je portier pas openen als dat geen gevaar of hinder geeft voor andere weggebruikers. Een fietser die vlak langs je auto rijdt, kan tegen je deur botsen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Je zit achter het stuur van een geparkeerde auto rechts in een straat. Links onderaan zie je groot de linker buitenspiegel. Daarin komt een fietser van achteren dichtbij, vlak langs jouw auto.",
+    "opmerking": "Portier openen zonder gevaar of hinder voor anderen (wegcode). Niet vermeld bij de 2de tot 4de graad in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-16",
+    "les": 0,
+    "onderwerp": "T18",
+    "theorieblok": "afslaan-voorrang-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Jij bent de blauwe auto en wil rechts afslaan. Wie mag eerst?",
+    "afbeelding": "schema-ex-gedrag-rechtsaf-fietser",
+    "opties": [
+      "De fietser op het fietspad",
+      "Jij, want je rijdt voor de fietser",
+      "Jij, want je hebt je richtingaanwijzer aan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Als je afslaat, laat je fietsers voorgaan die op het fietspad rechtdoor rijden. Je richtingaanwijzer geeft je geen voorrang. Kijk ook goed in je dode hoek.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-007"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een kruispunt. Een blauwe auto met knipperende rechter richtingaanwijzer wil rechts afslaan. Rechts naast de rijbaan ligt een rood fietspad dat rechtdoor over het kruispunt loopt; daarop rijdt een fietser rechtdoor, vlak naast en iets achter de auto.",
+    "opmerking": "Wegcode 19.4 (bij afslaan voorrang aan bestuurders op andere delen van de openbare weg, zoals een fietspad): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "gd-afslaan-zwakke"
+  },
+  {
+    "id": "EX-GD-17",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "afslaan-voorrang-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Je slaat links af bij groen licht. Wie mag eerst?",
+    "afbeelding": "schema-ex-gedrag-linksaf-voetgangers",
+    "opties": [
+      "Jij, want jouw licht is groen",
+      "Jij, want er komt geen tegenligger",
+      "De voetgangers op het zebrapad"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Ook bij groen licht laat je voetgangers voorgaan die de straat oversteken waar je inrijdt. Hun licht is ook groen. Wacht tot ze veilig over zijn.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een kruispunt met verkeerslichten. Een blauwe auto slaat links af bij groen licht. In de straat waar hij inrijdt, steken drie voetgangers een zebrapad over bij groen voetgangerslicht. Er komt geen tegenligger.",
+    "opmerking": "Wegcode 19.5 (bij afslaan voorrang aan voetgangers die oversteken): KB 30 september 2005, 3de graad, dus zwaar.",
+    "groep": "gd-afslaan-zwakke"
+  },
+  {
+    "id": "EX-GD-18",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "voetgangers-kinderen-handicap",
+    "type": "meerkeuze",
+    "vraag": "Deze persoon steekt een ronde schijf met rode rand omhoog. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-gemachtigd-opzichter",
+    "opties": [
+      "Je rijdt traag voorbij",
+      "Je mag door, het is geen agent",
+      "Je stopt"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dat is een gemachtigd opzichter die kinderen helpt oversteken. Steekt hij de schijf omhoog, dan moet je stoppen. Je volgt zijn aanwijzingen altijd op.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een straat bij een school, met rechts een driehoekig bord met twee kinderen. Op de rijbaan staat een persoon in een geel fluohesje met een ronde witte schijf met rode rand omhoog. Links en rechts op het trottoir wachten kinderen met boekentassen.",
+    "opmerking": "Wegcode 40bis.2 (tekens van een gemachtigd opzichter): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-19",
+    "les": 0,
+    "onderwerp": "T29",
+    "theorieblok": "gedrag-alcohol-grenzen",
+    "type": "meerkeuze",
+    "vraag": "Je blaast in het toestel en ziet dit resultaat. Wat volgt er?",
+    "afbeelding": "schema-ex-gedrag-ademanalyse",
+    "opties": [
+      "Je mag verder, het is net onder de grens",
+      "Je mag 12 uur niet rijden",
+      "Je mag rijden als iemand naast je zit"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "0,22 mg/l in je adem komt overeen met 0,5 promille, de wettelijke grens. Vanaf precies die grens krijg je meteen een rijverbod van 12 uur. Daarnaast riskeer je een boete.",
+    "bronnen": [
+      "GEDR-003",
+      "GEDR-010"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een politiecontrole bij nacht met blauwe zwaailichten op de achtergrond. Een hand in een donkere mouw houdt een toestel voor ademanalyse vast. Op het schermpje staat 0,22 mg/l.",
+    "opmerking": "Rijden onder invloed valt onder de wegverkeerswet, niet onder de graden van het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-20",
+    "les": 0,
+    "onderwerp": "T31",
+    "theorieblok": "gedrag-kinderzitjes",
+    "type": "meerkeuze",
+    "vraag": "Je neemt dit kind van 10 jaar mee in je auto. Mag het zonder kinderzitje, alleen met de gordel?",
+    "afbeelding": "schema-ex-gedrag-kind-lengte",
+    "opties": [
+      "Nee, het is kleiner dan 1,35 meter",
+      "Ja, vanaf 10 jaar mag dat altijd",
+      "Ja, als het vooraan zit"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Niet de leeftijd telt, maar de lengte. Is een kind kleiner dan 1,35 meter, dan zit het in een kinderzitje dat past bij zijn lengte en gewicht.",
+    "bronnen": [
+      "GEDR-001",
+      "GEDR-004"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Een kind staat naast een meetlat met streepjes van 1,00 tot 1,40 meter; de bovenkant van het hoofd komt tot aan 1,30 meter. Rechts staat de achterbank van een auto met een gordel.",
+    "opmerking": "Wegcode 35.1.1, tweede lid (kinderen kleiner dan 1,35 m in een aangepast beveiligingssysteem): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-21",
+    "les": 0,
+    "onderwerp": "T31",
+    "theorieblok": "gedrag-kinderzitjes",
+    "type": "meerkeuze",
+    "vraag": "Het babyzitje kijkt naar achteren en het lampje toont dat de passagiersairbag aan staat. Mag dat?",
+    "afbeelding": "schema-ex-gedrag-zitje-airbag",
+    "opties": [
+      "Ja, als de baby goed vastzit",
+      "Nee, eerst moet de airbag uit",
+      "Ja, maar alleen voor korte ritten"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Gaat de airbag af, dan slaat hij hard tegen de rug van het zitje en het hoofd van de baby. Een zitje dat naar achteren kijkt, mag vooraan alleen als die airbag uitgeschakeld is.",
+    "bronnen": [
+      "GEDR-004",
+      "GEDR-019"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zijaanzicht van de voorkant van een auto. Op de passagiersstoel vooraan staat een babyzitje dat naar achteren kijkt, met de rug dicht bij het dashboard. Rechtsboven is het lampje van de passagiersairbag uitvergroot: een oranje airbag-teken met het woord ON.",
+    "opmerking": "Wegcode 35.1.2 (geen achterwaarts gericht kinderzitje op een plaats met werkende frontale airbag): KB 30 september 2005, 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-GD-22",
+    "les": 0,
+    "onderwerp": "T30",
+    "theorieblok": "gedrag-vermoeidheid",
+    "type": "meerkeuze",
+    "vraag": "Het is 02.40 uur. Je ogen vallen bijna dicht. Wat helpt echt?",
+    "afbeelding": "schema-ex-gedrag-nacht-moe",
+    "opties": [
+      "Het raam openzetten en de radio luider",
+      "Wat sneller rijden om eerder thuis te zijn",
+      "Stoppen op een veilige plaats en kort slapen"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Tegen slaap helpt alleen slaap. Stop op een veilige plaats en doe een dutje van hoogstens 20 minuten. Een open raam of luide muziek helpt maar heel even.",
+    "bronnen": [
+      "GEDR-009"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een onverlichte weg bij nacht, buiten de bebouwde kom; je koplampen verlichten de weg. Rechts staat een blauw bord met een witte P en een pijl naar rechts. Op het scherm in het dashboard staat 02:40.",
+    "opmerking": "Vermoeidheid: geen eigen overtreding in het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-23",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-mistlichten",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt overdag in felle regen. Wat doe je met je achtermistlicht?",
+    "afbeelding": "schema-ex-gedrag-felle-regen",
+    "opties": [
+      "Aan, bij felle regen moet het aan",
+      "Uit, het is alleen voor mist",
+      "Uit, want het is overdag"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Je achtermistlicht moet aan bij mist of sneeuwval met minder dan 100 meter zicht, en ook bij felle regen. Zie je weer beter, dan doe je het meteen uit.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom, overdag, in felle regen; de lucht is donkergrijs en de ruitenwissers staan op de voorruit. Ongeveer 30 meter voor je rijdt een auto met brandende achterlichten in opspattend water.",
+    "opmerking": "Wegcode 30.1, 2° (achtermistlichten bij felle regen): KB 30 september 2005, 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-GD-24",
+    "les": 0,
+    "onderwerp": "T39",
+    "theorieblok": "techniek-dashboard-symbolen",
+    "type": "meerkeuze",
+    "vraag": "Tijdens het rijden gaat dit rode lampje branden. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-olielampje",
+    "opties": [
+      "Je rijdt rustig verder tot thuis",
+      "Je stopt zodra het veilig kan en zet de motor af",
+      "Je rijdt naar de garage voor een afspraak"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een rood lampje betekent: stoppen. Dit lampje wijst op een te lage oliedruk; doorrijden kan je motor vernielen. Stop zodra het veilig kan en zet de motor af.",
+    "bronnen": [
+      "TECH-012",
+      "TECH-013"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Close-up van het instrumentenbord tijdens het rijden. De snelheidsmeter staat op ongeveer 70. Tussen de meters brandt een rood lampje met een oliekannetje en een druppel.",
+    "opmerking": "Voertuigtechniek, geen verkeersovertreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-25",
+    "les": 0,
+    "onderwerp": "T36",
+    "theorieblok": "rijbewijs-traject",
+    "type": "meerkeuze",
+    "vraag": "Je hebt rijbewijs B zonder code 96. Mag je deze lege aanhangwagen trekken?",
+    "afbeelding": "schema-ex-gedrag-aanhangwagen",
+    "opties": [
+      "Ja, want de aanhangwagen is leeg",
+      "Nee, samen is het meer dan 3.500 kg",
+      "Ja, de aanhangwagen weegt minder dan 3.500 kg"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je rekent met de maximaal toegelaten massa, niet met wat er nu in zit. De aanhangwagen is zwaarder dan 750 kg en samen is het 3.600 kg. Dan heb je code 96 of rijbewijs BE nodig.",
+    "bronnen": [
+      "RIJB-011"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zijaanzicht van een personenauto met een lege open aanhangwagen. Boven de auto staat MTM 2.400 kg, boven de aanhangwagen MTM 1.200 kg. De laadbak is leeg.",
+    "opmerking": "Rijbewijsregels (categorie B, code 96 en BE) vallen niet onder de graden van het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-26",
+    "les": 0,
+    "onderwerp": "T36",
+    "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met een voorlopig rijbewijs en je begeleider zit naast je. Mag je nu rijden?",
+    "afbeelding": "schema-ex-gedrag-zondagavond",
+    "opties": [
+      "Nee, nu mag je niet rijden",
+      "Ja, je begeleider zit naast je",
+      "Ja, zolang je in de bebouwde kom blijft"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Met een voorlopig rijbewijs mag je in de nachten van vrijdag, zaterdag en zondag niet rijden, van 22 uur tot 6 uur. Zondag om 23.10 uur is dus te laat, ook met begeleider.",
+    "bronnen": [
+      "RIJB-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een verlichte straat bij avond. Rechts naast je zit een begeleider. Op het scherm in het dashboard staat zondag 23:10.",
+    "opmerking": "Regels van het voorlopig rijbewijs: niet in de graden van het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-27",
+    "les": 0,
+    "onderwerp": "T34",
+    "theorieblok": "ongeval-stappenplan",
+    "type": "meerkeuze",
+    "vraag": "Je komt als eerste bij dit ongeval. Wat doe je eerst?",
+    "afbeelding": "schema-ex-gedrag-ongeval",
+    "opties": [
+      "Je loopt meteen naar de gewonde op de weg",
+      "Je neemt foto's van de schade",
+      "Je beveiligt de plaats: alarmlichten, hesje, driehoek"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Eerst zorg je dat er geen nieuw ongeval gebeurt, ook niet met jou. Zet je alarmlichten aan, trek je fluohesje aan en zet de driehoek. Daarna bel je 112 en help je de gewonde.",
+    "bronnen": [
+      "ONGE-005",
+      "ONGE-015"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit op een weg buiten de bebouwde kom. Ongeveer 15 meter voor je staan twee auto's schuin op de rijbaan na een botsing; uit de rode auto komt wat rook. Naast de grijze auto ligt een persoon op de rijbaan. Er is nog niemand anders.",
+    "opmerking": "Eerste hulp en beveiliging na een ongeval: geen overtreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-28",
+    "les": 0,
+    "onderwerp": "T35",
+    "theorieblok": "ongeval-vluchtmisdrijf",
+    "type": "meerkeuze",
+    "vraag": "Je raakt deze geparkeerde auto. Er is niemand. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-parking-schade",
+    "opties": [
+      "Je laat je naam en adres achter en verwittigt",
+      "Je rijdt weg, de schade is klein",
+      "Je wacht een minuut en rijdt dan weg"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Je moet de eigenaar of de politie laten weten wie je bent. Laat je naam en adres achter en verwittig de politie. Rij je gewoon weg, dan pleeg je vluchtmisdrijf.",
+    "bronnen": [
+      "ONGE-001",
+      "ONGE-009"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Bovenaanzicht van een parking met vakken. Een blauwe auto staat schuin met zijn voorhoek tegen de zijkant van een geparkeerde rode auto; daar zit een kras en een deuk. In de rode auto zit niemand en er is niemand op de parking.",
+    "opmerking": "Vluchtmisdrijf valt onder de wegverkeerswet, niet onder de graden van het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-29",
+    "les": 0,
+    "onderwerp": "T21",
+    "theorieblok": "openbaar-overweg-pech",
+    "type": "meerkeuze",
+    "vraag": "Je auto valt stil op de overweg en de slagbomen gaan dicht. Wat doe je eerst?",
+    "afbeelding": "schema-ex-gedrag-overweg-pech",
+    "opties": [
+      "Je probeert de motor opnieuw te starten",
+      "Je belt eerst het noodnummer van de spoorweg",
+      "Je stapt uit en gaat ver weg van de sporen"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je eigen veiligheid gaat voor. Laat iedereen meteen uitstappen en ga achter de slagbomen, weg van de sporen. Daarna bel je het nummer op de kast aan de overweg of 112.",
+    "bronnen": [
+      "OPEN-003",
+      "OPEN-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit van een stilstaande auto midden op een overweg: de sporen lopen dwars over de weg vlak voor je. Aan de overkant staan links en rechts palen met de achterkant van een kruis en van de lichten, en links gaat een rood-witte slagboom naar beneden.",
+    "opmerking": "Gedrag bij pech op een overweg. De vraag gaat over wat je eerst doet, niet over een overtreding uit het KB van 30 september 2005, dus gewoon."
+  },
+  {
+    "id": "EX-GD-30",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "kwetsbaar-algemeen",
+    "type": "meerkeuze",
+    "vraag": "Tussen de geparkeerde auto's rolt een bal de straat op. Wat doe je?",
+    "afbeelding": "schema-ex-gedrag-bal",
+    "opties": [
+      "Je rijdt door, er is niemand te zien",
+      "Je remt af en verwacht een kind",
+      "Je wijkt uit naar links en rijdt door"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Achter een bal loopt vaak een kind, dat tussen de auto's niet te zien is. Rem meteen af en wees klaar om te stoppen.",
+    "bronnen": [
+      "KWET-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Zicht door de voorruit in een woonstraat met huizen. Rechts staan auto's geparkeerd langs het trottoir. Tussen twee geparkeerde auto's rolt een rode bal de rijbaan op; er is niemand te zien.",
+    "opmerking": "Gevaar voorzien: geen specifieke overtreding uit het KB van 30 september 2005, dus gewoon."
+  }
+]

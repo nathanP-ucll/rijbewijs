@@ -1,0 +1,911 @@
+[
+  {
+    "id": "EX-VR-01",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-t-kruispunt",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt rechtdoor. Er staan geen borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-rechts-zijstraat",
+    "opties": [
+      "Ik, want ik blijf op de doorlopende weg",
+      "De rode auto",
+      "Wie het eerst aan het kruispunt is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Zonder agent, verkeerslicht of bord geldt voorrang van rechts. De rode auto komt van rechts, dus hij mag eerst. Dat jouw weg doorloopt, geeft je geen voorrang.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: woonwijk, doorlopende weg met rechts een zijstraat; rode auto nadert uit die zijstraat. Geen borden, lichten of haaientanden.",
+    "opmerking": "Wegcode 12.3.1 (voorrang van rechts). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-02",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-t-kruispunt",
+    "type": "meerkeuze",
+    "vraag": "Je straat komt uit op deze bredere weg. Er staan geen borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-t-zijweg-links",
+    "opties": [
+      "De blauwe auto, want hij rijdt op de bredere weg",
+      "De blauwe auto, want mijn straat loopt hier dood",
+      "Ik"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Voor een T-kruispunt bestaat geen aparte regel. Zonder borden, lichten of agent geldt voorrang van rechts. Voor de blauwe auto kom jij van rechts, dus jij mag eerst, maar je blijft dubbel voorzichtig.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: smalle straat zonder middenstreep die eindigt op een bredere weg; blauwe auto nadert van links op die weg. Geen borden, lichten of haaientanden.",
+    "opmerking": "Wegcode 12.3.1. KB 30 september 2005: overtreding van de 2de graad, dus gewoon. Doordenker: de bredere weg geeft geen voorrang."
+  },
+  {
+    "id": "EX-VR-03",
+    "les": 0,
+    "onderwerp": "T11",
+    "theorieblok": "voorrang-van-rechts",
+    "type": "meerkeuze",
+    "vraag": "De straat rechts is een eenrichtingsstraat, maar fietsers mogen er in beide richtingen rijden. Er staan geen voorrangsborden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-fietser-eenrichting",
+    "opties": [
+      "Ik, want de fietser rijdt tegen de richting in",
+      "Ik, want fietsers moeten auto’s laten voorgaan",
+      "De fietser"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Mogen fietsers de eenrichtingsstraat in beide richtingen berijden, dan komt de fietser niet uit een verboden rijrichting. Hij komt van rechts en heeft dus voorrang.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: stadswijk; rechts een smalle straat waarin de geparkeerde auto’s allemaal van het kruispunt weg staan; een fietser rijdt uit die straat naar het kruispunt. Het eenrichtingsverkeer en de uitzondering voor fietsers staan in de vraagtekst, niet als bord in beeld (zo’n bord staat in werkelijkheid haaks op jouw rijrichting).",
+    "opmerking": "Wegcode 12.3.1 (uitzondering verboden rijrichting geldt niet). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-04",
+    "les": 0,
+    "onderwerp": "T11",
+    "theorieblok": "voorrang-manoeuvres-uitritten",
+    "type": "meerkeuze",
+    "vraag": "De witte auto rijdt uit een garage. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-uitrit-garage",
+    "opties": [
+      "Ik",
+      "De witte auto, want hij komt van rechts",
+      "De witte auto, want hij is al vertrokken"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Wie uit een garage of uitrit komt, voert een manoeuvre uit en laat iedereen voorgaan. Voorrang van rechts geldt hier niet, want een uitrit is geen kruispunt. Blijf wel opletten.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: straat met huizen; rechts staat een garagepoort open en een witte auto rijdt over het trottoir naar de rijbaan. Geen kruispunt.",
+    "opmerking": "Wegcode 12.4 (manoeuvre) en 12.4bis (trottoir oversteken). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-VR-05",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-aardeweg-pad",
+    "type": "meerkeuze",
+    "vraag": "Je komt uit deze onverharde weg. Er staan geen borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-aardeweg",
+    "opties": [
+      "Ik, want hij komt van links",
+      "De bestelwagen",
+      "Wie het eerst aan het kruispunt is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Wie uit een aardeweg komt, verleent voorrang aan iedereen op de weg die hij oprijdt, ook aan wie van links komt. De bestelwagen mag dus eerst.",
+    "bronnen": [
+      "VOOR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: onverharde aardeweg met grasstrook in het midden tussen akkers; verderop een geasfalteerde weg; een grijze bestelwagen nadert van links. Geen borden.",
+    "opmerking": "Wegcode 12.3.1, b (aardeweg of pad). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-VR-06",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-voorrangsweg-b9-b11-b15",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt rechtdoor. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-voorrangsweg",
+    "opties": [
+      "Ik",
+      "De gele auto, want hij komt van rechts",
+      "Wie het eerst aan het kruispunt is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het ruitvormige bord zegt dat je op een voorrangsweg rijdt. De gele auto heeft haaientanden en moet jou laten voorgaan, ook al komt hij van rechts. Blijf wel dubbel voorzichtig.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: rand van een dorp; rechts het bord voorrangsweg; verderop een zijstraat rechts met haaientanden en de achterkant van een driehoekig bord; daar staat een gele auto.",
+    "opmerking": "Wegcode 12.3.1, a (voorrangsborden) en het bord voorrangsweg. Wie fout antwoordt, verleent onnodig voorrang: geen overtreding, dus gewoon."
+  },
+  {
+    "id": "EX-VR-07",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-voorrangsweg-b9-b11-b15",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt rechtdoor. Wie mag eerst op het volgende kruispunt?",
+    "afbeelding": "schema-ex-voorrang-einde-voorrangsweg",
+    "opties": [
+      "Ik, want ik rij op een voorrangsweg",
+      "Wie het eerst aan het kruispunt is",
+      "De groene auto"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het doorstreepte ruitvormige bord betekent: einde van de voorrangsweg. Op het kruispunt staan geen borden, dus geldt weer voorrang van rechts. De groene auto mag eerst.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: rechts het bord einde voorrangsweg; verderop een kruispunt zonder borden of haaientanden; een groene auto nadert van rechts.",
+    "opmerking": "Wegcode 12.3.1. KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-08",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-borden-b1-b5",
+    "type": "meerkeuze",
+    "vraag": "Er komt niemand aan. Moet je hier stoppen?",
+    "afbeelding": "ex-voorrang-stop",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij een stopbord stop je altijd, ook als er niemand aankomt. Is er geen stopstreep, dan stop je op een plaats waar je goed kunt uitkijken. Daarna laat je iedereen op de andere weg voorgaan.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto (Esneux, België, zomer): je nadert een kruispunt; rechts naast je rijstrook staat een groot achthoekig stopbord dat naar jou gericht is. Vlak voor het kruispunt ligt een zebrapad over je straat; een stopstreep is niet te zien. Er rijdt geen ander verkeer. Op de achtergrond een tankstation met reclame; dat speelt geen rol.",
+    "opmerking": "Wegcode, bord stoppen en voorrang verlenen. KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-VR-09",
+    "les": 0,
+    "onderwerp": "T13",
+    "theorieblok": "voorrang-rotonde",
+    "type": "meerkeuze",
+    "vraag": "Je wil de rotonde oprijden. Wie heeft voorrang?",
+    "afbeelding": "ex-voorrang-rotonde",
+    "opties": [
+      "Wie al op de rotonde rijdt",
+      "Ik, als ik van rechts kom",
+      "Wie het eerst aan de rotonde is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het rotondebord in het midden en de haaientanden tonen dat dit een rotonde is. Wie de rotonde oprijdt, verleent voorrang aan wie er al op rijdt. Voorrang van rechts geldt hier niet.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-003",
+      "VOOR-004"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto (Melle, Oost-Vlaanderen, mist): je staat aan de toegang van een kleine rotonde; vooraan liggen haaientanden over je rijstrook. Op het middeneiland staat het ronde blauwe rotondebord en een kunstwerk. Rechts rijdt een grijze auto al op de rotonde. Het driehoekige bord bij de haaientanden valt buiten beeld.",
+    "opmerking": "Wegcode 12.3.1, a en de rotonderegel (bord voorrang verlenen aan elke toegang). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rotonde"
+  },
+  {
+    "id": "EX-VR-10",
+    "les": 0,
+    "onderwerp": "T13",
+    "theorieblok": "voorrang-rotonde",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt in de rode auto op de rotonde. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-op-rotonde",
+    "opties": [
+      "Ik",
+      "De blauwe auto, want hij komt van rechts",
+      "Wie het eerst bij de toegang is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een rotonde heeft wie al rondrijdt voorrang op wie de rotonde oprijdt. Voorrang van rechts geldt op de rotonde niet. De blauwe auto heeft haaientanden en een bord voorrang verlenen.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-003",
+      "VOOR-004"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène schuin van bovenaf: rotonde met rotondebord op het middeneiland, haaientanden en een bord voorrang verlenen aan elke toegang. Rode auto rijdt op de rotonde tegen de wijzers van de klok in; blauwe auto wacht aan de toegang vooraan en komt voor de rode auto van rechts.",
+    "opmerking": "Wegcode 12.3.1 (geen voorrang van rechts op de rotonde). Wie fout antwoordt, verleent onnodig voorrang: gewoon.",
+    "groep": "vr-rotonde"
+  },
+  {
+    "id": "EX-VR-11",
+    "les": 0,
+    "onderwerp": "T13",
+    "theorieblok": "voorrang-rotonde-zonder-borden-verkeersplein",
+    "type": "meerkeuze",
+    "vraag": "Jij rijdt in de gele auto op dit plein. Er staan nergens borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-rond-plein",
+    "opties": [
+      "Ik, want ik rij al op het plein",
+      "De witte auto",
+      "Ik, want hij moet het plein nog oprijden"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Zonder rotondebord en zonder voorrangsborden is dit plein geen rotonde. Dan geldt voorrang van rechts: de witte auto komt van rechts en mag eerst.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène schuin van bovenaf: rond plein met kasseien en een standbeeld; geen verkeersborden en geen haaientanden. Gele auto rijdt op het plein tegen de wijzers van de klok in; witte auto rijdt vooraan het plein op (donkere voorruit en brandende gele koplampen naar het plein, rode achterlichten naar de kijker) en komt voor de gele auto van rechts.",
+    "opmerking": "Wegcode 12.3.1. KB 30 september 2005: overtreding van de 2de graad, dus gewoon. Doordenker naast de rotondevraag.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-12",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-tram-spoorvoertuigen",
+    "type": "meerkeuze",
+    "vraag": "Er staan geen borden en er zijn geen verkeerslichten. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-tram-links",
+    "opties": [
+      "Ik, want de tram komt van links",
+      "Wie het eerst aan het kruispunt is",
+      "De tram"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je verleent altijd voorrang aan een tram, ook als hij van links komt. Hier regelen geen agent, verkeerslichten of borden het anders. Een tram kan niet uitwijken.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: stadskruispunt; de dwarsstraat heeft tramsporen in de rijbaan en een bovenleiding; van links nadert een tram op het spoor het dichtst bij jou. Geen borden of lichten.",
+    "opmerking": "Wegcode 12.1 (voorrang aan spoorvoertuigen). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-VR-13",
+    "les": 0,
+    "onderwerp": "T11",
+    "theorieblok": "voorrang-van-rechts",
+    "type": "meerkeuze",
+    "vraag": "Het kruispunt ligt op een verhoogd plateau. Er staan geen voorrangsborden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-plateau",
+    "opties": [
+      "De zwarte auto",
+      "Ik, want het plateau geeft mij voorrang",
+      "Wie het eerst op het plateau is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een verhoogd plateau verandert niets aan de voorrang. Zonder agent, licht of voorrangsbord geldt voorrang van rechts: de zwarte auto mag eerst. Het blauwe bord wijst alleen op de verhoogde inrichting.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: woonwijk binnen de bebouwde kom; het kruispunt ligt op een plateau van rode klinkers met hellingen; rechts het blauwe bord verhoogde inrichting; zwarte auto nadert van rechts. Geen voorrangsborden of haaientanden. Een plateau legt op zich geen snelheid of voorrang op.",
+    "opmerking": "Wegcode 12.3.1. KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-14",
+    "les": 0,
+    "onderwerp": "T14",
+    "theorieblok": "voorrang-linksaf-tegenliggers",
+    "type": "meerkeuze",
+    "vraag": "Je wil linksaf. De tegenligger wil rechtsaf. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-linksaf-tegenligger",
+    "opties": [
+      "De tegenligger",
+      "Ik",
+      "Wie het eerst vertrekt"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Sla je links af, dan laat je de tegenliggers voorgaan. Dat geldt ook voor een tegenligger die rechts afslaat. Pas als hij voorbij is, sla je af.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-008",
+      "VOOR-009"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt zonder borden of lichten; jouw linker richtingaanwijzer knippert op het dashboard; aan de overkant een witte tegenligger met zijn rechter richtingaanwijzer aan (in beeld links op zijn auto).",
+    "opmerking": "Wegcode 19.3, 3° (voorrang aan tegenliggers bij linksaf). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-15",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "afslaan-voorrang-voetgangers",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechtsaf. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-rechtsaf-fietspad",
+    "opties": [
+      "Ik sla af voor de fietser, ik ben sneller",
+      "Ik claxonneer en sla dan af",
+      "Ik laat de fietser eerst rechtdoor rijden"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Sla je af, dan laat je de fietsers op het fietspad dat je kruist voorgaan. Kijk ook in je spiegel en over je schouder, want een fietser zit snel in je dode hoek.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-007"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: rood fietspad rechts naast de rijbaan, met fietsoversteek aan de zijstraat; een fietser rijdt er rechtdoor voor je uit; jouw rechter richtingaanwijzer knippert. Geen borden of lichten.",
+    "opmerking": "Wegcode 19.4 (bij richtingsverandering voorrang aan wie op andere delen van de weg rijdt) en 12.4bis. 19.4: KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-16",
+    "les": 0,
+    "onderwerp": "T17",
+    "theorieblok": "zebrapad-voorrang-bestuurder",
+    "type": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-zebrapad",
+    "opties": [
+      "Ik rij door, ze staat nog op het trottoir",
+      "Ik stop en laat haar oversteken",
+      "Ik claxonneer zodat ze blijft staan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Aan een zebrapad zonder lichten of agent laat je voetgangers voorgaan die oversteken of op het punt staan om over te steken. Deze vrouw wil duidelijk oversteken: je stopt.",
+    "bronnen": [
+      "KWET-001",
+      "KWET-005"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: winkelstraat met een zebrapad zonder lichten; rechts het blauwe bord oversteekplaats; op het trottoir aan de rand van het zebrapad staat een oudere vrouw met een tas die naar het verkeer kijkt. Geen agent.",
+    "opmerking": "Wegcode 40.4.2 (zebrapad zonder lichten of agent). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-17",
+    "les": 0,
+    "onderwerp": "T22",
+    "theorieblok": "voorrang-reageren-op-hulpdiensten",
+    "type": "meerkeuze",
+    "vraag": "Je hebt groen. Je hoort een sirene. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-ziekenwagen",
+    "opties": [
+      "Ik rij door, want ik heb groen",
+      "Ik versnel om het kruispunt snel vrij te maken",
+      "Ik laat de ziekenwagen voorgaan"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Hoor je de sirene van een voorrangsvoertuig, dan maak je meteen de weg vrij en verleen je voorrang, ook als jij groen hebt. Stop als dat nodig is.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt met verkeerslichten; jouw licht is groen; van rechts nadert een gele ziekenwagen met blauwe zwaailichten. De sirene staat in de vraagtekst.",
+    "opmerking": "Wegcode 38 (doorgang vrijmaken bij sirene). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-18",
+    "les": 0,
+    "onderwerp": "T22",
+    "theorieblok": "voorrang-voorrangsvoertuigen",
+    "type": "meerkeuze",
+    "vraag": "De politiewagen heeft alleen zijn blauwe lichten aan. Je hoort geen sirene. Moet je voorrang verlenen?",
+    "afbeelding": "schema-ex-voorrang-politie-blauw",
+    "opties": [
+      "Ja, blauwe lichten geven altijd voorrang",
+      "Ja, want hij komt van rechts",
+      "Nee, maar ik hinder hem niet"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een prioritair voertuig krijgt alleen voorrang als het ook de sirene gebruikt. Met alleen blauw licht gelden de gewone regels: het bord geeft jou voorrang en hij heeft haaientanden. Blijf wel opletten en hinder hem niet.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène bij valavond: rechts het driehoekige bord voorrang op het volgende kruispunt; verderop een zijstraat rechts met haaientanden en de achterkant van een driehoekig bord; daar staat een witte politiewagen met blauwe zwaailichten aan.",
+    "opmerking": "Wegcode 37 en 38 (voorrang alleen met blauw licht én sirene). Wie fout antwoordt, verleent onnodig voorrang: gewoon."
+  },
+  {
+    "id": "EX-VR-19",
+    "les": 0,
+    "onderwerp": "T22",
+    "theorieblok": "voorrang-bijzondere-voertuigen",
+    "type": "meerkeuze",
+    "vraag": "Er staan geen borden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-takelwagen",
+    "opties": [
+      "Ik, want oranje lichten geven geen voorrang",
+      "De takelwagen, want hij komt van rechts",
+      "De takelwagen, want zijn oranje licht brandt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een oranjegeel zwaailicht waarschuwt alleen, het geeft geen voorrang. Maar hier geldt voorrang van rechts, en de takelwagen komt van rechts. Daarom mag hij eerst.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-007"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt in een woonwijk zonder borden, lichten of haaientanden; van rechts nadert een oranje takelwagen met een oranjegeel zwaailicht op het dak; op de laadbak staat een auto in panne die hij wegsleept (daarom mag het zwaailicht branden).",
+    "opmerking": "Wegcode 12.3.1; oranjegele knipperlichten waarschuwen alleen en geven geen voorrang. KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-20",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-oranje-doorrijden",
+    "type": "meerkeuze",
+    "vraag": "Het licht springt net op oranje. Je kunt nog veilig stoppen. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-oranje",
+    "opties": [
+      "Ik stop voor de stopstreep",
+      "Ik versnel om nog door te rijden",
+      "Ik rij door, oranje is nog geen rood"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Oranje betekent stoppen voor de stopstreep. Alleen als je al te dicht bent om nog veilig te stoppen, mag je door. Hier kun je veilig stoppen, dus je stopt.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: stadslaan met bomen; ongeveer 35 m verderop rechts een groot, vrij zichtbaar verkeerslicht met het oranje licht aan en een stopstreep.",
+    "opmerking": "Wegcode 61.1, 2° (vast oranje licht). KB 30 september 2005: overtreding van de 2de graad, dus gewoon."
+  },
+  {
+    "id": "EX-VR-21",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-oranje-knipperlicht",
+    "type": "meerkeuze",
+    "vraag": "Het oranje licht knippert. Er staan geen voorrangsborden. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-knipperlicht",
+    "opties": [
+      "De auto van rechts",
+      "Ik, want het licht staat voor mij op oranje",
+      "Ik, want de lichten werken niet"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een knipperend oranje licht betekent: doorrijden mag, maar dubbel voorzichtig. Het regelt de voorrang niet. Zonder voorrangsborden geldt voorrang van rechts, dus de auto van rechts mag eerst.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène bij nacht: kruispunt met verkeerslichten; van het licht rechts brandt alleen het oranje licht (het knipperen staat in de vraagtekst); van rechts nadert een auto met de lichten aan. Geen voorrangsborden of haaientanden.",
+    "opmerking": "Wegcode 12.3.1 (knipperend oranje verandert de voorrang niet). KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-rechts"
+  },
+  {
+    "id": "EX-VR-22",
+    "les": 0,
+    "onderwerp": "T12",
+    "theorieblok": "voorrang-borden-b1-b5",
+    "type": "meerkeuze",
+    "vraag": "De verkeerslichten branden niet. Wie mag eerst?",
+    "afbeelding": "schema-ex-voorrang-lichten-uit",
+    "opties": [
+      "Ik, want de paarse auto komt van links",
+      "De paarse auto",
+      "Wie het eerst aan het kruispunt is"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Werken de lichten niet, dan gelden de voorrangsborden. Jij hebt een bord voorrang verlenen en haaientanden. Je laat iedereen op de andere weg voorgaan, ook wie van links komt.",
+    "bronnen": [
+      "VOOR-001",
+      "VOOR-002",
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt met verkeerslichten waarvan geen enkel licht brandt; rechts een bord voorrang verlenen en haaientanden over jouw rijstrook; van links nadert een paarse auto.",
+    "opmerking": "Wegcode 12.3.1, a en bord voorrang verlenen. KB 30 september 2005: overtreding van de 2de graad, dus gewoon.",
+    "groep": "vr-licht-bord"
+  },
+  {
+    "id": "EX-VR-23",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-pijlen",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechtdoor. Mag je doorrijden?",
+    "afbeelding": "schema-ex-voorrang-rood-groene-pijl",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "De groene pijl geldt alleen voor de richting van de pijl, hier rechtsaf. Voor rechtdoor geldt het rode licht, dus je blijft staan.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt met verkeerslichten; het ronde rode licht brandt en rechts naast het groene licht brandt een extra groene pijl naar rechts; een auto steekt van links over.",
+    "opmerking": "Wegcode 61.1, 1° (rood licht) en 61.1, 5° (groene pijl). KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-VR-24",
+    "les": 0,
+    "onderwerp": "T19",
+    "theorieblok": "openbaar-tramlichten",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechtdoor. Mag je vertrekken?",
+    "afbeelding": "schema-ex-voorrang-buslicht",
+    "opties": [
+      "Nee",
+      "Ja, het witte licht laat rechtdoor toe",
+      "Ja, maar alleen stapvoets"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Lichten met witte tekens op een zwarte achtergrond gelden alleen voor bussen en trams van het openbaar vervoer. Voor jou geldt het ronde rode licht: je wacht.",
+    "bronnen": [
+      "LICH-001",
+      "OPEN-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: rijstrook met rechts een busstrook (brede onderbroken streep, BUS op het wegdek); rechts aan het kruispunt het ronde verkeerslicht op rood en daarnaast een zwart licht met een witte verticale balk.",
+    "opmerking": "Wegcode 62ter (lichten voor het openbaar vervoer) en 61.1, 1° (rood licht). KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-VR-25",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-b22-b23",
+    "type": "meerkeuze",
+    "vraag": "Je wil rechtsaf. Mag je door het rode licht rijden?",
+    "afbeelding": "schema-ex-voorrang-fietsbord-rood",
+    "opties": [
+      "Ja",
+      "Nee"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord laat alleen fietsers en speed pedelecs bij rood rechts afslaan. Met de auto wacht je op groen.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt; het verkeerslicht staat op rood; onder het licht hangt het driehoekige bord met een gele fiets en een gele pijl naar rechts; jouw rechter richtingaanwijzer knippert.",
+    "opmerking": "Wegcode 61.1, 1° (rood licht); het fietsbord geldt alleen voor fietsers en speed pedelecs. KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "vr-rood-uitzondering"
+  },
+  {
+    "id": "EX-VR-26",
+    "les": 0,
+    "onderwerp": "T16",
+    "theorieblok": "lichten-rangorde",
+    "type": "meerkeuze",
+    "vraag": "De agent wenkt je om door te rijden. Het licht is rood. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-agent-rood",
+    "opties": [
+      "Ik wacht tot het licht groen wordt",
+      "Ik rij voorzichtig door",
+      "Ik rij alleen door als er niemand van rechts komt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Het bevel van een bevoegde persoon gaat voor op de verkeerslichten. De agent laat je doorrijden, dus je rijdt voorzichtig verder, ook al is het licht rood.",
+    "bronnen": [
+      "LICH-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: politieagent met fluohesje en POLITIE-opschrift midden op het kruispunt, gezicht naar jou; hij wenkt met zijn rechterarm: elleboog opzij, onderarm omhoog met de hand op hoofdhoogte, een vage tweede onderarm en witte boogjes met een pijlpunt naar zijn hoofd toe tonen het wenken (geen horizontaal gestrekte arm, geen arm boven het hoofd); zijn andere arm hangt omlaag; het verkeerslicht rechts staat op rood.",
+    "opmerking": "Wegcode 4.1 (bevelen van bevoegde personen onmiddellijk opvolgen). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-27",
+    "les": 0,
+    "onderwerp": "T16",
+    "theorieblok": "bevoegde-personen-seinen",
+    "type": "meerkeuze",
+    "vraag": "Je hebt groen licht. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-agent-armen",
+    "opties": [
+      "Ik stop",
+      "Ik rij door, want ik heb groen",
+      "Ik rij stapvoets langs de agent"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "De agent strekt zijn armen horizontaal uit en jij komt recht op hem af. Dat betekent stoppen, ook al heb je groen. Zijn teken gaat voor op het licht.",
+    "bronnen": [
+      "LICH-001",
+      "LICH-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: politieagent midden op het kruispunt, gezicht naar jou, beide armen horizontaal opzij; het verkeerslicht rechts staat op groen.",
+    "opmerking": "Wegcode 4.2 (armen horizontaal) en 4.1. KB 30 september 2005: stopteken van een bevoegde persoon negeren is een overtreding van de 4de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-28",
+    "les": 0,
+    "onderwerp": "T16",
+    "theorieblok": "bevoegde-personen-signaalgevers-werf",
+    "type": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-signaalgever",
+    "opties": [
+      "Ik rij voorzichtig door, hij is geen agent",
+      "Ik toeter en rij verder",
+      "Ik stop"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Een signaalgever bij een wielerwedstrijd mag het verkeer stilleggen met deze schijf. Je volgt zijn aanwijzing en stopt, ook al is hij geen politieagent.",
+    "bronnen": [
+      "LICH-001",
+      "LICH-002"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: landweg; verderop kruisen renners van een wielerwedstrijd achter dranghekken; op jouw rijstrook staat een man in een oranje fluohesje die een ronde witte schijf met rode rand omhooghoudt.",
+    "opmerking": "Wegcode 41.3.1 (aanwijzingen van signaalgevers). KB 30 september 2005: overtreding van de 3de graad, dus zwaar."
+  },
+  {
+    "id": "EX-VR-29",
+    "les": 0,
+    "onderwerp": "T04",
+    "theorieblok": "borden-gebod",
+    "type": "meerkeuze",
+    "vraag": "Je gps zegt dat je hier links moet afslaan. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-gps",
+    "opties": [
+      "Ik sla linksaf",
+      "Ik sla rechtsaf",
+      "Ik rij rechtdoor"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Het blauwe bord verplicht je om rechtdoor te rijden. Een verkeersbord gaat altijd voor op je gps. Je rijdt rechtdoor en laat de gps een nieuwe route zoeken.",
+    "bronnen": [
+      "BORD-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène: kruispunt met een straat naar links en naar rechts; rechts voor het kruispunt het ronde blauwe bord met een witte pijl recht vooruit; op het dashboard een gps met een pijl naar links en 50 m.",
+    "opmerking": "Wegcode, gebodsbord verplichte rijrichting. Niet opgenomen in de lijst van zware overtredingen (KB 30 september 2005), dus gewoon."
+  },
+  {
+    "id": "EX-VR-30",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-rangorde",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op een voorrangsweg. Het licht is rood. Wat doe je?",
+    "afbeelding": "schema-ex-voorrang-voorrangsweg-rood",
+    "opties": [
+      "Ik rij door, ik heb voorrang",
+      "Ik stop voor de stopstreep",
+      "Ik rij door als er niemand komt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Werkende verkeerslichten gaan voor op de voorrangsborden. Het rode licht geldt dus ook op een voorrangsweg: je stopt voor de stopstreep.",
+    "bronnen": [
+      "LICH-001",
+      "VOOR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Scène bij valavond: rechts het bord voorrangsweg; verderop een kruispunt met verkeerslichten en een stopstreep; het licht staat op rood. Geen ander verkeer.",
+    "opmerking": "Wegcode 61.1, 1° (rood licht) en de regel dat werkende lichten voorgaan op voorrangsborden. KB 30 september 2005: overtreding van de 3de graad, dus zwaar.",
+    "groep": "vr-licht-bord"
+  }
+]

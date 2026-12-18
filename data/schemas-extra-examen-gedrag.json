@@ -1,0 +1,367 @@
+[
+ {
+  "naam": "schema-ex-gedrag-aanhangwagen",
+  "bestand": "img/schemas/schema-ex-gedrag-aanhangwagen.svg",
+  "titel": "Een auto met een lege aanhangwagen",
+  "beschrijving": "Zijaanzicht van een grote personenauto die een lege open aanhangwagen met twee assen trekt. Boven de auto staat: MTM 2.400 kg. Boven de aanhangwagen staat: MTM 1.200 kg. De laadbak van de aanhangwagen is leeg.",
+  "borden": [],
+  "theorieblok": "rijbewijs-traject",
+  "bronnen": [
+   "RIJB-011"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-ademanalyse",
+  "bestand": "img/schemas/schema-ex-gedrag-ademanalyse.svg",
+  "titel": "Het resultaat van een ademanalyse",
+  "beschrijving": "Een politiecontrole bij nacht. Op de achtergrond knipperen blauwe lichten. Vooraan houdt een hand in een donkere mouw een toestel voor ademanalyse vast. Op het schermpje staat: 0,22 mg/l.",
+  "borden": [],
+  "theorieblok": "gedrag-alcohol-grenzen",
+  "bronnen": [
+   "GEDR-003",
+   "GEDR-010"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-bal",
+  "bestand": "img/schemas/schema-ex-gedrag-bal.svg",
+  "titel": "Een bal tussen geparkeerde auto’s",
+  "beschrijving": "Zicht door de voorruit in een woonstraat met huizen. Rechts staan auto’s geparkeerd langs het trottoir. Tussen twee geparkeerde auto’s rolt een rode bal de rijbaan op. Je ziet niemand.",
+  "borden": [],
+  "theorieblok": "kwetsbaar-algemeen",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-bus-vertrek",
+  "bestand": "img/schemas/schema-ex-gedrag-bus-vertrek.svg",
+  "titel": "Een lijnbus aan de halte",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen aan beide kanten, in de bebouwde kom. Rechts voor je staat een lijnbus aan een bushalte met een haltepaal op het trottoir. De linker richtingaanwijzer van de bus knippert. Verderop komt een auto in de andere richting.",
+  "borden": [],
+  "theorieblok": "openbaar-bushalte-vertrek",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-busstrook",
+  "bestand": "img/schemas/schema-ex-gedrag-busstrook.svg",
+  "titel": "Een busstrook naast een file",
+  "beschrijving": "Zicht door de voorruit op een stadsweg. Je rijdt op de linkse strook in een file. Rechts naast je ligt een strook die met een brede onderbroken witte streep is afgebakend; daarop staat het woord BUS. Rechts staat een blauw bord met een bus en het woord BUS. Verderop is een kruispunt met een zijstraat naar rechts.",
+  "borden": [
+   "Busstrook"
+  ],
+  "theorieblok": "openbaar-busstrook-afslaan",
+  "bronnen": [
+   "OPEN-001",
+   "OPEN-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-felle-regen",
+  "bestand": "img/schemas/schema-ex-gedrag-felle-regen.svg",
+  "titel": "Rijden in felle regen",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom, overdag, in felle regen. De lucht is donkergrijs. Regendruppels en strepen lopen over de voorruit. Ongeveer 30 meter voor je rijdt een auto met brandende achterlichten, half verborgen in opspattend water.",
+  "borden": [],
+  "theorieblok": "gedrag-mistlichten",
+  "bronnen": [
+   "GEDR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-fietser-landweg",
+  "bestand": "img/schemas/schema-ex-gedrag-fietser-landweg.svg",
+  "titel": "Een fietser op een landweg",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen tussen akkers, zonder huizen of straatverlichting. Langs de weg staan witte paaltjes. Rechts voor je rijdt een fietser aan de rand van de rijbaan. Er komt geen ander verkeer.",
+  "borden": [],
+  "theorieblok": "inhalen-fietser-afstand",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-fietszone",
+  "bestand": "img/schemas/schema-ex-gedrag-fietszone.svg",
+  "titel": "Twee fietsers in een straat met een blauw bord",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen. Rechts staat een blauw rechthoekig bord met het woord Fietsstraat, een fietser en een rode auto erachter. Voor je rijden twee fietsers naast elkaar op de rechterhelft van de rijbaan.",
+  "borden": [
+   "Begin van een fietsstraat"
+  ],
+  "theorieblok": "fietszone-fietsstraat",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-gemachtigd-opzichter",
+  "bestand": "img/schemas/schema-ex-gedrag-gemachtigd-opzichter.svg",
+  "titel": "Iemand in een fluohesje bij een school",
+  "beschrijving": "Zicht door de voorruit in een straat bij een school. Rechts staat een driehoekig bord met twee kinderen. Op de rijbaan voor je staat een persoon in een geel fluohesje. Die houdt een ronde witte schijf met een rode rand omhoog. Links en rechts op het trottoir wachten kinderen met boekentassen.",
+  "borden": [
+   "Plaats waar speciaal veel kinderen komen"
+  ],
+  "theorieblok": "voetgangers-kinderen-handicap",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-kind-lengte",
+  "bestand": "img/schemas/schema-ex-gedrag-kind-lengte.svg",
+  "titel": "Een kind naast een meetlat",
+  "beschrijving": "Een kind staat naast een meetlat met streepjes van 1,00 m tot 1,40 m. De bovenkant van het hoofd komt tot aan 1,30 m. Rechts staat de achterbank van een auto met een gordel.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes",
+  "bronnen": [
+   "GEDR-001",
+   "GEDR-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-linksaf-voetgangers",
+  "bestand": "img/schemas/schema-ex-gedrag-linksaf-voetgangers.svg",
+  "titel": "Links afslaan bij groen licht",
+  "beschrijving": "Bovenaanzicht van een kruispunt met verkeerslichten. Een blauwe auto staat midden op het kruispunt en slaat links af: zijn linker richtingaanwijzer knippert. Het verkeerslicht voor de auto is groen. In de straat waar de auto inrijdt, ligt een zebrapad. Daarop steken drie voetgangers over; hun voetgangerslicht is ook groen. Er komt geen tegenligger.",
+  "borden": [],
+  "theorieblok": "afslaan-voorrang-voetgangers",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-nacht-moe",
+  "bestand": "img/schemas/schema-ex-gedrag-nacht-moe.svg",
+  "titel": "Een donkere weg bij nacht",
+  "beschrijving": "Zicht door de voorruit op een onverlichte weg bij nacht, buiten de bebouwde kom. Je koplampen verlichten de weg. Rechts staat een blauw bord met een witte P en een pijl naar rechts. Op het scherm in het dashboard staat 02:40.",
+  "borden": [
+   "Aankondiging van een parking"
+  ],
+  "theorieblok": "gedrag-vermoeidheid",
+  "bronnen": [
+   "GEDR-009"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-olielampje",
+  "bestand": "img/schemas/schema-ex-gedrag-olielampje.svg",
+  "titel": "Een rood lampje op het dashboard",
+  "beschrijving": "Close-up van het instrumentenbord tijdens het rijden. De snelheidsmeter staat op ongeveer 70. Midden tussen de meters brandt een rood lampje met een oliekannetje en een druppel.",
+  "borden": [],
+  "theorieblok": "techniek-dashboard-symbolen",
+  "bronnen": [
+   "TECH-012",
+   "TECH-013"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-ongeval",
+  "bestand": "img/schemas/schema-ex-gedrag-ongeval.svg",
+  "titel": "Een ongeval op de weg",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen buiten de bebouwde kom. Ongeveer 15 meter voor je staan twee auto’s schuin op de rijbaan na een botsing; uit de motorkap van de rode auto komt wat rook. Naast de grijze auto ligt een persoon op de rijbaan. Er is nog niemand anders ter plaatse.",
+  "borden": [],
+  "theorieblok": "ongeval-stappenplan",
+  "bronnen": [
+   "ONGE-001",
+   "ONGE-015"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-overweg-pech",
+  "bestand": "img/schemas/schema-ex-gedrag-overweg-pech.svg",
+  "titel": "Stilgevallen op een overweg",
+  "beschrijving": "Zicht door de voorruit. Je auto staat stil midden op een overweg: vlak voor je lopen de sporen dwars over de weg. Aan de overkant staan links en rechts palen met de achterkant van een kruis en van de lichten. Aan de overkant gaat links een rood-witte slagboom naar beneden.",
+  "borden": [],
+  "theorieblok": "openbaar-overweg-pech",
+  "bronnen": [
+   "OPEN-003",
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-parking-schade",
+  "bestand": "img/schemas/schema-ex-gedrag-parking-schade.svg",
+  "titel": "Een kras op een geparkeerde auto",
+  "beschrijving": "Bovenaanzicht van een parking met vakken. Een blauwe auto staat schuin in een vak, met zijn voorhoek tegen de zijkant van een geparkeerde rode auto. Op de rode auto zit een kras en een deuk op de plaats waar de blauwe auto hem raakte. In de rode auto zit niemand en er is niemand op de parking.",
+  "borden": [],
+  "theorieblok": "ongeval-vluchtmisdrijf",
+  "bronnen": [
+   "ONGE-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-portier",
+  "bestand": "img/schemas/schema-ex-gedrag-portier.svg",
+  "titel": "Geparkeerd: zicht in de linker buitenspiegel",
+  "beschrijving": "Je zit achter het stuur van een auto die rechts in een straat geparkeerd staat. Voor je ligt de straat met huizen. Links onderaan zie je groot je linker buitenspiegel. Daarin zie je een fietser die van achteren dichtbij komt, vlak langs jouw auto.",
+  "borden": [],
+  "theorieblok": "portier-openen",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-rechtsaf-fietser",
+  "bestand": "img/schemas/schema-ex-gedrag-rechtsaf-fietser.svg",
+  "titel": "Rechts afslaan bij een fietspad",
+  "beschrijving": "Bovenaanzicht van een kruispunt. Een blauwe auto komt van onderen en wil naar rechts afslaan: zijn rechter richtingaanwijzer knippert. Rechts naast de rijbaan ligt een rood fietspad dat rechtdoor over het kruispunt loopt. Op dat fietspad rijdt een fietser rechtdoor, vlak rechts naast en iets achter de auto.",
+  "borden": [],
+  "theorieblok": "afslaan-voorrang-voetgangers",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-schoolbus",
+  "bestand": "img/schemas/schema-ex-gedrag-schoolbus.svg",
+  "titel": "Een stilstaande bus aan de rechterkant",
+  "beschrijving": "Zicht door de voorruit op een weg met twee rijrichtingen langs een dorp. Rechts voor je staat een bus stil aan de kant van de weg. Linksachter op de bus hangt een oranjegeel vierkant bord met twee kinderen erop. Links en rechts achteraan op de bus knipperen de oranje lichten tegelijk. Op de berm rechts naast de bus staan twee kinderen met een boekentas.",
+  "borden": [],
+  "theorieblok": "openbaar-schoolvervoer",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-schoolstraat",
+  "bestand": "img/schemas/schema-ex-gedrag-schoolstraat.svg",
+  "titel": "Een hek aan de ingang van een straat",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom, bij een school. Over de rijbaan staat een hek. Op het hek hangt een rond wit bord met een rode rand, met daaronder een blauw bord met het woord Schoolstraat. Achter het hek lopen kinderen met boekentassen op de rijbaan.",
+  "borden": [
+   "Plaats waar speciaal veel kinderen komen",
+   "Verboden toegang in beide richtingen voor ieder bestuurder",
+   "Aanvullend paneel GIII: Schoolstraat"
+  ],
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-speed-pedelec",
+  "bestand": "img/schemas/schema-ex-gedrag-speed-pedelec.svg",
+  "titel": "Een speed pedelec op de rijbaan",
+  "beschrijving": "Zicht door de voorruit op een weg buiten de bebouwde kom met twee rijrichtingen. Rechts staat een rond bord met een rode rand en het getal 70. Rechts van de rijbaan ligt, gescheiden door een grasstrook, een rood fietspad dat vrij is; ernaast staat een rond blauw bord met een witte fiets. Voor je rijdt een speed pedelec op de rijbaan; de bestuurder draagt een helm en achteraan hangt een kleine gele nummerplaat.",
+  "borden": [
+   "Maximumsnelheid 70 km/u",
+   "Verplicht fietspad"
+  ],
+  "theorieblok": "bromfiets-fietspad-gebruik",
+  "bronnen": [
+   "KWET-001",
+   "KWET-003"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-tram-halte",
+  "bestand": "img/schemas/schema-ex-gedrag-tram-halte.svg",
+  "titel": "Een tram aan een halte",
+  "beschrijving": "Zicht door de voorruit in een stadsstraat. Links voor je rijdt een tram op sporen in de rijbaan; de tram staat stil. Er is geen vluchtheuvel. Drie reizigers zijn uit de tram gestapt en lopen over de rijbaan voor je naar het trottoir rechts. Op het trottoir staat een tramhalte met een wachthuisje.",
+  "borden": [],
+  "theorieblok": "openbaar-tramhalte",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-tram-tegemoet",
+  "bestand": "img/schemas/schema-ex-gedrag-tram-tegemoet.svg",
+  "titel": "Een tram in een stadsstraat",
+  "beschrijving": "Zicht door de voorruit in een rechte stadsstraat met huizen en trottoirs aan beide kanten. In de linkerhelft van de rijbaan liggen tramsporen; daarop rijdt een tram recht naar je toe. Boven de straat hangt een bovenleiding. Rechts van je is de rijbaan vrij tot aan het trottoir; er staan geen geparkeerde auto’s.",
+  "borden": [],
+  "theorieblok": "openbaar-spoorvoertuigen-voorrang",
+  "bronnen": [
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-woonerf",
+  "bestand": "img/schemas/schema-ex-gedrag-woonerf.svg",
+  "titel": "Een kind met een bal op straat",
+  "beschrijving": "Zicht door de voorruit in een smalle straat met huizen dicht bij elkaar. De straat heeft geen trottoir: de hele breedte is geplaveid. Rechts staat een blauw rechthoekig bord met een wandelaar, een kind met een bal, een auto en een huis. Midden op de straat staat een kind met een bal.",
+  "borden": [
+   "Begin van een woonerf of erf"
+  ],
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-zebrapad-bestelwagen",
+  "bestand": "img/schemas/schema-ex-gedrag-zebrapad-bestelwagen.svg",
+  "titel": "Een bestelwagen voor het zebrapad",
+  "beschrijving": "Zicht door de voorruit op een stadsweg met twee rijstroken in jouw richting en een middenberm met bomen links. Je rijdt op de linkse strook. Op de rechtse strook staat een hoge witte bestelwagen stil vlak voor een zebrapad. Je ziet niemand op het zebrapad. Op de middenberm links staat een blauw bord met een voetganger op een zebrapad.",
+  "borden": [
+   "Oversteekplaats voor voetgangers"
+  ],
+  "theorieblok": "zebrapad-voorrang-bestuurder",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-zebrapad-fiets",
+  "bestand": "img/schemas/schema-ex-gedrag-zebrapad-fiets.svg",
+  "titel": "Een man met een fiets aan het zebrapad",
+  "beschrijving": "Zicht door de voorruit in een straat in de bebouwde kom. Voor je ligt een zebrapad. Rechts staat een man op het trottoir, vlak aan de rand van het zebrapad. Hij leidt zijn fiets aan de hand en kijkt naar de overkant.",
+  "borden": [
+   "Oversteekplaats voor voetgangers"
+  ],
+  "theorieblok": "zebrapad-fietsers-en-steps",
+  "bronnen": [
+   "KWET-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-zitje-airbag",
+  "bestand": "img/schemas/schema-ex-gedrag-zitje-airbag.svg",
+  "titel": "Een babyzitje op de passagiersplaats vooraan",
+  "beschrijving": "Zijaanzicht van de voorkant van een auto, met de voorruit en het dashboard links. Op de passagiersstoel vooraan staat een babyzitje dat naar achteren kijkt: de baby kijkt naar de achterkant van de auto en de rug van het zitje staat dicht bij het dashboard. Rechtsboven is het lampje voor de passagiersairbag uitvergroot: er brandt een oranje airbag-teken met het woord ON.",
+  "borden": [],
+  "theorieblok": "gedrag-kinderzitjes",
+  "bronnen": [
+   "GEDR-004",
+   "GEDR-019"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-gedrag-zondagavond",
+  "bestand": "img/schemas/schema-ex-gedrag-zondagavond.svg",
+  "titel": "Rijden op zondagavond",
+  "beschrijving": "Zicht door de voorruit in een verlichte straat in de bebouwde kom, bij avond. Rechts naast je zit een begeleider. Op het scherm in het dashboard staat: zondag 23:10.",
+  "borden": [],
+  "theorieblok": "rijbewijs-oefenperiode-beperkingen",
+  "bronnen": [
+   "RIJB-002"
+  ],
+  "type": "oefening"
+ }
+]

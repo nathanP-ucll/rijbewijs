@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een kras op een geparkeerde auto</title>
+<desc id="d">Bovenaanzicht van een parking met vakken. Een blauwe auto staat schuin in een vak, met zijn voorhoek tegen de zijkant van een geparkeerde rode auto. Op de rode auto zit een kras en een deuk op de plaats waar de blauwe auto hem raakte. In de rode auto zit niemand en er is niemand op de parking.</desc>
+
+<rect width="800" height="600" fill="#6b7079"/>
+<line x1="60" y1="60" x2="60" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="145" y1="60" x2="145" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="230" y1="60" x2="230" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="315" y1="60" x2="315" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="400" y1="60" x2="400" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="485" y1="60" x2="485" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="570" y1="60" x2="570" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="655" y1="60" x2="655" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="740" y1="60" x2="740" y2="240" stroke="#f4f4f0" stroke-width="4" />
+<line x1="60" y1="360" x2="60" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="145" y1="360" x2="145" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="230" y1="360" x2="230" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="315" y1="360" x2="315" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="400" y1="360" x2="400" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="485" y1="360" x2="485" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="570" y1="360" x2="570" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="655" y1="360" x2="655" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<line x1="740" y1="360" x2="740" y2="540" stroke="#f4f4f0" stroke-width="4" />
+<g transform="translate(357 150) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#d64545" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(187 150) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#9aa3ad" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(612 150) rotate(0)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#ececec" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(442 455) rotate(180)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2ea36b" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<g transform="translate(403 165) rotate(-35)"><rect x="-16" y="-30" width="32" height="60" rx="9" fill="#2f6fd6" stroke="#1c2230" stroke-width="2.5"/><rect x="-11" y="-20" width="22" height="9" rx="3" fill="#cfe6f7" stroke="#1c2230" stroke-width="1.5"/><rect x="-11" y="17" width="22" height="7" rx="3" fill="#b9d3e6" stroke="#1c2230" stroke-width="1.5"/><rect x="-13" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/><rect x="6" y="-31" width="7" height="4" rx="2" fill="#fff3a8"/></g>
+<path d="M 372 132 L 377 137 L 371 142 L 377 147 L 372 152" fill="none" stroke="#f6f6f6" stroke-width="2.5"/>
+<circle cx="374" cy="146" r="9" fill="none" stroke="#1c2230" stroke-width="2" stroke-dasharray="3 2"/>
+</svg>

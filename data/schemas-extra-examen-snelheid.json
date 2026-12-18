@@ -1,0 +1,379 @@
+[
+ {
+  "naam": "schema-ex-snelheid-2x2-markering",
+  "bestand": "img/schemas/schema-ex-snelheid-2x2-markering.svg",
+  "titel": "Weg met vier rijstroken buiten de bebouwde kom",
+  "beschrijving": "Zicht door de voorruit: twee rijstroken in jouw richting en twee in de andere richting. Tussen beide richtingen ligt alleen een dubbele witte streep. Velden aan beide kanten.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "snelheden-buiten-bebouwde-kom",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-2x2-middenberm",
+  "bestand": "img/schemas/schema-ex-snelheid-2x2-middenberm.svg",
+  "titel": "Weg met vier rijstroken en een middenberm",
+  "beschrijving": "Zicht door de voorruit: twee rijstroken in jouw richting; je rijdt links en haalt een auto in. Links ligt een grasberm met vangrail. Achter de berm ligt de andere rijbaan, ook met twee rijstroken en een onderbroken streep, met tegenliggers. Rechts naast de weg ligt een fietspad. Velden en bomen.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "snelheden-buiten-bebouwde-kom",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-autoweg",
+  "bestand": "img/schemas/schema-ex-snelheid-autoweg.svg",
+  "titel": "Je rijdt een autoweg op",
+  "beschrijving": "Zicht door de voorruit: rechts staat een blauw bord met een witte auto. De weg heeft één rijstrook per richting, een middenstreep en kantstrepen. Velden aan beide kanten.",
+  "borden": [
+   "Autoweg"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-autosnelweg-autoweg",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-bord30-in-zone50",
+  "bestand": "img/schemas/schema-ex-snelheid-bord30-in-zone50.svg",
+  "titel": "Een snelheidsbord op een bedrijventerrein",
+  "beschrijving": "Zicht door de voorruit op een weg tussen loodsen en bedrijfsgebouwen. Rechts staat een rond snelheidsbord zonder onderbord. Verderop is een kruispunt met een zijweg naar links en naar rechts. Voor je rijdt een vrachtwagen.",
+  "borden": [
+   "Maximumsnelheid 30 km/u"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-zonale-geldigheid",
+  "bronnen": [
+   "BORD-002",
+   "SNEL-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-bord30-uren-nacht",
+  "bestand": "img/schemas/schema-ex-snelheid-bord30-uren-nacht.svg",
+  "titel": "Een straat in de bebouwde kom bij nacht",
+  "beschrijving": "Zicht door de voorruit bij nacht in een straat met huizen. Rechts staat een snelheidsbord met daaronder een onderbord met uren. Straatlampen branden.",
+  "borden": [
+   "Maximumsnelheid 30 km/u",
+   "Aanvullend paneel GV: Van 7 tot 19u"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-onderborden",
+  "bronnen": [
+   "SNEL-001",
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-bord70-kom-kruispunt",
+  "bestand": "img/schemas/schema-ex-snelheid-bord70-kom-kruispunt.svg",
+  "titel": "Brede laan in de stad met een snelheidsbord",
+  "beschrijving": "Zicht door de voorruit op een brede laan met twee rijstroken in jouw richting en huizen aan de kant. Rechts staat een snelheidsbord. Verderop is een kruispunt.",
+  "borden": [
+   "Maximumsnelheid 70 km/u"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-bromfiets",
+  "bestand": "img/schemas/schema-ex-snelheid-bromfiets.svg",
+  "titel": "Een geparkeerde scooter",
+  "beschrijving": "Een straat met huizen. Rechts op het voetpad staat een geparkeerde scooter in zijaanzicht, met zitbank, voetplank, kleine wielen en een klein nummerplaatje achteraan. Er staat geen verkeersbord in beeld.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "snelheden-voertuigtype",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-dubbele-streep",
+  "bestand": "img/schemas/schema-ex-snelheid-dubbele-streep.svg",
+  "titel": "Een trage bestelwagen voor je",
+  "beschrijving": "Zicht door de voorruit op een weg tussen velden. In het midden ligt een dubbele streep: de streep aan jouw kant is doorlopend, de streep aan de andere kant is onderbroken. Voor je rijdt een witte bestelwagen. Er is geen tegenligger.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-strepen",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-fietsstraat",
+  "bestand": "img/schemas/schema-ex-snelheid-fietsstraat.svg",
+  "titel": "Twee fietsers voor je in een straat",
+  "beschrijving": "Zicht door de voorruit. Rechts staat een blauw bord met een fietser voor een auto. Voor je rijden twee fietsers naast elkaar in jouw rijrichting, rechts op de rijbaan. Je ziet hun rug en de rode achterlichten.",
+  "borden": [
+   "Begin van een fietsstraat"
+  ],
+  "type": "oefening",
+  "theorieblok": "fietszone-fietsstraat",
+  "bronnen": [
+   "SNEL-001",
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-gps-rechtdoor",
+  "bestand": "img/schemas/schema-ex-snelheid-gps-rechtdoor.svg",
+  "titel": "Je gps wijst naar links",
+  "beschrijving": "Zicht door de voorruit op een kruispunt met een zijstraat naar links en naar rechts. Op het kruispunt staat een rond blauw bord met een witte pijl. Op het scherm van de navigatie wijst de route naar links.",
+  "borden": [
+   "Verplichte rijrichting: rechtdoor"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-gebod",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-inhaalverbod-motor",
+  "bestand": "img/schemas/schema-ex-snelheid-inhaalverbod-motor.svg",
+  "titel": "Een motorrijder voor je",
+  "beschrijving": "Zicht door de voorruit op een weg met bomen aan beide kanten en een onderbroken middenstreep. Rechts staat een rond rood-wit bord met twee auto’s. Voor je rijdt een motorrijder in een leren jas, met een breed achterwiel, een uitlaat en een nummerplaat.",
+  "borden": [
+   "Verbod links in te halen met voertuig met meer dan twee wielen"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-manoeuvres-snelheid",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-inhaalverbod-tractor",
+  "bestand": "img/schemas/schema-ex-snelheid-inhaalverbod-tractor.svg",
+  "titel": "Een tractor voor je op een landweg",
+  "beschrijving": "Zicht door de voorruit op een weg tussen velden met een onderbroken middenstreep. Rechts staat een rond rood-wit bord met twee auto’s. Voor je rijdt een groene tractor.",
+  "borden": [
+   "Verbod links in te halen met voertuig met meer dan twee wielen"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-verbod-manoeuvres-snelheid",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-kom-begin",
+  "bestand": "img/schemas/schema-ex-snelheid-kom-begin.svg",
+  "titel": "Je rijdt een dorp binnen",
+  "beschrijving": "Zicht door de voorruit: een weg met één rijstrook per richting. Rechts staat een bord met de naam van de gemeente. Verderop huizen aan beide kanten.",
+  "borden": [
+   "Begin van de bebouwde kom"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-bebouwde-kom",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-kom-einde-nacht",
+  "bestand": "img/schemas/schema-ex-snelheid-kom-einde-nacht.svg",
+  "titel": "Je rijdt ’s nachts een dorp uit",
+  "beschrijving": "Zicht door de voorruit bij nacht. Rechts staat het bord met de doorstreepte gemeentenaam. Daarna een weg tussen velden met een onderbroken middenstreep.",
+  "borden": [
+   "Einde van de bebouwde kom"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-buiten-bebouwde-kom",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-kom-met-30",
+  "bestand": "img/schemas/schema-ex-snelheid-kom-met-30.svg",
+  "titel": "Je rijdt een gemeente binnen",
+  "beschrijving": "Zicht door de voorruit. Rechts staat het bord met de naam van de gemeente, met daarboven een snelheidsbord. Verderop huizen.",
+  "borden": [
+   "Maximumsnelheid 30 km/u",
+   "Begin van de bebouwde kom"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-bebouwde-kom",
+  "bronnen": [
+   "SNEL-001",
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-mist",
+  "bestand": "img/schemas/schema-ex-snelheid-mist.svg",
+  "titel": "Rijden in dichte mist",
+  "beschrijving": "Zicht door de voorruit in dichte mist op een weg buiten de bebouwde kom. Je ziet de achterlichten van een auto voor je maar vaag. Bomen en paaltjes verdwijnen in de mist.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "snelheden-aangepast",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-003"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-plaatselijk-verkeer",
+  "bestand": "img/schemas/schema-ex-snelheid-plaatselijk-verkeer.svg",
+  "titel": "Ingang van een smalle straat",
+  "beschrijving": "Zicht door de voorruit op de ingang van een smalle woonstraat. Rechts staat een rond bord met rode rand en een wit midden, met een onderbord. Achter je ligt een drukke weg.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder",
+   "Aanvullend paneel GIV: Uitgezonderd plaatselijk verkeer"
+  ],
+  "type": "oefening",
+  "theorieblok": "borden-onderborden",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-plateau",
+  "bestand": "img/schemas/schema-ex-snelheid-plateau.svg",
+  "titel": "Een kruispunt op een verhoogd plateau",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen. Rechts staat een driehoekig gevaarsbord. Verderop ligt het kruispunt op een verhoogd plateau in rode klinkers met witte driehoeken op de helling.",
+  "borden": [
+   "Verhoogde inrichting"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-zone-30",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-007"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-regen-bord90",
+  "bestand": "img/schemas/schema-ex-snelheid-regen-bord90.svg",
+  "titel": "Hevige regen op een weg buiten de bebouwde kom",
+  "beschrijving": "Zicht door een natte voorruit met ruitenwissers. Het regent hard. Rechts staat een snelheidsbord. Voor je rijdt een vrachtwagen die water opspat.",
+  "borden": [
+   "Maximumsnelheid 90 km/u"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-aangepast",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-003"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-schoolomgeving",
+  "bestand": "img/schemas/schema-ex-snelheid-schoolomgeving.svg",
+  "titel": "Een straat bij een school",
+  "beschrijving": "Zicht door de voorruit. Rechts staat het begin van een zone met daarboven een bord voor kinderen. Links ligt een schoolgebouw met een hek. Er is niemand op straat.",
+  "borden": [
+   "Plaats waar speciaal veel kinderen komen",
+   "Begin van een zone 30"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-schoolomgeving",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-voetgangerszone",
+  "bestand": "img/schemas/schema-ex-snelheid-voetgangerszone.svg",
+  "titel": "Ingang van een winkelstraat",
+  "beschrijving": "Zicht door de voorruit. Rechts staat een wit bord met een volwassene en een kind, met tekst over laden en lossen. In de winkelstraat lopen voetgangers.",
+  "borden": [
+   "Begin van een voetgangerszone"
+  ],
+  "type": "oefening",
+  "theorieblok": "voetgangerszone-speelstraat-woonerf",
+  "bronnen": [
+   "BORD-001",
+   "SNEL-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-voorsorteren",
+  "bestand": "img/schemas/schema-ex-snelheid-voorsorteren.svg",
+  "titel": "Voorsorteren voor een kruispunt",
+  "beschrijving": "Zicht door de voorruit vlak voor een kruispunt. Er zijn twee rijstroken in jouw richting met pijlen op het wegdek: in jouw strook een pijl naar links, in de strook rechts van je een pijl rechtdoor. Tussen de stroken ligt een doorlopende streep. De navigatie wijst rechtdoor.",
+  "borden": [],
+  "type": "oefening",
+  "theorieblok": "markeringen-dwars-pijlen",
+  "bronnen": [
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-werken-gps",
+  "bestand": "img/schemas/schema-ex-snelheid-werken-gps.svg",
+  "titel": "Werken op de autosnelweg",
+  "beschrijving": "Zicht door de voorruit op een autosnelweg met oranje strepen en kegels. Links en rechts staan een bord voor werken en een snelheidsbord. Op het scherm van de navigatie staat een snelheid.",
+  "borden": [
+   "Werken",
+   "Maximumsnelheid 70 km/u"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-c43-zones",
+  "bronnen": [
+   "SNEL-001",
+   "BORD-001"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-woonerf",
+  "bestand": "img/schemas/schema-ex-snelheid-woonerf.svg",
+  "titel": "Ingang van een straat met een blauw bord",
+  "beschrijving": "Zicht door de voorruit. Rechts staat een blauw bord met huizen en spelende mensen. De straat is geplaveid zonder stoepen, met bloembakken. Er lopen mensen en een kind op straat.",
+  "borden": [
+   "Begin van een woonerf of erf"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-woonerf-erf",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-zone30-einde",
+  "bestand": "img/schemas/schema-ex-snelheid-zone30-einde.svg",
+  "titel": "Einde van een zone in de stad",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen. Rechts staat een bord dat het einde van een zone aanduidt. Daarna loopt de straat verder tussen de huizen.",
+  "borden": [
+   "Einde van een zone 30"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-zone-30",
+  "bronnen": [
+   "SNEL-001",
+   "SNEL-002"
+  ]
+ },
+ {
+  "naam": "schema-ex-snelheid-zone30-kruispunt",
+  "bestand": "img/schemas/schema-ex-snelheid-zone30-kruispunt.svg",
+  "titel": "Woonstraat met een zonebord",
+  "beschrijving": "Zicht door de voorruit in een woonstraat. Rechts staat een zonebord. Verderop is een kruispunt met een zijstraat naar links en naar rechts.",
+  "borden": [
+   "Begin van een zone 30"
+  ],
+  "type": "oefening",
+  "theorieblok": "snelheden-zone-30",
+  "bronnen": [
+   "SNEL-001",
+   "BORD-001"
+  ]
+ }
+]

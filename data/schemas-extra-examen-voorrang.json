@@ -1,0 +1,386 @@
+[
+ {
+  "naam": "schema-ex-voorrang-rechts-zijstraat",
+  "bestand": "img/schemas/schema-ex-voorrang-rechts-zijstraat.svg",
+  "titel": "Een zijstraat rechts",
+  "beschrijving": "Zicht door de voorruit. Je rijdt in een woonwijk op een weg die rechtdoor loopt. Rechts komt een zijstraat uit; de weg loopt links niet verder. In die zijstraat rijdt een rode auto naar het kruispunt. Er staan geen verkeersborden, er zijn geen verkeerslichten en er liggen geen haaientanden.",
+  "borden": [],
+  "theorieblok": "voorrang-t-kruispunt",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-t-zijweg-links",
+  "bestand": "img/schemas/schema-ex-voorrang-t-zijweg-links.svg",
+  "titel": "Het einde van je straat",
+  "beschrijving": "Zicht door de voorruit. Je rijdt in een smalle straat zonder middenstreep. Verderop eindigt je straat op een bredere weg die van links naar rechts loopt; aan de overkant staan huizen. Op die bredere weg komt van links een blauwe auto aan. Er staan geen verkeersborden, er zijn geen verkeerslichten en er liggen geen haaientanden.",
+  "borden": [],
+  "theorieblok": "voorrang-t-kruispunt",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-fietser-eenrichting",
+  "bestand": "img/schemas/schema-ex-voorrang-fietser-eenrichting.svg",
+  "titel": "Een fietser uit een straat rechts",
+  "beschrijving": "Zicht door de voorruit in een stadswijk. Rechts komt een smalle straat met eenrichtingsverkeer uit: alle geparkeerde auto’s in die straat staan in dezelfde richting, van het kruispunt weg. Uit die straat komt een fietser naar het kruispunt gereden, tegen de richting van de auto’s in. Er staan geen voorrangsborden en er zijn geen verkeerslichten.",
+  "borden": [],
+  "theorieblok": "voorrang-van-rechts",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-uitrit-garage",
+  "bestand": "img/schemas/schema-ex-voorrang-uitrit-garage.svg",
+  "titel": "Een auto uit een garage",
+  "beschrijving": "Zicht door de voorruit in een straat met huizen. Rechts, een eind voor je, staat een garagepoort open. Een witte auto rijdt uit die garage over het trottoir naar de rijbaan. Er is geen kruispunt.",
+  "borden": [],
+  "theorieblok": "voorrang-manoeuvres-uitritten",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-aardeweg",
+  "bestand": "img/schemas/schema-ex-voorrang-aardeweg.svg",
+  "titel": "Een onverharde weg",
+  "beschrijving": "Zicht door de voorruit. Je rijdt op een onverharde aardeweg tussen akkers, met een grasstrook in het midden. Verderop komt de aardeweg uit op een geasfalteerde weg die van links naar rechts loopt. Op die weg komt van links een grijze bestelwagen aan. Er staan geen verkeersborden.",
+  "borden": [],
+  "theorieblok": "voorrang-aardeweg-pad",
+  "bronnen": [
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-voorrangsweg",
+  "bestand": "img/schemas/schema-ex-voorrang-voorrangsweg.svg",
+  "titel": "Een kruispunt met een zijstraat rechts",
+  "beschrijving": "Zicht door de voorruit op een weg aan de rand van een dorp. Rechts naast de weg staat een ruitvormig bord: wit met een oranjegeel vierkant in het midden. Verderop komt rechts een zijstraat uit. Op die zijstraat liggen haaientanden en staat een gele auto die naar het kruispunt rijdt.",
+  "borden": [
+   "Voorrangsweg"
+  ],
+  "theorieblok": "voorrang-voorrangsweg-b9-b11-b15",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-einde-voorrangsweg",
+  "bestand": "img/schemas/schema-ex-voorrang-einde-voorrangsweg.svg",
+  "titel": "Een bord en een kruispunt verderop",
+  "beschrijving": "Zicht door de voorruit. Rechts naast de weg staat een ruitvormig bord: wit met een oranjegeel vierkant, schuin doorstreept met een zwarte balk. Verderop is een kruispunt met een straat naar links en naar rechts. Daar staan geen borden en liggen geen haaientanden. Van rechts nadert een groene auto het kruispunt.",
+  "borden": [
+   "Einde van voorrangsweg"
+  ],
+  "theorieblok": "voorrang-voorrangsweg-b9-b11-b15",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-op-rotonde",
+  "bestand": "img/schemas/schema-ex-voorrang-op-rotonde.svg",
+  "titel": "Een rotonde, schuin van bovenaf",
+  "beschrijving": "Schuin bovenaanzicht van een rotonde met vier toegangswegen. Op het groene middeneiland staat een rond blauw bord met drie witte pijlen in een cirkel. Op elke toegangsweg liggen haaientanden en staat een driehoekig bord met een rode rand en de punt naar beneden. De rode auto rijdt op de rotonde, tegen de wijzers van de klok in, en nadert de toegangsweg vooraan in beeld. Op die toegangsweg staat een blauwe auto die de rotonde wil oprijden; hij komt voor de rode auto van rechts.",
+  "borden": [
+   "Voorrang verlenen",
+   "Verplicht rondgaand verkeer"
+  ],
+  "theorieblok": "voorrang-rotonde",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-003",
+   "VOOR-004"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-rond-plein",
+  "bestand": "img/schemas/schema-ex-voorrang-rond-plein.svg",
+  "titel": "Een rond plein met een standbeeld",
+  "beschrijving": "Schuin bovenaanzicht van een rond plein met kasseien in een stadskern, met vier straten die erop uitkomen. In het midden staat een standbeeld op een sokkel. Er staan nergens verkeersborden en er liggen geen haaientanden. De gele auto rijdt op het plein rond, tegen de wijzers van de klok in, en nadert de straat vooraan in beeld. Uit die straat rijdt een witte auto het plein op: zijn donkere voorruit en brandende gele koplampen zijn naar het plein gericht, zijn rode achterlichten naar jou. Hij komt voor de gele auto van rechts.",
+  "borden": [],
+  "theorieblok": "voorrang-rotonde-zonder-borden-verkeersplein",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-tram-links",
+  "bestand": "img/schemas/schema-ex-voorrang-tram-links.svg",
+  "titel": "Een kruispunt met tramsporen",
+  "beschrijving": "Zicht door de voorruit in de stad. Verderop kruist een straat met tramsporen in de rijbaan. Van links nadert een tram op het spoor dat het dichtst bij jou ligt. Er staan geen verkeersborden en er zijn geen verkeerslichten.",
+  "borden": [],
+  "theorieblok": "voorrang-tram-spoorvoertuigen",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-plateau",
+  "bestand": "img/schemas/schema-ex-voorrang-plateau.svg",
+  "titel": "Een kruispunt op een plateau",
+  "beschrijving": "Zicht door de voorruit in een woonwijk binnen de bebouwde kom. Het kruispunt verderop ligt op een verhoogd plateau in rode klinkers, met een helling ervoor. Rechts staat een blauw vierkant bord met een witte driehoek en een zwarte drempel. Er staan geen voorrangsborden, er zijn geen verkeerslichten en er liggen geen haaientanden. Van rechts nadert een zwarte auto het kruispunt.",
+  "borden": [
+   "Verhoogde inrichting"
+  ],
+  "theorieblok": "voorrang-van-rechts",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-linksaf-tegenligger",
+  "bestand": "img/schemas/schema-ex-voorrang-linksaf-tegenligger.svg",
+  "titel": "Linksaf met een tegenligger",
+  "beschrijving": "Zicht door de voorruit. Je nadert een kruispunt zonder borden en zonder verkeerslichten. Je linker richtingaanwijzer knippert op het dashboard. Aan de overkant van het kruispunt komt een witte tegenligger aan; zijn rechter richtingaanwijzer knippert: hij wil de straat in die voor jou links ligt.",
+  "borden": [],
+  "theorieblok": "voorrang-linksaf-tegenliggers",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-008",
+   "VOOR-009"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-rechtsaf-fietspad",
+  "bestand": "img/schemas/schema-ex-voorrang-rechtsaf-fietspad.svg",
+  "titel": "Rechtsaf langs een fietspad",
+  "beschrijving": "Zicht door de voorruit. Rechts naast de rijbaan ligt een rood fietspad, gescheiden door een smalle strook. Een fietser rijdt op dat fietspad rechtdoor, een eindje voor je. Je rechter richtingaanwijzer knippert op het dashboard. Verderop is een zijstraat naar rechts. Er staan geen borden en er zijn geen verkeerslichten.",
+  "borden": [],
+  "theorieblok": "afslaan-voorrang-voetgangers",
+  "bronnen": [
+   "KWET-001",
+   "KWET-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-zebrapad",
+  "bestand": "img/schemas/schema-ex-voorrang-zebrapad.svg",
+  "titel": "Een zebrapad",
+  "beschrijving": "Zicht door de voorruit in een winkelstraat. Verderop ligt een zebrapad zonder verkeerslichten. Rechts naast het zebrapad staat een blauw bord met een voetganger op een zebrapad. Op het trottoir rechts, aan de rand van het zebrapad, staat een oudere vrouw met een boodschappentas. Ze kijkt naar het verkeer en lijkt te willen oversteken. Er is geen agent.",
+  "borden": [
+   "Oversteekplaats voor voetgangers"
+  ],
+  "theorieblok": "zebrapad-voorrang-bestuurder",
+  "bronnen": [
+   "KWET-001",
+   "KWET-005"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-ziekenwagen",
+  "bestand": "img/schemas/schema-ex-voorrang-ziekenwagen.svg",
+  "titel": "Een ziekenwagen van rechts",
+  "beschrijving": "Zicht door de voorruit. Je nadert een kruispunt met verkeerslichten; het licht rechts voor jou is groen. Van rechts nadert een gele ziekenwagen met blauwe zwaailichten het kruispunt.",
+  "borden": [],
+  "theorieblok": "voorrang-reageren-op-hulpdiensten",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-politie-blauw",
+  "bestand": "img/schemas/schema-ex-voorrang-politie-blauw.svg",
+  "titel": "Een politiewagen met blauw licht",
+  "beschrijving": "Zicht door de voorruit bij valavond. Rechts naast de weg staat een driehoekig bord met een rode rand: een dikke zwarte verticale streep gekruist door een dunne horizontale streep. Verderop komt rechts een zijstraat uit met haaientanden. Daar staat een witte politiewagen met blauwe zwaailichten aan, klaar om de weg op te rijden.",
+  "borden": [
+   "Voorrangsbord bij kruispunt"
+  ],
+  "theorieblok": "voorrang-voorrangsvoertuigen",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-takelwagen",
+  "bestand": "img/schemas/schema-ex-voorrang-takelwagen.svg",
+  "titel": "Een takelwagen van rechts",
+  "beschrijving": "Zicht door de voorruit op een kruispunt in een woonwijk zonder verkeersborden, zonder verkeerslichten en zonder haaientanden. Van rechts nadert een oranje takelwagen met een oranjegeel zwaailicht op het dak. Op zijn laadbak staat een auto in panne die hij wegsleept.",
+  "borden": [],
+  "theorieblok": "voorrang-bijzondere-voertuigen",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-007"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-oranje",
+  "bestand": "img/schemas/schema-ex-voorrang-oranje.svg",
+  "titel": "Een verkeerslicht op oranje",
+  "beschrijving": "Zicht door de voorruit op een stadslaan. Een eind verderop staat rechts een verkeerslicht bij een kruispunt; het oranje licht brandt. Het licht staat nog ongeveer 35 meter voor je, vrij van de bomen.",
+  "borden": [],
+  "theorieblok": "lichten-oranje-doorrijden",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-knipperlicht",
+  "bestand": "img/schemas/schema-ex-voorrang-knipperlicht.svg",
+  "titel": "Een oranje licht in de nacht",
+  "beschrijving": "Zicht door de voorruit bij nacht. Je nadert een kruispunt met verkeerslichten; van het licht rechts voor jou brandt alleen het oranje licht. Er staan geen voorrangsborden en er liggen geen haaientanden. Van rechts nadert een auto met de lichten aan.",
+  "borden": [],
+  "theorieblok": "lichten-oranje-knipperlicht",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-lichten-uit",
+  "bestand": "img/schemas/schema-ex-voorrang-lichten-uit.svg",
+  "titel": "Verkeerslichten die niet branden",
+  "beschrijving": "Zicht door de voorruit. Je nadert een kruispunt met verkeerslichten, maar geen enkel licht brandt. Rechts staat een omgekeerde driehoek met een rode rand en voor je liggen haaientanden over je rijstrook. Van links nadert een paarse auto op de kruisende weg.",
+  "borden": [
+   "Voorrang verlenen"
+  ],
+  "theorieblok": "voorrang-borden-b1-b5",
+  "bronnen": [
+   "VOOR-001",
+   "VOOR-002",
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-rood-groene-pijl",
+  "bestand": "img/schemas/schema-ex-voorrang-rood-groene-pijl.svg",
+  "titel": "Rood licht met een groene pijl",
+  "beschrijving": "Zicht door de voorruit. Je staat voor een kruispunt met verkeerslichten. Het ronde rode licht brandt. Rechts naast het groene licht brandt een extra groene pijl die naar rechts wijst.",
+  "borden": [],
+  "theorieblok": "lichten-pijlen",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-buslicht",
+  "bestand": "img/schemas/schema-ex-voorrang-buslicht.svg",
+  "titel": "Lichten naast een busstrook",
+  "beschrijving": "Zicht door de voorruit. Rechts van jouw rijstrook ligt een busstrook, gescheiden door een brede onderbroken witte streep, met het woord BUS op het wegdek. Aan het kruispunt hangen rechts twee lichten naast elkaar: het ronde verkeerslicht staat op rood, en naast het rode licht brandt een zwart licht met een witte verticale balk.",
+  "borden": [],
+  "theorieblok": "openbaar-tramlichten",
+  "bronnen": [
+   "LICH-001",
+   "OPEN-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-fietsbord-rood",
+  "bestand": "img/schemas/schema-ex-voorrang-fietsbord-rood.svg",
+  "titel": "Een bord onder het rode licht",
+  "beschrijving": "Zicht door de voorruit. Je staat voor een rood licht en je rechter richtingaanwijzer knippert op het dashboard. Onder het verkeerslicht rechts hangt een driehoekig bord met een rode rand, met een gele fiets en een gele pijl naar rechts. Rechts is een zijstraat.",
+  "borden": [
+   "Fietsers mogen rood licht voorbijrijden om rechts af te slaan"
+  ],
+  "theorieblok": "lichten-b22-b23",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-agent-rood",
+  "bestand": "img/schemas/schema-ex-voorrang-agent-rood.svg",
+  "titel": "Een agent op het kruispunt",
+  "beschrijving": "Zicht door de voorruit. Op het kruispunt voor je staat een politieagent met een fluohesje waarop POLITIE staat. Hij kijkt naar jou en wenkt je met zijn rechterarm: zijn elleboog staat opzij op borsthoogte, zijn onderarm staat omhoog met de hand op schouderhoogte en zwaait naar zijn hoofd toe (een vage tweede onderarm en twee witte boogjes met een pijlpunt naar zijn hoofd toe tonen de beweging). Zijn andere arm hangt omlaag. Het verkeerslicht rechts voor jou staat op rood.",
+  "borden": [],
+  "theorieblok": "lichten-rangorde",
+  "bronnen": [
+   "LICH-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-agent-armen",
+  "bestand": "img/schemas/schema-ex-voorrang-agent-armen.svg",
+  "titel": "Een agent met gespreide armen",
+  "beschrijving": "Zicht door de voorruit. Midden op het kruispunt staat een politieagent met een fluohesje waarop POLITIE staat. Hij staat met zijn gezicht naar jou en strekt beide armen horizontaal opzij uit. Het verkeerslicht rechts voor jou staat op groen.",
+  "borden": [],
+  "theorieblok": "bevoegde-personen-seinen",
+  "bronnen": [
+   "LICH-001",
+   "LICH-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-signaalgever",
+  "bestand": "img/schemas/schema-ex-voorrang-signaalgever.svg",
+  "titel": "Een wielerwedstrijd kruist",
+  "beschrijving": "Zicht door de voorruit op een landweg. Verderop kruist een weg waarop renners van een wielerwedstrijd van links naar rechts rijden. Rechts op jouw rijstrook staat een man in een oranje fluohesje. Hij houdt een ronde schijf omhoog: wit met een rode rand.",
+  "borden": [
+   "Verboden toegang in beide richtingen voor ieder bestuurder"
+  ],
+  "theorieblok": "bevoegde-personen-signaalgevers-werf",
+  "bronnen": [
+   "LICH-001",
+   "LICH-002"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-gps",
+  "bestand": "img/schemas/schema-ex-voorrang-gps.svg",
+  "titel": "De gps en een bord",
+  "beschrijving": "Zicht door de voorruit. Je nadert een kruispunt met een straat naar links en naar rechts. Rechts voor het kruispunt staat een rond blauw bord met een witte pijl die recht vooruit wijst. Op het dashboard staat een gps die een pijl naar links toont, met 50 m erboven.",
+  "borden": [
+   "Verplichte rijrichting: rechtdoor"
+  ],
+  "theorieblok": "borden-gebod",
+  "bronnen": [
+   "BORD-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ },
+ {
+  "naam": "schema-ex-voorrang-voorrangsweg-rood",
+  "bestand": "img/schemas/schema-ex-voorrang-voorrangsweg-rood.svg",
+  "titel": "Een voorrangsweg met verkeerslichten",
+  "beschrijving": "Zicht door de voorruit. Rechts naast de weg staat een ruitvormig bord: wit met een oranjegeel vierkant. Verderop is een kruispunt met verkeerslichten; het licht rechts voor jou staat op rood. Er rijdt geen ander verkeer.",
+  "borden": [
+   "Voorrangsweg"
+  ],
+  "theorieblok": "lichten-rangorde",
+  "bronnen": [
+   "LICH-001",
+   "VOOR-001"
+  ],
+  "type": "oefening"
+ }
+]

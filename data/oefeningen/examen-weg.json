@@ -1,0 +1,860 @@
+[
+  {
+    "id": "EX-WG-01",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "Boven jouw rijstrook brandt een rood kruis. Wat doe je?",
+    "afbeelding": "schema-ex-weg-tunnel-rood-kruis",
+    "opties": [
+      "Je gaat tijdig naar de linkse rijstrook",
+      "Je rijdt door tot onder het kruis en stopt",
+      "Je rijdt door, het geldt alleen voor vrachtwagens"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een rood kruis boven een rijstrook betekent dat je die rijstrook niet meer mag volgen. Je gaat op tijd en veilig naar de rijstrook met de groene pijl.",
+    "bronnen": [
+      "LICH-001",
+      "SNWG-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): een rood kruis boven de rijstrook negeren is een overtreding van de 3de graad (wegcode 62bis). Daarom zwaar."
+  },
+  {
+    "id": "EX-WG-02",
+    "les": 0,
+    "onderwerp": "T15",
+    "theorieblok": "lichten-boven-rijstroken",
+    "type": "meerkeuze",
+    "vraag": "De lichten boven de extra rijstrook rechts zijn uit. Mag je die strook gebruiken om de file voorbij te rijden?",
+    "afbeelding": "schema-ex-weg-spitsstrook-uit",
+    "opties": [
+      "Ja, bij file mag dat altijd",
+      "Nee, alleen om op of af te rijden",
+      "Ja, als je je richtingaanwijzer aanzet"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een spitsstrook mag je alleen gebruiken als de lichten of borden haar openzetten. Zijn ze uit, dan gebruik je ze alleen om de autosnelweg op of af te rijden.",
+    "bronnen": [
+      "LICH-001",
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): de regels van de spitsstrook (wegcode 22decies) staan niet bij de 3de of 4de graad. Gewoon. Het beeld toont een spitsstrook die naast de rijstroken ligt; geen pechstrook."
+  },
+  {
+    "id": "EX-WG-03",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-pechstrook-reddingsstrook",
+    "type": "meerkeuze",
+    "vraag": "Je afrit komt binnen 300 m. Mag je over de pechstrook naar de afrit rijden?",
+    "afbeelding": "schema-ex-weg-pechstrook-file",
+    "opties": [
+      "Ja, bij file mag dat tot aan de afrit",
+      "Nee, je blijft in de file staan",
+      "Ja, als je je richtingaanwijzer aanzet"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "De pechstrook is voor voertuigen in nood en voor hulpdiensten. Ook in de file en vlak voor je afrit mag je er niet op rijden.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-002"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): rijden op de pechstrook is een overtreding van de 3de graad (wegcode 9.7). Zwaar."
+  },
+  {
+    "id": "EX-WG-04",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-op-en-afrit",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt de autosnelweg op en er is druk verkeer. Wat doe je?",
+    "afbeelding": "schema-ex-weg-oprit-druk",
+    "opties": [
+      "Je verleent voorrang en voegt in als er plaats is",
+      "Je ritst: de auto’s naast je moeten je binnenlaten",
+      "Je rijdt verder op de pechstrook tot er plaats is"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een oprit geldt het ritsen niet. Je past je snelheid aan en voegt pas in als het veilig kan, zonder het verkeer op de autosnelweg te hinderen.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): invoegen zonder voorrang te verlenen valt onder de manoeuvreregel (wegcode 12.4), 2de graad. Gewoon. Doordenker: veel kandidaten denken dat ritsen hier geldt."
+  },
+  {
+    "id": "EX-WG-05",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-verboden-manoeuvres",
+    "type": "meerkeuze",
+    "vraag": "Je merkt te laat dat dit je afrit was. Wat doe je?",
+    "afbeelding": "schema-ex-weg-afrit-gemist",
+    "opties": [
+      "Je neemt nog snel de afrit over de witte strepen",
+      "Je rijdt door tot de volgende afrit",
+      "Je stopt op de pechstrook en rijdt achteruit"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op de autosnelweg mag je niet achteruitrijden of keren, en over het vlak met witte strepen mag je niet rijden. Je neemt gewoon de volgende afrit.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): achteruitrijden of keren op de autosnelweg is 4de graad (wegcode 21.4). Zwaar."
+  },
+  {
+    "id": "EX-WG-06",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-pechstrook-reddingsstrook",
+    "type": "meerkeuze",
+    "vraag": "Er ontstaat file en je rijdt op de middelste van drie rijstroken. Waar ga je naartoe?",
+    "afbeelding": "schema-ex-weg-reddingsstrook-drie",
+    "opties": [
+      "Zo ver mogelijk naar links",
+      "Zo ver mogelijk naar rechts",
+      "Je blijft in het midden van je rijstrook"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij file maak je meteen een reddingsstrook. Bij drie of meer rijstroken gaat alleen de linkse rijstrook naar links, alle andere gaan naar rechts.",
+    "bronnen": [
+      "SNWG-001",
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): de reddingsstrook (wegcode 9.8) staat niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-WG-07",
+    "les": 0,
+    "onderwerp": "T25",
+    "theorieblok": "ritsen",
+    "type": "meerkeuze",
+    "vraag": "Er is file. Je rijstrook houdt verderop op door werken. Wanneer ga je naar links?",
+    "afbeelding": "schema-ex-weg-ritsen-werken",
+    "opties": [
+      "Zo vroeg mogelijk, ook al is er nog plaats",
+      "Pas voorbij de werken",
+      "Vlak voor de versmalling, om beurten"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Bij een versmalling rij je door tot vlak voor het punt waar je rijstrook ophoudt. Daar voegen de auto’s om beurten in: dat is ritsen.",
+    "bronnen": [
+      "PLAA-001",
+      "PLAA-004"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): ritsen (wegcode 12bis) staat niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-WG-08",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-rijstroken-inhalen",
+    "type": "meerkeuze",
+    "vraag": "De bestelwagen blijft traag op de middelste rijstrook rijden. Mag je hem rechts voorbijrijden?",
+    "afbeelding": "schema-ex-weg-middenstrook",
+    "opties": [
+      "Ja, hij rijdt fout in het midden",
+      "Ja, als je richtingaanwijzer aan staat",
+      "Nee, je haalt hem links in"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Ook als iemand ten onrechte in het midden blijft rijden, haal je hem links in. Rechts voorbijrijden mag alleen in een file of als hij naar links is gegaan om links af te slaan.",
+    "bronnen": [
+      "SNWG-001",
+      "SNWG-003"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): rechts inhalen buiten de uitzonderingen (wegcode 16.3) is 2de graad. Gewoon.",
+    "groep": "wg-rechts-inhalen"
+  },
+  {
+    "id": "EX-WG-09",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "De rode auto is naar links gegaan om links af te slaan. Mag je hem rechts voorbijrijden?",
+    "afbeelding": "schema-ex-weg-voorligger-links",
+    "opties": [
+      "Ja, als er rechts genoeg plaats is",
+      "Nee, rechts inhalen is altijd verboden",
+      "Alleen als hij je een teken geeft"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een bestuurder die naar links is gegaan om links af te slaan, mag je rechts inhalen. Er moet wel genoeg plaats zijn.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): regel uit wegcode 16.3 (uitzondering op links inhalen), 2de graad. Gewoon.",
+    "groep": "wg-rechts-inhalen"
+  },
+  {
+    "id": "EX-WG-10",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Er komt geen tegenligger. Mag je de tractor hier inhalen?",
+    "afbeelding": "schema-ex-weg-tractor-doorlopend",
+    "opties": [
+      "Ja, hij rijdt heel traag",
+      "Nee, je mag de doorlopende streep niet overschrijden",
+      "Ja, als je snel terug naar rechts gaat"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Een doorlopende witte streep mag je niet overschrijden en je mag er niet links van rijden. Ook achter een trage tractor blijf je dus rechts.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): een doorlopende streep overschrijden is 3de graad (wegcode 72.2). Zwaar.",
+    "groep": "wg-doorlopend"
+  },
+  {
+    "id": "EX-WG-11",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Mag je de bestelwagen hier inhalen?",
+    "afbeelding": "schema-ex-weg-dubbele-streep",
+    "opties": [
+      "Nee, de doorlopende streep ligt aan jouw kant",
+      "Ja, de onderbroken streep laat het toe",
+      "Ja, als je snel terug naar rechts gaat"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Bij een doorlopende en een onderbroken streep naast elkaar telt alleen de streep aan jouw kant. Hier is dat de doorlopende streep, dus je mag ze niet overschrijden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): de doorlopende streep overschrijden is 3de graad (wegcode 72.2 en 72.4). Zwaar. Doordenker.",
+    "groep": "wg-doorlopend"
+  },
+  {
+    "id": "EX-WG-12",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Mag je deze bromfietser inhalen?",
+    "afbeelding": "schema-ex-weg-inhaalverbod-bromfiets",
+    "opties": [
+      "Nee, het bord verbiedt elk inhalen",
+      "Alleen als hij trager rijdt dan 25 km/u",
+      "Ja, als het veilig kan"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Dit bord verbiedt alleen voertuigen met meer dan twee wielen links in te halen. Een bromfiets op twee wielen mag je inhalen, met genoeg afstand.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het inhaalverbodsbord negeren is 3de graad. Een fout antwoord betekent hier niet inhalen; dat is geen overtreding. Daarom gewoon, ook al is het bord negeren 3de graad. Doordenker: veel kandidaten denken dat het bord elk inhalen verbiedt."
+  },
+  {
+    "id": "EX-WG-13",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "De blauwe auto haalt de vrachtwagen in. Mag jij hem nu ook inhalen?",
+    "afbeelding": "schema-ex-weg-voorligger-haalt-in",
+    "opties": [
+      "Ja, als er geen tegenligger komt",
+      "Nee, niet terwijl hij zelf inhaalt",
+      "Ja, als je sneller rijdt dan hij"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Je mag geen bestuurder inhalen die zelf een auto of vrachtwagen aan het inhalen is. Dat mag alleen als er drie of meer rijstroken in jouw richting zijn.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 17.2 4°, 3de graad. Zwaar."
+  },
+  {
+    "id": "EX-WG-14",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhaalverbod",
+    "type": "meerkeuze",
+    "vraag": "Op dit kruispunt geldt voorrang van rechts. Mag je de fietser hier inhalen?",
+    "afbeelding": "schema-ex-weg-kruispunt-fietser",
+    "opties": [
+      "Nee, op dit kruispunt mag je niemand inhalen",
+      "Ja, met genoeg zijdelingse afstand",
+      "Ja, maar alleen rechts van hem"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Op een kruispunt met voorrang van rechts mag je geen auto’s of motorvoertuigen inhalen. Een fietser mag je er wel links inhalen, met minstens 1 m afstand.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): het inhaalverbod op kruispunten (wegcode 17.2 2°) geldt voor gespannen, tweewielige motorvoertuigen en voertuigen met meer dan twee wielen, niet voor een fiets. Staat niet bij de 3de of 4de graad. Gewoon. Doordenker."
+  },
+  {
+    "id": "EX-WG-15",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "inhalen-regels",
+    "type": "meerkeuze",
+    "vraag": "De auto in je spiegel haalt je in. Wat doe je?",
+    "afbeelding": "schema-ex-weg-ingehaald-spiegel",
+    "opties": [
+      "Je houdt rechts en rijdt niet sneller",
+      "Je rijdt sneller zodat hij niet voorbij kan",
+      "Je gaat naar het midden van de weg"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Wie ingehaald wordt, houdt zo veel mogelijk rechts en mag niet sneller gaan rijden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 16.7, 3de graad. Zwaar."
+  },
+  {
+    "id": "EX-WG-16",
+    "les": 0,
+    "onderwerp": "T24",
+    "theorieblok": "kruisen",
+    "type": "meerkeuze",
+    "vraag": "Er is geen plaats om tegelijk langs de bestelwagen te rijden. Wie moet wachten?",
+    "afbeelding": "schema-ex-weg-kruisen-hindernis",
+    "opties": [
+      "De tegenligger",
+      "Jij",
+      "Wie het snelst rijdt"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "De hindernis staat aan jouw kant van de weg. Daarom moet jij vertragen of stoppen en de tegenligger eerst laten voorbijrijden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 15.2 (kruisen bij een hindernis), 3de graad. Zwaar."
+  },
+  {
+    "id": "EX-WG-17",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Je wil iemand laten uitstappen, 3 m voor dit zebrapad. Mag dat?",
+    "afbeelding": "ex-weg-zebrapad-leuven",
+    "opties": [
+      "Ja, kort stilstaan mag altijd",
+      "Ja, als er geen voetgangers zijn",
+      "Nee, niet op minder dan 5 m ervoor"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een zebrapad en op minder dan 5 m ervoor mag je niet stilstaan en niet parkeren. Zo blijven de voetgangers goed zichtbaar.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "fotoAnalyse": "Echte foto, bijgesneden tot de linkse oversteekplaats: een straat in Leuven met een wit zebrapad dwars over de rijbaan, gezien vanaf de straathoek. Naast het zebrapad staan zwarte paaltjes en twee palen waarvan je alleen de achterkant van een verkeerslicht en van een rond bord ziet; ver in de zijstraat staan nog enkele kleine, onleesbare borden. Een vrouw loopt met de rug naar je toe over de rijbaan, verder weg lopen kleine, onherkenbare voetgangers. Geen auto’s, geen nummerplaten en geen P-bord meer in beeld.",
+    "opmerking": "KB 30 september 2005 (graden): stilstaan op of minder dan 5 m voor een zebrapad (wegcode 24) is 2de graad. Gewoon. Foto: Wikimedia Commons, publiek domein; bijgesneden tot de linkse oversteekplaats zodat het P-bord en de herkenbare mensen rechts wegvallen."
+  },
+  {
+    "id": "EX-WG-18",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Mag je hier even stoppen om iemand te laten uitstappen?",
+    "afbeelding": "schema-ex-weg-gele-streep",
+    "opties": [
+      "Ja, alleen parkeren is hier verboden",
+      "Nee, de gele streep verbiedt ook stilstaan",
+      "Ja, en je mag er ook parkeren"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een gele onderbroken streep langs de rand betekent parkeerverbod. Kort stilstaan om iemand te laten in- of uitstappen mag wel.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): parkeren langs een gele onderbroken streep (wegcode 25 en 75) staat niet bij de 3de of 4de graad. Gewoon.",
+    "groep": "wg-stilstaan"
+  },
+  {
+    "id": "EX-WG-19",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Mag je hier, 10 m voorbij het bord van de bushalte, 10 minuten parkeren?",
+    "afbeelding": "schema-ex-weg-bushalte",
+    "opties": [
+      "Ja, er staat nu geen bus",
+      "Ja, als je in de auto blijft",
+      "Nee, binnen 15 m van het bord niet"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op minder dan 15 m aan beide kanten van het bord van een bushalte mag je niet parkeren. Ook als je in de auto blijft, is dat parkeren.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 25.1 2°, staat niet bij de 3de of 4de graad. Gewoon."
+  },
+  {
+    "id": "EX-WG-20",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "parkeerverbod-plaatsen",
+    "type": "meerkeuze",
+    "vraag": "Dit is je eigen garage. Mag je je auto op straat voor de poort parkeren?",
+    "afbeelding": "schema-ex-weg-eigen-inrit",
+    "opties": [
+      "Ja, het is je eigen inrit",
+      "Ja, maar alleen ’s nachts",
+      "Nee, niet zonder je nummerplaat op de inrit"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Voor een inrit mag je niet parkeren, ook niet voor je eigen inrit. Alleen een voertuig waarvan de nummerplaat leesbaar op de inrit hangt, mag er staan.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 25.1 3°, staat niet bij de 3de of 4de graad. Gewoon. Doordenker."
+  },
+  {
+    "id": "EX-WG-21",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "blauwe-zone-betalend-parkeren",
+    "type": "meerkeuze",
+    "vraag": "Je parkeert hier om 14.10 uur. Waar zet je de pijl van je parkeerschijf?",
+    "afbeelding": "schema-ex-weg-parkeerschijf",
+    "opties": [
+      "Op 14.00 uur",
+      "Op 14.10 uur",
+      "Op 14.30 uur"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je zet de pijl op het streepje dat volgt op het uur van aankomst. Na 14.10 uur is dat het streepje van 14.30 uur.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): parkeerschijf (wegcode 27.1), staat niet bij de 3de of 4de graad. Gewoon.",
+    "groep": "wg-schijf"
+  },
+  {
+    "id": "EX-WG-22",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "blauwe-zone-betalend-parkeren",
+    "type": "meerkeuze",
+    "vraag": "Het is een gewone dinsdag, 19.15 uur. Moet je hier je parkeerschijf leggen?",
+    "afbeelding": "schema-ex-weg-schijf-avond",
+    "opties": [
+      "Nee, ze geldt alleen van 9 tot 18 uur",
+      "Ja, bij dit bord altijd",
+      "Ja, tot middernacht"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Staan er geen andere uren op het bord, dan moet je de parkeerschijf leggen op werkdagen van 9 tot 18 uur. Om 19.15 uur hoeft het dus niet.",
+    "bronnen": [
+      "PLAA-001",
+      "PLAA-002"
+    ],
+    "moeilijkheid": 3,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 27.1 en 27.2, staat niet bij de 3de of 4de graad. Gewoon.",
+    "groep": "wg-schijf"
+  },
+  {
+    "id": "EX-WG-23",
+    "les": 0,
+    "onderwerp": "T27",
+    "theorieblok": "stilstaan-parkeren-definities",
+    "type": "meerkeuze",
+    "vraag": "Je wacht hier 10 minuten in je auto op een vriend. Mag dat?",
+    "afbeelding": "schema-ex-weg-parkeerverbod-wachten",
+    "opties": [
+      "Ja, je blijft in de auto",
+      "Nee, dat is parkeren",
+      "Ja, met je alarmlichten aan"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Stilstaan duurt alleen zo lang als nodig om in of uit te stappen of te laden. Wacht je langer, dan parkeer je, ook als je in de auto blijft. Bij dit bord is parkeren verboden.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): parkeren bij een parkeerverbodsbord staat niet bij de 3de of 4de graad. Gewoon.",
+    "groep": "wg-stilstaan"
+  },
+  {
+    "id": "EX-WG-24",
+    "les": 0,
+    "onderwerp": "T10",
+    "theorieblok": "markeringen-strepen",
+    "type": "meerkeuze",
+    "vraag": "Op de weg liggen witte en oranje strepen door elkaar. Welke volg je?",
+    "afbeelding": "schema-ex-weg-werfstrepen",
+    "opties": [
+      "De witte strepen",
+      "De oranje strepen",
+      "De strepen die het dichtst bij je liggen"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij werken gaan de oranje strepen voor. De witte strepen op dezelfde plaats tellen dan niet meer.",
+    "bronnen": [
+      "BORD-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 73.1, 73.2 en 73.4: oranje strepen bij werken hebben dezelfde betekenis als witte en maken de witte markeringen op die plaats waardeloos. KB 30 september 2005 (graden), 3de graad, punt 46°: de oranje doorlopende streep overschrijden. Wie de witte strepen volgt, rijdt hier over de oranje doorlopende streep. Zwaar. Vervangt een vraag over keren over een doorlopende streep (te gelijk aan EX-WG-10)."
+  },
+  {
+    "id": "EX-WG-25",
+    "les": 0,
+    "onderwerp": "T28",
+    "theorieblok": "keren-achteruitrijden",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt achteruit uit je parkeervak. Wie gaat voor?",
+    "afbeelding": "schema-ex-weg-achteruit-camera",
+    "opties": [
+      "De voetganger",
+      "Jij, want je bent al vertrokken",
+      "Jij, want hij kan je zien"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Wie achteruitrijdt of een parkeerplaats verlaat, doet een manoeuvre en moet alle andere weggebruikers laten voorgaan.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): wegcode 12.4 (manoeuvres), 2de graad. Gewoon."
+  },
+  {
+    "id": "EX-WG-26",
+    "les": 0,
+    "onderwerp": "T26",
+    "theorieblok": "snelweg-verboden-manoeuvres",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt op een autoweg en wil terug. Mag je via deze opening in de middenberm keren?",
+    "afbeelding": "schema-ex-weg-autoweg-middenberm",
+    "opties": [
+      "Nee, dat is hier verboden",
+      "Ja, als er geen verkeer komt",
+      "Ja, maar alleen overdag"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Op een autoweg mag je net als op de autosnelweg niet keren en niet over de doorsteken in de middenberm rijden. Je keert via een afrit of kruispunt.",
+    "bronnen": [
+      "SNWG-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): keren of de dwarsverbindingen gebruiken op een autoweg (wegcode 21.4 via 22.2) is 4de graad. Zwaar."
+  },
+  {
+    "id": "EX-WG-27",
+    "les": 0,
+    "onderwerp": "T28",
+    "theorieblok": "voorsorteren",
+    "type": "meerkeuze",
+    "vraag": "Je gps zegt dat je links moet. Wat doe je?",
+    "afbeelding": "schema-ex-weg-voorsorteren-gps",
+    "opties": [
+      "Je gaat over de streep naar de linkse rijstrook",
+      "Je slaat op het kruispunt toch links af",
+      "Je rijdt rechtdoor en zoekt een andere weg"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Je staat op een rijstrook met een pijl rechtdoor en naast je ligt een doorlopende streep. Je volgt de pijl van je rijstrook en laat de gps een nieuwe route zoeken.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "zwaar",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): een fout antwoord betekent de doorlopende streep overschrijden: 3de graad (wegcode 72.2). Zwaar. De pijlen volgen is wegcode 77.1.",
+    "groep": "wg-doorlopend"
+  },
+  {
+    "id": "EX-WG-28",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-grootlicht-dimlicht",
+    "type": "meerkeuze",
+    "vraag": "Je rijdt met grootlicht. Een tegenligger knippert met zijn lichten. Wat doe je?",
+    "afbeelding": "schema-ex-weg-nacht-knipperen",
+    "opties": [
+      "Je knippert terug met je grootlicht",
+      "Je zet meteen je dimlicht aan",
+      "Je laat je grootlicht aan, hij is nog ver"
+    ],
+    "correct": [
+      1
+    ],
+    "meerdere": false,
+    "uitleg": "Bij een tegenligger moet je dimmen, zodat je hem niet verblindt. Knippert hij, dan zie je hem en zet je meteen je dimlicht aan.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): niet dimmen bij een tegenligger (wegcode 30.1) is 2de graad. Gewoon."
+  },
+  {
+    "id": "EX-WG-29",
+    "les": 0,
+    "onderwerp": "T32",
+    "theorieblok": "gedrag-mistlichten",
+    "type": "meerkeuze",
+    "vraag": "Het is mistig, maar je ziet nog zo’n 300 m ver. Zet je je achtermistlicht aan?",
+    "afbeelding": "schema-ex-weg-lichte-mist",
+    "opties": [
+      "Nee, pas bij minder dan 100 m zicht",
+      "Ja, bij mist altijd",
+      "Ja, maar alleen buiten de bebouwde kom"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Het achtermistlicht mag alleen aan bij mist of sneeuw met minder dan 100 m zicht of bij felle regen. Zie je verder, dan verblindt het je achterligger.",
+    "bronnen": [
+      "GEDR-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "Wegcode 30.1, 2°: het achtermistlicht moet aan bij mist of sneeuwval met minder dan 100 m zicht en bij felle regen, en mag in geen andere omstandigheden gebruikt worden. KB 30 september 2005 (graden): het achtermistlicht onterecht gebruiken staat niet bij de 2de, 3de of 4de graad (de 2de graad noemt alleen de plicht om het achtermistlicht te gebruiken, niet het verbod om het in andere omstandigheden te gebruiken). Gewoon. Vervangt de vraag over felle regen (dubbel met EX-GD-23)."
+  },
+  {
+    "id": "EX-WG-30",
+    "les": 0,
+    "onderwerp": "T33",
+    "theorieblok": "gedrag-volgafstand",
+    "type": "meerkeuze",
+    "vraag": "Het wegdek is nat. Hoeveel tijd houd je minstens tussen jou en de vrachtwagen?",
+    "afbeelding": "schema-ex-weg-nat-volgafstand",
+    "opties": [
+      "1 seconde",
+      "2 seconden",
+      "3 seconden"
+    ],
+    "correct": [
+      2
+    ],
+    "meerdere": false,
+    "uitleg": "Op een nat wegdek wordt je remweg langer en zie je minder door het opspattende water. Houd daarom minstens 3 seconden afstand in plaats van 2.",
+    "bronnen": [
+      "GEDR-001",
+      "GEDR-008"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false,
+    "examenstijl": true,
+    "opmerking": "KB 30 september 2005 (graden): de wegcode eist een voldoende veiligheidsafstand (wegcode 18); de 3 seconden komen uit de cursus. Staat niet bij de 3de of 4de graad. Gewoon."
+  }
+]

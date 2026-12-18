@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Een auto met een lege aanhangwagen</title>
+<desc id="d">Zijaanzicht van een grote personenauto die een lege open aanhangwagen met twee assen trekt. Boven de auto staat: MTM 2.400 kg. Boven de aanhangwagen staat: MTM 1.200 kg. De laadbak van de aanhangwagen is leeg.</desc>
+
+<rect width="800" height="600" fill="#e9eef3"/>
+<rect x="0" y="430" width="800" height="170" fill="#9aa0a8" />
+<rect x="0" y="430" width="800" height="6" fill="#f4f4f0" />
+<path d="M 430 410 L 430 330 Q 440 300 480 296 L 540 250 Q 560 236 600 236 L 690 236 Q 720 238 735 270 L 760 330 Q 772 340 772 360 L 772 410 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3"/>
+<path d="M 552 260 L 600 248 L 640 248 L 640 296 L 520 296 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/><path d="M 652 248 L 690 248 Q 712 250 722 276 L 730 296 L 652 296 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/>
+<circle cx="500" cy="412" r="30" fill="#1c2028" />
+<circle cx="500" cy="412" r="12" fill="#b9bec6" />
+<circle cx="700" cy="412" r="30" fill="#1c2028" />
+<circle cx="700" cy="412" r="12" fill="#b9bec6" />
+<line x1="400" y1="390" x2="432" y2="390" stroke="#1c2230" stroke-width="6" />
+<rect x="90" y="330" width="300" height="60" rx="4" fill="#9aa3ad" stroke="#1c2230" stroke-width="3"/>
+<rect x="98" y="338" width="284" height="10" fill="#7d8590"/>
+<circle cx="200" cy="412" r="24" fill="#1c2028" />
+<circle cx="200" cy="412" r="9" fill="#b9bec6" />
+<circle cx="270" cy="412" r="24" fill="#1c2028" />
+<circle cx="270" cy="412" r="9" fill="#b9bec6" />
+<rect x="503.64" y="172" width="192.72" height="40.68" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="600" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="600" dy="0">MTM 2.400 kg</tspan></text>
+<rect x="143.64" y="262" width="192.72" height="40.68" rx="9" fill="#ffffff"  opacity="0.95"/>
+<text x="240" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="240" dy="0">MTM 1.200 kg</tspan></text>
+</svg>
