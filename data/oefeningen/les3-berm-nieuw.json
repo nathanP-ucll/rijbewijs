@@ -1,0 +1,78 @@
+[
+  {
+    "id": "L3-BE01",
+    "les": 3,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Naast de rijbaan ligt een grasstrook op dezelfde hoogte als de rijbaan. Is dat een berm waarop je je auto zet om te parkeren?",
+    "opties": [
+      "Ja, ook al is ze niet verhard",
+      "Nee, een berm moet verhard zijn",
+      "Nee, op gras mag je nooit parkeren"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Een berm is de strook naast de rijbaan, tot aan een gracht, een talud of de grens van een eigendom. Of er gras, aarde of grind ligt, maakt niet uit: ligt ze even hoog als de rijbaan, dan is het een gelijkgrondse berm en zet je je auto daar, buiten de rijbaan.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 1,
+    "gewicht": "gewoon",
+    "examen": false,
+    "eindtest": false,
+    "mini": true
+  },
+  {
+    "id": "L3-BE02",
+    "les": 3,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "In de bebouwde kom ligt naast de rijbaan een grasberm die hoger ligt dan de rijbaan. Er staat geen bord. Mag je daarop parkeren?",
+    "opties": [
+      "Nee",
+      "Ja, als je minstens 1,50 m vrijlaat",
+      "Ja, want het is geen trottoir"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "In de bebouwde kom mag je niet stilstaan of parkeren op een verhoogde berm, net zoals op het trottoir. Alleen een bord of markering kan het toelaten. Buiten de bebouwde kom mag je wel op elke berm staan, behalve langs een autosnelweg of autoweg.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false
+  },
+  {
+    "id": "L3-BE03",
+    "les": 3,
+    "onderwerp": "T27",
+    "theorieblok": "parkeren-plaats-en-manier",
+    "type": "meerkeuze",
+    "vraag": "Buiten de bebouwde kom ligt naast de rijbaan een verhoogde grasberm, breed genoeg voor je auto. Voetgangers hoeven die berm niet te gebruiken. Waar parkeer je?",
+    "opties": [
+      "Op de berm, buiten de rijbaan",
+      "Op de rijbaan, want de berm is verhoogd",
+      "Half op de berm en half op de rijbaan"
+    ],
+    "correct": [
+      0
+    ],
+    "meerdere": false,
+    "uitleg": "Buiten de bebouwde kom zet je je voertuig op eender welke berm, ook een verhoogde. Alleen als de berm te smal is, sta je deels op de rijbaan.",
+    "bronnen": [
+      "PLAA-001"
+    ],
+    "moeilijkheid": 2,
+    "gewicht": "gewoon",
+    "examen": true,
+    "eindtest": false
+  }
+]

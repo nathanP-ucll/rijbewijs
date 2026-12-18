@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">Gelijkgrondse en verhoogde berm</title>
+<desc id="d">Twee dwarsdoorsneden van een weg, gezien in de rijrichting. Boven: links de rijbaan in asfalt, rechts daarvan een grasberm op precies dezelfde hoogte, met een geparkeerde auto erop; daarachter een gracht met water en daarachter een weide. Dat is een gelijkgrondse berm: het oppervlak (gras, aarde of grind) maakt niet uit, de hoogte wel. De berm loopt tot aan de gracht; de weide erachter hoort niet meer bij de weg. Onder: de rijbaan met rechts, achter een boordsteen, een grasberm die duidelijk hoger ligt dan de rijbaan (een verhoogde berm), tot aan een haag op de grens van een eigendom.</desc>
+
+<rect width="800" height="600" fill="#eaf3fb"/>
+<rect x="156.92" y="71" width="486.16" height="32.42" rx="9" fill="#fff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="400" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Gelijkgrondse berm: even hoog als de rijbaan</tspan></text>
+<rect x="0" y="260" width="800" height="50" fill="#8a6a45" />
+<rect x="20" y="246" width="360" height="14" fill="#4a4f57" />
+<line x1="200" y1="253" x2="200" y2="253" stroke="#fff" stroke-width="3" />
+<line x1="40" y1="245" x2="360" y2="245" stroke="#fff" stroke-width="2" stroke-dasharray="16 12"/>
+<rect x="380" y="246" width="230" height="14" fill="#6fae55" />
+<path d="M384,246 l-3,-8 M386,246 l2,-10 M389,246 l4,-7 M393,246 l-3,-8 M395,246 l2,-10 M398,246 l4,-7 M402,246 l-3,-8 M404,246 l2,-10 M407,246 l4,-7 M411,246 l-3,-8 M413,246 l2,-10 M416,246 l4,-7 M420,246 l-3,-8 M422,246 l2,-10 M425,246 l4,-7 M429,246 l-3,-8 M431,246 l2,-10 M434,246 l4,-7 M438,246 l-3,-8 M440,246 l2,-10 M443,246 l4,-7 M447,246 l-3,-8 M449,246 l2,-10 M452,246 l4,-7 M456,246 l-3,-8 M458,246 l2,-10 M461,246 l4,-7 M465,246 l-3,-8 M467,246 l2,-10 M470,246 l4,-7 M474,246 l-3,-8 M476,246 l2,-10 M479,246 l4,-7 M483,246 l-3,-8 M485,246 l2,-10 M488,246 l4,-7 M492,246 l-3,-8 M494,246 l2,-10 M497,246 l4,-7 M501,246 l-3,-8 M503,246 l2,-10 M506,246 l4,-7 M510,246 l-3,-8 M512,246 l2,-10 M515,246 l4,-7 M519,246 l-3,-8 M521,246 l2,-10 M524,246 l4,-7 M528,246 l-3,-8 M530,246 l2,-10 M533,246 l4,-7 M537,246 l-3,-8 M539,246 l2,-10 M542,246 l4,-7 M546,246 l-3,-8 M548,246 l2,-10 M551,246 l4,-7 M555,246 l-3,-8 M557,246 l2,-10 M560,246 l4,-7 M564,246 l-3,-8 M566,246 l2,-10 M569,246 l4,-7 M573,246 l-3,-8 M575,246 l2,-10 M578,246 l4,-7 M582,246 l-3,-8 M584,246 l2,-10 M587,246 l4,-7 M591,246 l-3,-8 M593,246 l2,-10 M596,246 l4,-7 M600,246 l-3,-8 M602,246 l2,-10 M605,246 l4,-7 " stroke="#5c9a45" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M610,246 L640,290 L680,290 L710,246 Z" fill="#a8d0ee" stroke="#8a6a45" stroke-width="4"/>
+<rect x="710" y="246" width="90" height="14" fill="#6fae55" />
+<path d="M714,246 l-3,-8 M716,246 l2,-10 M719,246 l4,-7 M723,246 l-3,-8 M725,246 l2,-10 M728,246 l4,-7 M732,246 l-3,-8 M734,246 l2,-10 M737,246 l4,-7 M741,246 l-3,-8 M743,246 l2,-10 M746,246 l4,-7 M750,246 l-3,-8 M752,246 l2,-10 M755,246 l4,-7 M759,246 l-3,-8 M761,246 l2,-10 M764,246 l4,-7 M768,246 l-3,-8 M770,246 l2,-10 M773,246 l4,-7 M777,246 l-3,-8 M779,246 l2,-10 M782,246 l4,-7 M786,246 l-3,-8 M788,246 l2,-10 M791,246 l4,-7 M795,246 l-3,-8 M797,246 l2,-10 M800,246 l4,-7 " stroke="#5c9a45" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g transform="translate(495 246) scale(1)">
+<path d="M-75,-14 L-72,-34 Q-66,-40 -52,-41 L-32,-42 L-14,-62 Q-8,-67 4,-67 L36,-67 Q46,-67 53,-58 L66,-42 Q78,-40 77,-30 L77,-14 Z" fill="#2f6fd6" stroke="#1c2230" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-24,-43 L-9,-60 L14,-60 L14,-43 Z M20,-43 L20,-60 L36,-60 Q43,-60 47,-55 L56,-43 Z" fill="#cfe6f7" stroke="#1c2230" stroke-width="2"/>
+<circle cx="-44" cy="-12" r="14" fill="#222" stroke="#1c2230" stroke-width="2"/><circle cx="-44" cy="-12" r="6" fill="#bbb"/>
+<circle cx="47" cy="-12" r="14" fill="#222" stroke="#1c2230" stroke-width="2"/><circle cx="47" cy="-12" r="6" fill="#bbb"/>
+</g>
+<rect x="755" y="210" width="10" height="34" fill="#7a5a3a" />
+<circle cx="760" cy="196" r="22" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
+<text x="200" y="294" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="200" dy="0">rijbaan</tspan></text>
+<text x="495" y="294" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="495" dy="0">berm (gras)</tspan></text>
+<text x="660" y="324" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="660" dy="0">gracht</tspan></text>
+<text x="755" y="296" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="755" dy="0">weide</tspan></text>
+<rect x="155.8" y="118" width="488.4" height="57.2" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="400" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Gras, aarde of grind: het blijft een berm.</tspan><tspan x="400" dy="23.6">De berm stopt aan de gracht.</tspan></text>
+<rect x="199.48" y="331" width="401.04" height="32.42" rx="9" fill="#fff" stroke="#1c2230" stroke-width="2" opacity="0.95"/>
+<text x="400" y="352" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="400" dy="0">Verhoogde berm: hoger dan de rijbaan</tspan></text>
+<rect x="0" y="520" width="800" height="70" fill="#8a6a45" />
+<rect x="20" y="506" width="360" height="14" fill="#4a4f57" />
+<line x1="40" y1="505" x2="360" y2="505" stroke="#fff" stroke-width="2" stroke-dasharray="16 12"/>
+<rect x="380" y="474" width="420" height="46" fill="#8a6a45" />
+<rect x="380" y="474" width="12" height="46" fill="#b9b9b4" stroke="#1c2230" stroke-width="1.5"/>
+<rect x="392" y="468" width="268" height="10" fill="#6fae55" />
+<path d="M396,468 l-3,-8 M398,468 l2,-10 M401,468 l4,-7 M405,468 l-3,-8 M407,468 l2,-10 M410,468 l4,-7 M414,468 l-3,-8 M416,468 l2,-10 M419,468 l4,-7 M423,468 l-3,-8 M425,468 l2,-10 M428,468 l4,-7 M432,468 l-3,-8 M434,468 l2,-10 M437,468 l4,-7 M441,468 l-3,-8 M443,468 l2,-10 M446,468 l4,-7 M450,468 l-3,-8 M452,468 l2,-10 M455,468 l4,-7 M459,468 l-3,-8 M461,468 l2,-10 M464,468 l4,-7 M468,468 l-3,-8 M470,468 l2,-10 M473,468 l4,-7 M477,468 l-3,-8 M479,468 l2,-10 M482,468 l4,-7 M486,468 l-3,-8 M488,468 l2,-10 M491,468 l4,-7 M495,468 l-3,-8 M497,468 l2,-10 M500,468 l4,-7 M504,468 l-3,-8 M506,468 l2,-10 M509,468 l4,-7 M513,468 l-3,-8 M515,468 l2,-10 M518,468 l4,-7 M522,468 l-3,-8 M524,468 l2,-10 M527,468 l4,-7 M531,468 l-3,-8 M533,468 l2,-10 M536,468 l4,-7 M540,468 l-3,-8 M542,468 l2,-10 M545,468 l4,-7 M549,468 l-3,-8 M551,468 l2,-10 M554,468 l4,-7 M558,468 l-3,-8 M560,468 l2,-10 M563,468 l4,-7 M567,468 l-3,-8 M569,468 l2,-10 M572,468 l4,-7 M576,468 l-3,-8 M578,468 l2,-10 M581,468 l4,-7 M585,468 l-3,-8 M587,468 l2,-10 M590,468 l4,-7 M594,468 l-3,-8 M596,468 l2,-10 M599,468 l4,-7 M603,468 l-3,-8 M605,468 l2,-10 M608,468 l4,-7 M612,468 l-3,-8 M614,468 l2,-10 M617,468 l4,-7 M621,468 l-3,-8 M623,468 l2,-10 M626,468 l4,-7 M630,468 l-3,-8 M632,468 l2,-10 M635,468 l4,-7 M639,468 l-3,-8 M641,468 l2,-10 M644,468 l4,-7 M648,468 l-3,-8 M650,468 l2,-10 M653,468 l4,-7 " stroke="#5c9a45" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="664" y="424" width="40" height="50" rx="14" fill="#3f8f4a" stroke="#2f6e38" stroke-width="2"/>
+<rect x="704" y="474" width="96" height="46" fill="#5c9a45" />
+<text x="200" y="556" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="200" dy="0">rijbaan</tspan></text>
+<text x="530" y="556" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#fff" text-anchor="middle" ><tspan x="530" dy="0">verhoogde berm (gras)</tspan></text>
+<text x="690" y="414" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c2230" text-anchor="middle" ><tspan x="690" dy="0">haag: grens</tspan></text>
+<g stroke="#1c2230" stroke-width="3"><line x1="372" y1="506" x2="372" y2="474"/><line x1="364" y1="506" x2="380" y2="506"/><line x1="364" y1="474" x2="380" y2="474"/></g>
+<rect x="119" y="434" width="242" height="33.6" rx="9" fill="#fff"  opacity="0.95"/>
+<text x="240" y="456" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1c2230" text-anchor="middle" ><tspan x="240" dy="0">hoger dan de rijbaan</tspan></text>
+<rect x="0" y="0" width="800" height="48" fill="#1c2230" opacity="0.9"/>
+<text x="400" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle" ><tspan x="400" dy="0">Gelijkgronds of verhoogd? De hoogte telt, niet het gras</tspan></text>
+</svg>

@@ -1,0 +1,27 @@
+[
+ {
+  "naam": "schema-berm-mag-het",
+  "bestand": "img/schemas/schema-berm-mag-het.svg",
+  "titel": "Stilstaan en parkeren op de berm: in en buiten de bebouwde kom",
+  "beschrijving": "Een tabel met twee kolommen en twee rijen. Kolom links: in de bebouwde kom (bord met de naam van de gemeente). Kolom rechts: buiten de bebouwde kom (zelfde bord, doorstreept). Rij boven: een berm even hoog als de rijbaan. Rij onder: een berm die hoger ligt dan de rijbaan. Gelijkgrondse berm in de bebouwde kom: ja, je zet je voertuig daar buiten de rijbaan. Gelijkgrondse berm buiten de bebouwde kom: ja. Verhoogde berm in de bebouwde kom: nee, tenzij een bord of markering het toelaat. Verhoogde berm buiten de bebouwde kom: ja, daar mag je op elke berm staan. Onderaan: moeten voetgangers de berm gebruiken, laat dan minstens 1,50 meter vrij.",
+  "borden": [
+   "Begin van de bebouwde kom",
+   "Einde van de bebouwde kom"
+  ],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ]
+ },
+ {
+  "naam": "schema-berm-soorten",
+  "bestand": "img/schemas/schema-berm-soorten.svg",
+  "titel": "Gelijkgrondse en verhoogde berm",
+  "beschrijving": "Twee dwarsdoorsneden van een weg, gezien in de rijrichting. Boven: links de rijbaan in asfalt, rechts daarvan een grasberm op precies dezelfde hoogte, met een geparkeerde auto erop; daarachter een gracht met water en daarachter een weide. Dat is een gelijkgrondse berm: het oppervlak (gras, aarde of grind) maakt niet uit, de hoogte wel. De berm loopt tot aan de gracht; de weide erachter hoort niet meer bij de weg. Onder: de rijbaan met rechts, achter een boordsteen, een grasberm die duidelijk hoger ligt dan de rijbaan (een verhoogde berm), tot aan een haag op de grens van een eigendom.",
+  "borden": [],
+  "theorieblok": "parkeren-plaats-en-manier",
+  "bronnen": [
+   "PLAA-001"
+  ]
+ }
+]

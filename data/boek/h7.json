@@ -852,6 +852,50 @@
           "bronnen": [
             "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
           ]
+        },
+        {
+          "id": "h7-5-4",
+          "titel": "Gras, aarde of verhoogd: welke berm?",
+          "blokken": [
+            {
+              "type": "schema",
+              "afb": "schema-berm-soorten",
+              "bijschrift": "Boven een gelijkgrondse berm, onder een verhoogde berm. Het gras maakt niet uit, de hoogte wel."
+            },
+            {
+              "type": "tekst",
+              "alineas": [
+                "Een berm is de strook naast de rijbaan, tot aan een gracht, een talud of de grens van een eigendom. Een trottoir of fietspad is geen berm.",
+                "Gras, aarde of grind: het blijft een berm. Is de strook verhard en duidelijk voor voetgangers aangelegd, dan is het een trottoir en geen berm.",
+                "Ligt de berm even hoog als de rijbaan? Dan is het een gelijkgrondse berm. Ligt hij hoger? Dan is het een verhoogde berm.",
+                "Een weide of veld achter de gracht hoort niet meer bij de weg."
+              ]
+            },
+            {
+              "type": "schema",
+              "afb": "schema-berm-mag-het",
+              "bijschrift": "Van deze vier gevallen mag je alleen op een verhoogde berm in de bebouwde kom niet staan, tenzij een bord of markering het toelaat. Op een middenberm buiten de bebouwde kom mag je nooit parkeren. Langs een autosnelweg of autoweg mag je ook op de berm niet stilstaan of parkeren, alleen op een parkeerstrook met een P-bord."
+            },
+            {
+              "type": "tip",
+              "titel": "Onder een brug",
+              "tekst": "Op de rijbaan onder een brug, in een tunnel of in een onderdoorgang mag je niet stilstaan of parkeren. Onder een brug kan een bord het toch toelaten. Het verbod geldt voor de rijbaan: op de berm ernaast gelden de gewone bermregels."
+            },
+            {
+              "type": "oefening",
+              "ids": [
+                "L3-BE01",
+                "L3-BE02",
+                "L3-BE03"
+              ]
+            }
+          ],
+          "theorieblokken": [
+            "parkeren-plaats-en-manier"
+          ],
+          "bronnen": [
+            "https://www.wegcode.be/nl/perma/hra8v386pu/regulation_regulation"
+          ]
         }
       ]
     },
